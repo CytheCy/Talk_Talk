@@ -1,0 +1,79 @@
+{
+  "tencent/AuK-Flash/generator": {
+    "elements": 1530538629,
+    "bytes": 6122154516,
+    "dtypes": [
+      "F32"
+    ]
+  },
+  "tencent/AuK-Flash/vae": {
+    "elements": 159299797,
+    "bytes": 637199188,
+    "dtypes": [
+      "F32"
+    ]
+  },
+  "Qwen/Qwen2.5-Omni-3B/thinker.audio_tower": {
+    "elements": 637676544,
+    "bytes": 1275353088,
+    "dtypes": [
+      "BF16"
+    ]
+  },
+  "Qwen/Qwen2.5-Omni-3B/thinker.model": {
+    "elements": 3085938688,
+    "bytes": 6171877376,
+    "dtypes": [
+      "BF16"
+    ]
+  },
+  "Qwen/Qwen2.5-Omni-3B/thinker.visual": {
+    "elements": 668684288,
+    "bytes": 1337368576,
+    "dtypes": [
+      "BF16"
+    ]
+  },
+  "Qwen/Qwen2.5-Omni-3B/talker.model": {
+    "elements": 375199616,
+    "bytes": 750399232,
+    "dtypes": [
+      "BF16"
+    ]
+  },
+  "Qwen/Qwen2.5-Omni-3B/talker.thinker_to_talker_proj": {
+    "elements": 1835904,
+    "bytes": 3671808,
+    "dtypes": [
+      "BF16"
+    ]
+  },
+  "Qwen/Qwen2.5-Omni-3B/thinker.lm_head": {
+    "elements": 311164928,
+    "bytes": 622329856,
+    "dtypes": [
+      "BF16"
+    ]
+  },
+  "Qwen/Qwen2.5-Omni-3B/token2wav.code2wav_bigvgan_model": {
+    "elements": 115443504,
+    "bytes": 461774016,
+    "dtypes": [
+      "F32"
+    ]
+  },
+  "Qwen/Qwen2.5-Omni-3B/token2wav.code2wav_dit_model": {
+    "elements": 333607792,
+    "bytes": 1334431168,
+    "dtypes": [
+      "F32"
+    ]
+  },
+  "Qwen/Qwen2.5-Omni-3B/talker.codec_head": {
+    "elements": 7569408,
+    "bytes": 15138816,
+    "dtypes": [
+      "BF16"
+    ]
+  }
+}

@@ -1,0 +1,4412 @@
+{
+  "layer_scale": {
+    "dtype": "F32",
+    "shape": [
+      1
+    ],
+    "data_offsets": [
+      0,
+      4
+    ]
+  },
+  "layer_weights": {
+    "dtype": "F32",
+    "shape": [
+      36
+    ],
+    "data_offsets": [
+      4,
+      148
+    ]
+  },
+  "transformer.audio_embed.conv_pos_embed.conv1d.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      148,
+      6292
+    ]
+  },
+  "transformer.audio_embed.conv_pos_embed.conv1d.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      96,
+      31
+    ],
+    "data_offsets": [
+      6292,
+      18290836
+    ]
+  },
+  "transformer.audio_embed.conv_pos_embed.conv1d.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      18290836,
+      18296980
+    ]
+  },
+  "transformer.audio_embed.conv_pos_embed.conv1d.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      96,
+      31
+    ],
+    "data_offsets": [
+      18296980,
+      36581524
+    ]
+  },
+  "transformer.audio_embed.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      36581524,
+      36587668
+    ]
+  },
+  "transformer.audio_embed.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      64
+    ],
+    "data_offsets": [
+      36587668,
+      36980884
+    ]
+  },
+  "transformer.norm_out.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      3072
+    ],
+    "data_offsets": [
+      36980884,
+      36993172
+    ]
+  },
+  "transformer.norm_out.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      3072,
+      1536
+    ],
+    "data_offsets": [
+      36993172,
+      55867540
+    ]
+  },
+  "transformer.proj_out.bias": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      55867540,
+      55867796
+    ]
+  },
+  "transformer.proj_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      64,
+      1536
+    ],
+    "data_offsets": [
+      55867796,
+      56261012
+    ]
+  },
+  "transformer.rotary_embed.inv_freq": {
+    "dtype": "F32",
+    "shape": [
+      32
+    ],
+    "data_offsets": [
+      56261012,
+      56261140
+    ]
+  },
+  "transformer.single_transformer_blocks.0.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      56261140,
+      56261396
+    ]
+  },
+  "transformer.single_transformer_blocks.0.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      56261396,
+      56261652
+    ]
+  },
+  "transformer.single_transformer_blocks.0.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      56261652,
+      56267796
+    ]
+  },
+  "transformer.single_transformer_blocks.0.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      56267796,
+      65704980
+    ]
+  },
+  "transformer.single_transformer_blocks.0.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      65704980,
+      65723412
+    ]
+  },
+  "transformer.single_transformer_blocks.0.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      65723412,
+      94034964
+    ]
+  },
+  "transformer.single_transformer_blocks.0.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      94034964,
+      94071828
+    ]
+  },
+  "transformer.single_transformer_blocks.0.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      94071828,
+      150694932
+    ]
+  },
+  "transformer.single_transformer_blocks.0.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      150694932,
+      188443668
+    ]
+  },
+  "transformer.single_transformer_blocks.0.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      188443668,
+      207318036
+    ]
+  },
+  "transformer.single_transformer_blocks.1.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      207318036,
+      207318292
+    ]
+  },
+  "transformer.single_transformer_blocks.1.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      207318292,
+      207318548
+    ]
+  },
+  "transformer.single_transformer_blocks.1.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      207318548,
+      207324692
+    ]
+  },
+  "transformer.single_transformer_blocks.1.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      207324692,
+      216761876
+    ]
+  },
+  "transformer.single_transformer_blocks.1.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      216761876,
+      216780308
+    ]
+  },
+  "transformer.single_transformer_blocks.1.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      216780308,
+      245091860
+    ]
+  },
+  "transformer.single_transformer_blocks.1.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      245091860,
+      245128724
+    ]
+  },
+  "transformer.single_transformer_blocks.1.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      245128724,
+      301751828
+    ]
+  },
+  "transformer.single_transformer_blocks.1.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      301751828,
+      339500564
+    ]
+  },
+  "transformer.single_transformer_blocks.1.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      339500564,
+      358374932
+    ]
+  },
+  "transformer.single_transformer_blocks.10.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      358374932,
+      358375188
+    ]
+  },
+  "transformer.single_transformer_blocks.10.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      358375188,
+      358375444
+    ]
+  },
+  "transformer.single_transformer_blocks.10.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      358375444,
+      358381588
+    ]
+  },
+  "transformer.single_transformer_blocks.10.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      358381588,
+      367818772
+    ]
+  },
+  "transformer.single_transformer_blocks.10.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      367818772,
+      367837204
+    ]
+  },
+  "transformer.single_transformer_blocks.10.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      367837204,
+      396148756
+    ]
+  },
+  "transformer.single_transformer_blocks.10.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      396148756,
+      396185620
+    ]
+  },
+  "transformer.single_transformer_blocks.10.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      396185620,
+      452808724
+    ]
+  },
+  "transformer.single_transformer_blocks.10.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      452808724,
+      490557460
+    ]
+  },
+  "transformer.single_transformer_blocks.10.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      490557460,
+      509431828
+    ]
+  },
+  "transformer.single_transformer_blocks.11.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      509431828,
+      509432084
+    ]
+  },
+  "transformer.single_transformer_blocks.11.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      509432084,
+      509432340
+    ]
+  },
+  "transformer.single_transformer_blocks.11.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      509432340,
+      509438484
+    ]
+  },
+  "transformer.single_transformer_blocks.11.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      509438484,
+      518875668
+    ]
+  },
+  "transformer.single_transformer_blocks.11.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      518875668,
+      518894100
+    ]
+  },
+  "transformer.single_transformer_blocks.11.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      518894100,
+      547205652
+    ]
+  },
+  "transformer.single_transformer_blocks.11.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      547205652,
+      547242516
+    ]
+  },
+  "transformer.single_transformer_blocks.11.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      547242516,
+      603865620
+    ]
+  },
+  "transformer.single_transformer_blocks.11.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      603865620,
+      641614356
+    ]
+  },
+  "transformer.single_transformer_blocks.11.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      641614356,
+      660488724
+    ]
+  },
+  "transformer.single_transformer_blocks.12.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      660488724,
+      660488980
+    ]
+  },
+  "transformer.single_transformer_blocks.12.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      660488980,
+      660489236
+    ]
+  },
+  "transformer.single_transformer_blocks.12.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      660489236,
+      660495380
+    ]
+  },
+  "transformer.single_transformer_blocks.12.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      660495380,
+      669932564
+    ]
+  },
+  "transformer.single_transformer_blocks.12.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      669932564,
+      669950996
+    ]
+  },
+  "transformer.single_transformer_blocks.12.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      669950996,
+      698262548
+    ]
+  },
+  "transformer.single_transformer_blocks.12.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      698262548,
+      698299412
+    ]
+  },
+  "transformer.single_transformer_blocks.12.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      698299412,
+      754922516
+    ]
+  },
+  "transformer.single_transformer_blocks.12.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      754922516,
+      792671252
+    ]
+  },
+  "transformer.single_transformer_blocks.12.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      792671252,
+      811545620
+    ]
+  },
+  "transformer.single_transformer_blocks.13.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      811545620,
+      811545876
+    ]
+  },
+  "transformer.single_transformer_blocks.13.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      811545876,
+      811546132
+    ]
+  },
+  "transformer.single_transformer_blocks.13.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      811546132,
+      811552276
+    ]
+  },
+  "transformer.single_transformer_blocks.13.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      811552276,
+      820989460
+    ]
+  },
+  "transformer.single_transformer_blocks.13.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      820989460,
+      821007892
+    ]
+  },
+  "transformer.single_transformer_blocks.13.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      821007892,
+      849319444
+    ]
+  },
+  "transformer.single_transformer_blocks.13.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      849319444,
+      849356308
+    ]
+  },
+  "transformer.single_transformer_blocks.13.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      849356308,
+      905979412
+    ]
+  },
+  "transformer.single_transformer_blocks.13.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      905979412,
+      943728148
+    ]
+  },
+  "transformer.single_transformer_blocks.13.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      943728148,
+      962602516
+    ]
+  },
+  "transformer.single_transformer_blocks.14.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      962602516,
+      962602772
+    ]
+  },
+  "transformer.single_transformer_blocks.14.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      962602772,
+      962603028
+    ]
+  },
+  "transformer.single_transformer_blocks.14.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      962603028,
+      962609172
+    ]
+  },
+  "transformer.single_transformer_blocks.14.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      962609172,
+      972046356
+    ]
+  },
+  "transformer.single_transformer_blocks.14.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      972046356,
+      972064788
+    ]
+  },
+  "transformer.single_transformer_blocks.14.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      972064788,
+      1000376340
+    ]
+  },
+  "transformer.single_transformer_blocks.14.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      1000376340,
+      1000413204
+    ]
+  },
+  "transformer.single_transformer_blocks.14.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      1000413204,
+      1057036308
+    ]
+  },
+  "transformer.single_transformer_blocks.14.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      1057036308,
+      1094785044
+    ]
+  },
+  "transformer.single_transformer_blocks.14.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      1094785044,
+      1113659412
+    ]
+  },
+  "transformer.single_transformer_blocks.15.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      1113659412,
+      1113659668
+    ]
+  },
+  "transformer.single_transformer_blocks.15.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      1113659668,
+      1113659924
+    ]
+  },
+  "transformer.single_transformer_blocks.15.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      1113659924,
+      1113666068
+    ]
+  },
+  "transformer.single_transformer_blocks.15.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      1113666068,
+      1123103252
+    ]
+  },
+  "transformer.single_transformer_blocks.15.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      1123103252,
+      1123121684
+    ]
+  },
+  "transformer.single_transformer_blocks.15.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      1123121684,
+      1151433236
+    ]
+  },
+  "transformer.single_transformer_blocks.15.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      1151433236,
+      1151470100
+    ]
+  },
+  "transformer.single_transformer_blocks.15.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      1151470100,
+      1208093204
+    ]
+  },
+  "transformer.single_transformer_blocks.15.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      1208093204,
+      1245841940
+    ]
+  },
+  "transformer.single_transformer_blocks.15.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      1245841940,
+      1264716308
+    ]
+  },
+  "transformer.single_transformer_blocks.16.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      1264716308,
+      1264716564
+    ]
+  },
+  "transformer.single_transformer_blocks.16.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      1264716564,
+      1264716820
+    ]
+  },
+  "transformer.single_transformer_blocks.16.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      1264716820,
+      1264722964
+    ]
+  },
+  "transformer.single_transformer_blocks.16.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      1264722964,
+      1274160148
+    ]
+  },
+  "transformer.single_transformer_blocks.16.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      1274160148,
+      1274178580
+    ]
+  },
+  "transformer.single_transformer_blocks.16.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      1274178580,
+      1302490132
+    ]
+  },
+  "transformer.single_transformer_blocks.16.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      1302490132,
+      1302526996
+    ]
+  },
+  "transformer.single_transformer_blocks.16.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      1302526996,
+      1359150100
+    ]
+  },
+  "transformer.single_transformer_blocks.16.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      1359150100,
+      1396898836
+    ]
+  },
+  "transformer.single_transformer_blocks.16.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      1396898836,
+      1415773204
+    ]
+  },
+  "transformer.single_transformer_blocks.17.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      1415773204,
+      1415773460
+    ]
+  },
+  "transformer.single_transformer_blocks.17.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      1415773460,
+      1415773716
+    ]
+  },
+  "transformer.single_transformer_blocks.17.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      1415773716,
+      1415779860
+    ]
+  },
+  "transformer.single_transformer_blocks.17.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      1415779860,
+      1425217044
+    ]
+  },
+  "transformer.single_transformer_blocks.17.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      1425217044,
+      1425235476
+    ]
+  },
+  "transformer.single_transformer_blocks.17.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      1425235476,
+      1453547028
+    ]
+  },
+  "transformer.single_transformer_blocks.17.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      1453547028,
+      1453583892
+    ]
+  },
+  "transformer.single_transformer_blocks.17.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      1453583892,
+      1510206996
+    ]
+  },
+  "transformer.single_transformer_blocks.17.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      1510206996,
+      1547955732
+    ]
+  },
+  "transformer.single_transformer_blocks.17.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      1547955732,
+      1566830100
+    ]
+  },
+  "transformer.single_transformer_blocks.18.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      1566830100,
+      1566830356
+    ]
+  },
+  "transformer.single_transformer_blocks.18.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      1566830356,
+      1566830612
+    ]
+  },
+  "transformer.single_transformer_blocks.18.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      1566830612,
+      1566836756
+    ]
+  },
+  "transformer.single_transformer_blocks.18.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      1566836756,
+      1576273940
+    ]
+  },
+  "transformer.single_transformer_blocks.18.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      1576273940,
+      1576292372
+    ]
+  },
+  "transformer.single_transformer_blocks.18.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      1576292372,
+      1604603924
+    ]
+  },
+  "transformer.single_transformer_blocks.18.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      1604603924,
+      1604640788
+    ]
+  },
+  "transformer.single_transformer_blocks.18.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      1604640788,
+      1661263892
+    ]
+  },
+  "transformer.single_transformer_blocks.18.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      1661263892,
+      1699012628
+    ]
+  },
+  "transformer.single_transformer_blocks.18.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      1699012628,
+      1717886996
+    ]
+  },
+  "transformer.single_transformer_blocks.19.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      1717886996,
+      1717887252
+    ]
+  },
+  "transformer.single_transformer_blocks.19.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      1717887252,
+      1717887508
+    ]
+  },
+  "transformer.single_transformer_blocks.19.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      1717887508,
+      1717893652
+    ]
+  },
+  "transformer.single_transformer_blocks.19.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      1717893652,
+      1727330836
+    ]
+  },
+  "transformer.single_transformer_blocks.19.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      1727330836,
+      1727349268
+    ]
+  },
+  "transformer.single_transformer_blocks.19.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      1727349268,
+      1755660820
+    ]
+  },
+  "transformer.single_transformer_blocks.19.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      1755660820,
+      1755697684
+    ]
+  },
+  "transformer.single_transformer_blocks.19.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      1755697684,
+      1812320788
+    ]
+  },
+  "transformer.single_transformer_blocks.19.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      1812320788,
+      1850069524
+    ]
+  },
+  "transformer.single_transformer_blocks.19.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      1850069524,
+      1868943892
+    ]
+  },
+  "transformer.single_transformer_blocks.2.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      1868943892,
+      1868944148
+    ]
+  },
+  "transformer.single_transformer_blocks.2.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      1868944148,
+      1868944404
+    ]
+  },
+  "transformer.single_transformer_blocks.2.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      1868944404,
+      1868950548
+    ]
+  },
+  "transformer.single_transformer_blocks.2.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      1868950548,
+      1878387732
+    ]
+  },
+  "transformer.single_transformer_blocks.2.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      1878387732,
+      1878406164
+    ]
+  },
+  "transformer.single_transformer_blocks.2.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      1878406164,
+      1906717716
+    ]
+  },
+  "transformer.single_transformer_blocks.2.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      1906717716,
+      1906754580
+    ]
+  },
+  "transformer.single_transformer_blocks.2.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      1906754580,
+      1963377684
+    ]
+  },
+  "transformer.single_transformer_blocks.2.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      1963377684,
+      2001126420
+    ]
+  },
+  "transformer.single_transformer_blocks.2.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      2001126420,
+      2020000788
+    ]
+  },
+  "transformer.single_transformer_blocks.3.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      2020000788,
+      2020001044
+    ]
+  },
+  "transformer.single_transformer_blocks.3.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      2020001044,
+      2020001300
+    ]
+  },
+  "transformer.single_transformer_blocks.3.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      2020001300,
+      2020007444
+    ]
+  },
+  "transformer.single_transformer_blocks.3.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      2020007444,
+      2029444628
+    ]
+  },
+  "transformer.single_transformer_blocks.3.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      2029444628,
+      2029463060
+    ]
+  },
+  "transformer.single_transformer_blocks.3.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      2029463060,
+      2057774612
+    ]
+  },
+  "transformer.single_transformer_blocks.3.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      2057774612,
+      2057811476
+    ]
+  },
+  "transformer.single_transformer_blocks.3.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      2057811476,
+      2114434580
+    ]
+  },
+  "transformer.single_transformer_blocks.3.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      2114434580,
+      2152183316
+    ]
+  },
+  "transformer.single_transformer_blocks.3.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      2152183316,
+      2171057684
+    ]
+  },
+  "transformer.single_transformer_blocks.4.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      2171057684,
+      2171057940
+    ]
+  },
+  "transformer.single_transformer_blocks.4.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      2171057940,
+      2171058196
+    ]
+  },
+  "transformer.single_transformer_blocks.4.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      2171058196,
+      2171064340
+    ]
+  },
+  "transformer.single_transformer_blocks.4.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      2171064340,
+      2180501524
+    ]
+  },
+  "transformer.single_transformer_blocks.4.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      2180501524,
+      2180519956
+    ]
+  },
+  "transformer.single_transformer_blocks.4.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      2180519956,
+      2208831508
+    ]
+  },
+  "transformer.single_transformer_blocks.4.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      2208831508,
+      2208868372
+    ]
+  },
+  "transformer.single_transformer_blocks.4.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      2208868372,
+      2265491476
+    ]
+  },
+  "transformer.single_transformer_blocks.4.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      2265491476,
+      2303240212
+    ]
+  },
+  "transformer.single_transformer_blocks.4.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      2303240212,
+      2322114580
+    ]
+  },
+  "transformer.single_transformer_blocks.5.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      2322114580,
+      2322114836
+    ]
+  },
+  "transformer.single_transformer_blocks.5.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      2322114836,
+      2322115092
+    ]
+  },
+  "transformer.single_transformer_blocks.5.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      2322115092,
+      2322121236
+    ]
+  },
+  "transformer.single_transformer_blocks.5.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      2322121236,
+      2331558420
+    ]
+  },
+  "transformer.single_transformer_blocks.5.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      2331558420,
+      2331576852
+    ]
+  },
+  "transformer.single_transformer_blocks.5.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      2331576852,
+      2359888404
+    ]
+  },
+  "transformer.single_transformer_blocks.5.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      2359888404,
+      2359925268
+    ]
+  },
+  "transformer.single_transformer_blocks.5.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      2359925268,
+      2416548372
+    ]
+  },
+  "transformer.single_transformer_blocks.5.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      2416548372,
+      2454297108
+    ]
+  },
+  "transformer.single_transformer_blocks.5.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      2454297108,
+      2473171476
+    ]
+  },
+  "transformer.single_transformer_blocks.6.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      2473171476,
+      2473171732
+    ]
+  },
+  "transformer.single_transformer_blocks.6.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      2473171732,
+      2473171988
+    ]
+  },
+  "transformer.single_transformer_blocks.6.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      2473171988,
+      2473178132
+    ]
+  },
+  "transformer.single_transformer_blocks.6.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      2473178132,
+      2482615316
+    ]
+  },
+  "transformer.single_transformer_blocks.6.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      2482615316,
+      2482633748
+    ]
+  },
+  "transformer.single_transformer_blocks.6.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      2482633748,
+      2510945300
+    ]
+  },
+  "transformer.single_transformer_blocks.6.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      2510945300,
+      2510982164
+    ]
+  },
+  "transformer.single_transformer_blocks.6.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      2510982164,
+      2567605268
+    ]
+  },
+  "transformer.single_transformer_blocks.6.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      2567605268,
+      2605354004
+    ]
+  },
+  "transformer.single_transformer_blocks.6.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      2605354004,
+      2624228372
+    ]
+  },
+  "transformer.single_transformer_blocks.7.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      2624228372,
+      2624228628
+    ]
+  },
+  "transformer.single_transformer_blocks.7.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      2624228628,
+      2624228884
+    ]
+  },
+  "transformer.single_transformer_blocks.7.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      2624228884,
+      2624235028
+    ]
+  },
+  "transformer.single_transformer_blocks.7.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      2624235028,
+      2633672212
+    ]
+  },
+  "transformer.single_transformer_blocks.7.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      2633672212,
+      2633690644
+    ]
+  },
+  "transformer.single_transformer_blocks.7.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      2633690644,
+      2662002196
+    ]
+  },
+  "transformer.single_transformer_blocks.7.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      2662002196,
+      2662039060
+    ]
+  },
+  "transformer.single_transformer_blocks.7.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      2662039060,
+      2718662164
+    ]
+  },
+  "transformer.single_transformer_blocks.7.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      2718662164,
+      2756410900
+    ]
+  },
+  "transformer.single_transformer_blocks.7.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      2756410900,
+      2775285268
+    ]
+  },
+  "transformer.single_transformer_blocks.8.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      2775285268,
+      2775285524
+    ]
+  },
+  "transformer.single_transformer_blocks.8.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      2775285524,
+      2775285780
+    ]
+  },
+  "transformer.single_transformer_blocks.8.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      2775285780,
+      2775291924
+    ]
+  },
+  "transformer.single_transformer_blocks.8.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      2775291924,
+      2784729108
+    ]
+  },
+  "transformer.single_transformer_blocks.8.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      2784729108,
+      2784747540
+    ]
+  },
+  "transformer.single_transformer_blocks.8.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      2784747540,
+      2813059092
+    ]
+  },
+  "transformer.single_transformer_blocks.8.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      2813059092,
+      2813095956
+    ]
+  },
+  "transformer.single_transformer_blocks.8.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      2813095956,
+      2869719060
+    ]
+  },
+  "transformer.single_transformer_blocks.8.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      2869719060,
+      2907467796
+    ]
+  },
+  "transformer.single_transformer_blocks.8.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      2907467796,
+      2926342164
+    ]
+  },
+  "transformer.single_transformer_blocks.9.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      2926342164,
+      2926342420
+    ]
+  },
+  "transformer.single_transformer_blocks.9.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      2926342420,
+      2926342676
+    ]
+  },
+  "transformer.single_transformer_blocks.9.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      2926342676,
+      2926348820
+    ]
+  },
+  "transformer.single_transformer_blocks.9.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      2926348820,
+      2935786004
+    ]
+  },
+  "transformer.single_transformer_blocks.9.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      2935786004,
+      2935804436
+    ]
+  },
+  "transformer.single_transformer_blocks.9.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      2935804436,
+      2964115988
+    ]
+  },
+  "transformer.single_transformer_blocks.9.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      2964115988,
+      2964152852
+    ]
+  },
+  "transformer.single_transformer_blocks.9.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      2964152852,
+      3020775956
+    ]
+  },
+  "transformer.single_transformer_blocks.9.ff.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      3020775956,
+      3058524692
+    ]
+  },
+  "transformer.single_transformer_blocks.9.ff.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      3058524692,
+      3077399060
+    ]
+  },
+  "transformer.time_embed.time_mlp.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      3077399060,
+      3077405204
+    ]
+  },
+  "transformer.time_embed.time_mlp.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      256
+    ],
+    "data_offsets": [
+      3077405204,
+      3078978068
+    ]
+  },
+  "transformer.time_embed.time_mlp.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      3078978068,
+      3078984212
+    ]
+  },
+  "transformer.time_embed.time_mlp.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      3078984212,
+      3088421396
+    ]
+  },
+  "transformer.transformer_blocks.0.attn.c_k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3088421396,
+      3088421652
+    ]
+  },
+  "transformer.transformer_blocks.0.attn.c_q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3088421652,
+      3088421908
+    ]
+  },
+  "transformer.transformer_blocks.0.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3088421908,
+      3088422164
+    ]
+  },
+  "transformer.transformer_blocks.0.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3088422164,
+      3088422420
+    ]
+  },
+  "transformer.transformer_blocks.0.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      3088422420,
+      3088428564
+    ]
+  },
+  "transformer.transformer_blocks.0.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      3088428564,
+      3097865748
+    ]
+  },
+  "transformer.transformer_blocks.0.attn.to_out_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      3097865748,
+      3097871892
+    ]
+  },
+  "transformer.transformer_blocks.0.attn.to_out_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      3097871892,
+      3107309076
+    ]
+  },
+  "transformer.transformer_blocks.0.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      3107309076,
+      3107327508
+    ]
+  },
+  "transformer.transformer_blocks.0.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      3107327508,
+      3135639060
+    ]
+  },
+  "transformer.transformer_blocks.0.attn.to_qkv_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      3135639060,
+      3135657492
+    ]
+  },
+  "transformer.transformer_blocks.0.attn.to_qkv_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      3135657492,
+      3163969044
+    ]
+  },
+  "transformer.transformer_blocks.0.attn_norm_c.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      3163969044,
+      3164005908
+    ]
+  },
+  "transformer.transformer_blocks.0.attn_norm_c.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      3164005908,
+      3220629012
+    ]
+  },
+  "transformer.transformer_blocks.0.attn_norm_x.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      3220629012,
+      3220665876
+    ]
+  },
+  "transformer.transformer_blocks.0.attn_norm_x.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      3220665876,
+      3277288980
+    ]
+  },
+  "transformer.transformer_blocks.0.ff_c.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      3277288980,
+      3315037716
+    ]
+  },
+  "transformer.transformer_blocks.0.ff_c.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      3315037716,
+      3333912084
+    ]
+  },
+  "transformer.transformer_blocks.0.ff_x.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      3333912084,
+      3371660820
+    ]
+  },
+  "transformer.transformer_blocks.0.ff_x.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      3371660820,
+      3390535188
+    ]
+  },
+  "transformer.transformer_blocks.1.attn.c_k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3390535188,
+      3390535444
+    ]
+  },
+  "transformer.transformer_blocks.1.attn.c_q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3390535444,
+      3390535700
+    ]
+  },
+  "transformer.transformer_blocks.1.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3390535700,
+      3390535956
+    ]
+  },
+  "transformer.transformer_blocks.1.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3390535956,
+      3390536212
+    ]
+  },
+  "transformer.transformer_blocks.1.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      3390536212,
+      3390542356
+    ]
+  },
+  "transformer.transformer_blocks.1.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      3390542356,
+      3399979540
+    ]
+  },
+  "transformer.transformer_blocks.1.attn.to_out_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      3399979540,
+      3399985684
+    ]
+  },
+  "transformer.transformer_blocks.1.attn.to_out_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      3399985684,
+      3409422868
+    ]
+  },
+  "transformer.transformer_blocks.1.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      3409422868,
+      3409441300
+    ]
+  },
+  "transformer.transformer_blocks.1.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      3409441300,
+      3437752852
+    ]
+  },
+  "transformer.transformer_blocks.1.attn.to_qkv_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      3437752852,
+      3437771284
+    ]
+  },
+  "transformer.transformer_blocks.1.attn.to_qkv_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      3437771284,
+      3466082836
+    ]
+  },
+  "transformer.transformer_blocks.1.attn_norm_c.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      3466082836,
+      3466119700
+    ]
+  },
+  "transformer.transformer_blocks.1.attn_norm_c.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      3466119700,
+      3522742804
+    ]
+  },
+  "transformer.transformer_blocks.1.attn_norm_x.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      3522742804,
+      3522779668
+    ]
+  },
+  "transformer.transformer_blocks.1.attn_norm_x.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      3522779668,
+      3579402772
+    ]
+  },
+  "transformer.transformer_blocks.1.ff_c.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      3579402772,
+      3617151508
+    ]
+  },
+  "transformer.transformer_blocks.1.ff_c.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      3617151508,
+      3636025876
+    ]
+  },
+  "transformer.transformer_blocks.1.ff_x.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      3636025876,
+      3673774612
+    ]
+  },
+  "transformer.transformer_blocks.1.ff_x.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      3673774612,
+      3692648980
+    ]
+  },
+  "transformer.transformer_blocks.2.attn.c_k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3692648980,
+      3692649236
+    ]
+  },
+  "transformer.transformer_blocks.2.attn.c_q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3692649236,
+      3692649492
+    ]
+  },
+  "transformer.transformer_blocks.2.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3692649492,
+      3692649748
+    ]
+  },
+  "transformer.transformer_blocks.2.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3692649748,
+      3692650004
+    ]
+  },
+  "transformer.transformer_blocks.2.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      3692650004,
+      3692656148
+    ]
+  },
+  "transformer.transformer_blocks.2.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      3692656148,
+      3702093332
+    ]
+  },
+  "transformer.transformer_blocks.2.attn.to_out_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      3702093332,
+      3702099476
+    ]
+  },
+  "transformer.transformer_blocks.2.attn.to_out_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      3702099476,
+      3711536660
+    ]
+  },
+  "transformer.transformer_blocks.2.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      3711536660,
+      3711555092
+    ]
+  },
+  "transformer.transformer_blocks.2.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      3711555092,
+      3739866644
+    ]
+  },
+  "transformer.transformer_blocks.2.attn.to_qkv_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      3739866644,
+      3739885076
+    ]
+  },
+  "transformer.transformer_blocks.2.attn.to_qkv_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      3739885076,
+      3768196628
+    ]
+  },
+  "transformer.transformer_blocks.2.attn_norm_c.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      3768196628,
+      3768233492
+    ]
+  },
+  "transformer.transformer_blocks.2.attn_norm_c.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      3768233492,
+      3824856596
+    ]
+  },
+  "transformer.transformer_blocks.2.attn_norm_x.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      3824856596,
+      3824893460
+    ]
+  },
+  "transformer.transformer_blocks.2.attn_norm_x.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      3824893460,
+      3881516564
+    ]
+  },
+  "transformer.transformer_blocks.2.ff_c.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      3881516564,
+      3919265300
+    ]
+  },
+  "transformer.transformer_blocks.2.ff_c.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      3919265300,
+      3938139668
+    ]
+  },
+  "transformer.transformer_blocks.2.ff_x.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      3938139668,
+      3975888404
+    ]
+  },
+  "transformer.transformer_blocks.2.ff_x.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      3975888404,
+      3994762772
+    ]
+  },
+  "transformer.transformer_blocks.3.attn.c_k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3994762772,
+      3994763028
+    ]
+  },
+  "transformer.transformer_blocks.3.attn.c_q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3994763028,
+      3994763284
+    ]
+  },
+  "transformer.transformer_blocks.3.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3994763284,
+      3994763540
+    ]
+  },
+  "transformer.transformer_blocks.3.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      3994763540,
+      3994763796
+    ]
+  },
+  "transformer.transformer_blocks.3.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      3994763796,
+      3994769940
+    ]
+  },
+  "transformer.transformer_blocks.3.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      3994769940,
+      4004207124
+    ]
+  },
+  "transformer.transformer_blocks.3.attn.to_out_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      4004207124,
+      4004213268
+    ]
+  },
+  "transformer.transformer_blocks.3.attn.to_out_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      4004213268,
+      4013650452
+    ]
+  },
+  "transformer.transformer_blocks.3.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      4013650452,
+      4013668884
+    ]
+  },
+  "transformer.transformer_blocks.3.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      4013668884,
+      4041980436
+    ]
+  },
+  "transformer.transformer_blocks.3.attn.to_qkv_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      4041980436,
+      4041998868
+    ]
+  },
+  "transformer.transformer_blocks.3.attn.to_qkv_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      4041998868,
+      4070310420
+    ]
+  },
+  "transformer.transformer_blocks.3.attn_norm_c.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      4070310420,
+      4070347284
+    ]
+  },
+  "transformer.transformer_blocks.3.attn_norm_c.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      4070347284,
+      4126970388
+    ]
+  },
+  "transformer.transformer_blocks.3.attn_norm_x.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      4126970388,
+      4127007252
+    ]
+  },
+  "transformer.transformer_blocks.3.attn_norm_x.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      4127007252,
+      4183630356
+    ]
+  },
+  "transformer.transformer_blocks.3.ff_c.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      4183630356,
+      4221379092
+    ]
+  },
+  "transformer.transformer_blocks.3.ff_c.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      4221379092,
+      4240253460
+    ]
+  },
+  "transformer.transformer_blocks.3.ff_x.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      4240253460,
+      4278002196
+    ]
+  },
+  "transformer.transformer_blocks.3.ff_x.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      4278002196,
+      4296876564
+    ]
+  },
+  "transformer.transformer_blocks.4.attn.c_k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      4296876564,
+      4296876820
+    ]
+  },
+  "transformer.transformer_blocks.4.attn.c_q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      4296876820,
+      4296877076
+    ]
+  },
+  "transformer.transformer_blocks.4.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      4296877076,
+      4296877332
+    ]
+  },
+  "transformer.transformer_blocks.4.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      4296877332,
+      4296877588
+    ]
+  },
+  "transformer.transformer_blocks.4.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      4296877588,
+      4296883732
+    ]
+  },
+  "transformer.transformer_blocks.4.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      4296883732,
+      4306320916
+    ]
+  },
+  "transformer.transformer_blocks.4.attn.to_out_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      4306320916,
+      4306327060
+    ]
+  },
+  "transformer.transformer_blocks.4.attn.to_out_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      4306327060,
+      4315764244
+    ]
+  },
+  "transformer.transformer_blocks.4.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      4315764244,
+      4315782676
+    ]
+  },
+  "transformer.transformer_blocks.4.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      4315782676,
+      4344094228
+    ]
+  },
+  "transformer.transformer_blocks.4.attn.to_qkv_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      4344094228,
+      4344112660
+    ]
+  },
+  "transformer.transformer_blocks.4.attn.to_qkv_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      4344112660,
+      4372424212
+    ]
+  },
+  "transformer.transformer_blocks.4.attn_norm_c.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      4372424212,
+      4372461076
+    ]
+  },
+  "transformer.transformer_blocks.4.attn_norm_c.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      4372461076,
+      4429084180
+    ]
+  },
+  "transformer.transformer_blocks.4.attn_norm_x.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      4429084180,
+      4429121044
+    ]
+  },
+  "transformer.transformer_blocks.4.attn_norm_x.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      4429121044,
+      4485744148
+    ]
+  },
+  "transformer.transformer_blocks.4.ff_c.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      4485744148,
+      4523492884
+    ]
+  },
+  "transformer.transformer_blocks.4.ff_c.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      4523492884,
+      4542367252
+    ]
+  },
+  "transformer.transformer_blocks.4.ff_x.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      4542367252,
+      4580115988
+    ]
+  },
+  "transformer.transformer_blocks.4.ff_x.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      4580115988,
+      4598990356
+    ]
+  },
+  "transformer.transformer_blocks.5.attn.c_k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      4598990356,
+      4598990612
+    ]
+  },
+  "transformer.transformer_blocks.5.attn.c_q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      4598990612,
+      4598990868
+    ]
+  },
+  "transformer.transformer_blocks.5.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      4598990868,
+      4598991124
+    ]
+  },
+  "transformer.transformer_blocks.5.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      4598991124,
+      4598991380
+    ]
+  },
+  "transformer.transformer_blocks.5.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      4598991380,
+      4598997524
+    ]
+  },
+  "transformer.transformer_blocks.5.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      4598997524,
+      4608434708
+    ]
+  },
+  "transformer.transformer_blocks.5.attn.to_out_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      4608434708,
+      4608440852
+    ]
+  },
+  "transformer.transformer_blocks.5.attn.to_out_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      4608440852,
+      4617878036
+    ]
+  },
+  "transformer.transformer_blocks.5.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      4617878036,
+      4617896468
+    ]
+  },
+  "transformer.transformer_blocks.5.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      4617896468,
+      4646208020
+    ]
+  },
+  "transformer.transformer_blocks.5.attn.to_qkv_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      4646208020,
+      4646226452
+    ]
+  },
+  "transformer.transformer_blocks.5.attn.to_qkv_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      4646226452,
+      4674538004
+    ]
+  },
+  "transformer.transformer_blocks.5.attn_norm_c.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      4674538004,
+      4674574868
+    ]
+  },
+  "transformer.transformer_blocks.5.attn_norm_c.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      4674574868,
+      4731197972
+    ]
+  },
+  "transformer.transformer_blocks.5.attn_norm_x.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      4731197972,
+      4731234836
+    ]
+  },
+  "transformer.transformer_blocks.5.attn_norm_x.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      4731234836,
+      4787857940
+    ]
+  },
+  "transformer.transformer_blocks.5.ff_c.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      4787857940,
+      4825606676
+    ]
+  },
+  "transformer.transformer_blocks.5.ff_c.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      4825606676,
+      4844481044
+    ]
+  },
+  "transformer.transformer_blocks.5.ff_x.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      4844481044,
+      4882229780
+    ]
+  },
+  "transformer.transformer_blocks.5.ff_x.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      4882229780,
+      4901104148
+    ]
+  },
+  "transformer.transformer_blocks.6.attn.c_k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      4901104148,
+      4901104404
+    ]
+  },
+  "transformer.transformer_blocks.6.attn.c_q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      4901104404,
+      4901104660
+    ]
+  },
+  "transformer.transformer_blocks.6.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      4901104660,
+      4901104916
+    ]
+  },
+  "transformer.transformer_blocks.6.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      4901104916,
+      4901105172
+    ]
+  },
+  "transformer.transformer_blocks.6.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      4901105172,
+      4901111316
+    ]
+  },
+  "transformer.transformer_blocks.6.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      4901111316,
+      4910548500
+    ]
+  },
+  "transformer.transformer_blocks.6.attn.to_out_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      4910548500,
+      4910554644
+    ]
+  },
+  "transformer.transformer_blocks.6.attn.to_out_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      4910554644,
+      4919991828
+    ]
+  },
+  "transformer.transformer_blocks.6.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      4919991828,
+      4920010260
+    ]
+  },
+  "transformer.transformer_blocks.6.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      4920010260,
+      4948321812
+    ]
+  },
+  "transformer.transformer_blocks.6.attn.to_qkv_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      4948321812,
+      4948340244
+    ]
+  },
+  "transformer.transformer_blocks.6.attn.to_qkv_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      4948340244,
+      4976651796
+    ]
+  },
+  "transformer.transformer_blocks.6.attn_norm_c.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      4976651796,
+      4976688660
+    ]
+  },
+  "transformer.transformer_blocks.6.attn_norm_c.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      4976688660,
+      5033311764
+    ]
+  },
+  "transformer.transformer_blocks.6.attn_norm_x.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      5033311764,
+      5033348628
+    ]
+  },
+  "transformer.transformer_blocks.6.attn_norm_x.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      5033348628,
+      5089971732
+    ]
+  },
+  "transformer.transformer_blocks.6.ff_c.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      5089971732,
+      5127720468
+    ]
+  },
+  "transformer.transformer_blocks.6.ff_c.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      5127720468,
+      5146594836
+    ]
+  },
+  "transformer.transformer_blocks.6.ff_x.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      5146594836,
+      5184343572
+    ]
+  },
+  "transformer.transformer_blocks.6.ff_x.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      5184343572,
+      5203217940
+    ]
+  },
+  "transformer.transformer_blocks.7.attn.c_k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      5203217940,
+      5203218196
+    ]
+  },
+  "transformer.transformer_blocks.7.attn.c_q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      5203218196,
+      5203218452
+    ]
+  },
+  "transformer.transformer_blocks.7.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      5203218452,
+      5203218708
+    ]
+  },
+  "transformer.transformer_blocks.7.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      5203218708,
+      5203218964
+    ]
+  },
+  "transformer.transformer_blocks.7.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      5203218964,
+      5203225108
+    ]
+  },
+  "transformer.transformer_blocks.7.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      5203225108,
+      5212662292
+    ]
+  },
+  "transformer.transformer_blocks.7.attn.to_out_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      5212662292,
+      5212668436
+    ]
+  },
+  "transformer.transformer_blocks.7.attn.to_out_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      5212668436,
+      5222105620
+    ]
+  },
+  "transformer.transformer_blocks.7.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      5222105620,
+      5222124052
+    ]
+  },
+  "transformer.transformer_blocks.7.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      5222124052,
+      5250435604
+    ]
+  },
+  "transformer.transformer_blocks.7.attn.to_qkv_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      5250435604,
+      5250454036
+    ]
+  },
+  "transformer.transformer_blocks.7.attn.to_qkv_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      5250454036,
+      5278765588
+    ]
+  },
+  "transformer.transformer_blocks.7.attn_norm_c.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      5278765588,
+      5278802452
+    ]
+  },
+  "transformer.transformer_blocks.7.attn_norm_c.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      5278802452,
+      5335425556
+    ]
+  },
+  "transformer.transformer_blocks.7.attn_norm_x.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      5335425556,
+      5335462420
+    ]
+  },
+  "transformer.transformer_blocks.7.attn_norm_x.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      5335462420,
+      5392085524
+    ]
+  },
+  "transformer.transformer_blocks.7.ff_c.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      5392085524,
+      5429834260
+    ]
+  },
+  "transformer.transformer_blocks.7.ff_c.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      5429834260,
+      5448708628
+    ]
+  },
+  "transformer.transformer_blocks.7.ff_x.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      5448708628,
+      5486457364
+    ]
+  },
+  "transformer.transformer_blocks.7.ff_x.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      5486457364,
+      5505331732
+    ]
+  },
+  "transformer.transformer_blocks.8.attn.c_k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      5505331732,
+      5505331988
+    ]
+  },
+  "transformer.transformer_blocks.8.attn.c_q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      5505331988,
+      5505332244
+    ]
+  },
+  "transformer.transformer_blocks.8.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      5505332244,
+      5505332500
+    ]
+  },
+  "transformer.transformer_blocks.8.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      5505332500,
+      5505332756
+    ]
+  },
+  "transformer.transformer_blocks.8.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      5505332756,
+      5505338900
+    ]
+  },
+  "transformer.transformer_blocks.8.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      5505338900,
+      5514776084
+    ]
+  },
+  "transformer.transformer_blocks.8.attn.to_out_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      5514776084,
+      5514782228
+    ]
+  },
+  "transformer.transformer_blocks.8.attn.to_out_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      5514782228,
+      5524219412
+    ]
+  },
+  "transformer.transformer_blocks.8.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      5524219412,
+      5524237844
+    ]
+  },
+  "transformer.transformer_blocks.8.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      5524237844,
+      5552549396
+    ]
+  },
+  "transformer.transformer_blocks.8.attn.to_qkv_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      5552549396,
+      5552567828
+    ]
+  },
+  "transformer.transformer_blocks.8.attn.to_qkv_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      5552567828,
+      5580879380
+    ]
+  },
+  "transformer.transformer_blocks.8.attn_norm_c.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      5580879380,
+      5580916244
+    ]
+  },
+  "transformer.transformer_blocks.8.attn_norm_c.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      5580916244,
+      5637539348
+    ]
+  },
+  "transformer.transformer_blocks.8.attn_norm_x.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      5637539348,
+      5637576212
+    ]
+  },
+  "transformer.transformer_blocks.8.attn_norm_x.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      5637576212,
+      5694199316
+    ]
+  },
+  "transformer.transformer_blocks.8.ff_c.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      5694199316,
+      5731948052
+    ]
+  },
+  "transformer.transformer_blocks.8.ff_c.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      5731948052,
+      5750822420
+    ]
+  },
+  "transformer.transformer_blocks.8.ff_x.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      5750822420,
+      5788571156
+    ]
+  },
+  "transformer.transformer_blocks.8.ff_x.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      5788571156,
+      5807445524
+    ]
+  },
+  "transformer.transformer_blocks.9.attn.c_k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      5807445524,
+      5807445780
+    ]
+  },
+  "transformer.transformer_blocks.9.attn.c_q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      5807445780,
+      5807446036
+    ]
+  },
+  "transformer.transformer_blocks.9.attn.k_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      5807446036,
+      5807446292
+    ]
+  },
+  "transformer.transformer_blocks.9.attn.q_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      5807446292,
+      5807446548
+    ]
+  },
+  "transformer.transformer_blocks.9.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      5807446548,
+      5807452692
+    ]
+  },
+  "transformer.transformer_blocks.9.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      5807452692,
+      5816889876
+    ]
+  },
+  "transformer.transformer_blocks.9.attn.to_out_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      5816889876,
+      5816896020
+    ]
+  },
+  "transformer.transformer_blocks.9.attn.to_out_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      1536
+    ],
+    "data_offsets": [
+      5816896020,
+      5826333204
+    ]
+  },
+  "transformer.transformer_blocks.9.attn.to_qkv.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      5826333204,
+      5826351636
+    ]
+  },
+  "transformer.transformer_blocks.9.attn.to_qkv.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      5826351636,
+      5854663188
+    ]
+  },
+  "transformer.transformer_blocks.9.attn.to_qkv_c.bias": {
+    "dtype": "F32",
+    "shape": [
+      4608
+    ],
+    "data_offsets": [
+      5854663188,
+      5854681620
+    ]
+  },
+  "transformer.transformer_blocks.9.attn.to_qkv_c.weight": {
+    "dtype": "F32",
+    "shape": [
+      4608,
+      1536
+    ],
+    "data_offsets": [
+      5854681620,
+      5882993172
+    ]
+  },
+  "transformer.transformer_blocks.9.attn_norm_c.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      5882993172,
+      5883030036
+    ]
+  },
+  "transformer.transformer_blocks.9.attn_norm_c.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      5883030036,
+      5939653140
+    ]
+  },
+  "transformer.transformer_blocks.9.attn_norm_x.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      9216
+    ],
+    "data_offsets": [
+      5939653140,
+      5939690004
+    ]
+  },
+  "transformer.transformer_blocks.9.attn_norm_x.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      9216,
+      1536
+    ],
+    "data_offsets": [
+      5939690004,
+      5996313108
+    ]
+  },
+  "transformer.transformer_blocks.9.ff_c.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      5996313108,
+      6034061844
+    ]
+  },
+  "transformer.transformer_blocks.9.ff_c.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      6034061844,
+      6052936212
+    ]
+  },
+  "transformer.transformer_blocks.9.ff_x.linear_in.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1536
+    ],
+    "data_offsets": [
+      6052936212,
+      6090684948
+    ]
+  },
+  "transformer.transformer_blocks.9.ff_x.linear_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      3072
+    ],
+    "data_offsets": [
+      6090684948,
+      6109559316
+    ]
+  },
+  "transformer.txt_norm.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      6109559316,
+      6109565460
+    ]
+  },
+  "transformer.txt_proj.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      6109565460,
+      6109571604
+    ]
+  },
+  "transformer.txt_proj.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      2048
+    ],
+    "data_offsets": [
+      6109571604,
+      6122154516
+    ]
+  }
+}

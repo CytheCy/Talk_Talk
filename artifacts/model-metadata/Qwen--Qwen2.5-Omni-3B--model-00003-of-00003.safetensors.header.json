@@ -1,0 +1,9225 @@
+{
+  "__metadata__": {
+    "format": "pt"
+  },
+  "token2wav.code2wav_bigvgan_model.activation_post.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      0,
+      96
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.activation_post.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      96,
+      192
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.conv_post.weight": {
+    "dtype": "F32",
+    "shape": [
+      1,
+      24,
+      7
+    ],
+    "data_offsets": [
+      192,
+      864
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.conv_pre.bias": {
+    "dtype": "F32",
+    "shape": [
+      1536
+    ],
+    "data_offsets": [
+      864,
+      7008
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.conv_pre.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      80,
+      7
+    ],
+    "data_offsets": [
+      7008,
+      3447648
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      3447648,
+      3450720
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      3450720,
+      3453792
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      3453792,
+      3456864
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      3456864,
+      3459936
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      3459936,
+      3463008
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      3463008,
+      3466080
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      3466080,
+      3469152
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      3469152,
+      3472224
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      3472224,
+      3475296
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      3475296,
+      3478368
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      3478368,
+      3481440
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      3481440,
+      3484512
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      3484512,
+      3487584
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      3
+    ],
+    "data_offsets": [
+      3487584,
+      10565472
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      10565472,
+      10568544
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      3
+    ],
+    "data_offsets": [
+      10568544,
+      17646432
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      17646432,
+      17649504
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      3
+    ],
+    "data_offsets": [
+      17649504,
+      24727392
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      24727392,
+      24730464
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      3
+    ],
+    "data_offsets": [
+      24730464,
+      31808352
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      31808352,
+      31811424
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      3
+    ],
+    "data_offsets": [
+      31811424,
+      38889312
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      38889312,
+      38892384
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.0.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      3
+    ],
+    "data_offsets": [
+      38892384,
+      45970272
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      45970272,
+      45973344
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      45973344,
+      45976416
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      45976416,
+      45979488
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      45979488,
+      45982560
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      45982560,
+      45985632
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      45985632,
+      45988704
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      45988704,
+      45991776
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      45991776,
+      45994848
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      45994848,
+      45997920
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      45997920,
+      46000992
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      46000992,
+      46004064
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      46004064,
+      46007136
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      46007136,
+      46010208
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      7
+    ],
+    "data_offsets": [
+      46010208,
+      62525280
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      62525280,
+      62528352
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      7
+    ],
+    "data_offsets": [
+      62528352,
+      79043424
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      79043424,
+      79046496
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      7
+    ],
+    "data_offsets": [
+      79046496,
+      95561568
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      95561568,
+      95564640
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      7
+    ],
+    "data_offsets": [
+      95564640,
+      112079712
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      112079712,
+      112082784
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      7
+    ],
+    "data_offsets": [
+      112082784,
+      128597856
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      128597856,
+      128600928
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.1.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      7
+    ],
+    "data_offsets": [
+      128600928,
+      145116000
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145116000,
+      145116384
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145116384,
+      145116768
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145116768,
+      145117152
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145117152,
+      145117536
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145117536,
+      145117920
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145117920,
+      145118304
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145118304,
+      145118688
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145118688,
+      145119072
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145119072,
+      145119456
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145119456,
+      145119840
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145119840,
+      145120224
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145120224,
+      145120608
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145120608,
+      145120992
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      7
+    ],
+    "data_offsets": [
+      145120992,
+      145379040
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145379040,
+      145379424
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      7
+    ],
+    "data_offsets": [
+      145379424,
+      145637472
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145637472,
+      145637856
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      7
+    ],
+    "data_offsets": [
+      145637856,
+      145895904
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      145895904,
+      145896288
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      7
+    ],
+    "data_offsets": [
+      145896288,
+      146154336
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      146154336,
+      146154720
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      7
+    ],
+    "data_offsets": [
+      146154720,
+      146412768
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      146412768,
+      146413152
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.10.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      7
+    ],
+    "data_offsets": [
+      146413152,
+      146671200
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      146671200,
+      146671584
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      146671584,
+      146671968
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      146671968,
+      146672352
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      146672352,
+      146672736
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      146672736,
+      146673120
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      146673120,
+      146673504
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      146673504,
+      146673888
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      146673888,
+      146674272
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      146674272,
+      146674656
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      146674656,
+      146675040
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      146675040,
+      146675424
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      146675424,
+      146675808
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      146675808,
+      146676192
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      11
+    ],
+    "data_offsets": [
+      146676192,
+      147081696
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      147081696,
+      147082080
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      11
+    ],
+    "data_offsets": [
+      147082080,
+      147487584
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      147487584,
+      147487968
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      11
+    ],
+    "data_offsets": [
+      147487968,
+      147893472
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      147893472,
+      147893856
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      11
+    ],
+    "data_offsets": [
+      147893856,
+      148299360
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      148299360,
+      148299744
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      11
+    ],
+    "data_offsets": [
+      148299744,
+      148705248
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      148705248,
+      148705632
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.11.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      11
+    ],
+    "data_offsets": [
+      148705632,
+      149111136
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149111136,
+      149111328
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149111328,
+      149111520
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149111520,
+      149111712
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149111712,
+      149111904
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149111904,
+      149112096
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149112096,
+      149112288
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149112288,
+      149112480
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149112480,
+      149112672
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149112672,
+      149112864
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149112864,
+      149113056
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149113056,
+      149113248
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149113248,
+      149113440
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149113440,
+      149113632
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      3
+    ],
+    "data_offsets": [
+      149113632,
+      149141280
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149141280,
+      149141472
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      3
+    ],
+    "data_offsets": [
+      149141472,
+      149169120
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149169120,
+      149169312
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      3
+    ],
+    "data_offsets": [
+      149169312,
+      149196960
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149196960,
+      149197152
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      3
+    ],
+    "data_offsets": [
+      149197152,
+      149224800
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149224800,
+      149224992
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      3
+    ],
+    "data_offsets": [
+      149224992,
+      149252640
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149252640,
+      149252832
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.12.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      3
+    ],
+    "data_offsets": [
+      149252832,
+      149280480
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149280480,
+      149280672
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149280672,
+      149280864
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149280864,
+      149281056
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149281056,
+      149281248
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149281248,
+      149281440
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149281440,
+      149281632
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149281632,
+      149281824
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149281824,
+      149282016
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149282016,
+      149282208
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149282208,
+      149282400
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149282400,
+      149282592
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149282592,
+      149282784
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149282784,
+      149282976
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      7
+    ],
+    "data_offsets": [
+      149282976,
+      149347488
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149347488,
+      149347680
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      7
+    ],
+    "data_offsets": [
+      149347680,
+      149412192
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149412192,
+      149412384
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      7
+    ],
+    "data_offsets": [
+      149412384,
+      149476896
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149476896,
+      149477088
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      7
+    ],
+    "data_offsets": [
+      149477088,
+      149541600
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149541600,
+      149541792
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      7
+    ],
+    "data_offsets": [
+      149541792,
+      149606304
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149606304,
+      149606496
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.13.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      7
+    ],
+    "data_offsets": [
+      149606496,
+      149671008
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149671008,
+      149671200
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149671200,
+      149671392
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149671392,
+      149671584
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149671584,
+      149671776
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149671776,
+      149671968
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149671968,
+      149672160
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149672160,
+      149672352
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149672352,
+      149672544
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149672544,
+      149672736
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149672736,
+      149672928
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149672928,
+      149673120
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149673120,
+      149673312
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149673312,
+      149673504
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      11
+    ],
+    "data_offsets": [
+      149673504,
+      149774880
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149774880,
+      149775072
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      11
+    ],
+    "data_offsets": [
+      149775072,
+      149876448
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149876448,
+      149876640
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      11
+    ],
+    "data_offsets": [
+      149876640,
+      149978016
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      149978016,
+      149978208
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      11
+    ],
+    "data_offsets": [
+      149978208,
+      150079584
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      150079584,
+      150079776
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      11
+    ],
+    "data_offsets": [
+      150079776,
+      150181152
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      150181152,
+      150181344
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.14.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      48,
+      11
+    ],
+    "data_offsets": [
+      150181344,
+      150282720
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150282720,
+      150282816
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150282816,
+      150282912
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150282912,
+      150283008
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150283008,
+      150283104
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150283104,
+      150283200
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150283200,
+      150283296
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150283296,
+      150283392
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150283392,
+      150283488
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150283488,
+      150283584
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150283584,
+      150283680
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150283680,
+      150283776
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150283776,
+      150283872
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150283872,
+      150283968
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      3
+    ],
+    "data_offsets": [
+      150283968,
+      150290880
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150290880,
+      150290976
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      3
+    ],
+    "data_offsets": [
+      150290976,
+      150297888
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150297888,
+      150297984
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      3
+    ],
+    "data_offsets": [
+      150297984,
+      150304896
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150304896,
+      150304992
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      3
+    ],
+    "data_offsets": [
+      150304992,
+      150311904
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150311904,
+      150312000
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      3
+    ],
+    "data_offsets": [
+      150312000,
+      150318912
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150318912,
+      150319008
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.15.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      3
+    ],
+    "data_offsets": [
+      150319008,
+      150325920
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150325920,
+      150326016
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150326016,
+      150326112
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150326112,
+      150326208
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150326208,
+      150326304
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150326304,
+      150326400
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150326400,
+      150326496
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150326496,
+      150326592
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150326592,
+      150326688
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150326688,
+      150326784
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150326784,
+      150326880
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150326880,
+      150326976
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150326976,
+      150327072
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150327072,
+      150327168
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      7
+    ],
+    "data_offsets": [
+      150327168,
+      150343296
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150343296,
+      150343392
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      7
+    ],
+    "data_offsets": [
+      150343392,
+      150359520
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150359520,
+      150359616
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      7
+    ],
+    "data_offsets": [
+      150359616,
+      150375744
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150375744,
+      150375840
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      7
+    ],
+    "data_offsets": [
+      150375840,
+      150391968
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150391968,
+      150392064
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      7
+    ],
+    "data_offsets": [
+      150392064,
+      150408192
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150408192,
+      150408288
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.16.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      7
+    ],
+    "data_offsets": [
+      150408288,
+      150424416
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150424416,
+      150424512
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150424512,
+      150424608
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150424608,
+      150424704
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150424704,
+      150424800
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150424800,
+      150424896
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150424896,
+      150424992
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150424992,
+      150425088
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150425088,
+      150425184
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150425184,
+      150425280
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150425280,
+      150425376
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150425376,
+      150425472
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150425472,
+      150425568
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150425568,
+      150425664
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      11
+    ],
+    "data_offsets": [
+      150425664,
+      150451008
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150451008,
+      150451104
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      11
+    ],
+    "data_offsets": [
+      150451104,
+      150476448
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150476448,
+      150476544
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      11
+    ],
+    "data_offsets": [
+      150476544,
+      150501888
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150501888,
+      150501984
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      11
+    ],
+    "data_offsets": [
+      150501984,
+      150527328
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150527328,
+      150527424
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      11
+    ],
+    "data_offsets": [
+      150527424,
+      150552768
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      150552768,
+      150552864
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.17.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      24,
+      24,
+      11
+    ],
+    "data_offsets": [
+      150552864,
+      150578208
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      150578208,
+      150581280
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      150581280,
+      150584352
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      150584352,
+      150587424
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      150587424,
+      150590496
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      150590496,
+      150593568
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      150593568,
+      150596640
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      150596640,
+      150599712
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      150599712,
+      150602784
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      150602784,
+      150605856
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      150605856,
+      150608928
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      150608928,
+      150612000
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      150612000,
+      150615072
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      150615072,
+      150618144
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      11
+    ],
+    "data_offsets": [
+      150618144,
+      176570400
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      176570400,
+      176573472
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      11
+    ],
+    "data_offsets": [
+      176573472,
+      202525728
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      202525728,
+      202528800
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      11
+    ],
+    "data_offsets": [
+      202528800,
+      228481056
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      228481056,
+      228484128
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      11
+    ],
+    "data_offsets": [
+      228484128,
+      254436384
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      254436384,
+      254439456
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      11
+    ],
+    "data_offsets": [
+      254439456,
+      280391712
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      280391712,
+      280394784
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.2.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      11
+    ],
+    "data_offsets": [
+      280394784,
+      306347040
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      306347040,
+      306348576
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      306348576,
+      306350112
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      306350112,
+      306351648
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      306351648,
+      306353184
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      306353184,
+      306354720
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      306354720,
+      306356256
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      306356256,
+      306357792
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      306357792,
+      306359328
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      306359328,
+      306360864
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      306360864,
+      306362400
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      306362400,
+      306363936
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      306363936,
+      306365472
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      306365472,
+      306367008
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      3
+    ],
+    "data_offsets": [
+      306367008,
+      308136480
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      308136480,
+      308138016
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      3
+    ],
+    "data_offsets": [
+      308138016,
+      309907488
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      309907488,
+      309909024
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      3
+    ],
+    "data_offsets": [
+      309909024,
+      311678496
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      311678496,
+      311680032
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      3
+    ],
+    "data_offsets": [
+      311680032,
+      313449504
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      313449504,
+      313451040
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      3
+    ],
+    "data_offsets": [
+      313451040,
+      315220512
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      315220512,
+      315222048
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.3.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      3
+    ],
+    "data_offsets": [
+      315222048,
+      316991520
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      316991520,
+      316993056
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      316993056,
+      316994592
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      316994592,
+      316996128
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      316996128,
+      316997664
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      316997664,
+      316999200
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      316999200,
+      317000736
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      317000736,
+      317002272
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      317002272,
+      317003808
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      317003808,
+      317005344
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      317005344,
+      317006880
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      317006880,
+      317008416
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      317008416,
+      317009952
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      317009952,
+      317011488
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      7
+    ],
+    "data_offsets": [
+      317011488,
+      321140256
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      321140256,
+      321141792
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      7
+    ],
+    "data_offsets": [
+      321141792,
+      325270560
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      325270560,
+      325272096
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      7
+    ],
+    "data_offsets": [
+      325272096,
+      329400864
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      329400864,
+      329402400
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      7
+    ],
+    "data_offsets": [
+      329402400,
+      333531168
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      333531168,
+      333532704
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      7
+    ],
+    "data_offsets": [
+      333532704,
+      337661472
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      337661472,
+      337663008
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.4.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      7
+    ],
+    "data_offsets": [
+      337663008,
+      341791776
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      341791776,
+      341793312
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      341793312,
+      341794848
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      341794848,
+      341796384
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      341796384,
+      341797920
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      341797920,
+      341799456
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      341799456,
+      341800992
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      341800992,
+      341802528
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      341802528,
+      341804064
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      341804064,
+      341805600
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      341805600,
+      341807136
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      341807136,
+      341808672
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      341808672,
+      341810208
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      341810208,
+      341811744
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      11
+    ],
+    "data_offsets": [
+      341811744,
+      348299808
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      348299808,
+      348301344
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      11
+    ],
+    "data_offsets": [
+      348301344,
+      354789408
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      354789408,
+      354790944
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      11
+    ],
+    "data_offsets": [
+      354790944,
+      361279008
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      361279008,
+      361280544
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      11
+    ],
+    "data_offsets": [
+      361280544,
+      367768608
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      367768608,
+      367770144
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      11
+    ],
+    "data_offsets": [
+      367770144,
+      374258208
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      374258208,
+      374259744
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.5.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      384,
+      11
+    ],
+    "data_offsets": [
+      374259744,
+      380747808
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      380747808,
+      380748576
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      380748576,
+      380749344
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      380749344,
+      380750112
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      380750112,
+      380750880
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      380750880,
+      380751648
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      380751648,
+      380752416
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      380752416,
+      380753184
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      380753184,
+      380753952
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      380753952,
+      380754720
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      380754720,
+      380755488
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      380755488,
+      380756256
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      380756256,
+      380757024
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      380757024,
+      380757792
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      3
+    ],
+    "data_offsets": [
+      380757792,
+      381200160
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      381200160,
+      381200928
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      3
+    ],
+    "data_offsets": [
+      381200928,
+      381643296
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      381643296,
+      381644064
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      3
+    ],
+    "data_offsets": [
+      381644064,
+      382086432
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      382086432,
+      382087200
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      3
+    ],
+    "data_offsets": [
+      382087200,
+      382529568
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      382529568,
+      382530336
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      3
+    ],
+    "data_offsets": [
+      382530336,
+      382972704
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      382972704,
+      382973472
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.6.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      3
+    ],
+    "data_offsets": [
+      382973472,
+      383415840
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      383415840,
+      383416608
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      383416608,
+      383417376
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      383417376,
+      383418144
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      383418144,
+      383418912
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      383418912,
+      383419680
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      383419680,
+      383420448
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      383420448,
+      383421216
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      383421216,
+      383421984
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      383421984,
+      383422752
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      383422752,
+      383423520
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      383423520,
+      383424288
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      383424288,
+      383425056
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      383425056,
+      383425824
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      7
+    ],
+    "data_offsets": [
+      383425824,
+      384458016
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      384458016,
+      384458784
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      7
+    ],
+    "data_offsets": [
+      384458784,
+      385490976
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      385490976,
+      385491744
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      7
+    ],
+    "data_offsets": [
+      385491744,
+      386523936
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      386523936,
+      386524704
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      7
+    ],
+    "data_offsets": [
+      386524704,
+      387556896
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      387556896,
+      387557664
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      7
+    ],
+    "data_offsets": [
+      387557664,
+      388589856
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      388589856,
+      388590624
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.7.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      7
+    ],
+    "data_offsets": [
+      388590624,
+      389622816
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      389622816,
+      389623584
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      389623584,
+      389624352
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      389624352,
+      389625120
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      389625120,
+      389625888
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      389625888,
+      389626656
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      389626656,
+      389627424
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      389627424,
+      389628192
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      389628192,
+      389628960
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      389628960,
+      389629728
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      389629728,
+      389630496
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      389630496,
+      389631264
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      389631264,
+      389632032
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      389632032,
+      389632800
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      11
+    ],
+    "data_offsets": [
+      389632800,
+      391254816
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      391254816,
+      391255584
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      11
+    ],
+    "data_offsets": [
+      391255584,
+      392877600
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      392877600,
+      392878368
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      11
+    ],
+    "data_offsets": [
+      392878368,
+      394500384
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      394500384,
+      394501152
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      11
+    ],
+    "data_offsets": [
+      394501152,
+      396123168
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      396123168,
+      396123936
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      11
+    ],
+    "data_offsets": [
+      396123936,
+      397745952
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      397745952,
+      397746720
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.8.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      192,
+      11
+    ],
+    "data_offsets": [
+      397746720,
+      399368736
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.activations.0.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399368736,
+      399369120
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.activations.0.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399369120,
+      399369504
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.activations.1.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399369504,
+      399369888
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.activations.1.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399369888,
+      399370272
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.activations.2.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399370272,
+      399370656
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.activations.2.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399370656,
+      399371040
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.activations.3.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399371040,
+      399371424
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.activations.3.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399371424,
+      399371808
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.activations.4.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399371808,
+      399372192
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.activations.4.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399372192,
+      399372576
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.activations.5.act.alpha": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399372576,
+      399372960
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.activations.5.act.beta": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399372960,
+      399373344
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.convs1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399373344,
+      399373728
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.convs1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      3
+    ],
+    "data_offsets": [
+      399373728,
+      399484320
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.convs1.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399484320,
+      399484704
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.convs1.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      3
+    ],
+    "data_offsets": [
+      399484704,
+      399595296
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.convs1.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399595296,
+      399595680
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.convs1.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      3
+    ],
+    "data_offsets": [
+      399595680,
+      399706272
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.convs2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399706272,
+      399706656
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.convs2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      3
+    ],
+    "data_offsets": [
+      399706656,
+      399817248
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.convs2.1.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399817248,
+      399817632
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.convs2.1.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      3
+    ],
+    "data_offsets": [
+      399817632,
+      399928224
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.convs2.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      399928224,
+      399928608
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.resblocks.9.convs2.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      96,
+      3
+    ],
+    "data_offsets": [
+      399928608,
+      400039200
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.ups.0.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      400039200,
+      400042272
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.ups.0.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1536,
+      768,
+      11
+    ],
+    "data_offsets": [
+      400042272,
+      451946784
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.ups.1.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      384
+    ],
+    "data_offsets": [
+      451946784,
+      451948320
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.ups.1.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      384,
+      7
+    ],
+    "data_offsets": [
+      451948320,
+      460205856
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.ups.2.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      192
+    ],
+    "data_offsets": [
+      460205856,
+      460206624
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.ups.2.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      384,
+      192,
+      4
+    ],
+    "data_offsets": [
+      460206624,
+      461386272
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.ups.3.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      96
+    ],
+    "data_offsets": [
+      461386272,
+      461386656
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.ups.3.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      192,
+      96,
+      4
+    ],
+    "data_offsets": [
+      461386656,
+      461681568
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.ups.4.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      48
+    ],
+    "data_offsets": [
+      461681568,
+      461681760
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.ups.4.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      96,
+      48,
+      4
+    ],
+    "data_offsets": [
+      461681760,
+      461755488
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.ups.5.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      24
+    ],
+    "data_offsets": [
+      461755488,
+      461755584
+    ]
+  },
+  "token2wav.code2wav_bigvgan_model.ups.5.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      48,
+      24,
+      4
+    ],
+    "data_offsets": [
+      461755584,
+      461774016
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.proj.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      461774016,
+      461778112
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.proj.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      912
+    ],
+    "data_offsets": [
+      461778112,
+      465513664
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.asp.conv.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      465513664,
+      465516736
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.asp.conv.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      64,
+      1
+    ],
+    "data_offsets": [
+      465516736,
+      465713344
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.asp.tdnn.conv.bias": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      465713344,
+      465713600
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.asp.tdnn.conv.weight": {
+    "dtype": "F32",
+    "shape": [
+      64,
+      2304,
+      1
+    ],
+    "data_offsets": [
+      465713600,
+      466303424
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.0.conv.bias": {
+    "dtype": "F32",
+    "shape": [
+      256
+    ],
+    "data_offsets": [
+      466303424,
+      466304448
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.0.conv.weight": {
+    "dtype": "F32",
+    "shape": [
+      256,
+      80,
+      5
+    ],
+    "data_offsets": [
+      466304448,
+      466714048
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.1.res2net_block.blocks.0.conv.bias": {
+    "dtype": "F32",
+    "shape": [
+      128
+    ],
+    "data_offsets": [
+      466714048,
+      466714560
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.1.res2net_block.blocks.0.conv.weight": {
+    "dtype": "F32",
+    "shape": [
+      128,
+      128,
+      3
+    ],
+    "data_offsets": [
+      466714560,
+      466911168
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.1.se_block.conv1.bias": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      466911168,
+      466911424
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.1.se_block.conv1.weight": {
+    "dtype": "F32",
+    "shape": [
+      64,
+      256,
+      1
+    ],
+    "data_offsets": [
+      466911424,
+      466976960
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.1.se_block.conv2.bias": {
+    "dtype": "F32",
+    "shape": [
+      256
+    ],
+    "data_offsets": [
+      466976960,
+      466977984
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.1.se_block.conv2.weight": {
+    "dtype": "F32",
+    "shape": [
+      256,
+      64,
+      1
+    ],
+    "data_offsets": [
+      466977984,
+      467043520
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.1.tdnn1.conv.bias": {
+    "dtype": "F32",
+    "shape": [
+      256
+    ],
+    "data_offsets": [
+      467043520,
+      467044544
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.1.tdnn1.conv.weight": {
+    "dtype": "F32",
+    "shape": [
+      256,
+      256,
+      1
+    ],
+    "data_offsets": [
+      467044544,
+      467306688
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.1.tdnn2.conv.bias": {
+    "dtype": "F32",
+    "shape": [
+      256
+    ],
+    "data_offsets": [
+      467306688,
+      467307712
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.1.tdnn2.conv.weight": {
+    "dtype": "F32",
+    "shape": [
+      256,
+      256,
+      1
+    ],
+    "data_offsets": [
+      467307712,
+      467569856
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.2.res2net_block.blocks.0.conv.bias": {
+    "dtype": "F32",
+    "shape": [
+      128
+    ],
+    "data_offsets": [
+      467569856,
+      467570368
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.2.res2net_block.blocks.0.conv.weight": {
+    "dtype": "F32",
+    "shape": [
+      128,
+      128,
+      3
+    ],
+    "data_offsets": [
+      467570368,
+      467766976
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.2.se_block.conv1.bias": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      467766976,
+      467767232
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.2.se_block.conv1.weight": {
+    "dtype": "F32",
+    "shape": [
+      64,
+      256,
+      1
+    ],
+    "data_offsets": [
+      467767232,
+      467832768
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.2.se_block.conv2.bias": {
+    "dtype": "F32",
+    "shape": [
+      256
+    ],
+    "data_offsets": [
+      467832768,
+      467833792
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.2.se_block.conv2.weight": {
+    "dtype": "F32",
+    "shape": [
+      256,
+      64,
+      1
+    ],
+    "data_offsets": [
+      467833792,
+      467899328
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.2.tdnn1.conv.bias": {
+    "dtype": "F32",
+    "shape": [
+      256
+    ],
+    "data_offsets": [
+      467899328,
+      467900352
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.2.tdnn1.conv.weight": {
+    "dtype": "F32",
+    "shape": [
+      256,
+      256,
+      1
+    ],
+    "data_offsets": [
+      467900352,
+      468162496
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.2.tdnn2.conv.bias": {
+    "dtype": "F32",
+    "shape": [
+      256
+    ],
+    "data_offsets": [
+      468162496,
+      468163520
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.2.tdnn2.conv.weight": {
+    "dtype": "F32",
+    "shape": [
+      256,
+      256,
+      1
+    ],
+    "data_offsets": [
+      468163520,
+      468425664
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.3.res2net_block.blocks.0.conv.bias": {
+    "dtype": "F32",
+    "shape": [
+      128
+    ],
+    "data_offsets": [
+      468425664,
+      468426176
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.3.res2net_block.blocks.0.conv.weight": {
+    "dtype": "F32",
+    "shape": [
+      128,
+      128,
+      3
+    ],
+    "data_offsets": [
+      468426176,
+      468622784
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.3.se_block.conv1.bias": {
+    "dtype": "F32",
+    "shape": [
+      64
+    ],
+    "data_offsets": [
+      468622784,
+      468623040
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.3.se_block.conv1.weight": {
+    "dtype": "F32",
+    "shape": [
+      64,
+      256,
+      1
+    ],
+    "data_offsets": [
+      468623040,
+      468688576
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.3.se_block.conv2.bias": {
+    "dtype": "F32",
+    "shape": [
+      256
+    ],
+    "data_offsets": [
+      468688576,
+      468689600
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.3.se_block.conv2.weight": {
+    "dtype": "F32",
+    "shape": [
+      256,
+      64,
+      1
+    ],
+    "data_offsets": [
+      468689600,
+      468755136
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.3.tdnn1.conv.bias": {
+    "dtype": "F32",
+    "shape": [
+      256
+    ],
+    "data_offsets": [
+      468755136,
+      468756160
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.3.tdnn1.conv.weight": {
+    "dtype": "F32",
+    "shape": [
+      256,
+      256,
+      1
+    ],
+    "data_offsets": [
+      468756160,
+      469018304
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.3.tdnn2.conv.bias": {
+    "dtype": "F32",
+    "shape": [
+      256
+    ],
+    "data_offsets": [
+      469018304,
+      469019328
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.blocks.3.tdnn2.conv.weight": {
+    "dtype": "F32",
+    "shape": [
+      256,
+      256,
+      1
+    ],
+    "data_offsets": [
+      469019328,
+      469281472
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.fc.bias": {
+    "dtype": "F32",
+    "shape": [
+      128
+    ],
+    "data_offsets": [
+      469281472,
+      469281984
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.fc.weight": {
+    "dtype": "F32",
+    "shape": [
+      128,
+      1536,
+      1
+    ],
+    "data_offsets": [
+      469281984,
+      470068416
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.mfa.conv.bias": {
+    "dtype": "F32",
+    "shape": [
+      768
+    ],
+    "data_offsets": [
+      470068416,
+      470071488
+    ]
+  },
+  "token2wav.code2wav_dit_model.input_embed.spk_encoder.mfa.conv.weight": {
+    "dtype": "F32",
+    "shape": [
+      768,
+      768,
+      1
+    ],
+    "data_offsets": [
+      470071488,
+      472430784
+    ]
+  },
+  "token2wav.code2wav_dit_model.norm_out.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      472430784,
+      472438976
+    ]
+  },
+  "token2wav.code2wav_dit_model.norm_out.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      472438976,
+      480827584
+    ]
+  },
+  "token2wav.code2wav_dit_model.proj_out.bias": {
+    "dtype": "F32",
+    "shape": [
+      80
+    ],
+    "data_offsets": [
+      480827584,
+      480827904
+    ]
+  },
+  "token2wav.code2wav_dit_model.proj_out.weight": {
+    "dtype": "F32",
+    "shape": [
+      80,
+      1024
+    ],
+    "data_offsets": [
+      480827904,
+      481155584
+    ]
+  },
+  "token2wav.code2wav_dit_model.rotary_embed.inv_freq": {
+    "dtype": "F32",
+    "shape": [
+      32
+    ],
+    "data_offsets": [
+      481155584,
+      481155712
+    ]
+  },
+  "token2wav.code2wav_dit_model.text_embed.codec_embed.weight": {
+    "dtype": "F32",
+    "shape": [
+      8194,
+      512
+    ],
+    "data_offsets": [
+      481155712,
+      497937024
+    ]
+  },
+  "token2wav.code2wav_dit_model.time_embed.time_mlp.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      497937024,
+      497941120
+    ]
+  },
+  "token2wav.code2wav_dit_model.time_embed.time_mlp.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      256
+    ],
+    "data_offsets": [
+      497941120,
+      498989696
+    ]
+  },
+  "token2wav.code2wav_dit_model.time_embed.time_mlp.2.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      498989696,
+      498993792
+    ]
+  },
+  "token2wav.code2wav_dit_model.time_embed.time_mlp.2.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      498993792,
+      503188096
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.0.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      503188096,
+      503192192
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.0.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      503192192,
+      507386496
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.0.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      507386496,
+      507390592
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.0.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      507390592,
+      511584896
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.0.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      511584896,
+      511588992
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.0.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      511588992,
+      515783296
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.0.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      515783296,
+      515787392
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.0.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      515787392,
+      519981696
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.0.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      519981696,
+      520006272
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.0.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      520006272,
+      545172096
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.0.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      545172096,
+      545180288
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.0.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      545180288,
+      553568896
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.0.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      553568896,
+      553572992
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.0.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      553572992,
+      561961600
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.1.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      561961600,
+      561965696
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.1.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      561965696,
+      566160000
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.1.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      566160000,
+      566164096
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.1.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      566164096,
+      570358400
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.1.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      570358400,
+      570362496
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.1.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      570362496,
+      574556800
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.1.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      574556800,
+      574560896
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.1.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      574560896,
+      578755200
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.1.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      578755200,
+      578779776
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.1.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      578779776,
+      603945600
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.1.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      603945600,
+      603953792
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.1.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      603953792,
+      612342400
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.1.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      612342400,
+      612346496
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.1.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      612346496,
+      620735104
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.10.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      620735104,
+      620739200
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.10.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      620739200,
+      624933504
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.10.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      624933504,
+      624937600
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.10.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      624937600,
+      629131904
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.10.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      629131904,
+      629136000
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.10.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      629136000,
+      633330304
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.10.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      633330304,
+      633334400
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.10.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      633334400,
+      637528704
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.10.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      637528704,
+      637553280
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.10.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      637553280,
+      662719104
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.10.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      662719104,
+      662727296
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.10.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      662727296,
+      671115904
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.10.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      671115904,
+      671120000
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.10.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      671120000,
+      679508608
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.11.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      679508608,
+      679512704
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.11.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      679512704,
+      683707008
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.11.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      683707008,
+      683711104
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.11.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      683711104,
+      687905408
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.11.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      687905408,
+      687909504
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.11.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      687909504,
+      692103808
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.11.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      692103808,
+      692107904
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.11.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      692107904,
+      696302208
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.11.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      696302208,
+      696326784
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.11.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      696326784,
+      721492608
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.11.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      721492608,
+      721500800
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.11.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      721500800,
+      729889408
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.11.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      729889408,
+      729893504
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.11.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      729893504,
+      738282112
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.12.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      738282112,
+      738286208
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.12.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      738286208,
+      742480512
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.12.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      742480512,
+      742484608
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.12.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      742484608,
+      746678912
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.12.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      746678912,
+      746683008
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.12.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      746683008,
+      750877312
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.12.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      750877312,
+      750881408
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.12.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      750881408,
+      755075712
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.12.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      755075712,
+      755100288
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.12.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      755100288,
+      780266112
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.12.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      780266112,
+      780274304
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.12.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      780274304,
+      788662912
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.12.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      788662912,
+      788667008
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.12.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      788667008,
+      797055616
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.13.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      797055616,
+      797059712
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.13.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      797059712,
+      801254016
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.13.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      801254016,
+      801258112
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.13.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      801258112,
+      805452416
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.13.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      805452416,
+      805456512
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.13.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      805456512,
+      809650816
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.13.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      809650816,
+      809654912
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.13.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      809654912,
+      813849216
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.13.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      813849216,
+      813873792
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.13.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      813873792,
+      839039616
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.13.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      839039616,
+      839047808
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.13.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      839047808,
+      847436416
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.13.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      847436416,
+      847440512
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.13.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      847440512,
+      855829120
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.14.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      855829120,
+      855833216
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.14.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      855833216,
+      860027520
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.14.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      860027520,
+      860031616
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.14.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      860031616,
+      864225920
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.14.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      864225920,
+      864230016
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.14.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      864230016,
+      868424320
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.14.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      868424320,
+      868428416
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.14.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      868428416,
+      872622720
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.14.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      872622720,
+      872647296
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.14.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      872647296,
+      897813120
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.14.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      897813120,
+      897821312
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.14.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      897821312,
+      906209920
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.14.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      906209920,
+      906214016
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.14.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      906214016,
+      914602624
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.15.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      914602624,
+      914606720
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.15.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      914606720,
+      918801024
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.15.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      918801024,
+      918805120
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.15.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      918805120,
+      922999424
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.15.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      922999424,
+      923003520
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.15.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      923003520,
+      927197824
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.15.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      927197824,
+      927201920
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.15.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      927201920,
+      931396224
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.15.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      931396224,
+      931420800
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.15.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      931420800,
+      956586624
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.15.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      956586624,
+      956594816
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.15.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      956594816,
+      964983424
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.15.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      964983424,
+      964987520
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.15.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      964987520,
+      973376128
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.16.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      973376128,
+      973380224
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.16.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      973380224,
+      977574528
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.16.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      977574528,
+      977578624
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.16.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      977578624,
+      981772928
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.16.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      981772928,
+      981777024
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.16.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      981777024,
+      985971328
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.16.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      985971328,
+      985975424
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.16.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      985975424,
+      990169728
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.16.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      990169728,
+      990194304
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.16.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      990194304,
+      1015360128
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.16.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      1015360128,
+      1015368320
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.16.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      1015368320,
+      1023756928
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.16.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1023756928,
+      1023761024
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.16.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      1023761024,
+      1032149632
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.17.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1032149632,
+      1032153728
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.17.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1032153728,
+      1036348032
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.17.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1036348032,
+      1036352128
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.17.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1036352128,
+      1040546432
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.17.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1040546432,
+      1040550528
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.17.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1040550528,
+      1044744832
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.17.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1044744832,
+      1044748928
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.17.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1044748928,
+      1048943232
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.17.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      1048943232,
+      1048967808
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.17.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      1048967808,
+      1074133632
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.17.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      1074133632,
+      1074141824
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.17.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      1074141824,
+      1082530432
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.17.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1082530432,
+      1082534528
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.17.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      1082534528,
+      1090923136
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.18.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1090923136,
+      1090927232
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.18.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1090927232,
+      1095121536
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.18.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1095121536,
+      1095125632
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.18.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1095125632,
+      1099319936
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.18.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1099319936,
+      1099324032
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.18.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1099324032,
+      1103518336
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.18.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1103518336,
+      1103522432
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.18.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1103522432,
+      1107716736
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.18.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      1107716736,
+      1107741312
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.18.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      1107741312,
+      1132907136
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.18.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      1132907136,
+      1132915328
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.18.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      1132915328,
+      1141303936
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.18.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1141303936,
+      1141308032
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.18.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      1141308032,
+      1149696640
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.19.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1149696640,
+      1149700736
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.19.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1149700736,
+      1153895040
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.19.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1153895040,
+      1153899136
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.19.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1153899136,
+      1158093440
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.19.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1158093440,
+      1158097536
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.19.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1158097536,
+      1162291840
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.19.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1162291840,
+      1162295936
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.19.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1162295936,
+      1166490240
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.19.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      1166490240,
+      1166514816
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.19.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      1166514816,
+      1191680640
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.19.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      1191680640,
+      1191688832
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.19.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      1191688832,
+      1200077440
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.19.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1200077440,
+      1200081536
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.19.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      1200081536,
+      1208470144
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.2.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1208470144,
+      1208474240
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.2.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1208474240,
+      1212668544
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.2.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1212668544,
+      1212672640
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.2.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1212672640,
+      1216866944
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.2.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1216866944,
+      1216871040
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.2.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1216871040,
+      1221065344
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.2.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1221065344,
+      1221069440
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.2.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1221069440,
+      1225263744
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.2.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      1225263744,
+      1225288320
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.2.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      1225288320,
+      1250454144
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.2.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      1250454144,
+      1250462336
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.2.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      1250462336,
+      1258850944
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.2.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1258850944,
+      1258855040
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.2.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      1258855040,
+      1267243648
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.20.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1267243648,
+      1267247744
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.20.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1267247744,
+      1271442048
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.20.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1271442048,
+      1271446144
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.20.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1271446144,
+      1275640448
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.20.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1275640448,
+      1275644544
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.20.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1275644544,
+      1279838848
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.20.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1279838848,
+      1279842944
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.20.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1279842944,
+      1284037248
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.20.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      1284037248,
+      1284061824
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.20.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      1284061824,
+      1309227648
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.20.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      1309227648,
+      1309235840
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.20.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      1309235840,
+      1317624448
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.20.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1317624448,
+      1317628544
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.20.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      1317628544,
+      1326017152
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.21.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1326017152,
+      1326021248
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.21.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1326021248,
+      1330215552
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.21.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1330215552,
+      1330219648
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.21.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1330219648,
+      1334413952
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.21.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1334413952,
+      1334418048
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.21.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1334418048,
+      1338612352
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.21.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1338612352,
+      1338616448
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.21.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1338616448,
+      1342810752
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.21.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      1342810752,
+      1342835328
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.21.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      1342835328,
+      1368001152
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.21.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      1368001152,
+      1368009344
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.21.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      1368009344,
+      1376397952
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.21.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1376397952,
+      1376402048
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.21.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      1376402048,
+      1384790656
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.3.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1384790656,
+      1384794752
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.3.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1384794752,
+      1388989056
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.3.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1388989056,
+      1388993152
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.3.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1388993152,
+      1393187456
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.3.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1393187456,
+      1393191552
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.3.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1393191552,
+      1397385856
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.3.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1397385856,
+      1397389952
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.3.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1397389952,
+      1401584256
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.3.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      1401584256,
+      1401608832
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.3.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      1401608832,
+      1426774656
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.3.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      1426774656,
+      1426782848
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.3.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      1426782848,
+      1435171456
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.3.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1435171456,
+      1435175552
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.3.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      1435175552,
+      1443564160
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.4.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1443564160,
+      1443568256
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.4.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1443568256,
+      1447762560
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.4.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1447762560,
+      1447766656
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.4.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1447766656,
+      1451960960
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.4.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1451960960,
+      1451965056
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.4.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1451965056,
+      1456159360
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.4.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1456159360,
+      1456163456
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.4.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1456163456,
+      1460357760
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.4.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      1460357760,
+      1460382336
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.4.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      1460382336,
+      1485548160
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.4.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      1485548160,
+      1485556352
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.4.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      1485556352,
+      1493944960
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.4.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1493944960,
+      1493949056
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.4.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      1493949056,
+      1502337664
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.5.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1502337664,
+      1502341760
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.5.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1502341760,
+      1506536064
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.5.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1506536064,
+      1506540160
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.5.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1506540160,
+      1510734464
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.5.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1510734464,
+      1510738560
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.5.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1510738560,
+      1514932864
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.5.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1514932864,
+      1514936960
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.5.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1514936960,
+      1519131264
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.5.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      1519131264,
+      1519155840
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.5.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      1519155840,
+      1544321664
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.5.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      1544321664,
+      1544329856
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.5.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      1544329856,
+      1552718464
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.5.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1552718464,
+      1552722560
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.5.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      1552722560,
+      1561111168
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.6.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1561111168,
+      1561115264
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.6.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1561115264,
+      1565309568
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.6.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1565309568,
+      1565313664
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.6.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1565313664,
+      1569507968
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.6.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1569507968,
+      1569512064
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.6.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1569512064,
+      1573706368
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.6.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1573706368,
+      1573710464
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.6.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1573710464,
+      1577904768
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.6.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      1577904768,
+      1577929344
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.6.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      1577929344,
+      1603095168
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.6.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      1603095168,
+      1603103360
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.6.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      1603103360,
+      1611491968
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.6.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1611491968,
+      1611496064
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.6.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      1611496064,
+      1619884672
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.7.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1619884672,
+      1619888768
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.7.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1619888768,
+      1624083072
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.7.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1624083072,
+      1624087168
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.7.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1624087168,
+      1628281472
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.7.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1628281472,
+      1628285568
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.7.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1628285568,
+      1632479872
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.7.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1632479872,
+      1632483968
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.7.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1632483968,
+      1636678272
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.7.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      1636678272,
+      1636702848
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.7.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      1636702848,
+      1661868672
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.7.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      1661868672,
+      1661876864
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.7.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      1661876864,
+      1670265472
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.7.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1670265472,
+      1670269568
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.7.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      1670269568,
+      1678658176
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.8.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1678658176,
+      1678662272
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.8.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1678662272,
+      1682856576
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.8.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1682856576,
+      1682860672
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.8.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1682860672,
+      1687054976
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.8.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1687054976,
+      1687059072
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.8.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1687059072,
+      1691253376
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.8.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1691253376,
+      1691257472
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.8.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1691257472,
+      1695451776
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.8.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      1695451776,
+      1695476352
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.8.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      1695476352,
+      1720642176
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.8.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      1720642176,
+      1720650368
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.8.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      1720650368,
+      1729038976
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.8.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1729038976,
+      1729043072
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.8.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      1729043072,
+      1737431680
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.9.attn.to_k.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1737431680,
+      1737435776
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.9.attn.to_k.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1737435776,
+      1741630080
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.9.attn.to_out.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1741630080,
+      1741634176
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.9.attn.to_out.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1741634176,
+      1745828480
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.9.attn.to_q.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1745828480,
+      1745832576
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.9.attn.to_q.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1745832576,
+      1750026880
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.9.attn.to_v.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1750026880,
+      1750030976
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.9.attn.to_v.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1024
+    ],
+    "data_offsets": [
+      1750030976,
+      1754225280
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.9.attn_norm.linear.bias": {
+    "dtype": "F32",
+    "shape": [
+      6144
+    ],
+    "data_offsets": [
+      1754225280,
+      1754249856
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.9.attn_norm.linear.weight": {
+    "dtype": "F32",
+    "shape": [
+      6144,
+      1024
+    ],
+    "data_offsets": [
+      1754249856,
+      1779415680
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.9.ff.ff.0.bias": {
+    "dtype": "F32",
+    "shape": [
+      2048
+    ],
+    "data_offsets": [
+      1779415680,
+      1779423872
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.9.ff.ff.0.weight": {
+    "dtype": "F32",
+    "shape": [
+      2048,
+      1024
+    ],
+    "data_offsets": [
+      1779423872,
+      1787812480
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.9.ff.ff.3.bias": {
+    "dtype": "F32",
+    "shape": [
+      1024
+    ],
+    "data_offsets": [
+      1787812480,
+      1787816576
+    ]
+  },
+  "token2wav.code2wav_dit_model.transformer_blocks.9.ff.ff.3.weight": {
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2048
+    ],
+    "data_offsets": [
+      1787816576,
+      1796205184
+    ]
+  },
+  "talker.codec_head.weight": {
+    "dtype": "BF16",
+    "shape": [
+      8448,
+      896
+    ],
+    "data_offsets": [
+      1796205184,
+      1811344000
+    ]
+  },
+  "talker.model.layers.18.input_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1811344000,
+      1811345792
+    ]
+  },
+  "talker.model.layers.18.mlp.down_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      4864
+    ],
+    "data_offsets": [
+      1811345792,
+      1820062080
+    ]
+  },
+  "talker.model.layers.18.mlp.up_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      4864,
+      896
+    ],
+    "data_offsets": [
+      1820062080,
+      1828778368
+    ]
+  },
+  "talker.model.layers.18.post_attention_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1828778368,
+      1828780160
+    ]
+  },
+  "talker.model.layers.19.input_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1828780160,
+      1828781952
+    ]
+  },
+  "talker.model.layers.19.mlp.down_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      4864
+    ],
+    "data_offsets": [
+      1828781952,
+      1837498240
+    ]
+  },
+  "talker.model.layers.19.mlp.gate_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      4864,
+      896
+    ],
+    "data_offsets": [
+      1837498240,
+      1846214528
+    ]
+  },
+  "talker.model.layers.19.mlp.up_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      4864,
+      896
+    ],
+    "data_offsets": [
+      1846214528,
+      1854930816
+    ]
+  },
+  "talker.model.layers.19.post_attention_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1854930816,
+      1854932608
+    ]
+  },
+  "talker.model.layers.19.self_attn.k_proj.bias": {
+    "dtype": "BF16",
+    "shape": [
+      128
+    ],
+    "data_offsets": [
+      1854932608,
+      1854932864
+    ]
+  },
+  "talker.model.layers.19.self_attn.k_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      128,
+      896
+    ],
+    "data_offsets": [
+      1854932864,
+      1855162240
+    ]
+  },
+  "talker.model.layers.19.self_attn.o_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      896
+    ],
+    "data_offsets": [
+      1855162240,
+      1856767872
+    ]
+  },
+  "talker.model.layers.19.self_attn.q_proj.bias": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1856767872,
+      1856769664
+    ]
+  },
+  "talker.model.layers.19.self_attn.q_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      896
+    ],
+    "data_offsets": [
+      1856769664,
+      1858375296
+    ]
+  },
+  "talker.model.layers.19.self_attn.v_proj.bias": {
+    "dtype": "BF16",
+    "shape": [
+      128
+    ],
+    "data_offsets": [
+      1858375296,
+      1858375552
+    ]
+  },
+  "talker.model.layers.19.self_attn.v_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      128,
+      896
+    ],
+    "data_offsets": [
+      1858375552,
+      1858604928
+    ]
+  },
+  "talker.model.layers.20.input_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1858604928,
+      1858606720
+    ]
+  },
+  "talker.model.layers.20.mlp.down_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      4864
+    ],
+    "data_offsets": [
+      1858606720,
+      1867323008
+    ]
+  },
+  "talker.model.layers.20.mlp.gate_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      4864,
+      896
+    ],
+    "data_offsets": [
+      1867323008,
+      1876039296
+    ]
+  },
+  "talker.model.layers.20.mlp.up_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      4864,
+      896
+    ],
+    "data_offsets": [
+      1876039296,
+      1884755584
+    ]
+  },
+  "talker.model.layers.20.post_attention_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1884755584,
+      1884757376
+    ]
+  },
+  "talker.model.layers.20.self_attn.k_proj.bias": {
+    "dtype": "BF16",
+    "shape": [
+      128
+    ],
+    "data_offsets": [
+      1884757376,
+      1884757632
+    ]
+  },
+  "talker.model.layers.20.self_attn.k_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      128,
+      896
+    ],
+    "data_offsets": [
+      1884757632,
+      1884987008
+    ]
+  },
+  "talker.model.layers.20.self_attn.o_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      896
+    ],
+    "data_offsets": [
+      1884987008,
+      1886592640
+    ]
+  },
+  "talker.model.layers.20.self_attn.q_proj.bias": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1886592640,
+      1886594432
+    ]
+  },
+  "talker.model.layers.20.self_attn.q_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      896
+    ],
+    "data_offsets": [
+      1886594432,
+      1888200064
+    ]
+  },
+  "talker.model.layers.20.self_attn.v_proj.bias": {
+    "dtype": "BF16",
+    "shape": [
+      128
+    ],
+    "data_offsets": [
+      1888200064,
+      1888200320
+    ]
+  },
+  "talker.model.layers.20.self_attn.v_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      128,
+      896
+    ],
+    "data_offsets": [
+      1888200320,
+      1888429696
+    ]
+  },
+  "talker.model.layers.21.input_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1888429696,
+      1888431488
+    ]
+  },
+  "talker.model.layers.21.mlp.down_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      4864
+    ],
+    "data_offsets": [
+      1888431488,
+      1897147776
+    ]
+  },
+  "talker.model.layers.21.mlp.gate_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      4864,
+      896
+    ],
+    "data_offsets": [
+      1897147776,
+      1905864064
+    ]
+  },
+  "talker.model.layers.21.mlp.up_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      4864,
+      896
+    ],
+    "data_offsets": [
+      1905864064,
+      1914580352
+    ]
+  },
+  "talker.model.layers.21.post_attention_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1914580352,
+      1914582144
+    ]
+  },
+  "talker.model.layers.21.self_attn.k_proj.bias": {
+    "dtype": "BF16",
+    "shape": [
+      128
+    ],
+    "data_offsets": [
+      1914582144,
+      1914582400
+    ]
+  },
+  "talker.model.layers.21.self_attn.k_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      128,
+      896
+    ],
+    "data_offsets": [
+      1914582400,
+      1914811776
+    ]
+  },
+  "talker.model.layers.21.self_attn.o_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      896
+    ],
+    "data_offsets": [
+      1914811776,
+      1916417408
+    ]
+  },
+  "talker.model.layers.21.self_attn.q_proj.bias": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1916417408,
+      1916419200
+    ]
+  },
+  "talker.model.layers.21.self_attn.q_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      896
+    ],
+    "data_offsets": [
+      1916419200,
+      1918024832
+    ]
+  },
+  "talker.model.layers.21.self_attn.v_proj.bias": {
+    "dtype": "BF16",
+    "shape": [
+      128
+    ],
+    "data_offsets": [
+      1918024832,
+      1918025088
+    ]
+  },
+  "talker.model.layers.21.self_attn.v_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      128,
+      896
+    ],
+    "data_offsets": [
+      1918025088,
+      1918254464
+    ]
+  },
+  "talker.model.layers.22.input_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1918254464,
+      1918256256
+    ]
+  },
+  "talker.model.layers.22.mlp.down_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      4864
+    ],
+    "data_offsets": [
+      1918256256,
+      1926972544
+    ]
+  },
+  "talker.model.layers.22.mlp.gate_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      4864,
+      896
+    ],
+    "data_offsets": [
+      1926972544,
+      1935688832
+    ]
+  },
+  "talker.model.layers.22.mlp.up_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      4864,
+      896
+    ],
+    "data_offsets": [
+      1935688832,
+      1944405120
+    ]
+  },
+  "talker.model.layers.22.post_attention_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1944405120,
+      1944406912
+    ]
+  },
+  "talker.model.layers.22.self_attn.k_proj.bias": {
+    "dtype": "BF16",
+    "shape": [
+      128
+    ],
+    "data_offsets": [
+      1944406912,
+      1944407168
+    ]
+  },
+  "talker.model.layers.22.self_attn.k_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      128,
+      896
+    ],
+    "data_offsets": [
+      1944407168,
+      1944636544
+    ]
+  },
+  "talker.model.layers.22.self_attn.o_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      896
+    ],
+    "data_offsets": [
+      1944636544,
+      1946242176
+    ]
+  },
+  "talker.model.layers.22.self_attn.q_proj.bias": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1946242176,
+      1946243968
+    ]
+  },
+  "talker.model.layers.22.self_attn.q_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      896
+    ],
+    "data_offsets": [
+      1946243968,
+      1947849600
+    ]
+  },
+  "talker.model.layers.22.self_attn.v_proj.bias": {
+    "dtype": "BF16",
+    "shape": [
+      128
+    ],
+    "data_offsets": [
+      1947849600,
+      1947849856
+    ]
+  },
+  "talker.model.layers.22.self_attn.v_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      128,
+      896
+    ],
+    "data_offsets": [
+      1947849856,
+      1948079232
+    ]
+  },
+  "talker.model.layers.23.input_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1948079232,
+      1948081024
+    ]
+  },
+  "talker.model.layers.23.mlp.down_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      4864
+    ],
+    "data_offsets": [
+      1948081024,
+      1956797312
+    ]
+  },
+  "talker.model.layers.23.mlp.gate_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      4864,
+      896
+    ],
+    "data_offsets": [
+      1956797312,
+      1965513600
+    ]
+  },
+  "talker.model.layers.23.mlp.up_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      4864,
+      896
+    ],
+    "data_offsets": [
+      1965513600,
+      1974229888
+    ]
+  },
+  "talker.model.layers.23.post_attention_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1974229888,
+      1974231680
+    ]
+  },
+  "talker.model.layers.23.self_attn.k_proj.bias": {
+    "dtype": "BF16",
+    "shape": [
+      128
+    ],
+    "data_offsets": [
+      1974231680,
+      1974231936
+    ]
+  },
+  "talker.model.layers.23.self_attn.k_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      128,
+      896
+    ],
+    "data_offsets": [
+      1974231936,
+      1974461312
+    ]
+  },
+  "talker.model.layers.23.self_attn.o_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      896
+    ],
+    "data_offsets": [
+      1974461312,
+      1976066944
+    ]
+  },
+  "talker.model.layers.23.self_attn.q_proj.bias": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1976066944,
+      1976068736
+    ]
+  },
+  "talker.model.layers.23.self_attn.q_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896,
+      896
+    ],
+    "data_offsets": [
+      1976068736,
+      1977674368
+    ]
+  },
+  "talker.model.layers.23.self_attn.v_proj.bias": {
+    "dtype": "BF16",
+    "shape": [
+      128
+    ],
+    "data_offsets": [
+      1977674368,
+      1977674624
+    ]
+  },
+  "talker.model.layers.23.self_attn.v_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+      128,
+      896
+    ],
+    "data_offsets": [
+      1977674624,
+      1977904000
+    ]
+  },
+  "talker.model.norm.weight": {
+    "dtype": "BF16",
+    "shape": [
+      896
+    ],
+    "data_offsets": [
+      1977904000,
+      1977905792
+    ]
+  }
+}

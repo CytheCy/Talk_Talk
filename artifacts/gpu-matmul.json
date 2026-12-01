@@ -1,0 +1,1 @@
+{"requested_device": "GPU", "execution_devices": ["GPU.0"], "graph": "matmul", "compile_seconds": 1.5048165360058192, "first_infer_seconds": 0.00327582101454027, "median_warm_seconds": 0.0005417594948085025, "max_abs_error_vs_cpu_or_numpy": 0.0010497570037841797, "passed": true}

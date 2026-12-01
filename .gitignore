@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+build/
+.venv*/
+models/
+cache/
+.local/
+upstream/
+cpu_dump/
+*.part

@@ -1,0 +1,1 @@
+{"requested_device": "NPU", "execution_devices": ["NPU"], "graph": "matmul", "compile_seconds": 0.02627419398049824, "first_infer_seconds": 0.02699107601074502, "median_warm_seconds": 0.000687352498061955, "max_abs_error_vs_cpu_or_numpy": 0.00037276744842529297, "passed": true}

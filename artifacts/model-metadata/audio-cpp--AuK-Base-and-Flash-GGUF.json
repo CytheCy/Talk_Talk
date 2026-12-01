@@ -1,0 +1,511 @@
+{
+  "_id": "6aaf30b3ca2e7925900a03ac",
+  "id": "audio-cpp/AuK-Base-and-Flash-GGUF",
+  "private": false,
+  "pipeline_tag": "text-to-speech",
+  "tags": [
+    "gguf",
+    "audio",
+    "speech",
+    "text-to-speech",
+    "zero-shot-tts",
+    "voice-cloning",
+    "speech-generation",
+    "speech-editing",
+    "speech-enhancement",
+    "source-separation",
+    "speech-separation",
+    "instruction-guided",
+    "diffusion",
+    "audio.cpp",
+    "base_model:tencent/AuK",
+    "base_model:quantized:tencent/AuK",
+    "license:mit",
+    "region:us"
+  ],
+  "downloads": 325585,
+  "likes": 7,
+  "modelId": "audio-cpp/AuK-Base-and-Flash-GGUF",
+  "author": "audio-cpp",
+  "sha": "2814a16a49b822a5709e11a78cfd7c1662f19b61",
+  "lastModified": "2026-09-21T14:18:04.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "mit",
+    "base_model": "tencent/AuK",
+    "pipeline_tag": "text-to-speech",
+    "tags": [
+      "audio",
+      "speech",
+      "text-to-speech",
+      "zero-shot-tts",
+      "voice-cloning",
+      "speech-generation",
+      "speech-editing",
+      "speech-enhancement",
+      "source-separation",
+      "speech-separation",
+      "instruction-guided",
+      "diffusion",
+      "audio.cpp"
+    ]
+  },
+  "gguf": {
+    "total": 1530538629,
+    "architecture": "audiocpp",
+    "totalFileSize": 3061149120
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "7c9a741aa86ded14e2138b7b78889ef736bbef07",
+      "size": 4214
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "c4926a2eea2d58565fffb18653665da84219e0de",
+      "size": 6988
+    },
+    {
+      "rfilename": "auk-base-f16.gguf",
+      "blobId": "c4f70353535f3a4fcdfb37d73125b2f6c29b8709",
+      "size": 3061149120,
+      "lfs": {
+        "sha256": "d7efc034ef18aa6d5080cb8a3a67731df31aeae7f73d68b19400503db89bd586",
+        "size": 3061149120,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "auk-base-f32.gguf",
+      "blobId": "74b85551b6b943b8b290ed45419b53ca9e617003",
+      "size": 6122226368,
+      "lfs": {
+        "sha256": "a0ab5bffe8db0c8a9b54ec357ec8a4bd3d3d991a796859d4b9ad55e2b17af93b",
+        "size": 6122226368,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "auk-base-q8_0.gguf",
+      "blobId": "d6b0acd89fe28ab5067ab40a975c6b3470ebe78f",
+      "size": 1639358080,
+      "lfs": {
+        "sha256": "dcf96485cf4d44f8dd84eb190348aa3354117380c95e9b3d90b1f4c797503a39",
+        "size": 1639358080,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "auk-flash-f16.gguf",
+      "blobId": "6aa2587cfa7b3fe64c2e7af3041b09d48a4f328a",
+      "size": 3061149120,
+      "lfs": {
+        "sha256": "f9ad537dbe1f207943a42ee48dad070fb91b62c7b812e0a124f16dfba72dc092",
+        "size": 3061149120,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "auk-flash-f32.gguf",
+      "blobId": "4dde64bf16cde6df6607fab276f042495952e3bb",
+      "size": 6122226368,
+      "lfs": {
+        "sha256": "8c1592b6aa12eeb4155e060c21efa9caf681e7c0cfd1afc45a11907d69dc0c55",
+        "size": 6122226368,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "auk-flash-q8_0.gguf",
+      "blobId": "0c73710ed3ef94625895b9a85c686eddc1213646",
+      "size": 1639358080,
+      "lfs": {
+        "sha256": "ec6aab06181307a4e7ba9e22d21532338d9f673162e8933c4cc2d9d6dac45e33",
+        "size": 1639358080,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "auk-vae-f32.gguf",
+      "blobId": "e9f5d2efcc309570dbb230347b40131029a50a37",
+      "size": 637364224,
+      "lfs": {
+        "sha256": "401e96baa1ac958d66fbe2c8cf5d25105c995c46dd46247c879e6114ef503abd",
+        "size": 637364224,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "config/auk-base.yaml",
+      "blobId": "1e37113f88f175bcfe151c8481327c2d69025f1d",
+      "size": 1310
+    },
+    {
+      "rfilename": "config/auk-flash.yaml",
+      "blobId": "5fa37ab7a036c5182554625b469f9e1f9174424e",
+      "size": 1322
+    },
+    {
+      "rfilename": "examples/cpp/add_cough.wav",
+      "blobId": "4a30b7eafa7ab9a7afc0970490c16911eca45ca3",
+      "size": 501164,
+      "lfs": {
+        "sha256": "3a1ca0a5f7acf99c08b62aba389e31367ec24a03bf4414769e90a7e18825bed4",
+        "size": 501164,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/cpp/deep_voice.wav",
+      "blobId": "4d2645fdb439fffe170e9d12137cf89714cbb758",
+      "size": 316844,
+      "lfs": {
+        "sha256": "18b434356c751d94709c29d7289d01e160025c975e0a6c75aa1f1d73fbf08a8a",
+        "size": 316844,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/cpp/enhance.wav",
+      "blobId": "3d8ac140be1704091f57b237921098a2913d2038",
+      "size": 239084,
+      "lfs": {
+        "sha256": "7f4e1d9bbf8b26ca4915ac897759041bfa85b8d964b3767c62236812fe7567df",
+        "size": 239084,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/cpp/get_what_speaker.wav",
+      "blobId": "e0c02a2cd74eb56bac28cec4cb3721d4c9f0927b",
+      "size": 1344044,
+      "lfs": {
+        "sha256": "59f9ad9f3616130f3d5a9023afce399d815a0a9a1bf33bf46708d2420a7aeae6",
+        "size": 1344044,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "examples/cpp/happy.wav",
+      "blobId": "3b40b9926135762e0a930fd5c9a545a7d0bc3be3",
+      "size": 303404,
+      "lfs": {
+        "sha256": "9489b4a2b959d1df45fac4124da5a6495a6bfe5bf463091be5783893669add3f",
+        "size": 303404,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/cpp/increase_volume.wav",
+      "blobId": "02f5ef879daff7e3e20871f2130bd945f67cf60c",
+      "size": 264044,
+      "lfs": {
+        "sha256": "6ea7cf7d76bde0214eedbe4e6faa4cfeb15c7afb484392add730985090d32287",
+        "size": 264044,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/cpp/instruct.wav",
+      "blobId": "99311e1728e8c0194fb16332d7374bb8465f7ca9",
+      "size": 144044,
+      "lfs": {
+        "sha256": "97bd692a509a5add0924961d4ce23d615002323b509a66e1a49c8485a2aa4c80",
+        "size": 144044,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/cpp/raise_pitch.wav",
+      "blobId": "58dd85b6f3026dac23af1ca759894afbebad3c78",
+      "size": 264044,
+      "lfs": {
+        "sha256": "2cd2d7c90531bc652af4e1f6fe08b9fe078f70bbe8ac69d0a43ef57554e43b59",
+        "size": 264044,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/cpp/replace_lyrics.wav",
+      "blobId": "c2494f511de66fe1b6cdcf23bd05cd3b4d290338",
+      "size": 275564,
+      "lfs": {
+        "sha256": "b9a21df14b84c439030ee437c7c865f3b0d8aa98f91f36ab0f2e4a8fe64cc238",
+        "size": 275564,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/cpp/replace_words.wav",
+      "blobId": "54549d0b7cd9e9845027692b6ac460c5ebc09832",
+      "size": 336044,
+      "lfs": {
+        "sha256": "d82a964b77e2e13a4196e1897a79b0b4e6aa1ac687380424f40d198c2b7b7e9d",
+        "size": 336044,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/cpp/second_speaker.wav",
+      "blobId": "82b56dfffe9c541eb55d975d1f979427c8783ee5",
+      "size": 922604,
+      "lfs": {
+        "sha256": "172b3fb42ad3cb48c3cf535b9e8dfd01bfa61aea1051db4b93288716d5bd66fe",
+        "size": 922604,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/cpp/speed_1_5x.wav",
+      "blobId": "b2dba1b4354c55f64b67d725ccf6dd62d78817f8",
+      "size": 329324,
+      "lfs": {
+        "sha256": "07397bf90ae1db2bd2b8f451aabf711cdcdafc96d20a2454b9e7da052830f39b",
+        "size": 329324,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/cpp/standard_mandarin.wav",
+      "blobId": "96e5e1784e42dba844ae1a190a9a834fd8839b72",
+      "size": 393644,
+      "lfs": {
+        "sha256": "2de25af9e8a649ca51daca455826659b8648919f8e4a7c96bf7c9ce0e840efbb",
+        "size": 393644,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/cpp/vocals_only.wav",
+      "blobId": "29b779a795cae7e84ea79d5d7a97b16e3c7602c3",
+      "size": 522284,
+      "lfs": {
+        "sha256": "95f32d7823a13a5346e46c7a84c97e4d6b5497ab34c4c8ad3a82bfc551873d85",
+        "size": 522284,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/cpp/whisper.wav",
+      "blobId": "83cbd77833f854412384a890c25064251d63630a",
+      "size": 411884,
+      "lfs": {
+        "sha256": "fdf90cec169e2bf9067baafd918bd24996efb9897484f1dfc1438d916e77f804",
+        "size": 411884,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/cpp/zero_shot.wav",
+      "blobId": "f553699561ece52a9157729afd88d79fba1af1ee",
+      "size": 288044,
+      "lfs": {
+        "sha256": "1c357a82f2f770492f9acc430559a886f585b959d119f9b8279f839898c5b7c0",
+        "size": 288044,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/python/add_cough.wav",
+      "blobId": "073842110db82e7a835b027ecce42487f91f36bd",
+      "size": 501198,
+      "lfs": {
+        "sha256": "a245f085ad8da2982009b9ca617e08539b72de2785ed0138b3a051d0d6d62c55",
+        "size": 501198,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/python/deep_voice.wav",
+      "blobId": "48773000babe1c34e0b8e4a016c34f1cb04a4fe2",
+      "size": 316878,
+      "lfs": {
+        "sha256": "b2d6f4ec9a9f8922968636df8d8371e840afbdc0f2a9139b08e997107bc3bb41",
+        "size": 316878,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/python/enhance.wav",
+      "blobId": "4c30b36e228b8a70ad69ab0d3a7ee2e203d7a81f",
+      "size": 239118,
+      "lfs": {
+        "sha256": "acac796f51c435d6f45e4bc05ec552c583425994fbd20b315922d2ae2ea0d4a1",
+        "size": 239118,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/python/get_what_speaker.wav",
+      "blobId": "995e036f3e9a2a1e43e81cfeaef6343f93b6da9a",
+      "size": 1344078,
+      "lfs": {
+        "sha256": "3fc31a22582c4f9f0a0573959f0dd3526052de6df60875ecc6e962acd04777e3",
+        "size": 1344078,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "examples/python/happy.wav",
+      "blobId": "8209fff9642782eb2595c8fba40d4a033e092c4f",
+      "size": 303438,
+      "lfs": {
+        "sha256": "a5de91d4090d5998addb0fee97d8905561acd6ef13035b189e859e071aa9422c",
+        "size": 303438,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/python/increase_volume.wav",
+      "blobId": "25e0a7bc76a6652655c6ca1cf473497aa94555f3",
+      "size": 264078,
+      "lfs": {
+        "sha256": "3feb4e0134dce0356fcd547d1e3f1f68cb8c2486879ab69076a69999a31cd00b",
+        "size": 264078,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/python/instruct.wav",
+      "blobId": "4bd188649c4e2576626261048beeb660b0e3bf3a",
+      "size": 144078,
+      "lfs": {
+        "sha256": "b2bf530fbdc0ed78f76c7c0d457e28090ef193dfbad47e372fc5fa7da3628255",
+        "size": 144078,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/python/raise_pitch.wav",
+      "blobId": "bc3239700121d8b4eacc5293a71795507ad91b25",
+      "size": 264078,
+      "lfs": {
+        "sha256": "b43bb7cc05cd69056c44689a5c5bf04afb23c4736f4edfccc03e2fdf3aa2c547",
+        "size": 264078,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/python/replace_lyrics.wav",
+      "blobId": "7021dd93f21fd59eefcb5921bd400daf6a860cb8",
+      "size": 275598,
+      "lfs": {
+        "sha256": "3029ad8e4cf268fd0cadf6d4e930cf9b2417b6ff8de3ab531b6bba958c9b60e9",
+        "size": 275598,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/python/replace_words.wav",
+      "blobId": "4199c197157881f48cd4a07a2bbcd38e73c22fbe",
+      "size": 336078,
+      "lfs": {
+        "sha256": "c9d7ad26e4d8879864b7e6fac386d1975f40d80501430a7476ed7fa898135a37",
+        "size": 336078,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/python/second_speaker.wav",
+      "blobId": "edfb896d81a8071c16c7c2ea4b5b47e9dc064ac9",
+      "size": 922638,
+      "lfs": {
+        "sha256": "68a50244bdbe4936bcdb20fa14fc12c1ec131ff723d79ed7c1a46205719ba3d7",
+        "size": 922638,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/python/speed_1_5x.wav",
+      "blobId": "dc9d24900bd70c06b51765a4fd1f6adc2423dfe8",
+      "size": 329358,
+      "lfs": {
+        "sha256": "8caa3db0dcd1936709fd527c39e645b539a4c0b65d781d679257d9c3face5166",
+        "size": 329358,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/python/standard_mandarin.wav",
+      "blobId": "e2d59ab3e78a8cc69587f10376ec2e273f9d3fa8",
+      "size": 393678,
+      "lfs": {
+        "sha256": "2f9f39ca2a06a5c6b2e8cf0e074e3f68fd8c37a067006d2bbe862f5bfca72589",
+        "size": 393678,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/python/vocals_only.wav",
+      "blobId": "0dcadd30a6d23f412cbd7620cdad053cd2cef844",
+      "size": 522318,
+      "lfs": {
+        "sha256": "283d10c3b126353b1dac81bffd460c9c99e7106627dc5ade84748c9b369c4a3f",
+        "size": 522318,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/python/whisper.wav",
+      "blobId": "13ba1e73da8303f1919f6591ecdc2347f81e4349",
+      "size": 411918,
+      "lfs": {
+        "sha256": "55c8f1ee9bd3bd5cf797a065fec5158342c41b929dc13ec9ce8d4251994878d5",
+        "size": 411918,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "examples/python/zero_shot.wav",
+      "blobId": "41614ebde15b61994cda23b4c5c3da2d9211b1e5",
+      "size": 288078,
+      "lfs": {
+        "sha256": "30a403cac5b0cba2ae27d80c89a9a439554df701d8ef65046e26eb27705d2e6b",
+        "size": 288078,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "qwen2.5-omni-3b-bf16.gguf",
+      "blobId": "6c46f7bfe29180979da2f0ec6efab0d52fa41dd1",
+      "size": 7447373760,
+      "lfs": {
+        "sha256": "d1807b5849ac7b814c78b68ad4571aa181aa59280ef69dee222e5f6bb834368d",
+        "size": 7447373760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "qwen2.5-omni-3b-q8_0.gguf",
+      "blobId": "2090e7be2c1553041e35ee6e6cd8f542c9cc1118",
+      "size": 4253964480,
+      "lfs": {
+        "sha256": "732861a7d938d08770f98d4732ee32982ee042c6c7161eed48db5569a8a620c3",
+        "size": 4253964480,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "tokenizer/tokenizer.json",
+      "blobId": "0a8d651380b80b1775af303bdabc6da4e6774ce3",
+      "size": 11421870,
+      "lfs": {
+        "sha256": "8441917e39ae0244e06d704b95b3124795cec478e297f9afac39ba670d7e9d99",
+        "size": 11421870,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "tokenizer/tokenizer_config.json",
+      "blobId": "22c6d3668a32e4fe6dc09331bff96e7cc3a2290f",
+      "size": 6469
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-09-20T01:02:43.000Z",
+  "usedStorage": 34009304142
+}
