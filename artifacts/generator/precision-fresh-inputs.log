@@ -1,0 +1,30 @@
+running f16 0
+running f16 1
+Traceback (most recent call last):
+  File "/home/cport/Git/AuK/scripts/benchmark_generator_precisions.py", line 11, in <module>
+    start=time.perf_counter();y=cm(fresh)[0].copy();times.append(time.perf_counter()-start)
+                                ^^^^^^^^^
+  File "/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_ov_api.py", line 470, in __call__
+    return self._infer_request.infer(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_ov_api.py", line 202, in infer
+    return OVDict(super().infer(_data_dispatch(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Exception from src/inference/src/cpp/infer_request.cpp:224:
+Exception from src/plugins/intel_gpu/src/runtime/ocl/ocl_common.hpp:62:
+[GPU] CL_OUT_OF_RESOURCES exception.
+	Due to a driver bug, any subsequent OpenCL API call may cause the application to hang, so the GPU plugin may be unable to finish correctly.
+	The CL_OUT_OF_RESOURCES error typically occurs in two cases:
+	1. Insufficient memory for the current inference.
+	2. An out-of-bounds access to GPU memory from a kernel.
+	For case 1 (Insufficient Memory)	  - Try adjusting some model parameters (e.g., using a smaller batch size, lower inference precision, fewer streams, etc.) to 
+	    reduce the required memory size.
+	  - Alternatively, for Intel integrated Arc GPUs on Microsoft Windows 10 or 11 host systems with more than 10 GB of system memory, the 
+	    shared memory allocation can be increased via the Intel Graphics Software tool: 'Graphics > General > Shared GPU Memory Override', 
+	    as long as it is not already at its software-defined upper limit.
+	For case 2 (Out-of-Bounds Access):
+	  - Please submit a bug report to the OpenVINO team.
+	Additionally, please try updating the driver to the latest version.
+
+
+

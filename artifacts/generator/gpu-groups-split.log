@@ -1,0 +1,1 @@
+{'device': 'GPU', 'compile_seconds': 13.05525950100855, 'infer_seconds': 4.842529419984203, 'relative_l2': 0.5307152271270752, 'max_abs_error': 5.260609149932861, 'shapes': [[1, 250, 64], [1, 250, 64]]}

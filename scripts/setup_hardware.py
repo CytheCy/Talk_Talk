@@ -24,7 +24,7 @@ def extract_deb(package, target):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('device', choices=['npu', 'gpu'])
+    parser.add_argument('device', choices=['npu', 'gpu','gpu-new'])
     args = parser.parse_args()
     cache = ROOT / 'cache/downloads'
     cache.mkdir(parents=True, exist_ok=True)

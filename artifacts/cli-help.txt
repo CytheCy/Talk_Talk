@@ -1,7 +1,11 @@
-usage: auk-local [-h] {edit,diagnose,download-models} ...
+usage: auk-local [-h] [--config CONFIG]
+                 {edit,benchmark,diagnose,download-models} ...
 
 positional arguments:
-  {edit,diagnose,download-models}
+  {edit,benchmark,diagnose,download-models}
+    benchmark           Synthetic operator execution and timing; not AuK audio
+                        evaluation
 
 options:
   -h, --help            show this help message and exit
+  --config CONFIG

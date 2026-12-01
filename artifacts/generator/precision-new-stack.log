@@ -1,0 +1,9 @@
+running f16 0
+completed f16 0 relative_l2 nan
+running f16 1
+completed f16 1 relative_l2 nan
+running f16 2
+completed f16 2 relative_l2 nan
+running f16 3
+completed f16 3 relative_l2 nan
+{'precision': 'f16', 'compile_seconds': 20.017244052985916, 'cold_seconds': 6.206015106989071, 'warm_median_seconds': 6.080480969016207, 'relative_l2': nan, 'passed': False}

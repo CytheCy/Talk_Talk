@@ -1,0 +1,1137 @@
+[
+  {
+    "name": "__module.model.txt_proj/aten::linear/MatMul",
+    "op": "MatMul",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 5.04576462390105e-07,
+    "max_abs_error": 0.0009765625
+  },
+  {
+    "name": "__module.model.txt_proj/aten::linear/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 5.045256443736434e-07,
+    "max_abs_error": 0.0009765625
+  },
+  {
+    "name": "__module.model.txt_norm/aten::rms_norm/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      168,
+      1
+    ],
+    "relative_l2": 9.787345334189013e-07,
+    "max_abs_error": 0.007080078125
+  },
+  {
+    "name": "__module.model.txt_norm/aten::rms_norm/Multiply_1",
+    "op": "Divide",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 6.721176646351523e-07,
+    "max_abs_error": 2.47955322265625e-05
+  },
+  {
+    "name": "__module.model.txt_norm/aten::rms_norm/Multiply_2",
+    "op": "Multiply",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 5.850773732163361e-07,
+    "max_abs_error": 1.621246337890625e-05
+  },
+  {
+    "name": "__module.model.time_embed.time_embed/aten::mul/Multiply_2",
+    "op": "Multiply",
+    "shape": [
+      1,
+      128
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.time_embed.time_embed/aten::sin/Sin",
+    "op": "Sin",
+    "shape": [
+      1,
+      128
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.time_embed.time_embed/aten::cos/Cos",
+    "op": "Cos",
+    "shape": [
+      1,
+      128
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.time_embed.time_mlp.0/aten::linear/MatMul",
+    "op": "MatMul",
+    "shape": [
+      1,
+      1536
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.time_embed.time_mlp.0/aten::linear/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      1536
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.time_embed.time_mlp.2/aten::linear/MatMul",
+    "op": "MatMul",
+    "shape": [
+      1,
+      1536
+    ],
+    "relative_l2": 6.63790899579908e-07,
+    "max_abs_error": 8.58306884765625e-06
+  },
+  {
+    "name": "__module.model.time_embed.time_mlp.2/aten::linear/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      1536
+    ],
+    "relative_l2": 6.03925059294852e-07,
+    "max_abs_error": 8.58306884765625e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_c.linear/aten::linear/MatMul",
+    "op": "MatMul",
+    "shape": [
+      1,
+      9216
+    ],
+    "relative_l2": 6.347949579321721e-07,
+    "max_abs_error": 3.337860107421875e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_c.linear/aten::linear/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      9216
+    ],
+    "relative_l2": 5.927021788920683e-07,
+    "max_abs_error": 3.337860107421875e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_c/prim::ListUnpack/Divide",
+    "op": "Divide",
+    "shape": [],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_c/prim::ListUnpack/Add",
+    "op": "Add",
+    "shape": [
+      1
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.audio_embed.linear/aten::linear/MatMul",
+    "op": "MatMul",
+    "shape": [
+      1,
+      250,
+      1536
+    ],
+    "relative_l2": 1.578392669898676e-07,
+    "max_abs_error": 1.1920928955078125e-06
+  },
+  {
+    "name": "__module.model.audio_embed.linear/aten::linear/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      250,
+      1536
+    ],
+    "relative_l2": 1.5561805355446268e-07,
+    "max_abs_error": 1.1920928955078125e-06
+  },
+  {
+    "name": "__module.model.audio_embed.conv_pos_embed.conv1d.0/aten::_convolution/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      1536,
+      250
+    ],
+    "relative_l2": 0.8525135517120361,
+    "max_abs_error": 16.213953018188477
+  },
+  {
+    "name": "__module.model.audio_embed.conv_pos_embed.conv1d.2/aten::_convolution/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      1536,
+      250
+    ],
+    "relative_l2": 0.9968295097351074,
+    "max_abs_error": 31.792110443115234
+  },
+  {
+    "name": "__module.model.audio_embed/aten::add/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      250,
+      1536
+    ],
+    "relative_l2": 0.9267449378967285,
+    "max_abs_error": 29.664688110351562
+  },
+  {
+    "name": "__module.model.audio_embed.linear/aten::linear/MatMul_1",
+    "op": "MatMul",
+    "shape": [
+      1,
+      250,
+      1536
+    ],
+    "relative_l2": 1.5762216776238347e-07,
+    "max_abs_error": 9.5367431640625e-07
+  },
+  {
+    "name": "__module.model.audio_embed.linear/aten::linear/Add_1",
+    "op": "Add",
+    "shape": [
+      1,
+      250,
+      1536
+    ],
+    "relative_l2": 1.5643310291579837e-07,
+    "max_abs_error": 9.5367431640625e-07
+  },
+  {
+    "name": "__module.model.audio_embed.conv_pos_embed.conv1d.0/aten::_convolution/Add_1",
+    "op": "Add",
+    "shape": [
+      1,
+      1536,
+      250
+    ],
+    "relative_l2": 9.91528850136092e-07,
+    "max_abs_error": 2.6702880859375e-05
+  },
+  {
+    "name": "__module.model.audio_embed.conv_pos_embed.conv1d.2/aten::_convolution/Add_1",
+    "op": "Add",
+    "shape": [
+      1,
+      1536,
+      250
+    ],
+    "relative_l2": 1.0242032431051484e-06,
+    "max_abs_error": 8.392333984375e-05
+  },
+  {
+    "name": "__module.model.audio_embed/aten::add/Add_1",
+    "op": "Add",
+    "shape": [
+      1,
+      250,
+      1536
+    ],
+    "relative_l2": 9.906873401632765e-07,
+    "max_abs_error": 8.392333984375e-05
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_x.norm/aten::layer_norm/MVN",
+    "op": "MVN",
+    "shape": [
+      1,
+      500,
+      1536
+    ],
+    "relative_l2": 0.7368727326393127,
+    "max_abs_error": 17.395687103271484
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_x.linear/aten::linear/MatMul",
+    "op": "MatMul",
+    "shape": [
+      1,
+      9216
+    ],
+    "relative_l2": 6.162587169455946e-07,
+    "max_abs_error": 4.0531158447265625e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_x.linear/aten::linear/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      9216
+    ],
+    "relative_l2": 5.736842467740644e-07,
+    "max_abs_error": 4.0531158447265625e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_x/prim::ListUnpack/Divide",
+    "op": "Divide",
+    "shape": [],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_x/prim::ListUnpack/Add",
+    "op": "Add",
+    "shape": [
+      1
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_x/aten::add/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      1,
+      1536
+    ],
+    "relative_l2": 8.855158171172661e-07,
+    "max_abs_error": 1.8477439880371094e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_x/aten::mul/Multiply",
+    "op": "Multiply",
+    "shape": [
+      1,
+      500,
+      1536
+    ],
+    "relative_l2": 0.8983153104782104,
+    "max_abs_error": 14.254243850708008
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_x/aten::add/Add_1",
+    "op": "Add",
+    "shape": [
+      1,
+      500,
+      1536
+    ],
+    "relative_l2": 1.0553064346313477,
+    "max_abs_error": 14.254243850708008
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.to_qkv/aten::linear/MatMul",
+    "op": "MatMul",
+    "shape": [
+      1,
+      500,
+      4608
+    ],
+    "relative_l2": 0.9354275465011597,
+    "max_abs_error": 14.894928932189941
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.to_qkv/aten::linear/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      500,
+      4608
+    ],
+    "relative_l2": 0.9218736290931702,
+    "max_abs_error": 14.894928932189941
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/prim::ListUnpack/Divide",
+    "op": "Divide",
+    "shape": [],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/prim::ListUnpack/Add",
+    "op": "Add",
+    "shape": [
+      1
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_c.norm/aten::layer_norm/MVN",
+    "op": "MVN",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 5.811179448755865e-07,
+    "max_abs_error": 1.4781951904296875e-05
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_c/aten::add/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      1,
+      1536
+    ],
+    "relative_l2": 2.9898984621468117e-07,
+    "max_abs_error": 2.1457672119140625e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_c/aten::mul/Multiply",
+    "op": "Multiply",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 8.791178061073879e-07,
+    "max_abs_error": 1.9371509552001953e-05
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn_norm_c/aten::add/Add_1",
+    "op": "Add",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 8.788790637481725e-07,
+    "max_abs_error": 1.9311904907226562e-05
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.to_qkv_c/aten::linear/MatMul",
+    "op": "MatMul",
+    "shape": [
+      1,
+      168,
+      4608
+    ],
+    "relative_l2": 5.927030315433512e-07,
+    "max_abs_error": 2.193450927734375e-05
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.to_qkv_c/aten::linear/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      168,
+      4608
+    ],
+    "relative_l2": 5.871789880984579e-07,
+    "max_abs_error": 2.193450927734375e-05
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::floor_divide/Divide",
+    "op": "Divide",
+    "shape": [],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.q_norm/aten::rms_norm/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      24,
+      500,
+      1
+    ],
+    "relative_l2": 0.642845630645752,
+    "max_abs_error": 10.899139404296875
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.q_norm/aten::rms_norm/Multiply_1",
+    "op": "Divide",
+    "shape": [
+      1,
+      24,
+      500,
+      64
+    ],
+    "relative_l2": 0.7948701977729797,
+    "max_abs_error": 6.551289081573486
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.q_norm/aten::rms_norm/Multiply_2",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      500,
+      64
+    ],
+    "relative_l2": 0.7927194833755493,
+    "max_abs_error": 7.882018566131592
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::neg/Multiply",
+    "op": "Multiply",
+    "shape": [
+      1
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::cos/Cos",
+    "op": "Cos",
+    "shape": [
+      1,
+      1,
+      500,
+      64
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::mul/Multiply_4",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      500,
+      64
+    ],
+    "relative_l2": 0.8390139937400818,
+    "max_abs_error": 7.88107967376709
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::neg/Multiply_1",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      500,
+      32
+    ],
+    "relative_l2": 0.7635025978088379,
+    "max_abs_error": 6.412594318389893
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::sin/Sin",
+    "op": "Sin",
+    "shape": [
+      1,
+      1,
+      500,
+      64
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::mul/Multiply_10",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      500,
+      64
+    ],
+    "relative_l2": 0.5628580451011658,
+    "max_abs_error": 3.646895170211792
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::add/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      24,
+      500,
+      64
+    ],
+    "relative_l2": 0.7927200794219971,
+    "max_abs_error": 7.839866638183594
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/prim::ListUnpack/Divide_1",
+    "op": "Divide",
+    "shape": [],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/prim::ListUnpack/Add_1",
+    "op": "Add",
+    "shape": [
+      1
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.c_q_norm/aten::rms_norm/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      24,
+      168,
+      1
+    ],
+    "relative_l2": 3.6058793284610147e-07,
+    "max_abs_error": 3.4332275390625e-05
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.c_q_norm/aten::rms_norm/Multiply_1",
+    "op": "Divide",
+    "shape": [
+      1,
+      24,
+      168,
+      64
+    ],
+    "relative_l2": 6.753369348189153e-07,
+    "max_abs_error": 6.556510925292969e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.c_q_norm/aten::rms_norm/Multiply_2",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      168,
+      64
+    ],
+    "relative_l2": 6.735946840308316e-07,
+    "max_abs_error": 9.372830390930176e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::neg/Multiply_2",
+    "op": "Multiply",
+    "shape": [
+      1
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::cos/Cos_1",
+    "op": "Cos",
+    "shape": [
+      1,
+      1,
+      168,
+      64
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::mul/Multiply_15",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      168,
+      64
+    ],
+    "relative_l2": 6.765112630091608e-07,
+    "max_abs_error": 9.335577487945557e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::neg/Multiply_3",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      168,
+      32
+    ],
+    "relative_l2": 6.630418738495791e-07,
+    "max_abs_error": 7.3909759521484375e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::sin/Sin_1",
+    "op": "Sin",
+    "shape": [
+      1,
+      1,
+      168,
+      64
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::mul/Multiply_21",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      168,
+      64
+    ],
+    "relative_l2": 6.665108003289788e-07,
+    "max_abs_error": 7.927417755126953e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::add/Add_1",
+    "op": "Add",
+    "shape": [
+      1,
+      24,
+      168,
+      64
+    ],
+    "relative_l2": 6.747644079041493e-07,
+    "max_abs_error": 9.372830390930176e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.k_norm/aten::rms_norm/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      24,
+      500,
+      1
+    ],
+    "relative_l2": 0.48893848061561584,
+    "max_abs_error": 4.053136348724365
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.k_norm/aten::rms_norm/Multiply_1",
+    "op": "Divide",
+    "shape": [
+      1,
+      24,
+      500,
+      64
+    ],
+    "relative_l2": 0.8804081082344055,
+    "max_abs_error": 7.36640739440918
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.k_norm/aten::rms_norm/Multiply_2",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      500,
+      64
+    ],
+    "relative_l2": 0.8698874711990356,
+    "max_abs_error": 6.348336219787598
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::neg/Multiply_4",
+    "op": "Multiply",
+    "shape": [
+      1
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::cos/Cos_2",
+    "op": "Cos",
+    "shape": [
+      1,
+      1,
+      500,
+      64
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::mul/Multiply_26",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      500,
+      64
+    ],
+    "relative_l2": 0.9051533937454224,
+    "max_abs_error": 6.348199844360352
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::neg/Multiply_5",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      500,
+      32
+    ],
+    "relative_l2": 0.8471982479095459,
+    "max_abs_error": 6.348336219787598
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::sin/Sin_2",
+    "op": "Sin",
+    "shape": [
+      1,
+      1,
+      500,
+      64
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::mul/Multiply_32",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      500,
+      64
+    ],
+    "relative_l2": 0.7413687705993652,
+    "max_abs_error": 3.7406511306762695
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::add/Add_2",
+    "op": "Add",
+    "shape": [
+      1,
+      24,
+      500,
+      64
+    ],
+    "relative_l2": 0.869887113571167,
+    "max_abs_error": 6.331530570983887
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.c_k_norm/aten::rms_norm/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      24,
+      168,
+      1
+    ],
+    "relative_l2": 3.388095137779601e-07,
+    "max_abs_error": 3.814697265625e-05
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.c_k_norm/aten::rms_norm/Multiply_1",
+    "op": "Divide",
+    "shape": [
+      1,
+      24,
+      168,
+      64
+    ],
+    "relative_l2": 6.897061552990635e-07,
+    "max_abs_error": 5.602836608886719e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.c_k_norm/aten::rms_norm/Multiply_2",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      168,
+      64
+    ],
+    "relative_l2": 6.916378652022104e-07,
+    "max_abs_error": 7.3909759521484375e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::neg/Multiply_6",
+    "op": "Multiply",
+    "shape": [
+      1
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::cos/Cos_3",
+    "op": "Cos",
+    "shape": [
+      1,
+      1,
+      168,
+      64
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::mul/Multiply_37",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      168,
+      64
+    ],
+    "relative_l2": 6.960178779991111e-07,
+    "max_abs_error": 6.973743438720703e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::neg/Multiply_7",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      168,
+      32
+    ],
+    "relative_l2": 6.923152682247746e-07,
+    "max_abs_error": 6.735324859619141e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::sin/Sin_3",
+    "op": "Sin",
+    "shape": [
+      1,
+      1,
+      168,
+      64
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::mul/Multiply_43",
+    "op": "Multiply",
+    "shape": [
+      1,
+      24,
+      168,
+      64
+    ],
+    "relative_l2": 6.809315777900338e-07,
+    "max_abs_error": 6.67572021484375e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::add/Add_3",
+    "op": "Add",
+    "shape": [
+      1,
+      24,
+      168,
+      64
+    ],
+    "relative_l2": 6.928084985702299e-07,
+    "max_abs_error": 8.52346420288086e-06
+  },
+  {
+    "name": "Add_571636",
+    "op": "Add",
+    "shape": [
+      1
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "Add_571713",
+    "op": "Add",
+    "shape": [
+      1
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn/aten::scaled_dot_product_attention/ScaledDotProductAttention",
+    "op": "ScaledDotProductAttention",
+    "shape": [
+      1,
+      24,
+      668,
+      64
+    ],
+    "relative_l2": 0.7790008783340454,
+    "max_abs_error": 6.530831813812256
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.to_out_c/aten::linear/MatMul",
+    "op": "MatMul",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 0.2263251394033432,
+    "max_abs_error": 4.3682050704956055
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.attn.to_out_c/aten::linear/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 0.22570520639419556,
+    "max_abs_error": 4.3682050704956055
+  },
+  {
+    "name": "__module.model.transformer_blocks.0/aten::mul/Multiply",
+    "op": "Multiply",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 0.0871855840086937,
+    "max_abs_error": 13.307788848876953
+  },
+  {
+    "name": "__module.model.transformer_blocks.0/aten::add/Add",
+    "op": "Add",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 0.075263611972332,
+    "max_abs_error": 13.307792663574219
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.ff_norm_c/aten::layer_norm/MVN",
+    "op": "MVN",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 0.0781155452132225,
+    "max_abs_error": 3.256730079650879
+  },
+  {
+    "name": "__module.model.transformer_blocks.0/aten::add/Add_1",
+    "op": "Add",
+    "shape": [
+      1,
+      1,
+      1536
+    ],
+    "relative_l2": 3.9107180782593787e-07,
+    "max_abs_error": 2.0265579223632812e-06
+  },
+  {
+    "name": "__module.model.transformer_blocks.0/aten::mul/Multiply_1",
+    "op": "Multiply",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 0.10695172101259232,
+    "max_abs_error": 0.43647927045822144
+  },
+  {
+    "name": "__module.model.transformer_blocks.0/aten::add/Add_2",
+    "op": "Add",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 0.10641712695360184,
+    "max_abs_error": 0.43647924065589905
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.ff_c.linear_in/aten::linear/MatMul",
+    "op": "MatMul",
+    "shape": [
+      1,
+      168,
+      6144
+    ],
+    "relative_l2": 0.08131581544876099,
+    "max_abs_error": 0.8691091537475586
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.ff_c.act_fn/prim::ListUnpack/Divide",
+    "op": "Divide",
+    "shape": [],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.ff_c.act_fn/prim::ListUnpack/Add",
+    "op": "Add",
+    "shape": [
+      1
+    ],
+    "relative_l2": 0.0,
+    "max_abs_error": 0.0
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.ff_c.act_fn/aten::mul/Multiply",
+    "op": "Multiply",
+    "shape": [
+      1,
+      168,
+      3072
+    ],
+    "relative_l2": 0.12807779014110565,
+    "max_abs_error": 6.562544822692871
+  },
+  {
+    "name": "__module.model.transformer_blocks.0.ff_c.linear_out/aten::linear/MatMul",
+    "op": "MatMul",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 0.13335031270980835,
+    "max_abs_error": 10.479881286621094
+  },
+  {
+    "name": "__module.model.transformer_blocks.0/aten::mul/Multiply_2",
+    "op": "Multiply",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 0.2276187688112259,
+    "max_abs_error": 47.14545440673828
+  },
+  {
+    "name": "__module.model.transformer_blocks.0/aten::add/Add_3",
+    "op": "Add",
+    "shape": [
+      1,
+      168,
+      1536
+    ],
+    "relative_l2": 0.07907088100910187,
+    "max_abs_error": 49.26335144042969
+  }
+]

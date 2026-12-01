@@ -27,3 +27,16 @@ class GraphTests(unittest.TestCase):
                 np.testing.assert_allclose(a,b,atol=.002,rtol=.02)
 
 if __name__=='__main__':unittest.main()
+
+class ConvolutionLiftingTests(unittest.TestCase):
+    def test_grouped_spatial_lifting(self):
+        from openvino import opset13 as op
+        rng=np.random.default_rng(44)
+        x=op.parameter([1,32,250],np.float32)
+        w=op.constant(rng.normal(size=[4,8,8,31]).astype(np.float32)*.01)
+        a=op.group_convolution(x,w,[1],[15],[15],[1])
+        b=op.group_convolution(op.unsqueeze(x,op.constant(np.array([2],np.int64))),op.unsqueeze(w,op.constant(np.array([3],np.int64))),[1,1],[0,15],[0,15],[1,1])
+        b=op.squeeze(b,op.constant(np.array([2],np.int64)))
+        core=ov.Core();data=rng.normal(size=[1,32,250]).astype(np.float32)
+        cm=core.compile_model(ov.Model([a,b],[x]),'CPU');results=list(cm([data]).values())
+        np.testing.assert_allclose(results[0],results[1],rtol=1e-5,atol=1e-5)

@@ -1,0 +1,62 @@
+[
+  {
+    "op": "bitwise_not",
+    "device": "CPU",
+    "output": [
+      [
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "op": "bitwise_not",
+    "device": "GPU",
+    "output": [
+      [
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "op": "logical_not",
+    "device": "CPU",
+    "output": [
+      [
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "op": "logical_not",
+    "device": "GPU",
+    "output": [
+      [
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    ],
+    "passed": true
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "precision": "f16",
+    "compile_seconds": 20.017244052985916,
+    "cold_seconds": 6.206015106989071,
+    "warm_median_seconds": 6.080480969016207,
+    "relative_l2": NaN,
+    "passed": false
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "input": "artifacts/reference/cpu-seeded-5s.wav",
+  "output": "artifacts/reference/cli-hybrid-5s.wav",
+  "sample_rates": [
+    24000,
+    24000
+  ],
+  "durations": [
+    5.0,
+    5.0
+  ],
+  "finite": true,
+  "input_rms": 0.03532765433192253,
+  "output_rms": 0.03532887622714043,
+  "peak": 0.314361572265625,
+  "clipped_fraction": 0.0,
+  "word_preservation": null,
+  "speaker_identity": null,
+  "noise_reduction": null,
+  "subjective_review_required": true,
+  "waveform_rmse": 1.6130832591443323e-05
+}

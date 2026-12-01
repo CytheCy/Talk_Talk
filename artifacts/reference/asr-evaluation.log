@@ -1,0 +1,6 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+{'file': 'input-5s.wav', 'text': '大学生利用漏洞免费痴痕的名颇', 'normalized': '大学生利用漏洞免费痴痕的名颇', 'seconds': 11.202691872982541}
+{'file': 'output-5s.wav', 'text': '大学生利用漏洞免费吃肯的几乎', 'normalized': '大学生利用漏洞免费吃肯的几乎', 'seconds': 9.579743020993192, 'character_error_rate_vs_input_asr': 0.2857142857142857}
+{'file': 'hybrid-5s.wav', 'text': '大学生利用漏洞免费吃肯德基或', 'normalized': '大学生利用漏洞免费吃肯德基或', 'seconds': 10.664945302996784, 'character_error_rate_vs_input_asr': 0.35714285714285715}
