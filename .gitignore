@@ -8,3 +8,8 @@ cache/
 upstream/
 cpu_dump/
 *.part
+artifacts/**/*.bin
+artifacts/**/*.xml
+artifacts/**/*.npy
+artifacts/**/*.pt
+artifacts/**/*.wav

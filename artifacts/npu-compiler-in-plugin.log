@@ -1,0 +1,6 @@
+PLUGIN Exception from src/inference/src/cpp/core.cpp:110:
+Exception from src/inference/src/dev/plugin.cpp:53:
+Both VCL and MLIR compiler load failed, aborting.
+
+
+DRIVER NPU 64.0

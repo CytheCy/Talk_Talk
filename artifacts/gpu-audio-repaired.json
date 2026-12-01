@@ -1,0 +1,1 @@
+{"requested_device": "GPU", "execution_devices": ["GPU.0"], "graph": "audio_primitives", "compile_seconds": 0.8712843829998747, "first_infer_seconds": 0.0047882549988571554, "median_warm_seconds": 0.000551794990315102, "max_abs_error_vs_cpu_or_numpy": 0.00042116641998291016, "passed": true}

@@ -1,0 +1,10 @@
+{
+  "execution_devices": [
+    "GPU.0"
+  ],
+  "compile_seconds": 15.12877415298135,
+  "inference_seconds": 4.772867858002428,
+  "relative_l2": 0.5307152271270752,
+  "max_abs_error": 5.260609149932861,
+  "peak_rss_kib": 11129168
+}

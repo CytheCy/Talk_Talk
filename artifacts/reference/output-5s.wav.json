@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "instruction": "Remove background noise and preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+  "devices": {
+    "qwen": "CPU",
+    "generator": "CPU",
+    "vae": "CPU"
+  },
+  "load_seconds": 11.222144040017156,
+  "inference_seconds": 60.914003668993246,
+  "sample_rate": 24000,
+  "samples": 120000
+}

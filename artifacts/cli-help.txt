@@ -1,0 +1,7 @@
+usage: auk-local [-h] {edit,diagnose,download-models} ...
+
+positional arguments:
+  {edit,diagnose,download-models}
+
+options:
+  -h, --help            show this help message and exit

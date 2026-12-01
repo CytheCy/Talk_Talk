@@ -1,0 +1,22 @@
+{
+  "input": "artifacts/reference/input-5s.wav",
+  "output": "artifacts/reference/output-5s.wav",
+  "sample_rates": [
+    24000,
+    24000
+  ],
+  "durations": [
+    5.0,
+    5.0
+  ],
+  "finite": true,
+  "input_rms": 0.052624478936195374,
+  "output_rms": 0.036144647747278214,
+  "peak": 0.31726014614105225,
+  "clipped_fraction": 0.0,
+  "word_preservation": null,
+  "speaker_identity": null,
+  "noise_reduction": null,
+  "subjective_review_required": true,
+  "waveform_rmse": 0.03788542374968529
+}

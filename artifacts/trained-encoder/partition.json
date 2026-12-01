@@ -1,0 +1,184 @@
+[
+  {
+    "stage": 0,
+    "device": "NPU",
+    "npu_local_relative_l2": 0.00025968480622395873,
+    "npu_compile_seconds": 0.06650922700646333,
+    "npu_infer_seconds": 0.047910577995935455,
+    "shape": [
+      1,
+      12,
+      120000
+    ],
+    "hybrid_relative_l2": 0.00025968480622395873
+  },
+  {
+    "stage": 2,
+    "device": "NPU",
+    "npu_local_relative_l2": 0.00029959011590108275,
+    "npu_compile_seconds": 0.14287736100959592,
+    "npu_infer_seconds": 0.038789515994722024,
+    "shape": [
+      1,
+      24,
+      60000
+    ],
+    "hybrid_relative_l2": 0.0003345824661664665
+  },
+  {
+    "stage": 3,
+    "device": "GPU",
+    "npu_local_relative_l2": 0.0011942677665501833,
+    "npu_compile_seconds": 0.18798045002040453,
+    "npu_infer_seconds": 0.148431679001078,
+    "shape": [
+      1,
+      24,
+      60000
+    ],
+    "hybrid_relative_l2": 0.006097910925745964
+  },
+  {
+    "stage": 5,
+    "device": "NPU",
+    "npu_local_relative_l2": 0.0002424571430310607,
+    "npu_compile_seconds": 0.14946790802059695,
+    "npu_infer_seconds": 0.06586638500448316,
+    "shape": [
+      1,
+      48,
+      30000
+    ],
+    "hybrid_relative_l2": 0.005002341233193874
+  },
+  {
+    "stage": 6,
+    "device": "NPU",
+    "npu_local_relative_l2": 0.00044717954006046057,
+    "npu_compile_seconds": 0.06955736398231238,
+    "npu_infer_seconds": 0.08197090600151569,
+    "shape": [
+      1,
+      48,
+      30000
+    ],
+    "hybrid_relative_l2": 0.015497787855565548
+  },
+  {
+    "stage": 8,
+    "device": "NPU",
+    "npu_local_relative_l2": 0.00024152624246198684,
+    "npu_compile_seconds": 0.05614651701762341,
+    "npu_infer_seconds": 0.06951882201246917,
+    "shape": [
+      1,
+      96,
+      15000
+    ],
+    "hybrid_relative_l2": 0.01630735583603382
+  },
+  {
+    "stage": 9,
+    "device": "NPU",
+    "npu_local_relative_l2": 0.0005957649555057287,
+    "npu_compile_seconds": 0.1269708659965545,
+    "npu_infer_seconds": 0.11828820500522852,
+    "shape": [
+      1,
+      96,
+      15000
+    ],
+    "hybrid_relative_l2": 0.018652407452464104
+  },
+  {
+    "stage": 11,
+    "device": "NPU",
+    "npu_local_relative_l2": 0.00023103119747247547,
+    "npu_compile_seconds": 0.07296481699449942,
+    "npu_infer_seconds": 0.03977473999839276,
+    "shape": [
+      1,
+      192,
+      5000
+    ],
+    "hybrid_relative_l2": 0.03228028118610382
+  },
+  {
+    "stage": 12,
+    "device": "NPU",
+    "npu_local_relative_l2": 0.0005159557331353426,
+    "npu_compile_seconds": 26.24278676600079,
+    "npu_infer_seconds": 0.06901556201046333,
+    "shape": [
+      1,
+      192,
+      5000
+    ],
+    "hybrid_relative_l2": 0.02507760375738144
+  },
+  {
+    "stage": 14,
+    "device": "NPU",
+    "npu_local_relative_l2": 0.00022871802502777427,
+    "npu_compile_seconds": 0.2014489510038402,
+    "npu_infer_seconds": 0.03538494699751027,
+    "shape": [
+      1,
+      384,
+      1250
+    ],
+    "hybrid_relative_l2": 0.046343982219696045
+  },
+  {
+    "stage": 15,
+    "device": "NPU",
+    "npu_local_relative_l2": 0.0005083773867227137,
+    "npu_compile_seconds": 2.369218253996223,
+    "npu_infer_seconds": 0.05625806201715022,
+    "shape": [
+      1,
+      384,
+      1250
+    ],
+    "hybrid_relative_l2": 0.043743155896663666
+  },
+  {
+    "stage": 17,
+    "device": "NPU",
+    "npu_local_relative_l2": 0.000220626185182482,
+    "npu_compile_seconds": 0.26506353201693855,
+    "npu_infer_seconds": 0.018084804993122816,
+    "shape": [
+      1,
+      768,
+      250
+    ],
+    "hybrid_relative_l2": 0.05904596298933029
+  },
+  {
+    "stage": 18,
+    "device": "NPU",
+    "npu_local_relative_l2": 0.0005113821825943887,
+    "npu_compile_seconds": 1.0732172560237814,
+    "npu_infer_seconds": 0.03560108499368653,
+    "shape": [
+      1,
+      768,
+      250
+    ],
+    "hybrid_relative_l2": 0.13885685801506042
+  },
+  {
+    "stage": 20,
+    "device": "NPU",
+    "npu_local_relative_l2": 0.00023714739654678851,
+    "npu_compile_seconds": 0.19850470600067638,
+    "npu_infer_seconds": 0.02047221301472746,
+    "shape": [
+      1,
+      128,
+      250
+    ],
+    "hybrid_relative_l2": 0.06354860216379166
+  }
+]

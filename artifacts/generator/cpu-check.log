@@ -1,0 +1,1 @@
+{'device': 'CPU', 'compile_seconds': 8.759875638002995, 'infer_seconds': 4.790184853016399, 'relative_l2': 7.941919193399372e-07, 'max_abs_error': 5.125999450683594e-06, 'shapes': [[1, 250, 64], [1, 250, 64]]}

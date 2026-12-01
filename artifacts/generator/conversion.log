@@ -1,0 +1,5 @@
+/home/cport/Git/AuK/upstream/AuK/src/auk/model/flux2_edit.py:223: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if ref is not None and ref.shape[1] == 0:
+Conversion complete
+['GPU.0']
+{'execution_devices': ['GPU.0'], 'compile_seconds': 15.12877415298135, 'inference_seconds': 4.772867858002428, 'relative_l2': 0.5307152271270752, 'max_abs_error': 5.260609149932861, 'peak_rss_kib': 11129168}

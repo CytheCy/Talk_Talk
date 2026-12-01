@@ -33,3 +33,19 @@ NPU compiler rejects native 1D transposed convolution. Mathematically equivalent
 ## Trained model implementation
 
 Python 3.12 environment uses OpenVINO 2026.0 and CPU-only PyTorch 2.7.1, torchaudio 2.7.1, torchvision 0.22.1; Transformers 4.57.6. Original pinned upstream source retained. Pinned model downloader verifies SHA-256 for all LFS payloads. Trained component conversion and complete editing remain under development. No generated audio or quality claims yet.
+
+## Trained inference milestones
+
+Full trained VAE encoder [1,1,120000] -> [1,128,250] exported without removing any layers. Strict checkpoint loading, weight normalization folded by the PyTorch utility. CPU IR relative L2 9.06e-6; GPU FP32 9.02e-6. GPU default FP16 error 0.0751; NPU FP16 error 0.0638; both failed the 0.02 gate. GPU FP32 warm 0.210 s versus CPU IR 0.361 s and torch about 0.83 s in these uncontrolled runs. These are individual component timings.
+
+Activation ranges ruled out FP16 overflow. Stage-by-stage experiments localize error amplification to early encoder stages. GPU FP32 stages 0–15 and NPU FP16 stages 17,18,20 produce cumulative relative L2 0.000290; stages 17–20 contain the final downsampling convolution, large 768-channel residual stack and posterior projection. Full GPU-to-NPU partition runtime including host transfers measured 0.382 s when compiled separately. Therefore this partition is an accuracy-verified hybrid candidate, not the fastest encoder placement. Raw placements and errors in `artifacts/trained-encoder/placement-tests.json`. No activation quantization or INT4 quality claim is made. Original weights remain intact.
+
+Five-second CPU AuK-Flash editing completed, seed 42, requested denoising instruction. Original trained Qwen, generator, VAE all execute locally. Output has 120000 finite mono samples at 24 kHz, no clipped samples. Load 11.22 s, inference 60.91 s, total process 82.15 s, peak RSS 14.86 GiB. Raw artifacts: `artifacts/reference/`. First attempt failed because upstream qwen-omni-utils imports audioread without declaring it; pinned audioread 3.1.0 fixes this. A GPU/NPU encoder hybrid end-to-end run completed in 60.26 s of inference. This does not establish a significant complete-pipeline speedup.
+
+Upstream seed only controls generator noise, not preceding VAE posterior sampling. Local Engine now seeds before the entire generation path. Earlier outputs retained as execution evidence, but their seed alone does not establish waveform reproducibility. Memory telemetry includes global available RAM and swap. Background processes were swapped during model loading; optimize loader to assign mmap-backed Safetensors rather than duplicate checkpoint weights. No system swapping settings changed.
+
+Basic signal checks are not speech intelligibility, word preservation, speaker identity or denoising metrics; these remain unverified. Before/after files require listening and transcript evaluation. Native support for filler removal or pause shortening has not been demonstrated.
+
+The local engine exposes explicit CPU, GPU-encoder and hybrid-encoder profiles. Qwen, generator and decoder remain explicitly CPU pending further conversion. No silent fallback. CLI includes fixed 5-second windows, half-second overlap-add, sequential reuse, checkpointed chunk recovery, exact sample count and original-rate restoration. Identity reconstruction tests through 30 minutes pass, but this does not establish quality at boundaries of generated long speech. No claim of completed long-recording AuK validation.
+
+Current acceptance: NPU and GPU neural inference operational; real AuK edit and trained encoder hybrid operational. Generator acceleration, practical end-to-end speed benefit, speech quality evaluation, long generated recordings and full production acceptance are still pending. Complete generator-step GPU conversion is in progress from a real captured tensor fixture.

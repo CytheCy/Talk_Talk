@@ -43,7 +43,8 @@ def graph(case, dtype, dynamic):
     elif case == 'softmax':
         y = op.softmax(x, -1)
     elif case == 'attention':
-        y = op.matmul(op.softmax(op.multiply(op.matmul(x,x,False,True),c(1/16)), -1), x,False,False)
+        z = op.transpose(op.reshape(x,op.constant(np.array([1,64,4,64],np.int64)),False),op.constant(np.array([0,2,1,3],np.int64)))
+        y = op.matmul(op.softmax(op.multiply(op.matmul(z,z,False,True),c(1/8)), -1), z,False,False)
     elif case == 'rope':
         z = op.reshape(x, op.constant(np.array([1,64,128,2],np.int64)), False)
         a = op.gather(z, op.constant(0), op.constant(-1))

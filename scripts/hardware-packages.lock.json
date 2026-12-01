@@ -27,16 +27,8 @@
       "sha256": "7c340f45c4f294eca3a9780a1b3ece6d4b699fdc51e7dc9ff8c5d6323c5d8d64"
     },
     {
-      "url": "https://github.com/intel/intel-graphics-compiler/releases/download/v2.18.5/intel-igc-core-devel_2.18.5%2B19820_amd64.deb",
-      "sha256": "bbac014d80965a2e7428ecca9c01a96688758f7c75bce18eba90745fcfe6fb13"
-    },
-    {
       "url": "https://github.com/intel/intel-graphics-compiler/releases/download/v2.18.5/intel-igc-opencl-2_2.18.5%2B19820_amd64.deb",
       "sha256": "bcb1435486175673f14b180efb8fc39ff31b76c625e09b1253a07a705efcf9c3"
-    },
-    {
-      "url": "https://github.com/intel/intel-graphics-compiler/releases/download/v2.18.5/intel-igc-opencl-devel_2.18.5%2B19820_amd64.deb",
-      "sha256": "924fedd479853a1f6105473f7534f585ba77928b3a4bf6bb70047d4191c4500f"
     }
   ]
 }
