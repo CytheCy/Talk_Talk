@@ -1,0 +1,22 @@
+[  0%] Performing build step for 'vulkan-shaders-gen'
+[  0%] Built target ggml-base
+[  5%] Built target sentencepiece-static
+[  8%] Built target yaml_vendor
+[  8%] Built target cjson_vendor
+[100%] Built target vulkan-shaders-gen
+[ 10%] Built target ggml-cpu
+[ 10%] Performing install step for 'vulkan-shaders-gen'
+-- Up-to-date: /home/cport/Git/AuK/build/audio-vulkan/Release/./vulkan-shaders-gen
+[ 10%] Completed 'vulkan-shaders-gen'
+[ 10%] Built target vulkan-shaders-gen
+[ 62%] Built target ggml-vulkan
+[ 62%] Built target ggml
+[ 62%] Built target engine_model_marblenet_vad
+[ 62%] Built target engine_model_silero_vad
+[ 62%] Building CXX object CMakeFiles/engine_model_auk.dir/src/community_models/auk/flow.cpp.o
+[ 97%] Built target engine_core
+[ 97%] Built target engine_model_auk
+[ 97%] Linking CXX static library libengine_runtime.a
+[ 97%] Built target engine_runtime
+[ 97%] Linking CXX executable bin/audiocpp_cli
+[100%] Built target audiocpp_cli

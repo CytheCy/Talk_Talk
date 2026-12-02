@@ -1,0 +1,10 @@
+{
+  "actual_shape": [
+    344064
+  ],
+  "reference_shape": [
+    344064
+  ],
+  "relative_l2": 0.03403398022055626,
+  "max_abs_error": 13.041263580322266
+}

@@ -1,0 +1,86 @@
+{
+  "output": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-5s.wav",
+  "sample_rate": 16000,
+  "samples": 80000,
+  "profile": "hybrid",
+  "gpu_backend": "vulkan",
+  "quality": "balanced",
+  "seed": 42,
+  "chunks": [
+    {
+      "seed": 42,
+      "devices": {
+        "qwen_audio_tower": "Vulkan0",
+        "qwen_language_and_fusion": "Vulkan0",
+        "generator": "Vulkan0",
+        "vae_decoder": "Vulkan0",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "inference_seconds": 22.646574212994892,
+      "encoder_seconds": 0.28017798298969865,
+      "backend": "vulkan",
+      "weight_format": "generator_F16_qwen_Q8_0",
+      "rng": "torch_cpu",
+      "audio_sha256": "2d0393293cd2aef9d2c1f19deaf19e87c4d6f454bbc379f5925c7e62e3c4adf3"
+    }
+  ],
+  "total_seconds": 23.773495369998273,
+  "quality_validated": false
+}

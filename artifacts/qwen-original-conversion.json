@@ -1,0 +1,13 @@
+{
+  "source": {
+    "repository": "Qwen/Qwen2.5-Omni-3B",
+    "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e"
+  },
+  "filename": "qwen2.5-omni-3b-original.gguf",
+  "tensor_count": 923,
+  "storage_type": "orig",
+  "quantized": false,
+  "sha256": "efc23a7306c06eea19ee4e01525684af67a33232fa1e63dfa12a9cb5b99b995c",
+  "passed": true,
+  "inspection": "gguf=/home/cport/Git/AuK/models/AuK-GGUF/qwen2.5-omni-3b-original.converting.gguf\ntensors=923\nrank0_scalars=0\nembedded_sidecars=false\nembedded_sidecar_count=0\nembedded_model_spec=false\n"
+}

@@ -8,6 +8,9 @@ import signal
 import subprocess
 import time
 import psutil
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from auk_local.telemetry import DeviceTelemetry
 
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('--report',required=True)
@@ -15,7 +18,7 @@ p.add_argument('--min-available-gib',type=float,default=1.5)
 p.add_argument('command',nargs=argparse.REMAINDER)
 a=p.parse_args();cmd=a.command[1:] if a.command[:1]==['--'] else a.command
 if not cmd:p.error('command required')
-start=time.monotonic();samples=[];reason=None
+start=time.monotonic();samples=[];reason=None;device_telemetry=DeviceTelemetry();observed={}
 proc=subprocess.Popen(cmd,start_new_session=True)
 try:
     root=psutil.Process(proc.pid)
@@ -23,10 +26,13 @@ try:
         mem=psutil.virtual_memory();swap=psutil.swap_memory()
         processes=[root]+root.children(recursive=True)
         rss=0;cpu=0
+        active_ids=[]
         for process in processes:
-            try:rss+=process.memory_info().rss;cpu+=process.cpu_percent()
+            try:
+                process=observed.setdefault(process.pid,process)
+                rss+=process.memory_info().rss;cpu+=process.cpu_percent();active_ids.append(process.pid)
             except psutil.NoSuchProcess:pass
-        samples.append(dict(seconds=time.monotonic()-start,rss_bytes=rss,available_bytes=mem.available,system_used_bytes=mem.total-mem.available,swap_used_bytes=swap.used,process_cpu_percent=cpu,gpu_utilization=None,npu_utilization=None))
+        samples.append(dict(seconds=time.monotonic()-start,rss_bytes=rss,available_bytes=mem.available,system_used_bytes=mem.total-mem.available,swap_used_bytes=swap.used,process_cpu_percent=cpu,**device_telemetry.sample(active_ids)))
         if mem.available<a.min_available_gib*2**30:
             reason='system memory safety threshold';os.killpg(proc.pid,signal.SIGTERM);break
         time.sleep(1)

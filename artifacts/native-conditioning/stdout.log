@@ -1,0 +1,7 @@
+family=auk
+task=gen
+mode=offline
+request_index=0
+request_id=000000
+[TIMING] request.000000.wall_ms 67634.2
+audio_out=/home/cport/Git/AuK/artifacts/native-conditioning/audio/000000.wav

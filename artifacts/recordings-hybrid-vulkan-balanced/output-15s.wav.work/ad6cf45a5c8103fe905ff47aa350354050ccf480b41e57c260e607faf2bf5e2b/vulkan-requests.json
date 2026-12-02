@@ -1,0 +1,42 @@
+[
+  {
+    "id": "000000",
+    "text": "Remove background noise and preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-15s.wav.work/ad6cf45a5c8103fe905ff47aa350354050ccf480b41e57c260e607faf2bf5e2b/vulkan-input/000000.wav",
+    "options": {
+      "seed": "42",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-15s.wav.work/ad6cf45a5c8103fe905ff47aa350354050ccf480b41e57c260e607faf2bf5e2b/vulkan-input/000000.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-15s.wav.work/ad6cf45a5c8103fe905ff47aa350354050ccf480b41e57c260e607faf2bf5e2b/vulkan-input/000000-target-noise.f32"
+    }
+  },
+  {
+    "id": "000001",
+    "text": "Remove background noise and preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-15s.wav.work/ad6cf45a5c8103fe905ff47aa350354050ccf480b41e57c260e607faf2bf5e2b/vulkan-input/000001.wav",
+    "options": {
+      "seed": "43",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-15s.wav.work/ad6cf45a5c8103fe905ff47aa350354050ccf480b41e57c260e607faf2bf5e2b/vulkan-input/000001.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-15s.wav.work/ad6cf45a5c8103fe905ff47aa350354050ccf480b41e57c260e607faf2bf5e2b/vulkan-input/000001-target-noise.f32"
+    }
+  },
+  {
+    "id": "000002",
+    "text": "Remove background noise and preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-15s.wav.work/ad6cf45a5c8103fe905ff47aa350354050ccf480b41e57c260e607faf2bf5e2b/vulkan-input/000002.wav",
+    "options": {
+      "seed": "44",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-15s.wav.work/ad6cf45a5c8103fe905ff47aa350354050ccf480b41e57c260e607faf2bf5e2b/vulkan-input/000002.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-15s.wav.work/ad6cf45a5c8103fe905ff47aa350354050ccf480b41e57c260e607faf2bf5e2b/vulkan-input/000002-target-noise.f32"
+    }
+  },
+  {
+    "id": "000003",
+    "text": "Remove background noise and preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-15s.wav.work/ad6cf45a5c8103fe905ff47aa350354050ccf480b41e57c260e607faf2bf5e2b/vulkan-input/000003.wav",
+    "options": {
+      "seed": "45",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-15s.wav.work/ad6cf45a5c8103fe905ff47aa350354050ccf480b41e57c260e607faf2bf5e2b/vulkan-input/000003.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-15s.wav.work/ad6cf45a5c8103fe905ff47aa350354050ccf480b41e57c260e607faf2bf5e2b/vulkan-input/000003-target-noise.f32"
+    }
+  }
+]

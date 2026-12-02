@@ -1,0 +1,1 @@
+{"model": "/home/cport/Git/AuK/models/AuK-GGUF/auk-flash-f16.gguf", "elements": 16000, "finite": true, "cached_vs_uncached_relative_l2": 0.0, "cached_vs_torch_relative_l2": 0.0017669809160572062, "manual_vs_torch_relative_l2": 0.0017669809160572062, "passed": true}

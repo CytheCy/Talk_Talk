@@ -1,0 +1,50 @@
+[
+  {
+    "id": "000000",
+    "shape": [
+      1,
+      168,
+      2048
+    ],
+    "seconds": 27.805330561008304,
+    "device": "CPU",
+    "qwen_dtype": "bfloat16",
+    "fusion_dtype": "torch.float32"
+  },
+  {
+    "id": "000001",
+    "shape": [
+      1,
+      168,
+      2048
+    ],
+    "seconds": 27.363063629018143,
+    "device": "CPU",
+    "qwen_dtype": "bfloat16",
+    "fusion_dtype": "torch.float32"
+  },
+  {
+    "id": "000002",
+    "shape": [
+      1,
+      168,
+      2048
+    ],
+    "seconds": 27.564712014980614,
+    "device": "CPU",
+    "qwen_dtype": "bfloat16",
+    "fusion_dtype": "torch.float32"
+  },
+  {
+    "id": "000003",
+    "shape": [
+      1,
+      168,
+      2048
+    ],
+    "seconds": 26.88478584997938,
+    "device": "CPU",
+    "qwen_dtype": "bfloat16",
+    "fusion_dtype": "torch.float32"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "stage": "time",
+    "elements": 1536,
+    "finite": true,
+    "relative_l2": 9.455238743296219e-08,
+    "max_abs_error": 9.5367431640625e-07
+  },
+  {
+    "stage": "text",
+    "elements": 258048,
+    "finite": true,
+    "relative_l2": 0.0002846481036918825,
+    "max_abs_error": 0.003975391387939453
+  },
+  {
+    "stage": "audio",
+    "elements": 384000,
+    "finite": true,
+    "relative_l2": 0.01521189975064683,
+    "max_abs_error": 1.4399337768554688
+  },
+  {
+    "stage": "first_audio",
+    "elements": 768000,
+    "finite": true,
+    "relative_l2": 0.010189418452347538,
+    "max_abs_error": 5.7398834228515625
+  },
+  {
+    "stage": "first_text",
+    "elements": 258048,
+    "finite": true,
+    "relative_l2": 0.0019667075135711685,
+    "max_abs_error": 0.30217742919921875
+  },
+  {
+    "stage": "double_audio",
+    "elements": 768000,
+    "finite": true,
+    "relative_l2": 0.004065075009484512,
+    "max_abs_error": 2.258462905883789
+  },
+  {
+    "stage": "double_text",
+    "elements": 258048,
+    "finite": true,
+    "relative_l2": 0.006255863005028777,
+    "max_abs_error": 1176.927734375
+  },
+  {
+    "stage": "single",
+    "elements": 1026048,
+    "finite": true,
+    "relative_l2": 0.00686736669463216,
+    "max_abs_error": 1179.62109375
+  },
+  {
+    "stage": "velocity",
+    "elements": 16000,
+    "finite": true,
+    "relative_l2": 0.0014813229916999912,
+    "max_abs_error": 0.012723684310913086
+  }
+]

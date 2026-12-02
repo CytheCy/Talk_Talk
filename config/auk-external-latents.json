@@ -104,6 +104,18 @@
         "type": "string",
         "required": false,
         "description": "Capture actual normalized flow output [1,frames,64] as float32 for independent decoder validation."
+      },
+      {
+        "name": "conditioning_f32",
+        "type": "string",
+        "required": false,
+        "description": "Explicit original trained Qwen plus layer fusion output [1,tokens,2048], finite float32, all tokens valid. Executes conditioning externally and skips the internal Qwen path."
+      },
+      {
+        "name": "capture_conditioning_f32",
+        "type": "string",
+        "required": false,
+        "description": "Capture actual Qwen fused conditioning [1,tokens,2048] as float32 for numerical validation."
       }
     ],
     "session": [

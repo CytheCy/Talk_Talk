@@ -1,0 +1,26 @@
+[
+  {
+    "model": "vulkan-f16",
+    "mode": "sample",
+    "finite": true,
+    "relative_l2": 0.36997073888778687
+  },
+  {
+    "model": "vulkan-f16",
+    "mode": "manual-sample",
+    "finite": true,
+    "relative_l2": 0.0017669809749349952
+  },
+  {
+    "model": "vulkan-original",
+    "mode": "sample",
+    "finite": false,
+    "relative_l2": null
+  },
+  {
+    "model": "vulkan-original",
+    "mode": "manual-sample",
+    "finite": true,
+    "relative_l2": 0.00039464415749534965
+  }
+]

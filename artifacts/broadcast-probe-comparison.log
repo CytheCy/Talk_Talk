@@ -1,0 +1,16 @@
+flags [] exit 1 row 0 first=0 expected=0
+row 1 first=0 expected=0.1
+row 2 first=0 expected=0.3
+row 3 first=0 expected=0.6
+max_abs_error=76.8
+ ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = Intel(R) Graphics (MTL) (Intel open-source Mesa driver) | uma: 1 | fp16: 1 | bf16: 0 | warp size: 32 | shared memory: 49152 | int dot: 1 | matrix cores: none
+
+flags ['--retain-repeat'] exit 0 row 0 first=0 expected=0
+row 1 first=0.1 expected=0.1
+row 2 first=0.3 expected=0.3
+row 3 first=0.6 expected=0.6
+max_abs_error=0
+ ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = Intel(R) Graphics (MTL) (Intel open-source Mesa driver) | uma: 1 | fp16: 1 | bf16: 0 | warp size: 32 | shared memory: 49152 | int dot: 1 | matrix cores: none
+

@@ -1,0 +1,21 @@
+[  0%] Built target ggml-base
+[  5%] Built target sentencepiece-static
+[  5%] Performing build step for 'vulkan-shaders-gen'
+[  8%] Built target ggml-cpu
+[ 11%] Built target yaml_vendor
+[100%] Built target vulkan-shaders-gen
+[ 11%] Built target cjson_vendor
+[ 11%] Performing install step for 'vulkan-shaders-gen'
+-- Up-to-date: /home/cport/Git/AuK/build/audio-vulkan/Release/./vulkan-shaders-gen
+[ 11%] Completed 'vulkan-shaders-gen'
+[ 11%] Built target vulkan-shaders-gen
+[ 63%] Built target ggml-vulkan
+[ 63%] Built target ggml
+[ 63%] Built target engine_model_silero_vad
+[ 63%] Built target engine_model_marblenet_vad
+[100%] Built target engine_core
+[100%] Built target engine_model_auk
+[100%] Built target engine_runtime
+[100%] Building CXX object CMakeFiles/audiocpp_gguf.dir/app/gguf/main.cpp.o
+[100%] Linking CXX executable bin/audiocpp_gguf
+[100%] Built target audiocpp_gguf

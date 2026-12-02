@@ -1,5 +1,61 @@
+diff --git a/src/community_models/auk/flow.cpp b/src/community_models/auk/flow.cpp
+index 22b2650..22968c4 100644
+--- a/src/community_models/auk/flow.cpp
++++ b/src/community_models/auk/flow.cpp
+@@ -13,6 +13,8 @@
+ #include <ggml-alloc.h>
+ #include <array>
+ #include <cmath>
++#include <fstream>
++#include <cstdlib>
+ #include <limits>
+ #include <unordered_set>
+ #include <numeric>
+@@ -314,6 +316,7 @@ struct FlowGraph {
+         // to recycle its storage after the last consumer in one execution.
+         ggml_set_output(text.tensor);
+         ggml_set_input(time.tensor);
++        ggml_set_output(time.tensor);
+         outputs = build_embeddings(ctx, weights, audio, text, time);
+         const auto scheduled_time = outputs[0];
+         outputs[0] = core::wrap_tensor(ggml_get_rows(ctx.ggml, scheduled_time.tensor, step_index.tensor),
+@@ -460,8 +463,10 @@ struct FlowGraph {
+         ggml_build_forward_expand(graph, guided_velocity.tensor);
+         auto optimization = runtime::graph_optimization_options_for_backend(execution.backend_type() == core::BackendType::Cpu
+             ? runtime::GraphOptimizationBackend::Cpu : runtime::GraphOptimizationBackend::Gpu);
+-        // Metal MUL requires its left input to have the output shape.
+-        if (execution.backend_type() == core::BackendType::Metal) {
++        // Metal and Vulkan binary kernels require the left input to retain
++        // the output shape for a two-sided broadcast. Folding the frequency
++        // repeat made every row of the batched timestep table use time zero.
++        if (execution.backend_type() == core::BackendType::Metal || execution.backend_type() == core::BackendType::Vulkan) {
+             optimization.fold_two_sided_broadcast_repeats = false;
+         }
+         // Identity folding updates src edges but not view_src. Keep copies
+@@ -653,7 +658,20 @@ std::vector<float> FlowRuntime::sample(const std::vector<float> & initial_noise,
+     denoiser.sampler_mode = [](const modules::FlowSamplerStepState &) { return "euler"; };
+     denoiser.predict = [&state](const modules::FlowSamplerDenoiserInput & input) {
+         state.compute(input.latent, static_cast<int>(input.state.schedule.index));
+-        return core::read_tensor_f32(state.guided_velocity.tensor);
++        auto velocity = core::read_tensor_f32(state.guided_velocity.tensor);
++        if (state.capture_intermediates) {
++            if (const auto directory = std::getenv("AUK_FLOW_CAPTURE_DIR")) {
++                for (const auto & entry : std::map<std::string, std::vector<float>>{
++                         {"time", core::read_tensor_f32(state.outputs[0].tensor)}, {"table", core::read_tensor_f32(state.outputs[0].tensor->src[0])}, {"input-time", core::read_tensor_f32(state.time.tensor)}, {"velocity", velocity}}) {
++                    std::ofstream output(std::string(directory) + "/cached-" + entry.first + "-" +
++                        std::to_string(input.state.schedule.index) + ".f32", std::ios::binary);
++                    if (!output.write(reinterpret_cast<const char *>(entry.second.data()), entry.second.size() * sizeof(float))) {
++                        throw std::runtime_error("Failed to capture cached flow tensors");
++                    }
++                }
++            }
++        }
++        return velocity;
+     };
+     modules::FlowSamplerRuntime sampler(std::move(config), modules::make_flow_sampler_single_branch_denoiser(std::move(denoiser)));
+     sampler.run_sequence();
 diff --git a/src/community_models/auk/session.cpp b/src/community_models/auk/session.cpp
-index 8be5bd6..c66bee5 100644
+index 8be5bd6..054b51b 100644
 --- a/src/community_models/auk/session.cpp
 +++ b/src/community_models/auk/session.cpp
 @@ -12,6 +12,7 @@
@@ -20,7 +76,43 @@ index 8be5bd6..c66bee5 100644
      const auto duration = runtime::find_option(request.options, {"duration_sec"});
      if (!duration && !reference_input) throw std::runtime_error("AuK no-reference synthesis requires an explicit duration");
      // Float option parsing can turn 0.1 seconds into six frames instead of five.
-@@ -257,16 +261,36 @@ runtime::TaskResult AukSession::run(const runtime::TaskRequest & request) {
+@@ -234,11 +238,27 @@ runtime::TaskResult AukSession::run(const runtime::TaskRequest & request) {
+     auto & execution = execution_context();
+     const auto policy = sampling::resolve_torch_cuda_sampling_policy(execution.backend_type(),
+         options().backend.device, "auk", "AuK");
+-    std::vector<float> audio_embeddings, reference_latents;
++    std::vector<float> audio_embeddings, reference_latents, conditioning;
++    const auto external_conditioning = runtime::find_option(request.options, {"conditioning_f32"});
++    if (external_conditioning) {
++        const auto bytes = std::filesystem::file_size(*external_conditioning);
++        if (bytes == 0 || bytes % (2048 * sizeof(float)) != 0 || bytes > 65536ULL * 2048 * sizeof(float)) {
++            throw std::runtime_error("External AuK conditioning must have shape [1,tokens,2048], 1 <= tokens <= 65536");
++        }
++        conditioning.resize(bytes / sizeof(float));
++        std::ifstream input(*external_conditioning, std::ios::binary);
++        if (!input.read(reinterpret_cast<char *>(conditioning.data()), static_cast<std::streamsize>(bytes)) ||
++            input.peek() != std::char_traits<char>::eof() ||
++            !std::all_of(conditioning.begin(), conditioning.end(), [](float v) { return std::isfinite(v); })) {
++            throw std::runtime_error("Invalid external AuK conditioning float32 file");
++        }
++        debug::timing_log_scalar("auk.stage.conditioning_external", 1);
++    }
+     int64_t reference_frames = 0, valid_reference_frames = 0;
+     auto stage_started = std::chrono::steady_clock::now();
+     if (reference_input) {
+         const auto & audio = *reference_input;
++        if (!external_conditioning) {
+         const auto features = extract_audio_features(audio.samples, audio.sample_rate, audio.channels, options().backend.threads);
+         debug::timing_log_scalar("auk.stage.audio_frontend_ms", debug::elapsed_ms(stage_started));
+         stage_started = std::chrono::steady_clock::now();
+@@ -251,22 +271,43 @@ runtime::TaskResult AukSession::run(const runtime::TaskRequest & request) {
+         debug::timing_log_scalar("auk.stage.audio_encoder_ms", debug::elapsed_ms(stage_started));
+         if (mem_saver_) audio_conditioning_.reset();
+         stage_started = std::chrono::steady_clock::now();
++        }
+         audio::TorchaudioSincHannResampleOptions resampling;
+         resampling.accumulation = audio::TorchaudioSincHannAccumulation::Float32;
+         const auto reference_audio = audio::convert_interleaved_audio_to_mono_torchaudio_sinc_hann_resampled(
              audio.samples, audio.sample_rate, audio.channels, 24000, resampling);
          debug::timing_log_scalar("auk.stage.reference_resample_ms", debug::elapsed_ms(stage_started));
          stage_started = std::chrono::steady_clock::now();
@@ -65,7 +157,47 @@ index 8be5bd6..c66bee5 100644
          debug::timing_log_scalar("auk.stage.vae_encoder_ms", debug::elapsed_ms(stage_started));
          if (!duration) frames = std::max<int64_t>(1, valid_reference_frames);
      }
-@@ -310,11 +334,28 @@ runtime::TaskResult AukSession::run(const runtime::TaskRequest & request) {
+@@ -279,18 +320,21 @@ runtime::TaskResult AukSession::run(const runtime::TaskRequest & request) {
+         runtime::find_option(options().options, {"auk.attention"}).value_or("auto"), "auk.attention");
+     const bool use_flash_attention = core::resolve_flash_attention(execution.backend(), 64, attention);
+     debug::trace_log_scalar("auk.attention.allow_flash", use_flash_attention);
++    const auto conditioning_tokens = external_conditioning ? conditioning.size() / 2048 : input.token_ids.size();
++    if (!external_conditioning) {
+     if (!conditioning_) {
+         conditioning_ = std::make_unique<AuKQwen25OmniConditioningRuntime>(execution, *assets_->qwen, *assets_->model,
+             input.token_ids.size(), false, false, audio_tokens);
+     } else {
+         conditioning_->prepare(input.token_ids.size(), audio_tokens);
+     }
++    }
+     const auto prepare_generation = [&] {
+         if (!flow_) {
+-            flow_ = std::make_unique<FlowRuntime>(execution, *assets_->model, frames, input.token_ids.size(), guidance >= 1e-5F,
++            flow_ = std::make_unique<FlowRuntime>(execution, *assets_->model, frames, conditioning_tokens, guidance >= 1e-5F,
+                 use_flash_attention, false, reference_frames, valid_reference_frames, steps);
+         } else {
+-            flow_->prepare(frames, input.token_ids.size(), guidance >= 1e-5F, reference_frames, valid_reference_frames, steps);
++            flow_->prepare(frames, conditioning_tokens, guidance >= 1e-5F, reference_frames, valid_reference_frames, steps);
+         }
+         if (!decoder_) {
+             decoder_ = std::make_unique<VAEDecoderRuntime>(execution, *assets_->vae, frames);
+@@ -301,7 +345,14 @@ runtime::TaskResult AukSession::run(const runtime::TaskRequest & request) {
+     if (!mem_saver_) prepare_generation();
+     debug::timing_log_scalar("auk.stage.prepare_ms", debug::elapsed_ms(stage_started));
+     stage_started = std::chrono::steady_clock::now();
+-    const auto conditioning = conditioning_->encode(input, audio_embeddings);
++    if (!external_conditioning) conditioning = conditioning_->encode(input, audio_embeddings);
++    if (const auto capture = runtime::find_option(request.options, {"capture_conditioning_f32"})) {
++        std::ofstream output(*capture, std::ios::binary);
++        if (!output.write(reinterpret_cast<const char *>(conditioning.data()),
++                          static_cast<std::streamsize>(conditioning.size() * sizeof(float)))) {
++            throw std::runtime_error("Failed to capture AuK conditioning");
++        }
++    }
+     debug::timing_log_scalar("auk.stage.text_encoder_ms", debug::elapsed_ms(stage_started));
+     if (mem_saver_) {
+         stage_started = std::chrono::steady_clock::now();
+@@ -310,11 +361,28 @@ runtime::TaskResult AukSession::run(const runtime::TaskRequest & request) {
          debug::timing_log_scalar("auk.stage.prepare_ms", debug::elapsed_ms(stage_started));
      }
      stage_started = std::chrono::steady_clock::now();

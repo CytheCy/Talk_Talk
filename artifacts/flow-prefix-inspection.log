@@ -1,0 +1,7 @@
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = Intel(R) Graphics (MTL) (Intel open-source Mesa driver) | uma: 1 | fp16: 1 | bf16: 0 | warp size: 32 | shared memory: 49152 | int dot: 1 | matrix cores: none
+flow-step-index 0 actual 0
+flow-step-index 1 actual 1
+flow-step-index 2 actual 2
+flow-step-index 3 actual 3
+Trained Vulkan generator probe completed

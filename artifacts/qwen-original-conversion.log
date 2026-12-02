@@ -1,0 +1,12 @@
+warning: creating GGUF without model package spec: no model package spec matches the conversion inputs for family 'auk'
+  auk (/home/cport/Git/AuK/upstream/audio.cpp/model_specs/auk.json):
+    - missing required json key: tensors
+gguf=/home/cport/Git/AuK/models/AuK-GGUF/qwen2.5-omni-3b-original.converting.gguf
+weight_type=orig
+tensor_sources=1
+type_overrides=0
+folded_weight_norm_patterns=0
+embedded_sidecars=false
+embedded_sidecar_count=0
+embedded_model_spec=false
+Original Qwen component converted and inspected

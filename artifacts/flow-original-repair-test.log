@@ -1,0 +1,2 @@
+Waiting for the active AuK hardware job
+{"model": "models/AuK-Flash/auk_flash.safetensors", "elements": 16000, "finite": true, "cached_vs_uncached_relative_l2": 0.0, "cached_vs_torch_relative_l2": 0.0003946440490220531, "manual_vs_torch_relative_l2": 0.0003946440490220531, "passed": true}
