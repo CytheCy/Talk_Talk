@@ -1,0 +1,108 @@
+{
+  "output": "artifacts/npu-ffn-edit.wav",
+  "sample_rate": 16000,
+  "samples": 80000,
+  "profile": "hybrid",
+  "gpu_backend": "openvino",
+  "quality": "reference",
+  "seed": 42,
+  "chunks": [
+    {
+      "inference_seconds": 55.304510098008905,
+      "devices": {
+        "qwen": "CPU",
+        "generator": {
+          "feed_forward_layers": "NPU FP16",
+          "attention_projections_and_orchestration": "CPU FP32"
+        },
+        "vae_decoder": "CPU",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "seed": 42,
+      "component_times": {
+        "vae_encode": [
+          0.29179319803370163
+        ],
+        "qwen_conditioning": [
+          25.94666325399885
+        ],
+        "generator_step": [
+          9.692631590995006,
+          5.034248604963068,
+          4.231556090991944,
+          3.667296286963392
+        ],
+        "vae_decode": [
+          5.9176377929979935
+        ]
+      },
+      "audio_sha256": "b292e3852475841578cf4b92fb70585236d00dfb71d80cd3f5d46f04a098108a"
+    }
+  ],
+  "total_seconds": 59.821087691001594,
+  "quality_validated": false,
+  "reused_chunks": 0,
+  "performed_inference_chunks": 1,
+  "postprocess": {
+    "method": "none",
+    "strength": null,
+    "complementary": false
+  }
+}

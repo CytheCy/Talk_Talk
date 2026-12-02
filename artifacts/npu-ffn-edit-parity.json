@@ -1,0 +1,75 @@
+{
+  "sample_rate": 16000,
+  "samples": 80000,
+  "relative_waveform_l2": 0.003893383070750292,
+  "waveform_rmse": 0.0003442064568168155,
+  "actual_devices": {
+    "qwen": "CPU",
+    "generator": {
+      "feed_forward_layers": "NPU FP16",
+      "attention_projections_and_orchestration": "CPU FP32"
+    },
+    "vae_decoder": "CPU",
+    "vae_encoder": [
+      {
+        "stage": 0,
+        "device": "GPU"
+      },
+      {
+        "stage": 2,
+        "device": "GPU"
+      },
+      {
+        "stage": 3,
+        "device": "GPU"
+      },
+      {
+        "stage": 5,
+        "device": "GPU"
+      },
+      {
+        "stage": 6,
+        "device": "GPU"
+      },
+      {
+        "stage": 8,
+        "device": "GPU"
+      },
+      {
+        "stage": 9,
+        "device": "GPU"
+      },
+      {
+        "stage": 11,
+        "device": "GPU"
+      },
+      {
+        "stage": 12,
+        "device": "GPU"
+      },
+      {
+        "stage": 14,
+        "device": "GPU"
+      },
+      {
+        "stage": 15,
+        "device": "GPU"
+      },
+      {
+        "stage": 17,
+        "device": "NPU"
+      },
+      {
+        "stage": 18,
+        "device": "NPU"
+      },
+      {
+        "stage": 20,
+        "device": "NPU"
+      }
+    ]
+  },
+  "npu_edit_seconds": 59.821087691001594,
+  "cpu_edit_seconds": 96.79315057399799,
+  "passed": true
+}

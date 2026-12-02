@@ -69,3 +69,11 @@ The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast proc
 2026-12-01 21:26:05,607 - INFO - Compiled trained NPU FFN ffn-39 bucket=704 in 0.074s
 2026-12-01 21:26:05,668 - INFO - Finished generator_step in 9.693 seconds
 2026-12-01 21:26:05,669 - INFO - Starting generator_step
+2026-12-01 21:26:10,703 - INFO - Finished generator_step in 5.034 seconds
+2026-12-01 21:26:10,703 - INFO - Starting generator_step
+2026-12-01 21:26:14,935 - INFO - Finished generator_step in 4.232 seconds
+2026-12-01 21:26:14,935 - INFO - Starting generator_step
+2026-12-01 21:26:18,603 - INFO - Finished generator_step in 3.667 seconds
+2026-12-01 21:26:18,603 - INFO - Starting vae_decode
+2026-12-01 21:26:24,521 - INFO - Finished vae_decode in 5.918 seconds
+{"event": "progress", "completed": 1, "total": 1, "elapsed_seconds": 59.814520697982516, "estimated_remaining_seconds": 0.0, "devices": {"qwen": "CPU", "generator": {"feed_forward_layers": "NPU FP16", "attention_projections_and_orchestration": "CPU FP32"}, "vae_decoder": "CPU", "vae_encoder": [{"stage": 0, "device": "GPU"}, {"stage": 2, "device": "GPU"}, {"stage": 3, "device": "GPU"}, {"stage": 5, "device": "GPU"}, {"stage": 6, "device": "GPU"}, {"stage": 8, "device": "GPU"}, {"stage": 9, "device": "GPU"}, {"stage": 11, "device": "GPU"}, {"stage": 12, "device": "GPU"}, {"stage": 14, "device": "GPU"}, {"stage": 15, "device": "GPU"}, {"stage": 17, "device": "NPU"}, {"stage": 18, "device": "NPU"}, {"stage": 20, "device": "NPU"}]}}
