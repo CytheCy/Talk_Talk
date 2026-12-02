@@ -1,0 +1,60 @@
+family=auk
+task=gen
+mode=offline
+request_index=0
+request_id=000000
+[TIMING] request.000000.wall_ms 20029.8
+audio_out=/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav.work/ba7993ddf91f1dbc5ba5dd2a6a013e8628311ffadc249d4cd72da61b4ca71276/vulkan-output/000000.wav
+request_index=1
+request_id=000001
+[TIMING] request.000001.wall_ms 16034.5
+audio_out=/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav.work/ba7993ddf91f1dbc5ba5dd2a6a013e8628311ffadc249d4cd72da61b4ca71276/vulkan-output/000001.wav
+request_index=2
+request_id=000002
+[TIMING] request.000002.wall_ms 16143.8
+audio_out=/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav.work/ba7993ddf91f1dbc5ba5dd2a6a013e8628311ffadc249d4cd72da61b4ca71276/vulkan-output/000002.wav
+request_index=3
+request_id=000003
+[TIMING] request.000003.wall_ms 16114.8
+audio_out=/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav.work/ba7993ddf91f1dbc5ba5dd2a6a013e8628311ffadc249d4cd72da61b4ca71276/vulkan-output/000003.wav
+request_index=4
+request_id=000004
+[TIMING] request.000004.wall_ms 16268.8
+audio_out=/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav.work/ba7993ddf91f1dbc5ba5dd2a6a013e8628311ffadc249d4cd72da61b4ca71276/vulkan-output/000004.wav
+request_index=5
+request_id=000005
+[TIMING] request.000005.wall_ms 16098.1
+audio_out=/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav.work/ba7993ddf91f1dbc5ba5dd2a6a013e8628311ffadc249d4cd72da61b4ca71276/vulkan-output/000005.wav
+request_index=6
+request_id=000006
+[TIMING] request.000006.wall_ms 16186.4
+audio_out=/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav.work/ba7993ddf91f1dbc5ba5dd2a6a013e8628311ffadc249d4cd72da61b4ca71276/vulkan-output/000006.wav
+request_index=7
+request_id=000007
+[TIMING] request.000007.wall_ms 15488.6
+audio_out=/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav.work/ba7993ddf91f1dbc5ba5dd2a6a013e8628311ffadc249d4cd72da61b4ca71276/vulkan-output/000007.wav
+request_index=8
+request_id=000008
+[TIMING] request.000008.wall_ms 15459
+audio_out=/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav.work/ba7993ddf91f1dbc5ba5dd2a6a013e8628311ffadc249d4cd72da61b4ca71276/vulkan-output/000008.wav
+request_index=9
+request_id=000009
+[TIMING] request.000009.wall_ms 16394.9
+audio_out=/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav.work/ba7993ddf91f1dbc5ba5dd2a6a013e8628311ffadc249d4cd72da61b4ca71276/vulkan-output/000009.wav
+request_index=10
+request_id=000010
+[TIMING] request.000010.wall_ms 15879.4
+audio_out=/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav.work/ba7993ddf91f1dbc5ba5dd2a6a013e8628311ffadc249d4cd72da61b4ca71276/vulkan-output/000010.wav
+request_index=11
+request_id=000011
+[TIMING] request.000011.wall_ms 15489.9
+audio_out=/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav.work/ba7993ddf91f1dbc5ba5dd2a6a013e8628311ffadc249d4cd72da61b4ca71276/vulkan-output/000011.wav
+request_index=12
+request_id=000012
+[TIMING] request.000012.wall_ms 15481.5
+audio_out=/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav.work/ba7993ddf91f1dbc5ba5dd2a6a013e8628311ffadc249d4cd72da61b4ca71276/vulkan-output/000012.wav
+request_index=13
+request_id=000013
+[TIMING] request.000013.wall_ms 15363.8
+audio_out=/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav.work/ba7993ddf91f1dbc5ba5dd2a6a013e8628311ffadc249d4cd72da61b4ca71276/vulkan-output/000013.wav
+batch_manifest_out=/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav.work/ba7993ddf91f1dbc5ba5dd2a6a013e8628311ffadc249d4cd72da61b4ca71276/vulkan-manifest.json

@@ -1,0 +1,41 @@
+{
+  "output": "/home/cport/Git/AuK/artifacts/recordings-cpu-openvino-reference/output-5s.wav",
+  "sample_rate": 16000,
+  "samples": 80000,
+  "profile": "cpu",
+  "gpu_backend": "openvino",
+  "quality": "reference",
+  "seed": 42,
+  "chunks": [
+    {
+      "inference_seconds": 90.00921412100433,
+      "devices": {
+        "qwen": "CPU",
+        "generator": "CPU",
+        "vae_decoder": "CPU",
+        "vae_encoder": "CPU"
+      },
+      "seed": 42,
+      "component_times": {
+        "vae_encode": [
+          0.81605185099761
+        ],
+        "qwen_conditioning": [
+          40.428668910986744
+        ],
+        "generator_step": [
+          15.248341475002235,
+          8.936634894023882,
+          9.65301653998904,
+          7.234121454006527
+        ],
+        "vae_decode": [
+          6.546767416992225
+        ]
+      },
+      "audio_sha256": "53e7073a380c30228612a5cf69f49f1fbd17829054617affcc3d3765a9e17945"
+    }
+  ],
+  "total_seconds": 96.79315057399799,
+  "quality_validated": false
+}

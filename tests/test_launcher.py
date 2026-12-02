@@ -1,4 +1,5 @@
 import os
+import fcntl
 from pathlib import Path
 import subprocess
 import sys
@@ -19,3 +20,13 @@ class LauncherTests(unittest.TestCase):
         from auk_local.engine import Engine
         with self.assertRaisesRegex(ValueError,'Unverified component'):
             Engine('hybrid',assignments={'qwen':'NPU'})
+
+    def test_help_from_external_directory_and_symlink_while_locked(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path=Path(directory);launcher=path/'auk-local';launcher.symlink_to(ROOT/'auk-local')
+            lock=path/'hardware.lock';env=dict(os.environ);env['AUK_HARDWARE_LOCK_FILE']=str(lock)
+            with lock.open('w') as stream:
+                fcntl.flock(stream,fcntl.LOCK_EX|fcntl.LOCK_NB)
+                result=subprocess.run([str(launcher),'edit','--help'],cwd=path,env=env,capture_output=True,text=True,timeout=30)
+            self.assertEqual(result.returncode,0,result.stderr)
+            self.assertIn('--postprocess',result.stdout)

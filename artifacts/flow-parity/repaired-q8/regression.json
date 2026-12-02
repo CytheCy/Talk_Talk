@@ -1,0 +1,9 @@
+{
+  "model": "models/AuK-GGUF/auk-flash-q8_0.gguf",
+  "elements": 16000,
+  "finite": true,
+  "cached_vs_uncached_relative_l2": 0.0,
+  "cached_vs_torch_relative_l2": 0.007277327291940886,
+  "manual_vs_torch_relative_l2": 0.007277327291940886,
+  "passed": true
+}

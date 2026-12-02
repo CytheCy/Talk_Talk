@@ -1,0 +1,56 @@
+{
+  "evaluation_devices": {
+    "asr": "CPU",
+    "speaker": "CPU"
+  },
+  "proxies_require_listening": true,
+  "results": [
+    {
+      "file": "artifacts/evaluation/input-5s.wav",
+      "text": " The buzzer's work triggered his muscles into complete relaxation.",
+      "seconds": 5.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.8491625785827637,
+      "si_sdr_db_waveform_proxy": 14.973908250418855,
+      "evaluation_seconds": 9.688701928011142,
+      "wer_vs_ground_truth": 0.1,
+      "known_silence_noise_reduction_db": 0.0
+    },
+    {
+      "file": "/home/cport/Git/AuK/artifacts/postprocess/phase-strength-0.6-5s.wav",
+      "text": " The buzzers were triggered his muscles into complete relaxation.",
+      "seconds": 5.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.8664270639419556,
+      "si_sdr_db_waveform_proxy": 16.70511880623156,
+      "evaluation_seconds": 10.921034253988182,
+      "wer_vs_ground_truth": 0.3,
+      "wer_vs_input_asr": 0.3,
+      "known_silence_noise_reduction_db": 7.6195723810266305
+    },
+    {
+      "file": "/home/cport/Git/AuK/artifacts/postprocess/phase-strength-0.8-5s.wav",
+      "text": " The buzzers were triggered his muscles into complete relaxation.",
+      "seconds": 5.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.8647118806838989,
+      "si_sdr_db_waveform_proxy": 16.55272324115412,
+      "evaluation_seconds": 11.168871080008103,
+      "wer_vs_ground_truth": 0.3,
+      "wer_vs_input_asr": 0.3,
+      "known_silence_noise_reduction_db": 13.09050609967532
+    },
+    {
+      "file": "/home/cport/Git/AuK/artifacts/postprocess/phase-strength-1.0-5s.wav",
+      "text": " The buzzers were triggered his muscles into complete relaxation.",
+      "seconds": 5.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.8499500155448914,
+      "si_sdr_db_waveform_proxy": 15.930730709783676,
+      "evaluation_seconds": 10.795501018990763,
+      "wer_vs_ground_truth": 0.3,
+      "wer_vs_input_asr": 0.3,
+      "known_silence_noise_reduction_db": 29.795442686976337
+    }
+  ]
+}

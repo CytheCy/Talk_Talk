@@ -1,0 +1,9 @@
+Waiting for the active AuK hardware job
+{"event": "instruction_evaluated", "name": "background"}
+{"event": "instruction_evaluated", "name": "air-conditioner"}
+{"event": "instruction_evaluated", "name": "passing-vehicle"}
+{"event": "instruction_evaluated", "name": "reverberation"}
+{"event": "instruction_evaluated", "name": "voice-isolation"}
+{"event": "instruction_evaluated", "name": "clarity"}
+{"event": "instruction_evaluated", "name": "studio"}
+{"event": "instruction_evaluated", "name": "environment"}

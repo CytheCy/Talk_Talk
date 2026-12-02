@@ -1,0 +1,8 @@
+family=auk
+task=gen
+mode=offline
+request_index=0
+request_id=000000
+[TIMING] request.000000.wall_ms 21193.9
+audio_out=/home/cport/Git/AuK/artifacts/benchmarks/current/hybrid.wav.work/ac47c652c0b59542ddff68aad89ae447e5597b6d5dea1fe5e8f15c4c6c5253be/vulkan-output/000000.wav
+batch_manifest_out=/home/cport/Git/AuK/artifacts/benchmarks/current/hybrid.wav.work/ac47c652c0b59542ddff68aad89ae447e5597b6d5dea1fe5e8f15c4c6c5253be/vulkan-manifest.json

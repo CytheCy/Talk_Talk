@@ -1,0 +1,50 @@
+{
+  "output": "/home/cport/Git/AuK/artifacts/benchmarks/current/gpu.wav",
+  "sample_rate": 16000,
+  "samples": 80000,
+  "profile": "gpu",
+  "gpu_backend": "vulkan",
+  "quality": "compact",
+  "seed": 42,
+  "chunks": [
+    {
+      "seed": 42,
+      "devices": {
+        "qwen_audio_tower": "Vulkan0",
+        "qwen_language_and_fusion": "Vulkan0",
+        "generator": "Vulkan0",
+        "vae_decoder": "Vulkan0",
+        "vae_encoder": [
+          {
+            "stage": "complete",
+            "device": "GPU"
+          }
+        ]
+      },
+      "inference_seconds": 23.26884863799205,
+      "encoder_seconds": 0.24271284200949594,
+      "backend": "vulkan",
+      "weight_format": "generator_Q8_0_qwen_Q8_0",
+      "rng": "torch_cpu",
+      "audio_sha256": "04aa68984a5fe1257193e04cdb251897da9b049e3d75108ecf1ea577a04c2f6d",
+      "component_seconds": {
+        "audio_preprocess_cpu": 0.009870236999999999,
+        "qwen_audio_tower": 1.394958114,
+        "reference_resample_cpu": 9.9657e-05,
+        "qwen_language_and_fusion": 2.400216464,
+        "generator": 7.600904120999999,
+        "vae_decoder": 3.273016088,
+        "vae_encoder_external": 0.24271284200949594
+      }
+    }
+  ],
+  "total_seconds": 26.963338322995696,
+  "quality_validated": false,
+  "reused_chunks": 0,
+  "performed_inference_chunks": 1,
+  "postprocess": {
+    "method": "none",
+    "strength": null,
+    "complementary": false
+  }
+}

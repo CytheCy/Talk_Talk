@@ -1,0 +1,32 @@
+{
+  "evaluation_devices": {
+    "asr": "CPU",
+    "speaker": "CPU"
+  },
+  "proxies_require_listening": true,
+  "results": [
+    {
+      "file": "/home/cport/Git/AuK/artifacts/evaluation/input-15s.wav",
+      "text": " Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel. Nor is Mr. Quilter's manner less interesting than his matter. He asked the handler who was kneading his aching muscles.",
+      "seconds": 15.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.8914151787757874,
+      "si_sdr_db_waveform_proxy": 14.998084046500015,
+      "evaluation_seconds": 18.440746223990573,
+      "wer_vs_ground_truth": 0.0,
+      "known_silence_noise_reduction_db": 0.0
+    },
+    {
+      "file": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-compact/output-15s.wav",
+      "text": " Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel. Nor is Mr. Quilter's manner less interesting than his matter. He asked the Handler who was kneading his aching muscles.",
+      "seconds": 15.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.914229691028595,
+      "si_sdr_db_waveform_proxy": 6.681460015809218,
+      "evaluation_seconds": 17.960759895009687,
+      "wer_vs_ground_truth": 0.0,
+      "wer_vs_input_asr": 0.0,
+      "known_silence_noise_reduction_db": 23.058761719393416
+    }
+  ]
+}

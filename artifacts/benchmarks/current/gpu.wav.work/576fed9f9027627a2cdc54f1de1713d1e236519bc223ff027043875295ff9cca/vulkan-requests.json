@@ -1,0 +1,12 @@
+[
+  {
+    "id": "000000",
+    "text": "Remove background noise and preserve the original voice, words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/benchmarks/current/gpu.wav.work/576fed9f9027627a2cdc54f1de1713d1e236519bc223ff027043875295ff9cca/vulkan-input/000000.wav",
+    "options": {
+      "seed": "42",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/benchmarks/current/gpu.wav.work/576fed9f9027627a2cdc54f1de1713d1e236519bc223ff027043875295ff9cca/vulkan-input/000000.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/benchmarks/current/gpu.wav.work/576fed9f9027627a2cdc54f1de1713d1e236519bc223ff027043875295ff9cca/vulkan-input/000000-target-noise.f32"
+    }
+  }
+]

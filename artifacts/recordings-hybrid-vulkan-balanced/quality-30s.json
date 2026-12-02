@@ -1,0 +1,32 @@
+{
+  "evaluation_devices": {
+    "asr": "CPU",
+    "speaker": "CPU"
+  },
+  "proxies_require_listening": true,
+  "results": [
+    {
+      "file": "/home/cport/Git/AuK/artifacts/evaluation/input-30s.wav",
+      "text": " Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel. Nor is Mr. Quilter's manner less interesting than his matter. He tells us that at this festive season of the year, with Christmas and roast beef looming before us, symbolies drawn from eating and its results occur most readily to the mind. A red-haired mountain of a man with an apparently inexhaustible store of energy.",
+      "seconds": 30.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.9061631560325623,
+      "si_sdr_db_waveform_proxy": 14.998678188261358,
+      "evaluation_seconds": 19.04611585501698,
+      "wer_vs_ground_truth": 0.013513513513513514,
+      "known_silence_noise_reduction_db": 0.0
+    },
+    {
+      "file": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-30s.wav",
+      "text": " Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel. Nor is Mr. Quilter's manner less interesting than his matter. He tells us that at this festive season of the year, with Christmas and roast beef looming before us, similes drawn from eating and its results occur most readily to the mind. A red-haired mountain of a man with an apparently inexhaustible store of energy.",
+      "seconds": 30.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.9267992377281189,
+      "si_sdr_db_waveform_proxy": 6.942603861514468,
+      "evaluation_seconds": 18.88614744998631,
+      "wer_vs_ground_truth": 0.0,
+      "wer_vs_input_asr": 0.013513513513513514,
+      "known_silence_noise_reduction_db": 19.691266324964808
+    }
+  ]
+}

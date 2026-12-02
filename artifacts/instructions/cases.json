@@ -1,0 +1,570 @@
+[
+  {
+    "name": "background",
+    "instruction": "Remove background noise. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "cue": "simulated colored broadband noise",
+    "encoder_seconds": 0.34840453500510193,
+    "devices": {
+      "qwen_audio_tower": "Vulkan0",
+      "qwen_language_and_fusion": "Vulkan0",
+      "generator": "Vulkan0",
+      "vae_decoder": "Vulkan0",
+      "vae_encoder": [
+        {
+          "stage": 0,
+          "device": "GPU"
+        },
+        {
+          "stage": 2,
+          "device": "GPU"
+        },
+        {
+          "stage": 3,
+          "device": "GPU"
+        },
+        {
+          "stage": 5,
+          "device": "GPU"
+        },
+        {
+          "stage": 6,
+          "device": "GPU"
+        },
+        {
+          "stage": 8,
+          "device": "GPU"
+        },
+        {
+          "stage": 9,
+          "device": "GPU"
+        },
+        {
+          "stage": 11,
+          "device": "GPU"
+        },
+        {
+          "stage": 12,
+          "device": "GPU"
+        },
+        {
+          "stage": 14,
+          "device": "GPU"
+        },
+        {
+          "stage": 15,
+          "device": "GPU"
+        },
+        {
+          "stage": 17,
+          "device": "NPU"
+        },
+        {
+          "stage": 18,
+          "device": "NPU"
+        },
+        {
+          "stage": 20,
+          "device": "NPU"
+        }
+      ]
+    },
+    "seed": 42
+  },
+  {
+    "name": "air-conditioner",
+    "instruction": "Remove air conditioner noise. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "cue": "simulated broadband noise plus 100/200 Hz hum; no real HVAC recording",
+    "encoder_seconds": 0.2575990140030626,
+    "devices": {
+      "qwen_audio_tower": "Vulkan0",
+      "qwen_language_and_fusion": "Vulkan0",
+      "generator": "Vulkan0",
+      "vae_decoder": "Vulkan0",
+      "vae_encoder": [
+        {
+          "stage": 0,
+          "device": "GPU"
+        },
+        {
+          "stage": 2,
+          "device": "GPU"
+        },
+        {
+          "stage": 3,
+          "device": "GPU"
+        },
+        {
+          "stage": 5,
+          "device": "GPU"
+        },
+        {
+          "stage": 6,
+          "device": "GPU"
+        },
+        {
+          "stage": 8,
+          "device": "GPU"
+        },
+        {
+          "stage": 9,
+          "device": "GPU"
+        },
+        {
+          "stage": 11,
+          "device": "GPU"
+        },
+        {
+          "stage": 12,
+          "device": "GPU"
+        },
+        {
+          "stage": 14,
+          "device": "GPU"
+        },
+        {
+          "stage": 15,
+          "device": "GPU"
+        },
+        {
+          "stage": 17,
+          "device": "NPU"
+        },
+        {
+          "stage": 18,
+          "device": "NPU"
+        },
+        {
+          "stage": 20,
+          "device": "NPU"
+        }
+      ]
+    },
+    "seed": 42
+  },
+  {
+    "name": "passing-vehicle",
+    "instruction": "Remove passing vehicle noise. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "cue": "simulated lowpass passing envelope; no real vehicle recording",
+    "encoder_seconds": 0.2545874140050728,
+    "devices": {
+      "qwen_audio_tower": "Vulkan0",
+      "qwen_language_and_fusion": "Vulkan0",
+      "generator": "Vulkan0",
+      "vae_decoder": "Vulkan0",
+      "vae_encoder": [
+        {
+          "stage": 0,
+          "device": "GPU"
+        },
+        {
+          "stage": 2,
+          "device": "GPU"
+        },
+        {
+          "stage": 3,
+          "device": "GPU"
+        },
+        {
+          "stage": 5,
+          "device": "GPU"
+        },
+        {
+          "stage": 6,
+          "device": "GPU"
+        },
+        {
+          "stage": 8,
+          "device": "GPU"
+        },
+        {
+          "stage": 9,
+          "device": "GPU"
+        },
+        {
+          "stage": 11,
+          "device": "GPU"
+        },
+        {
+          "stage": 12,
+          "device": "GPU"
+        },
+        {
+          "stage": 14,
+          "device": "GPU"
+        },
+        {
+          "stage": 15,
+          "device": "GPU"
+        },
+        {
+          "stage": 17,
+          "device": "NPU"
+        },
+        {
+          "stage": 18,
+          "device": "NPU"
+        },
+        {
+          "stage": 20,
+          "device": "NPU"
+        }
+      ]
+    },
+    "seed": 42
+  },
+  {
+    "name": "reverberation",
+    "instruction": "Reduce room reverberation. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "cue": "synthetic four-reflection room impulse response",
+    "encoder_seconds": 0.26157517099636607,
+    "devices": {
+      "qwen_audio_tower": "Vulkan0",
+      "qwen_language_and_fusion": "Vulkan0",
+      "generator": "Vulkan0",
+      "vae_decoder": "Vulkan0",
+      "vae_encoder": [
+        {
+          "stage": 0,
+          "device": "GPU"
+        },
+        {
+          "stage": 2,
+          "device": "GPU"
+        },
+        {
+          "stage": 3,
+          "device": "GPU"
+        },
+        {
+          "stage": 5,
+          "device": "GPU"
+        },
+        {
+          "stage": 6,
+          "device": "GPU"
+        },
+        {
+          "stage": 8,
+          "device": "GPU"
+        },
+        {
+          "stage": 9,
+          "device": "GPU"
+        },
+        {
+          "stage": 11,
+          "device": "GPU"
+        },
+        {
+          "stage": 12,
+          "device": "GPU"
+        },
+        {
+          "stage": 14,
+          "device": "GPU"
+        },
+        {
+          "stage": 15,
+          "device": "GPU"
+        },
+        {
+          "stage": 17,
+          "device": "NPU"
+        },
+        {
+          "stage": 18,
+          "device": "NPU"
+        },
+        {
+          "stage": 20,
+          "device": "NPU"
+        }
+      ]
+    },
+    "seed": 42
+  },
+  {
+    "name": "voice-isolation",
+    "instruction": "Isolate the voice and remove other environmental sounds. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "cue": "one speaker plus colored noise; no second speaker",
+    "encoder_seconds": 0.25031943997601047,
+    "devices": {
+      "qwen_audio_tower": "Vulkan0",
+      "qwen_language_and_fusion": "Vulkan0",
+      "generator": "Vulkan0",
+      "vae_decoder": "Vulkan0",
+      "vae_encoder": [
+        {
+          "stage": 0,
+          "device": "GPU"
+        },
+        {
+          "stage": 2,
+          "device": "GPU"
+        },
+        {
+          "stage": 3,
+          "device": "GPU"
+        },
+        {
+          "stage": 5,
+          "device": "GPU"
+        },
+        {
+          "stage": 6,
+          "device": "GPU"
+        },
+        {
+          "stage": 8,
+          "device": "GPU"
+        },
+        {
+          "stage": 9,
+          "device": "GPU"
+        },
+        {
+          "stage": 11,
+          "device": "GPU"
+        },
+        {
+          "stage": 12,
+          "device": "GPU"
+        },
+        {
+          "stage": 14,
+          "device": "GPU"
+        },
+        {
+          "stage": 15,
+          "device": "GPU"
+        },
+        {
+          "stage": 17,
+          "device": "NPU"
+        },
+        {
+          "stage": 18,
+          "device": "NPU"
+        },
+        {
+          "stage": 20,
+          "device": "NPU"
+        }
+      ]
+    },
+    "seed": 42
+  },
+  {
+    "name": "clarity",
+    "instruction": "Enhance speech clarity. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "cue": "colored broadband noise",
+    "encoder_seconds": 0.25509074798901565,
+    "devices": {
+      "qwen_audio_tower": "Vulkan0",
+      "qwen_language_and_fusion": "Vulkan0",
+      "generator": "Vulkan0",
+      "vae_decoder": "Vulkan0",
+      "vae_encoder": [
+        {
+          "stage": 0,
+          "device": "GPU"
+        },
+        {
+          "stage": 2,
+          "device": "GPU"
+        },
+        {
+          "stage": 3,
+          "device": "GPU"
+        },
+        {
+          "stage": 5,
+          "device": "GPU"
+        },
+        {
+          "stage": 6,
+          "device": "GPU"
+        },
+        {
+          "stage": 8,
+          "device": "GPU"
+        },
+        {
+          "stage": 9,
+          "device": "GPU"
+        },
+        {
+          "stage": 11,
+          "device": "GPU"
+        },
+        {
+          "stage": 12,
+          "device": "GPU"
+        },
+        {
+          "stage": 14,
+          "device": "GPU"
+        },
+        {
+          "stage": 15,
+          "device": "GPU"
+        },
+        {
+          "stage": 17,
+          "device": "NPU"
+        },
+        {
+          "stage": 18,
+          "device": "NPU"
+        },
+        {
+          "stage": 20,
+          "device": "NPU"
+        }
+      ]
+    },
+    "seed": 42
+  },
+  {
+    "name": "studio",
+    "instruction": "Enhance the vocal to studio quality. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "cue": "synthetic reflections plus colored noise",
+    "encoder_seconds": 0.256651529984083,
+    "devices": {
+      "qwen_audio_tower": "Vulkan0",
+      "qwen_language_and_fusion": "Vulkan0",
+      "generator": "Vulkan0",
+      "vae_decoder": "Vulkan0",
+      "vae_encoder": [
+        {
+          "stage": 0,
+          "device": "GPU"
+        },
+        {
+          "stage": 2,
+          "device": "GPU"
+        },
+        {
+          "stage": 3,
+          "device": "GPU"
+        },
+        {
+          "stage": 5,
+          "device": "GPU"
+        },
+        {
+          "stage": 6,
+          "device": "GPU"
+        },
+        {
+          "stage": 8,
+          "device": "GPU"
+        },
+        {
+          "stage": 9,
+          "device": "GPU"
+        },
+        {
+          "stage": 11,
+          "device": "GPU"
+        },
+        {
+          "stage": 12,
+          "device": "GPU"
+        },
+        {
+          "stage": 14,
+          "device": "GPU"
+        },
+        {
+          "stage": 15,
+          "device": "GPU"
+        },
+        {
+          "stage": 17,
+          "device": "NPU"
+        },
+        {
+          "stage": 18,
+          "device": "NPU"
+        },
+        {
+          "stage": 20,
+          "device": "NPU"
+        }
+      ]
+    },
+    "seed": 42
+  },
+  {
+    "name": "environment",
+    "instruction": "Remove unwanted environmental sounds. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "cue": "synthetic short noise impacts plus colored background",
+    "encoder_seconds": 0.25398665701504797,
+    "devices": {
+      "qwen_audio_tower": "Vulkan0",
+      "qwen_language_and_fusion": "Vulkan0",
+      "generator": "Vulkan0",
+      "vae_decoder": "Vulkan0",
+      "vae_encoder": [
+        {
+          "stage": 0,
+          "device": "GPU"
+        },
+        {
+          "stage": 2,
+          "device": "GPU"
+        },
+        {
+          "stage": 3,
+          "device": "GPU"
+        },
+        {
+          "stage": 5,
+          "device": "GPU"
+        },
+        {
+          "stage": 6,
+          "device": "GPU"
+        },
+        {
+          "stage": 8,
+          "device": "GPU"
+        },
+        {
+          "stage": 9,
+          "device": "GPU"
+        },
+        {
+          "stage": 11,
+          "device": "GPU"
+        },
+        {
+          "stage": 12,
+          "device": "GPU"
+        },
+        {
+          "stage": 14,
+          "device": "GPU"
+        },
+        {
+          "stage": 15,
+          "device": "GPU"
+        },
+        {
+          "stage": 17,
+          "device": "NPU"
+        },
+        {
+          "stage": 18,
+          "device": "NPU"
+        },
+        {
+          "stage": 20,
+          "device": "NPU"
+        }
+      ]
+    },
+    "seed": 42
+  }
+]

@@ -1,0 +1,35 @@
+family=auk
+task=gen
+mode=offline
+request_index=0
+request_id=background
+[TIMING] request.background.wall_ms 23278.1
+audio_out=/home/cport/Git/AuK/artifacts/instructions/output/background.wav
+request_index=1
+request_id=air-conditioner
+[TIMING] request.air-conditioner.wall_ms 11590.9
+audio_out=/home/cport/Git/AuK/artifacts/instructions/output/air-conditioner.wav
+request_index=2
+request_id=passing-vehicle
+[TIMING] request.passing-vehicle.wall_ms 11401.5
+audio_out=/home/cport/Git/AuK/artifacts/instructions/output/passing-vehicle.wav
+request_index=3
+request_id=reverberation
+[TIMING] request.reverberation.wall_ms 11393.9
+audio_out=/home/cport/Git/AuK/artifacts/instructions/output/reverberation.wav
+request_index=4
+request_id=voice-isolation
+[TIMING] request.voice-isolation.wall_ms 11798.4
+audio_out=/home/cport/Git/AuK/artifacts/instructions/output/voice-isolation.wav
+request_index=5
+request_id=clarity
+[TIMING] request.clarity.wall_ms 11898
+audio_out=/home/cport/Git/AuK/artifacts/instructions/output/clarity.wav
+request_index=6
+request_id=studio
+[TIMING] request.studio.wall_ms 12245.3
+audio_out=/home/cport/Git/AuK/artifacts/instructions/output/studio.wav
+request_index=7
+request_id=environment
+[TIMING] request.environment.wall_ms 12447.4
+audio_out=/home/cport/Git/AuK/artifacts/instructions/output/environment.wav

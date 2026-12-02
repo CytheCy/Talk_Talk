@@ -31,8 +31,8 @@ numba==0.68.1
 numpy==2.4.6
 omegaconf==2.4.0
 onnx==1.20.1
-openvino==2026.0.0
 openvino-telemetry==2026.5.0
+openvino==2026.0.0
 packaging==26.4
 pillow==13.0.0
 platformdirs==4.14.9
@@ -41,12 +41,13 @@ protobuf==7.36.2
 psutil==7.2.2
 pyarrow==26.0.1
 pycparser==3.12
+pystoi==0.4.1
 PyYAML==6.0.4
 qwen-omni-utils==0.0.9
 regex==2026.11.30
 requests==2.34.2
-ruamel.yaml==0.18.17
 ruamel.yaml.clib==0.2.15
+ruamel.yaml==0.18.17
 safetensors==0.8.0
 scikit-learn==1.9.1
 scipy==1.18.1
@@ -58,8 +59,8 @@ speechbrain==1.0.3
 sympy==1.14.0
 threadpoolctl==3.8.0
 tokenizers==0.22.2
-torch==2.7.1+cpu
 torch-einops-utils==0.2.10
+torch==2.7.1+cpu
 torchaudio==2.7.1+cpu
 torchdiffeq==0.2.5
 torchvision==0.22.1+cpu

@@ -1,0 +1,19 @@
+{
+  "processor": "RNNoise",
+  "wet_mix_strength": 0.4,
+  "native_auk": false,
+  "instruction_guided": false,
+  "devices": {
+    "rnnoise": "CPU"
+  },
+  "source_revision": "70f1d256acd4b34a572f999a05c87bf00b67730d",
+  "model_sha256": "0a8755f8e2d834eff6a54714ecc7d75f9932e845df35f8b59bc52a7cfe6e8b37",
+  "algorithm_delay_samples_48k": 960,
+  "delay_compensated": true,
+  "seconds": 0.17354450101265684,
+  "vad_probability_mean": 0.7663807794327508,
+  "output": "artifacts/rnnoise/conservative-0.4-15s.wav",
+  "sample_rate": 16000,
+  "samples": 240000,
+  "quality_validated": false
+}

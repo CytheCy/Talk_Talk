@@ -32,7 +32,7 @@ try:
                 process=observed.setdefault(process.pid,process)
                 rss+=process.memory_info().rss;cpu+=process.cpu_percent();active_ids.append(process.pid)
             except psutil.NoSuchProcess:pass
-        samples.append(dict(seconds=time.monotonic()-start,rss_bytes=rss,available_bytes=mem.available,system_used_bytes=mem.total-mem.available,swap_used_bytes=swap.used,process_cpu_percent=cpu,**device_telemetry.sample(active_ids)))
+        samples.append(dict(seconds=time.monotonic()-start,rss_bytes=rss,available_bytes=mem.available,system_used_bytes=mem.total-mem.available,system_nonfree_bytes=mem.total-mem.free,system_cache_bytes=mem.cached,system_total_bytes=mem.total,swap_used_bytes=swap.used,process_cpu_percent=cpu,**device_telemetry.sample(active_ids)))
         if mem.available<a.min_available_gib*2**30:
             reason='system memory safety threshold';os.killpg(proc.pid,signal.SIGTERM);break
         time.sleep(1)

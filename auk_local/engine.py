@@ -6,6 +6,7 @@ import time
 import numpy as np
 import torch
 import openvino as ov
+from .cancellation import check_cancel
 from auk.infer.infer_auk import AukInfer
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -57,13 +58,14 @@ class Encoder(torch.nn.Module):
         return torch.from_numpy(data)
 
 class Engine:
-    def __init__(self,profile='cpu',capture=False,assignments=None,quality='reference'):
+    def __init__(self,profile='cpu',capture=False,assignments=None,quality='reference',cancel=None):
+        self.cancel=cancel;check_cancel(cancel)
         if quality not in ['reference','compact','balanced']:raise ValueError('Unverified quality mode')
         aliases={'cpu-reference':'cpu','gpu-prioritized':'gpu','balanced':'hybrid','npu-prioritized':'hybrid','lowest-memory':'cpu'}
         npu_start=15 if profile=='npu-prioritized' else 17
         profile=aliases.get(profile,profile)
         assignments=assignments or {}
-        allowed={'qwen':['CPU'],'vae_decoder':['CPU'],'vae_encoder':['CPU','GPU','HYBRID'],'generator':['CPU','GPU']}
+        allowed={'qwen':['CPU'],'vae_decoder':['CPU'],'vae_encoder':['CPU','GPU','HYBRID'],'generator':['CPU','GPU','NPU']}
         for name,device in assignments.items():
             if name not in allowed or device not in allowed[name]:raise ValueError(f'Unverified component assignment: {name}={device}')
         if profile not in ['cpu','gpu','hybrid']:raise ValueError(f'Unverified profile {profile}')
@@ -80,16 +82,23 @@ class Engine:
             from .blocks import load_generator,load_linear_generator
             self.model.model.transformer=load_linear_generator() if quality in ['compact','balanced'] else load_generator()
             self.devices['generator']=({'linear_layers':'GPU FP16','attention_and_normalization':'CPU FP32'} if quality in ['compact','balanced'] else {'transformer_blocks':'GPU FP32','embedding_and_orchestration':'CPU'})
+        if generator_device=='NPU':
+            from .npu_ffn import load_npu_ffn_generator
+            self.model.model.transformer=load_npu_ffn_generator()
+            self.devices['generator']={'feed_forward_layers':'NPU FP16','attention_projections_and_orchestration':'CPU FP32'}
         if quality in ['compact','balanced'] and generator_device!='GPU':raise ValueError('Compact mode requires GPU generator assignment')
-        self.component_times={}
+        self.component_times={};self._timed=[]
         def timed(owner,name,label):
             original=getattr(owner,name)
+            self._timed.append((owner,name,name in owner.__dict__,owner.__dict__.get(name)))
             def call(*a,**kw):
+                check_cancel(self.cancel)
                 logging.info('Starting %s',label)
                 start=time.perf_counter();result=original(*a,**kw)
                 elapsed=time.perf_counter()-start
                 self.component_times.setdefault(label,[]).append(elapsed)
                 logging.info('Finished %s in %.3f seconds',label,elapsed)
+                check_cancel(self.cancel)
                 return result
             setattr(owner,name,call)
         timed(self.model.vae_model,'encoding_and_normalization','vae_encode')
@@ -102,6 +111,7 @@ class Engine:
             from capture_generator import attach
             attach(self.model.model.transformer,ROOT/'artifacts/generator/inputs.pt')
     def edit(self,samples,sample_rate,instruction,seed=42):
+        if self.model is None:raise RuntimeError('Engine is closed')
         self.component_times={}
         torch.manual_seed(seed)
         messages=[{'role':'user','content':[{'type':'text','text':instruction},{'type':'audio','audio':(samples,sample_rate)}]}]
@@ -113,3 +123,13 @@ class Engine:
             start=time.perf_counter()
             audio,sr=self.model.generate(messages,audio=(samples,sample_rate),gen_seconds=samples.shape[-1]/sample_rate,seed=seed)
         return audio,sr,dict(inference_seconds=time.perf_counter()-start,devices=self.devices,seed=seed,component_times=self.component_times)
+
+    def close(self):
+        # Timing wrappers capture bound methods. Remove their ownership cycles
+        # explicitly so repeated API calls release trained weights promptly.
+        for owner,name,had_override,previous in getattr(self,'_timed',[]):
+            if had_override:setattr(owner,name,previous)
+            else:delattr(owner,name)
+        self._timed=[];self.model=None
+        import gc
+        gc.collect()

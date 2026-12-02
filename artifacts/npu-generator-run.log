@@ -1,0 +1,45 @@
+Waiting for the active AuK hardware job
+2026-12-01 17:59:49,098 - INFO - Compiled trained NPU FFN ffn-00 bucket=192 in 0.509s
+2026-12-01 17:59:50,422 - INFO - Compiled trained NPU FFN ffn-01 bucket=512 in 0.452s
+2026-12-01 17:59:51,664 - INFO - Compiled trained NPU FFN ffn-02 bucket=192 in 0.393s
+2026-12-01 17:59:53,001 - INFO - Compiled trained NPU FFN ffn-03 bucket=512 in 0.482s
+2026-12-01 17:59:54,198 - INFO - Compiled trained NPU FFN ffn-04 bucket=192 in 0.270s
+2026-12-01 17:59:55,444 - INFO - Compiled trained NPU FFN ffn-05 bucket=512 in 0.276s
+2026-12-01 17:59:56,587 - INFO - Compiled trained NPU FFN ffn-06 bucket=192 in 0.309s
+2026-12-01 17:59:57,982 - INFO - Compiled trained NPU FFN ffn-07 bucket=512 in 0.379s
+2026-12-01 17:59:59,399 - INFO - Compiled trained NPU FFN ffn-08 bucket=192 in 0.282s
+2026-12-01 18:00:00,811 - INFO - Compiled trained NPU FFN ffn-09 bucket=512 in 0.381s
+2026-12-01 18:00:02,352 - INFO - Compiled trained NPU FFN ffn-10 bucket=192 in 0.318s
+2026-12-01 18:00:03,761 - INFO - Compiled trained NPU FFN ffn-11 bucket=512 in 0.365s
+2026-12-01 18:00:05,131 - INFO - Compiled trained NPU FFN ffn-12 bucket=192 in 0.338s
+2026-12-01 18:00:06,825 - INFO - Compiled trained NPU FFN ffn-13 bucket=512 in 0.447s
+2026-12-01 18:00:08,678 - INFO - Compiled trained NPU FFN ffn-14 bucket=192 in 0.357s
+2026-12-01 18:00:10,409 - INFO - Compiled trained NPU FFN ffn-15 bucket=512 in 0.480s
+2026-12-01 18:00:11,731 - INFO - Compiled trained NPU FFN ffn-16 bucket=192 in 0.269s
+2026-12-01 18:00:13,249 - INFO - Compiled trained NPU FFN ffn-17 bucket=512 in 0.338s
+2026-12-01 18:00:14,631 - INFO - Compiled trained NPU FFN ffn-18 bucket=192 in 0.281s
+2026-12-01 18:00:16,240 - INFO - Compiled trained NPU FFN ffn-19 bucket=512 in 0.373s
+2026-12-01 18:00:18,539 - INFO - Compiled trained NPU FFN ffn-20 bucket=704 in 0.700s
+2026-12-01 18:00:20,742 - INFO - Compiled trained NPU FFN ffn-21 bucket=704 in 0.518s
+2026-12-01 18:00:22,837 - INFO - Compiled trained NPU FFN ffn-22 bucket=704 in 0.477s
+2026-12-01 18:00:25,290 - INFO - Compiled trained NPU FFN ffn-23 bucket=704 in 0.535s
+2026-12-01 18:00:27,395 - INFO - Compiled trained NPU FFN ffn-24 bucket=704 in 0.405s
+2026-12-01 18:00:29,594 - INFO - Compiled trained NPU FFN ffn-25 bucket=704 in 0.602s
+2026-12-01 18:00:31,973 - INFO - Compiled trained NPU FFN ffn-26 bucket=704 in 0.567s
+2026-12-01 18:00:34,222 - INFO - Compiled trained NPU FFN ffn-27 bucket=704 in 0.580s
+2026-12-01 18:00:36,258 - INFO - Compiled trained NPU FFN ffn-28 bucket=704 in 0.567s
+2026-12-01 18:00:38,633 - INFO - Compiled trained NPU FFN ffn-29 bucket=704 in 0.448s
+2026-12-01 18:00:40,858 - INFO - Compiled trained NPU FFN ffn-30 bucket=704 in 0.448s
+2026-12-01 18:00:43,320 - INFO - Compiled trained NPU FFN ffn-31 bucket=704 in 0.569s
+2026-12-01 18:00:45,818 - INFO - Compiled trained NPU FFN ffn-32 bucket=704 in 0.641s
+2026-12-01 18:00:48,145 - INFO - Compiled trained NPU FFN ffn-33 bucket=704 in 0.534s
+2026-12-01 18:00:50,527 - INFO - Compiled trained NPU FFN ffn-34 bucket=704 in 0.603s
+2026-12-01 18:00:53,043 - INFO - Compiled trained NPU FFN ffn-35 bucket=704 in 0.459s
+2026-12-01 18:00:55,453 - INFO - Compiled trained NPU FFN ffn-36 bucket=704 in 0.532s
+2026-12-01 18:00:58,243 - INFO - Compiled trained NPU FFN ffn-37 bucket=704 in 0.656s
+2026-12-01 18:01:00,512 - INFO - Compiled trained NPU FFN ffn-38 bucket=704 in 0.563s
+2026-12-01 18:01:02,791 - INFO - Compiled trained NPU FFN ffn-39 bucket=704 in 0.510s
+{'iteration': 0, 'seconds': 75.23694204597268, 'finite': True, 'relative_l2': 0.00029566552257165313, 'trained_npu_ffns': 40, 'actual_devices': [['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU']], 'buckets': [192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704], 'passed': True}
+{'iteration': 1, 'seconds': 5.033453577023465, 'finite': True, 'relative_l2': 0.00029566552257165313, 'trained_npu_ffns': 40, 'actual_devices': [['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU']], 'buckets': [192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704], 'passed': True}
+{'iteration': 2, 'seconds': 4.059314701007679, 'finite': True, 'relative_l2': 0.00029566552257165313, 'trained_npu_ffns': 40, 'actual_devices': [['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU']], 'buckets': [192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704], 'passed': True}
+{'iteration': 3, 'seconds': 4.30838618701091, 'finite': True, 'relative_l2': 0.00029566552257165313, 'trained_npu_ffns': 40, 'actual_devices': [['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU'], ['NPU']], 'buckets': [192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 192, 512, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704, 704], 'passed': True}

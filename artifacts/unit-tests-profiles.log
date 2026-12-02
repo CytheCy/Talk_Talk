@@ -1,0 +1,7 @@
+WARNING:root:Failed to create openvino_telemetry file. Please allow write access to the following directory: /home/cport
+WARNING:root:Failed to create openvino_telemetry file. Please allow write access to the following directory: /home/cport
+........................
+----------------------------------------------------------------------
+Ran 24 tests in 9.189s
+
+OK

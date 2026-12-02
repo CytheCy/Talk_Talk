@@ -1,0 +1,22 @@
+{
+  "seconds": 19.800288644997636,
+  "shapes": {
+    "text": [
+      1,
+      168,
+      2048
+    ],
+    "reference": [
+      1,
+      250,
+      64
+    ],
+    "noise": [
+      1,
+      250,
+      64
+    ]
+  },
+  "device": "CPU",
+  "precision": "float32"
+}

@@ -1,0 +1,2 @@
+{"event": "recording_started", "seconds": 900}
+{"event": "recording_complete", "seconds": 900, "duration_and_finiteness_passed": true}

@@ -1,0 +1,71 @@
+2026-12-01 21:25:24,716 - INFO - Detected AuK-Flash release — locking sampling to the 4-step / CFG-off recipe.
+2026-12-01 21:25:24,716 - INFO - Loading Qwen text encoder from /home/cport/Git/AuK/models/Qwen2.5-Omni-3B ...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.17it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.60it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.26it/s]
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+2026-12-01 21:25:26,669 - INFO - Loading VAE from /home/cport/Git/AuK/models/AuK-Flash/vae.safetensors ...
+2026-12-01 21:25:26,677 - INFO - BigVGANFlowVAE Config:
+2026-12-01 21:25:26,677 - INFO -   upsample_rates: [5, 4, 3, 2, 2, 2]
+2026-12-01 21:25:26,677 - INFO -   upsample_kernel_sizes: [10, 8, 6, 4, 4, 4]
+2026-12-01 21:25:26,677 - INFO -   upsample_initial_channel: 1536
+2026-12-01 21:25:26,677 - INFO -   resblock_kernel_sizes: [3, 7, 11]
+2026-12-01 21:25:26,677 - INFO -   resblock_dilation_sizes: [[1, 3, 5], [1, 3, 5], [1, 3, 5]]
+2026-12-01 21:25:26,677 - INFO -   downsample_rates: [2, 2, 2, 3, 4, 5]
+2026-12-01 21:25:26,677 - INFO -   downsample_channels: [12, 24, 48, 96, 192, 384, 768]
+2026-12-01 21:25:26,677 - INFO -   snake_logscale: True
+2026-12-01 21:25:26,677 - INFO -   latent_dim: 64
+2026-12-01 21:25:26,677 - INFO -   use_vae: True
+2026-12-01 21:25:26,677 - INFO -   causal: True
+2026-12-01 21:25:26,677 - INFO -   flow_hidden_channels: 256
+2026-12-01 21:25:26,677 - INFO -   act_causal: True
+/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+2026-12-01 21:25:28,104 - INFO - Building CFMEdit model ...
+2026-12-01 21:25:29,219 - INFO - Starting vae_encode
+2026-12-01 21:25:29,511 - INFO - Finished vae_encode in 0.292 seconds
+2026-12-01 21:25:30,027 - INFO - Starting qwen_conditioning
+2026-12-01 21:25:55,973 - INFO - Finished qwen_conditioning in 25.947 seconds
+2026-12-01 21:25:55,975 - INFO - Starting generator_step
+2026-12-01 21:25:56,376 - INFO - Compiled trained NPU FFN ffn-00 bucket=192 in 0.083s
+2026-12-01 21:25:56,464 - INFO - Compiled trained NPU FFN ffn-01 bucket=512 in 0.066s
+2026-12-01 21:25:56,751 - INFO - Compiled trained NPU FFN ffn-02 bucket=192 in 0.088s
+2026-12-01 21:25:56,841 - INFO - Compiled trained NPU FFN ffn-03 bucket=512 in 0.069s
+2026-12-01 21:25:57,076 - INFO - Compiled trained NPU FFN ffn-04 bucket=192 in 0.066s
+2026-12-01 21:25:57,191 - INFO - Compiled trained NPU FFN ffn-05 bucket=512 in 0.093s
+2026-12-01 21:25:57,464 - INFO - Compiled trained NPU FFN ffn-06 bucket=192 in 0.089s
+2026-12-01 21:25:57,592 - INFO - Compiled trained NPU FFN ffn-07 bucket=512 in 0.097s
+2026-12-01 21:25:57,834 - INFO - Compiled trained NPU FFN ffn-08 bucket=192 in 0.061s
+2026-12-01 21:25:57,936 - INFO - Compiled trained NPU FFN ffn-09 bucket=512 in 0.080s
+2026-12-01 21:25:58,167 - INFO - Compiled trained NPU FFN ffn-10 bucket=192 in 0.058s
+2026-12-01 21:25:58,258 - INFO - Compiled trained NPU FFN ffn-11 bucket=512 in 0.065s
+2026-12-01 21:25:58,537 - INFO - Compiled trained NPU FFN ffn-12 bucket=192 in 0.057s
+2026-12-01 21:25:58,620 - INFO - Compiled trained NPU FFN ffn-13 bucket=512 in 0.062s
+2026-12-01 21:25:58,944 - INFO - Compiled trained NPU FFN ffn-14 bucket=192 in 0.074s
+2026-12-01 21:25:59,088 - INFO - Compiled trained NPU FFN ffn-15 bucket=512 in 0.121s
+2026-12-01 21:25:59,349 - INFO - Compiled trained NPU FFN ffn-16 bucket=192 in 0.068s
+2026-12-01 21:25:59,436 - INFO - Compiled trained NPU FFN ffn-17 bucket=512 in 0.066s
+2026-12-01 21:25:59,699 - INFO - Compiled trained NPU FFN ffn-18 bucket=192 in 0.089s
+2026-12-01 21:25:59,868 - INFO - Compiled trained NPU FFN ffn-19 bucket=512 in 0.145s
+2026-12-01 21:26:00,139 - INFO - Compiled trained NPU FFN ffn-20 bucket=704 in 0.090s
+2026-12-01 21:26:00,465 - INFO - Compiled trained NPU FFN ffn-21 bucket=704 in 0.141s
+2026-12-01 21:26:00,732 - INFO - Compiled trained NPU FFN ffn-22 bucket=704 in 0.072s
+2026-12-01 21:26:00,993 - INFO - Compiled trained NPU FFN ffn-23 bucket=704 in 0.068s
+2026-12-01 21:26:01,253 - INFO - Compiled trained NPU FFN ffn-24 bucket=704 in 0.077s
+2026-12-01 21:26:01,527 - INFO - Compiled trained NPU FFN ffn-25 bucket=704 in 0.069s
+2026-12-01 21:26:01,849 - INFO - Compiled trained NPU FFN ffn-26 bucket=704 in 0.089s
+2026-12-01 21:26:02,229 - INFO - Compiled trained NPU FFN ffn-27 bucket=704 in 0.074s
+2026-12-01 21:26:02,503 - INFO - Compiled trained NPU FFN ffn-28 bucket=704 in 0.067s
+2026-12-01 21:26:02,766 - INFO - Compiled trained NPU FFN ffn-29 bucket=704 in 0.082s
+2026-12-01 21:26:03,040 - INFO - Compiled trained NPU FFN ffn-30 bucket=704 in 0.063s
+2026-12-01 21:26:03,299 - INFO - Compiled trained NPU FFN ffn-31 bucket=704 in 0.062s
+2026-12-01 21:26:03,564 - INFO - Compiled trained NPU FFN ffn-32 bucket=704 in 0.081s
+2026-12-01 21:26:03,950 - INFO - Compiled trained NPU FFN ffn-33 bucket=704 in 0.203s
+2026-12-01 21:26:04,227 - INFO - Compiled trained NPU FFN ffn-34 bucket=704 in 0.101s
+2026-12-01 21:26:04,475 - INFO - Compiled trained NPU FFN ffn-35 bucket=704 in 0.065s
+2026-12-01 21:26:04,773 - INFO - Compiled trained NPU FFN ffn-36 bucket=704 in 0.103s
+2026-12-01 21:26:05,044 - INFO - Compiled trained NPU FFN ffn-37 bucket=704 in 0.069s
+2026-12-01 21:26:05,321 - INFO - Compiled trained NPU FFN ffn-38 bucket=704 in 0.065s
+2026-12-01 21:26:05,607 - INFO - Compiled trained NPU FFN ffn-39 bucket=704 in 0.074s
+2026-12-01 21:26:05,668 - INFO - Finished generator_step in 9.693 seconds
+2026-12-01 21:26:05,669 - INFO - Starting generator_step

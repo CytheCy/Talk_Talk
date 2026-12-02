@@ -1,5 +1,7 @@
 {
   "profile": "hybrid",
   "components": {},
-  "seed": 42
+  "seed": 42,
+  "gpu_backend": "vulkan",
+  "quality": "compact"
 }

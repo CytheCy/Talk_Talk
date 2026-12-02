@@ -1,0 +1,32 @@
+[
+  {
+    "id": "000001",
+    "text": "Remove background noise and preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/recovery-current/output.wav.work/241bc4baca7f7036abc153dc7ab9d41a8a6e80677afa7be3050faa8c1d200739/vulkan-input/000001.wav",
+    "options": {
+      "seed": "43",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/recovery-current/output.wav.work/241bc4baca7f7036abc153dc7ab9d41a8a6e80677afa7be3050faa8c1d200739/vulkan-input/000001.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/recovery-current/output.wav.work/241bc4baca7f7036abc153dc7ab9d41a8a6e80677afa7be3050faa8c1d200739/vulkan-input/000001-target-noise.f32"
+    }
+  },
+  {
+    "id": "000002",
+    "text": "Remove background noise and preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/recovery-current/output.wav.work/241bc4baca7f7036abc153dc7ab9d41a8a6e80677afa7be3050faa8c1d200739/vulkan-input/000002.wav",
+    "options": {
+      "seed": "44",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/recovery-current/output.wav.work/241bc4baca7f7036abc153dc7ab9d41a8a6e80677afa7be3050faa8c1d200739/vulkan-input/000002.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/recovery-current/output.wav.work/241bc4baca7f7036abc153dc7ab9d41a8a6e80677afa7be3050faa8c1d200739/vulkan-input/000002-target-noise.f32"
+    }
+  },
+  {
+    "id": "000003",
+    "text": "Remove background noise and preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/recovery-current/output.wav.work/241bc4baca7f7036abc153dc7ab9d41a8a6e80677afa7be3050faa8c1d200739/vulkan-input/000003.wav",
+    "options": {
+      "seed": "45",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/recovery-current/output.wav.work/241bc4baca7f7036abc153dc7ab9d41a8a6e80677afa7be3050faa8c1d200739/vulkan-input/000003.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/recovery-current/output.wav.work/241bc4baca7f7036abc153dc7ab9d41a8a6e80677afa7be3050faa8c1d200739/vulkan-input/000003-target-noise.f32"
+    }
+  }
+]

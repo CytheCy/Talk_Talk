@@ -3,9 +3,9 @@ import argparse,json,hashlib,urllib.request
 from pathlib import Path
 repo='audio-cpp/AuK-Base-and-Flash-GGUF';rev='2814a16a49b822a5709e11a78cfd7c1662f19b61';root=Path('models/AuK-GGUF')
 metadata=json.load(urllib.request.urlopen(f'https://huggingface.co/api/models/{repo}/revision/{rev}?blobs=true'))
-parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--quality',choices=['compact','balanced','all'],default='compact');parser.add_argument('--qwen-bf16',action='store_true');args=parser.parse_args()
-selected={'auk-flash-q8_0.gguf','qwen2.5-omni-3b-q8_0.gguf','auk-vae-f32.gguf','config/auk-flash.yaml','config/auk-base.yaml','tokenizer/tokenizer.json','tokenizer/tokenizer_config.json'}
-if args.quality in ['balanced','all']:selected.add('auk-flash-f16.gguf')
+parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--variant',choices=['flash','base'],default='flash');parser.add_argument('--quality',choices=['compact','balanced','all'],default='compact');parser.add_argument('--qwen-bf16',action='store_true');args=parser.parse_args()
+selected={f'auk-{args.variant}-q8_0.gguf','qwen2.5-omni-3b-q8_0.gguf','auk-vae-f32.gguf','config/auk-flash.yaml','config/auk-base.yaml','tokenizer/tokenizer.json','tokenizer/tokenizer_config.json'}
+if args.quality in ['balanced','all']:selected.add(f'auk-{args.variant}-f16.gguf')
 if args.qwen_bf16 or args.quality=='all':selected.add('qwen2.5-omni-3b-bf16.gguf')
 for f in metadata['siblings']:
  name=f['rfilename']

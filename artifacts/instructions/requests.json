@@ -1,0 +1,82 @@
+[
+  {
+    "id": "background",
+    "text": "Remove background noise. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/instructions/input-background.wav",
+    "options": {
+      "seed": "42",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/instructions/background-reference.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/instructions/target-noise.f32"
+    }
+  },
+  {
+    "id": "air-conditioner",
+    "text": "Remove air conditioner noise. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/instructions/input-air-conditioner.wav",
+    "options": {
+      "seed": "42",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/instructions/air-conditioner-reference.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/instructions/target-noise.f32"
+    }
+  },
+  {
+    "id": "passing-vehicle",
+    "text": "Remove passing vehicle noise. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/instructions/input-passing-vehicle.wav",
+    "options": {
+      "seed": "42",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/instructions/passing-vehicle-reference.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/instructions/target-noise.f32"
+    }
+  },
+  {
+    "id": "reverberation",
+    "text": "Reduce room reverberation. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/instructions/input-reverberation.wav",
+    "options": {
+      "seed": "42",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/instructions/reverberation-reference.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/instructions/target-noise.f32"
+    }
+  },
+  {
+    "id": "voice-isolation",
+    "text": "Isolate the voice and remove other environmental sounds. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/instructions/input-voice-isolation.wav",
+    "options": {
+      "seed": "42",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/instructions/voice-isolation-reference.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/instructions/target-noise.f32"
+    }
+  },
+  {
+    "id": "clarity",
+    "text": "Enhance speech clarity. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/instructions/input-clarity.wav",
+    "options": {
+      "seed": "42",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/instructions/clarity-reference.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/instructions/target-noise.f32"
+    }
+  },
+  {
+    "id": "studio",
+    "text": "Enhance the vocal to studio quality. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/instructions/input-studio.wav",
+    "options": {
+      "seed": "42",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/instructions/studio-reference.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/instructions/target-noise.f32"
+    }
+  },
+  {
+    "id": "environment",
+    "text": "Remove unwanted environmental sounds. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/instructions/input-environment.wav",
+    "options": {
+      "seed": "42",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/instructions/environment-reference.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/instructions/target-noise.f32"
+    }
+  }
+]

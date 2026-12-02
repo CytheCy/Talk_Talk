@@ -1,0 +1,4 @@
+Waiting for the active AuK hardware job
+{"event": "benchmark_profile_complete", "profile": "cpu", "process_seconds": 79.99821166400216}
+{"event": "benchmark_profile_complete", "profile": "gpu", "process_seconds": 34.67905375402188}
+{"event": "benchmark_profile_complete", "profile": "hybrid", "process_seconds": 32.65348574699601}

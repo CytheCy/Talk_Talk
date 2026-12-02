@@ -1,0 +1,65 @@
+{
+  "evaluation_devices": {
+    "asr": "CPU",
+    "speaker": "CPU"
+  },
+  "speaker_aggregation": "mean of normalized embeddings in consecutive windows up to 30 seconds",
+  "proxies_require_listening": true,
+  "results": [
+    {
+      "file": "/home/cport/Git/AuK/artifacts/instructions/input-background.wav",
+      "text": " The buzzers were triggered his muscles into complete relaxation.",
+      "seconds": 5.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.8401012420654297,
+      "speaker_window_cosines": [
+        0.8401012420654297
+      ],
+      "speaker_window_min_cosine": 0.8401012420654297,
+      "si_sdr_db_waveform_proxy": 14.973400926913804,
+      "evaluation_seconds": 8.96056498598773,
+      "paired_intelligibility": {
+        "stoi": 0.9047121112246743,
+        "estoi": 0.7364525912092885,
+        "assumption": "sample-aligned clean reference"
+      },
+      "boundary_discontinuity": {
+        "seams": 0,
+        "max_adjacent_difference_at_seam": null,
+        "global_adjacent_difference_p999": 0.3334108293056488,
+        "seam_to_p999_ratio": null,
+        "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+      },
+      "wer_vs_ground_truth": 0.3,
+      "known_silence_noise_reduction_db": 0.0
+    },
+    {
+      "file": "/home/cport/Git/AuK/artifacts/instructions/output/background.wav",
+      "text": " The buzzers were triggered his muscles into complete relaxation.",
+      "seconds": 5.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.7890745401382446,
+      "speaker_window_cosines": [
+        0.7890745401382446
+      ],
+      "speaker_window_min_cosine": 0.7890745401382446,
+      "si_sdr_db_waveform_proxy": 9.779732568662684,
+      "evaluation_seconds": 8.518544099002611,
+      "paired_intelligibility": {
+        "stoi": 0.9412703367221913,
+        "estoi": 0.8724215157463432,
+        "assumption": "sample-aligned clean reference"
+      },
+      "boundary_discontinuity": {
+        "seams": 0,
+        "max_adjacent_difference_at_seam": null,
+        "global_adjacent_difference_p999": 0.2869064509868622,
+        "seam_to_p999_ratio": null,
+        "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+      },
+      "wer_vs_ground_truth": 0.3,
+      "wer_vs_input_asr": 0.0,
+      "known_silence_noise_reduction_db": 17.182653107372957
+    }
+  ]
+}

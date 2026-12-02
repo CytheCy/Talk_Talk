@@ -1,0 +1,82 @@
+{
+  "seed": 179,
+  "devices": {
+    "qwen_audio_tower": "Vulkan0",
+    "qwen_language_and_fusion": "Vulkan0",
+    "generator": "Vulkan0",
+    "vae_decoder": "Vulkan0",
+    "vae_encoder": [
+      {
+        "stage": 0,
+        "device": "GPU"
+      },
+      {
+        "stage": 2,
+        "device": "GPU"
+      },
+      {
+        "stage": 3,
+        "device": "GPU"
+      },
+      {
+        "stage": 5,
+        "device": "GPU"
+      },
+      {
+        "stage": 6,
+        "device": "GPU"
+      },
+      {
+        "stage": 8,
+        "device": "GPU"
+      },
+      {
+        "stage": 9,
+        "device": "GPU"
+      },
+      {
+        "stage": 11,
+        "device": "GPU"
+      },
+      {
+        "stage": 12,
+        "device": "GPU"
+      },
+      {
+        "stage": 14,
+        "device": "GPU"
+      },
+      {
+        "stage": 15,
+        "device": "GPU"
+      },
+      {
+        "stage": 17,
+        "device": "NPU"
+      },
+      {
+        "stage": 18,
+        "device": "NPU"
+      },
+      {
+        "stage": 20,
+        "device": "NPU"
+      }
+    ]
+  },
+  "inference_seconds": 11.636085908045061,
+  "encoder_seconds": 0.26505741899018176,
+  "backend": "vulkan",
+  "weight_format": "generator_Q8_0_qwen_Q8_0",
+  "rng": "torch_cpu",
+  "audio_sha256": "fe5075af9eeca43934bf3372b1c60293a8fa18309d8b9ba222cea8b669fd6710",
+  "component_seconds": {
+    "audio_preprocess_cpu": 0.009230457,
+    "qwen_audio_tower": 0.463551142,
+    "reference_resample_cpu": 7.0723e-05,
+    "qwen_language_and_fusion": 1.030529259,
+    "generator": 6.906543899,
+    "vae_decoder": 3.144662853,
+    "vae_encoder_external": 0.26505741899018176
+  }
+}

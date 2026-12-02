@@ -1,5 +1,25 @@
 #!/usr/bin/env bash
 set -euo pipefail
-auk_root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+auk_script=$(realpath -- "${BASH_SOURCE[0]}")
+auk_root=$(dirname -- "$auk_script")
 export PYTHONPATH="$auk_root${PYTHONPATH:+:$PYTHONPATH}"
-exec scripts/with-hardware.sh .venv/bin/python -m auk_local "$@"
+# Help and downloads do not submit hardware work and must remain available while
+# an edit owns the shared-memory lock. Preserve the caller's working directory.
+auk_command=''
+auk_skip_next=0
+auk_help=0
+for auk_argument in "$@"; do
+    if [[ $auk_argument == --help || $auk_argument == -h ]]; then auk_help=1; fi
+done
+for auk_argument in "$@"; do
+    if (( auk_skip_next )); then auk_skip_next=0; continue; fi
+    case "$auk_argument" in
+        --config) auk_skip_next=1 ;;
+        --*) ;;
+        *) auk_command=$auk_argument; break ;;
+    esac
+done
+if (( auk_help )) || [[ -z $auk_command || $auk_command == download-models || $auk_command == verify-models || $auk_command == denoise ]]; then
+    exec "$auk_root/.venv/bin/python" -m auk_local "$@"
+fi
+exec "$auk_root/scripts/with-hardware.sh" "$auk_root/.venv/bin/python" -m auk_local "$@"

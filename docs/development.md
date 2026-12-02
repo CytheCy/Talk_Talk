@@ -1,5 +1,8 @@
 # Local implementation development log
 
+<!-- current-status-begin -->
+Current verified state (2026-12-01). Local trained AuK editing runs on the Intel NPU and integrated GPU. The compact hybrid has completed and been evaluated through 15 minutes, and cancellation and resume pass. Thirty-minute validation is running. Subjective seam and audio acceptance, broad instruction reliability, and reliable word preservation on all fixtures remain open.
+<!-- current-status-end -->
 2026-12-01. Work is in progress; final acceptance has not been reached.
 
 ## Hardware repair
@@ -103,3 +106,68 @@ Post-repair 15-second English edit, F16 generator + Q8 Qwen, trained GPU/NPU enc
 Whole-system memory during the 15-second run peaked at 17.19 GiB, while process-tree RSS peaked at only 2.35 GiB; RSS substantially understates UMA GPU memory. Swap occupancy increased by 778 MiB in this cold run. Lower-memory quantized generator validation remains necessary; no swapping-free claim is made. Kernel telemetry has now been implemented using NPU `npu_busy_time_us` and per-client DRM engine nanoseconds, following the [kernel NPU ABI](https://kernel.org/doc/html/v7.2/admin-guide/abi-testing.html) and [DRM usage statistics ABI](https://docs.kernel.org/6.14/gpu/drm-usage-stats.html). Missing counters stay null; shared DRM descriptors are deduplicated, and NPU utilization is explicitly device-wide. Twelve unit tests pass.
 
 A real corpus evaluation sequence for 5/15/30/60 seconds is running with original 16 kHz rate restoration, human transcripts, controlled added noise, exact duration checks, offline ASR, speaker embeddings, whole-system memory guards, and actual hardware counters. Results beyond those completed must not be inferred from the prepared fixtures.
+
+## Current application and longer validation
+
+The default is now the compact Vulkan/NPU hybrid: Q8 generator and Q8 Qwen, GPU/NPU encoder, GPU decoder. A held-out 15-second controlled-noise comparison preserves the normalized human transcript in both F16 and Q8 runs. F16 speaker cosine 0.91496 versus Q8 0.91423; measured application times 75.28 versus 59.74 seconds; memory pressure peaks 17.14 versus 15.15 GiB. These were observational runs on a working laptop. The original CPU and OpenVINO FP32 paths remain selectable. CPU profile selection automatically chooses reference quality; explicitly incompatible selections fail before loading models.
+
+The CLI now delegates to a reusable `edit_file` API with progress callbacks, cancellation events, atomic publication, and CRC-protected recovery. CPU cancellation checks run between major components; native polling checks every 200 ms. Trained weights are released explicitly between API calls. Pending stale native WAVs are removed before launch so they cannot be mistaken for new results. Completed-recording resume avoids initializing trained models. Tests include cancellation/recovery, completed native-cache reuse, rate/duration preservation, caller-directory and symlink launch, help during an active edit, payload corruption, and stale native output handling.
+
+`verify-models` verifies all selected LFS SHA-256 payloads and small-file Git blob hashes against committed official metadata. All 24 selected original/F16-GGUF assets pass full verification. Source, patch, contract, and binary hashes are recorded for native builds; changed binaries or patches require rebuilding. Model/IR file signatures invalidate recovery after asset changes. Synthetic `benchmark` and trained `benchmark-audio` are separate commands. Per-component native timings and observed-chunk ETA are exposed as machine-readable fields.
+
+The matched five-second trained benchmark measured CPU 80.00 s, GPU 34.68 s, and NPU/GPU hybrid 32.65 s of supervised process time (2.45x versus CPU in this sequence). CPU quality evaluation was concurrently active; these are observational performance measurements, not isolated laboratory comparisons. This does not establish a statistically significant difference between GPU and hybrid. CPU had the lowest memory-pressure reading (8.31 GiB); GPU/hybrid were about 14.5–14.6 GiB. Full telemetry retains physical nonfree RAM, reclaimable cache, MemAvailable-derived pressure, RSS, swap, and hardware counters separately. Cold process starts include persistent filesystem/compiler/shader caches; multi-chunk recordings provide subsequent inference measurements.
+
+| Controlled-noise recording | Generator | Edit seconds | Input / output transcript WER | Input / output speaker cosine | Known-silence reduction |
+|---|---|---:|---:|---:|---:|
+| 5 s | Q8 | 22.41 | 10% / 30% | 0.849 / 0.813 | 32.4 dB |
+| 15 s | Q8 | 59.74 | 0% / 0% | 0.891 / 0.914 | 23.1 dB |
+| 30 s | F16 | 140.97 | 1.35% / 0% | 0.906 / 0.927 | 19.7 dB |
+| 60 s | F16 | 231.60 | 6% / 4% | 0.924 / 0.939 | 12.8 dB |
+| 300 s | F16 | 1085.60 | 18.41% / 11.16% | 0.927 / 0.934 | 19.4 dB |
+
+The difficult five-second CPU reference also has 30% transcript WER and speaker cosine 0.812, supporting an intrinsic model weakness on that fixture. ASR is an imperfect proxy, including proper-name errors on the longer LibriSpeech material; all source, human transcripts, recognizer output, and generated audio are retained. Exact sample counts and original 16 kHz rate pass through five minutes. The five-minute run completed 67 real neural windows with persistent model reuse. It uses 42 complete unique utterances of one real speaker plus documented synthetic noise; longer prepared fixtures repeat source utterances and are explicitly labelled.
+
+Paired STOI/ESTOI were added using pinned pystoi 0.4.1 with a SHA-256-verified wheel. On 30 seconds, STOI 0.9440 -> 0.9554 and ESTOI 0.8382 -> 0.9036; on five minutes, STOI 0.9339 -> 0.9496 and ESTOI 0.8273 -> 0.8985. These assume aligned clean references. Boundary derivative screening is a click-risk proxy, not a listening judgment. Speaker evaluation uses bounded consecutive windows up to 30 seconds and retains local similarity scores. ASR and editing time are reported separately. Fifteen-minute actual editing is in progress, not yet accepted.
+
+## Instruction and complementary-processing results
+
+Eight instruction smoke tests execute the trained NPU encoder and Vulkan Qwen/generator/decoder with identical seed 42 on controlled single-speaker cues: broadband noise, simulated HVAC hum, simulated passing low-frequency noise, synthetic reflections, voice isolation, clarity, studio enhancement, and short impacts. The synthetic labels must not be presented as validation on real HVAC, traffic, or room recordings. Results in `artifacts/instructions/`: most specific instructions do not consistently improve noise or voice preservation on this difficult short fixture. Filler-word removal and pause shortening remain unsupported, with no demonstrated native or complementary content-editing implementation. Generic enhancement cannot be advertised as universally reliable.
+
+Optional original-phase masking is explicitly complementary to AuK. On the difficult five-second clip, strength 0.8 improves speaker cosine to 0.865 and reduces known-silence noise by 13.1 dB, but WER remains 30%. It is not enabled by default.
+
+Official RNNoise was obtained at revision `70f1d256acd4b34a572f999a05c87bf00b67730d`, with the trained model hash pinned by upstream (`0a8755...e8b37`). The complete source/model hashes are in `scripts/rnnoise.lock.json`. Autotools are absent; a small CMake build mirrors the upstream library source set and SSE4.1/AVX2 runtime-dispatch flags, avoiding system package installation. The original architecture and distributed trained weights are unchanged. The library and BSD license install into `.local/rnnoise`, with binary provenance checks.
+
+`auk-local denoise` is a separate CPU RNNoise operation, with `native_auk=false` and `instruction_guided=false`; it is never selected as an AuK fallback. The pinned algorithm has 20 ms delay, compensated with flushing and cropping; real speech cross-correlation has zero residual sample lag. Full-strength RNNoise worsens the difficult fixture's speaker and ASR scores despite improving STOI. A conservative original/denoised mix is being validated: 70% denoised on five seconds keeps input WER at 10%, improves speaker cosine from 0.849 to 0.862, and reduces known-silence noise by 10.5 dB. Its 15-second evaluation is pending. This remains an optional alternative, not a native AuK quality claim.
+
+## More trained NPU computation
+
+The original first generator audio-stream SwiGLU FFN (14,155,776 trained weight elements; real input [1,500,1536]) converts and executes completely on NPU. Relative L2 0.000341 versus original PyTorch, five repeated finite executions, about 14.2–15.2 ms warm, compilation 0.80 s. A separate NPU-linear/CPU-FP32-SwiGLU partition also passes (0.000312) but takes about 27–34 ms. These timings were measured alongside other system work. The complete FFN is the better candidate; no CPU fallback or removed layers were used. This does not establish complete generator or audio equivalence.
+
+An experimental factory maps all 40 original SwiGLU FFNs to NPU while preserving original CPU projections, attention, normalization, and sampling. Pointwise FFNs permit exact row padding to static buckets, trimming before attention; a unit test verifies the padding equivalence. Original CPU FFN weights are released after compiling FP16-derived graphs; compiled input buffers and a bounded model cache are reused. This factory is not exposed as a supported CLI component until full-generator and audio gates pass. Its hardware validation is queued after the long recording tests.
+
+## Trained architecture and placement inventory
+
+Stored element counts include checkpoint buffers and weight-normalization representations; they are not independent-parameter counts. Source inventory is `artifacts/model-metadata/parameter-summary.json`.
+
+| Component | Actual five-second tensors | Source storage | Selected execution / constraints |
+|---|---|---|---|
+| Resampling, log-mel, tokenization | 16/24 kHz waveform; 128 mel bins, 500 active 10 ms frames | No trained weights | CPU preprocessing; original math and fixed sample accounting |
+| Qwen audio tower | active features -> 125 audio tokens of width 2048 | 637.7M BF16 elements, 1.275 GB | Vulkan Q8; original CPU BF16 reference; 32 layers, width 1280, 20 heads |
+| Qwen language backbone | multimodal tokens -> 37 hidden states, width 2048 | 3.086B BF16 elements, 6.172 GB | Vulkan Q8; CPU BF16 reference; 36 layers, 16 heads, FF width 11008 |
+| Learned layer fusion | 36 per-layer-normalized hidden states -> [1,S,2048], S=168 on the long-instruction fixture | 36 weights and one scale inside Flash checkpoint | Same trained fusion in CPU reference and Vulkan; complete-tensor BF16/F32 discrepancy measured |
+| VAE encoder | [1,1,120000] -> [1,128,250] posterior statistics -> normalized [1,250,64] | 32.31M stored F32 elements, 129.25 MB | Early GPU FP32, final NPU stages FP16; full NPU FP16 accuracy rejected |
+| Flow generator | target/ref each [1,250,64]; audio stream [1,500,1536], text [1,S,1536], joint [1,S+500,1536] | Flash checkpoint 1.531B stored F32 elements, 6.122 GB | Ten double-stream plus twenty single-stream blocks; four fixed Euler steps, no CFG; default Vulkan Q8, F16 optional, GPU FP32 reference partitions |
+| VAE decoder / vocal reconstruction | normalized [1,250,64] -> [1,64,250] -> [1,1,120000] | Remaining VAE trained decoder and filter buffers; complete VAE 159.3M F32 elements, 637.2 MB | Vulkan, same-latent error 0.001212 vs original CPU; no separate Qwen Talker/vocoder participates |
+| Long-file orchestration | five-second padded windows, 0.5-second overlap, original rate and sample count restored | No trained weights | Sequential persistent sessions, checksum recovery, normalized overlap-add |
+
+Qwen visual, Talker, and token-to-wave networks in the original package are unused by AuK's actual inference route. They are excluded from the converted active Qwen bundle, preserving every active trained layer. The published Q8 combination is 6.0822 GiB of weights; F16 generator raises that to 7.4063 GiB before runtime allocations. NPU unbounded dynamic graphs fail in the capability suite, so trained NPU paths use static padded tensors. Full-generator FP16 OpenVINO execution and trained INT4 encoder compression failed accuracy/finite-output gates and remain disabled. The most precise verified accelerated generator remains the OpenVINO FP32 partition; the compact Vulkan path is the best measured short-fixture speed/memory tradeoff.
+
+## Fifteen-minute qualification and trained NPU generator partition
+
+The compact hybrid completed all 200 chunks of a 900-second recording in 2431 seconds (2.70 times the recording duration). Output length, original sample rate and finiteness passed. Peak system memory pressure was 16.53 GiB, and swap occupancy grew by 0.87 GiB. Full-recording ASR WER improved from 19.68% to 11.49%, speaker cosine from 0.9248 to 0.9354, and STOI from 0.9385 to 0.9524. This fixture repeats some original utterances. A 30-minute execution test has started, with timestamped ASR samples planned for its beginning, middle and end.
+
+The current-default 15-second cancellation test returned exit 130 and resumed successfully. The first completed chunk retained its original checksum and timestamp. Completed output reuse took 5.73 seconds including process overhead.
+
+All 40 trained generator FFNs executed on Intel NPU inside the original PyTorch generator forward. Four repeated outputs passed, with relative L2 0.000296 against the original fixture and the last two forwards taking 4.06 and 4.31 seconds. The experimental assignment is `--gpu-backend openvino --quality reference --component generator=NPU`. It assigns trained FFNs to NPU and explicitly keeps the rest of the generator on CPU. End-to-end validation of this assignment is running. The Vulkan hybrid remains the default.
+
+The optional RNNoise command defaults to a 40% denoised mix. At that setting the five- and fifteen-second fixtures retained their input ASR word error rates and showed about 4.4 dB noise reduction in known silent regions. Stronger suppression reduced speaker similarity on the fifteen-second fixture.

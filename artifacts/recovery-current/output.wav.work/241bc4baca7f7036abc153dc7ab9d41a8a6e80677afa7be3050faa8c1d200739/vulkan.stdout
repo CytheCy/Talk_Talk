@@ -1,0 +1,16 @@
+family=auk
+task=gen
+mode=offline
+request_index=0
+request_id=000001
+[TIMING] request.000001.wall_ms 18279.8
+audio_out=/home/cport/Git/AuK/artifacts/recovery-current/output.wav.work/241bc4baca7f7036abc153dc7ab9d41a8a6e80677afa7be3050faa8c1d200739/vulkan-output/000001.wav
+request_index=1
+request_id=000002
+[TIMING] request.000002.wall_ms 11646.4
+audio_out=/home/cport/Git/AuK/artifacts/recovery-current/output.wav.work/241bc4baca7f7036abc153dc7ab9d41a8a6e80677afa7be3050faa8c1d200739/vulkan-output/000002.wav
+request_index=2
+request_id=000003
+[TIMING] request.000003.wall_ms 11568.9
+audio_out=/home/cport/Git/AuK/artifacts/recovery-current/output.wav.work/241bc4baca7f7036abc153dc7ab9d41a8a6e80677afa7be3050faa8c1d200739/vulkan-output/000003.wav
+batch_manifest_out=/home/cport/Git/AuK/artifacts/recovery-current/output.wav.work/241bc4baca7f7036abc153dc7ab9d41a8a6e80677afa7be3050faa8c1d200739/vulkan-manifest.json

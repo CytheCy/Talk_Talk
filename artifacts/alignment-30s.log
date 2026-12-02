@@ -1,0 +1,36 @@
+[
+  {
+    "file": "artifacts/evaluation/input-30s.wav",
+    "seconds": 30.0,
+    "duration_error_seconds": 0.0,
+    "paired": {
+      "stoi": 0.9439928985887776,
+      "estoi": 0.8381508590567724,
+      "assumption": "sample-aligned clean reference"
+    },
+    "boundaries": {
+      "seams": 6,
+      "max_adjacent_difference_at_seam": 0.030706074088811874,
+      "global_adjacent_difference_p999": 0.44206246733665466,
+      "seam_to_p999_ratio": 0.06946093589067459,
+      "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+    }
+  },
+  {
+    "file": "artifacts/recordings-hybrid-vulkan-balanced/output-30s.wav",
+    "seconds": 30.0,
+    "duration_error_seconds": 0.0,
+    "paired": {
+      "stoi": 0.955414567105834,
+      "estoi": 0.9036000378750516,
+      "assumption": "sample-aligned clean reference"
+    },
+    "boundaries": {
+      "seams": 6,
+      "max_adjacent_difference_at_seam": 0.017120361328125,
+      "global_adjacent_difference_p999": 0.2739868760108948,
+      "seam_to_p999_ratio": 0.062486063688993454,
+      "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+    }
+  }
+]

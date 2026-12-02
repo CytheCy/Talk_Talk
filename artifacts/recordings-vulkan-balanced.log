@@ -1,3 +1,8 @@
 {"event": "recording_started", "seconds": 5}
 {"event": "recording_complete", "seconds": 5, "duration_and_finiteness_passed": true}
 {"event": "recording_started", "seconds": 15}
+{"event": "recording_complete", "seconds": 15, "duration_and_finiteness_passed": true}
+{"event": "recording_started", "seconds": 30}
+{"event": "recording_complete", "seconds": 30, "duration_and_finiteness_passed": true}
+{"event": "recording_started", "seconds": 60}
+{"event": "recording_complete", "seconds": 60, "duration_and_finiteness_passed": true}

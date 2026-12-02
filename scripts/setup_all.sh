@@ -6,6 +6,9 @@ scripts/setup_python.sh
 python3 scripts/setup_hardware.py npu
 python3 scripts/setup_hardware.py gpu
 .venv/bin/python scripts/download_models.py
+.venv/bin/python scripts/download_gguf.py --quality balanced
+.venv/bin/python -m auk_local verify-models --format all --quality balanced
+.venv/bin/python scripts/setup_vulkan.py
 for auk_device in CPU GPU NPU; do
     scripts/with-hardware.sh .venv/bin/python scripts/probe_runtime.py --device "$auk_device"
 done

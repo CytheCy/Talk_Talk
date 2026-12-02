@@ -1,0 +1,6 @@
+{"event": "rnnoise_progress", "completed_frames": 100, "total_frames": 502, "elapsed_seconds": 0.019564311020076275, "estimated_remaining_seconds": 0.07864853030070662, "device": "CPU", "native_auk": false}
+{"event": "rnnoise_progress", "completed_frames": 200, "total_frames": 502, "elapsed_seconds": 0.03198120801243931, "estimated_remaining_seconds": 0.04829162409878336, "device": "CPU", "native_auk": false}
+{"event": "rnnoise_progress", "completed_frames": 300, "total_frames": 502, "elapsed_seconds": 0.04340936499647796, "estimated_remaining_seconds": 0.029228972430961828, "device": "CPU", "native_auk": false}
+{"event": "rnnoise_progress", "completed_frames": 400, "total_frames": 502, "elapsed_seconds": 0.05497414502315223, "estimated_remaining_seconds": 0.014018406980903819, "device": "CPU", "native_auk": false}
+{"event": "rnnoise_progress", "completed_frames": 500, "total_frames": 502, "elapsed_seconds": 0.06579464999958873, "estimated_remaining_seconds": 0.0002631785999983549, "device": "CPU", "native_auk": false}
+{"event": "rnnoise_progress", "completed_frames": 502, "total_frames": 502, "elapsed_seconds": 0.06605699198553339, "estimated_remaining_seconds": 0.0, "device": "CPU", "native_auk": false}

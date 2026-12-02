@@ -1,0 +1,166 @@
+{
+  "device": "hybrid",
+  "gpu_backend": "vulkan",
+  "quality": "balanced",
+  "results": [
+    {
+      "seconds": 300,
+      "duration_and_finiteness_passed": true,
+      "actual_devices": {
+        "qwen_audio_tower": "Vulkan0",
+        "qwen_language_and_fusion": "Vulkan0",
+        "generator": "Vulkan0",
+        "vae_decoder": "Vulkan0",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "total_seconds": 1085.5562505439739,
+      "real_time_factor": 3.6185208351465796,
+      "process_seconds": 1123.7844135790074,
+      "peak_system_used_bytes": 17956220928,
+      "peak_process_rss_bytes": 1521459200,
+      "swap_growth_bytes": 667557888,
+      "source_utterances_repeated": false,
+      "quality": {
+        "evaluation_devices": {
+          "asr": "CPU",
+          "speaker": "CPU"
+        },
+        "speaker_aggregation": "mean of normalized embeddings in consecutive windows up to 30 seconds",
+        "proxies_require_listening": true,
+        "results": [
+          {
+            "file": "/home/cport/Git/AuK/artifacts/evaluation/input-300s.wav",
+            "text": " Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel. Nor is Mr. Quilter's manner less interesting than his matter. He tells us that at this festive season of the year, with Christmas and roast beef looming before us, symbolies drawn from eating and its results occur most readily to the mind. He has grave doubts whether Sir Frederick Layton's work is really Greek after all, and can discover in it but little of walkie-ithica. Linnell's pictures are a sort of up-guards-and-atom paintings, and Mason's exquisite idles are as national as a jingle poem. Mr. Birkut Foster's landscapes smile at one much in the same way that Mr. Karker used to flash his teeth. And Mr. John Collier gives his sitter a cheerful slap in the back. Before he says, like a shampoo and a Turkish bath, next man, it is obviously unnecessary for us to point out how luminous these criticisms are, how delicate in expression. On the general principles of art, Mr. Quilter writes with equal lucidity. Painting, he tells us, is of a different quality to mathematics, and finish in art is adding more fact. As for etchings, they are of two kinds, British and foreign. He laments most bitterly the divorce that has been made between decorative art and what we usually call pictures, makes a customary appeal to the last judgment and reminds us that in the great days of art Michelangelo was the furnishing upholsterer near the fire, and the ornaments Fred brought home from India on the mantle board. In fact, he is quite severe on Mr. Ruskin for not recognizing that a picture should denote the frailty of man, and remarks with pleasing courtesy and close to this grace that many faces of feeling, only, unfortunately, his own work never does get good. Mr. Quilter has missed his chance, for he has failed even to make himself the Tupper of Painting, by Harry Quilter M.A. Because he was sleeping instead of conquering, the lovely rose princess has become a fiddle without a bow, while poor Shaggy sits there, a cooing dove. He has gone, and gone for good, answered Polychrome, who had managed to squeeze into the room beside the dragon, and sleeps very steadily, replied the new king. I hope he doesn't work too hard, said Shaggy. He doesn't work at all. In fact, there's nothing he can do in these dominions as well as our gnomes whose numbers are so great that it worries us to keep them all busy. Not exactly, returned Calico. Where is my brother now? inquired Shaggy. In the metal forest. Where is that? The metal forest is in the great domed cavern, the largest in all our dominions, replied Calico. Calico hesitated. However, if we look sharp, we may be able to discover one of these secret ways. Oh no, I'm quite sure he didn't. That's funny, remarked Betsy thoughtfully. I don't believe Anne knew any magic, or she'd have worked it before. I do not know, confessed Shaggy. True, agreed Calico. Calico went to the big gong and pounded on it just as Ruggedo used to do, but no one answered the summons. Having returned to the Royal Cavern, Calico first pounded the gong and then sat in the throne, wearing Ruggedo's discarded ruby crown and holding in his hand the scepter which Ruggado had so often thrown at his head. A man said to the universe, Sir, I exist. Sweat covered Brion's body, trickling into the titling cloth that was the only garment he wore.",
+            "seconds": 300.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.9265809059143066,
+            "speaker_window_cosines": [
+              0.9113088846206665,
+              0.915427029132843,
+              0.9009405970573425,
+              0.9210916757583618,
+              0.9034326672554016,
+              0.9170820713043213,
+              0.9254373908042908,
+              0.9194657802581787,
+              0.9327098727226257,
+              0.9173650145530701
+            ],
+            "speaker_window_min_cosine": 0.9009405970573425,
+            "si_sdr_db_waveform_proxy": 14.999676790730437,
+            "evaluation_seconds": 310.4009457640059,
+            "paired_intelligibility": {
+              "stoi": 0.9338576738300916,
+              "estoi": 0.8273194121177596,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 66,
+              "max_adjacent_difference_at_seam": 0.4859182834625244,
+              "global_adjacent_difference_p999": 0.3859151601791382,
+              "seam_to_p999_ratio": 1.2591323852539062,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.18410041841004185,
+            "known_silence_noise_reduction_db": 0.0
+          },
+          {
+            "file": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-300s.wav",
+            "text": " Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel. Nor is Mr. Quilter's manner less interesting than his matter. He tells us that at this festive season of the year, with Christmas and roast beef looming before us, similes drawn from eating and its results occur most readily to the mind. He has grave doubts whether Sir Frederick Layton's work is really Greek after all, and can discover in it but little of rocky Ithaca. Linnell's pictures are a sort of up-guards-and-atom paintings, and Mason's exquisite idles are as national as a jingle poem. Mr. Bir Birket Foster's landscapes smile at one much in the same way that Mr. Karker used to flash his teeth. And Mr. John Collier gives his sitter a cheerful slap in the back, before he says, like a shampoo wearing a Turkish bath, next man, it is obviously unnecessary for us to point out how luminous these criticisms are, how delicate in expression. Under general principles of art, Mr. Quilter writes with equal lucidity. Painting, he tells us, is of a different quality to mathematics, and finish in art is adding more fact. As for etchings, they are of two kinds, British and foreign. He laments most bitterly the divorce that has been made between decorative art and what we usually call pictures, makes a customary appeal to the last judgment and reminds us that in the great days of art Michelangelo was the furnishing upholsterer near the fire, and the ornaments Fred brought home from India on the mantle-board. In fact, he is quite severe on Mr. Ruskin for not recognizing that a picture should denote the frailty of man, and remarks with pleasing courtesy and felicitous grace that many phases of feeling, only, unfortunately, his own work never does get good. Mr. Quilter has missed his chance, for he has failed even to make himself the tupper of painting. and had witnessed the occurrences with much interest. I have remained a prisoner only because I wished to be one. And with this he stepped forward and burst the stout chains as easily as if they had been threads. The little girl had been asleep, but she heard the raps and opened the door. The king has fled the disgrace and your friends are asking for you. I begged Ruggado a long ago to send him away, but he would not do so. I also offered to help your brother to escape, but he would not go. He eats and sleeps very steadily, replied the new king. I hope he doesn't work too hard, said Shaggy. He doesn't work at all. In fact, there's nothing he can do in these dominions as well as our gnomes whose numbers are so great that it worries us to keep them all busy. Not exactly, returned Calico. Where is my brother now? inquired Shaggy. In the metal forest. Where is that? The metal forest is in the great domed cavern, the largest in all our dominions, replied Calico. Calico hesitated. However, if we look sharp, we may be able to discover one of these secret ways. Oh, no, I'm quite sure he didn't. That's funny, remarked Betsy thoughtfully. I don't believe Anne knew any magic, or she'd have worked it before. I do not know, confessed Shaggy. True, agreed Calico. Calico went to the big gong and pounded on it just as Ruggedo used to do, but no one answered the summons. Having returned to the royal cavern, Calico first pounded the gong and then sat in the throne, wearing Ruggedo's discarded ruby crown and holding in his hand the scepter which Ruggedo had so often thrown at his head. A man said to the universe, Sir, I exist. Sweat covered Brion's body, trickling into the titling cloth that was the only garment he wore.",
+            "seconds": 300.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.934039831161499,
+            "speaker_window_cosines": [
+              0.9256072044372559,
+              0.932084321975708,
+              0.9331836700439453,
+              0.9459258317947388,
+              0.9318060874938965,
+              0.890752375125885,
+              0.9190314412117004,
+              0.9120334982872009,
+              0.8926120400428772,
+              0.9005577564239502
+            ],
+            "speaker_window_min_cosine": 0.890752375125885,
+            "si_sdr_db_waveform_proxy": 8.05454408983521,
+            "evaluation_seconds": 420.40594811798655,
+            "paired_intelligibility": {
+              "stoi": 0.9496262548550298,
+              "estoi": 0.8984925485586812,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 66,
+              "max_adjacent_difference_at_seam": 0.071990966796875,
+              "global_adjacent_difference_p999": 0.259429931640625,
+              "seam_to_p999_ratio": 0.2774967551231384,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.11157601115760112,
+            "wer_vs_input_asr": 0.1680129240710824,
+            "known_silence_noise_reduction_db": 19.353060772557164
+          }
+        ]
+      },
+      "subjective_listening_accepted": false
+    }
+  ]
+}

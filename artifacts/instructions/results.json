@@ -1,0 +1,1105 @@
+{
+  "results": [
+    {
+      "name": "background",
+      "instruction": "Remove background noise. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+      "cue": "simulated colored broadband noise",
+      "encoder_seconds": 0.34840453500510193,
+      "devices": {
+        "qwen_audio_tower": "Vulkan0",
+        "qwen_language_and_fusion": "Vulkan0",
+        "generator": "Vulkan0",
+        "vae_decoder": "Vulkan0",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "seed": 42,
+      "quality": {
+        "evaluation_devices": {
+          "asr": "CPU",
+          "speaker": "CPU"
+        },
+        "speaker_aggregation": "mean of normalized embeddings in consecutive windows up to 30 seconds",
+        "proxies_require_listening": true,
+        "results": [
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/input-background.wav",
+            "text": " The buzzers were triggered his muscles into complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.8401012420654297,
+            "speaker_window_cosines": [
+              0.8401012420654297
+            ],
+            "speaker_window_min_cosine": 0.8401012420654297,
+            "si_sdr_db_waveform_proxy": 14.973400926913804,
+            "evaluation_seconds": 8.96056498598773,
+            "paired_intelligibility": {
+              "stoi": 0.9047121112246743,
+              "estoi": 0.7364525912092885,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.3334108293056488,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.3,
+            "known_silence_noise_reduction_db": 0.0
+          },
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/output/background.wav",
+            "text": " The buzzers were triggered his muscles into complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.7890745401382446,
+            "speaker_window_cosines": [
+              0.7890745401382446
+            ],
+            "speaker_window_min_cosine": 0.7890745401382446,
+            "si_sdr_db_waveform_proxy": 9.779732568662684,
+            "evaluation_seconds": 8.518544099002611,
+            "paired_intelligibility": {
+              "stoi": 0.9412703367221913,
+              "estoi": 0.8724215157463432,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.2869064509868622,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.3,
+            "wer_vs_input_asr": 0.0,
+            "known_silence_noise_reduction_db": 17.182653107372957
+          }
+        ]
+      },
+      "reliability": "single_synthetic_fixture_only"
+    },
+    {
+      "name": "air-conditioner",
+      "instruction": "Remove air conditioner noise. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+      "cue": "simulated broadband noise plus 100/200 Hz hum; no real HVAC recording",
+      "encoder_seconds": 0.2575990140030626,
+      "devices": {
+        "qwen_audio_tower": "Vulkan0",
+        "qwen_language_and_fusion": "Vulkan0",
+        "generator": "Vulkan0",
+        "vae_decoder": "Vulkan0",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "seed": 42,
+      "quality": {
+        "evaluation_devices": {
+          "asr": "CPU",
+          "speaker": "CPU"
+        },
+        "speaker_aggregation": "mean of normalized embeddings in consecutive windows up to 30 seconds",
+        "proxies_require_listening": true,
+        "results": [
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/input-air-conditioner.wav",
+            "text": " The buzzers were triggered his muscles into complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.9423390626907349,
+            "speaker_window_cosines": [
+              0.9423390626907349
+            ],
+            "speaker_window_min_cosine": 0.9423390626907349,
+            "si_sdr_db_waveform_proxy": 14.933646558004503,
+            "evaluation_seconds": 8.618330522003816,
+            "paired_intelligibility": {
+              "stoi": 0.986700791730098,
+              "estoi": 0.9603791091762445,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.3390668034553528,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.3,
+            "known_silence_noise_reduction_db": 0.0
+          },
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/output/air-conditioner.wav",
+            "text": " The buzzers were triggered his muscles into complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.877633273601532,
+            "speaker_window_cosines": [
+              0.877633273601532
+            ],
+            "speaker_window_min_cosine": 0.877633273601532,
+            "si_sdr_db_waveform_proxy": 8.947703325598678,
+            "evaluation_seconds": 8.911853468016488,
+            "paired_intelligibility": {
+              "stoi": 0.969781239740943,
+              "estoi": 0.9296507558051291,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.265285849571228,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.3,
+            "wer_vs_input_asr": 0.0,
+            "known_silence_noise_reduction_db": -1.6705724433921911
+          }
+        ]
+      },
+      "reliability": "single_synthetic_fixture_only"
+    },
+    {
+      "name": "passing-vehicle",
+      "instruction": "Remove passing vehicle noise. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+      "cue": "simulated lowpass passing envelope; no real vehicle recording",
+      "encoder_seconds": 0.2545874140050728,
+      "devices": {
+        "qwen_audio_tower": "Vulkan0",
+        "qwen_language_and_fusion": "Vulkan0",
+        "generator": "Vulkan0",
+        "vae_decoder": "Vulkan0",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "seed": 42,
+      "quality": {
+        "evaluation_devices": {
+          "asr": "CPU",
+          "speaker": "CPU"
+        },
+        "speaker_aggregation": "mean of normalized embeddings in consecutive windows up to 30 seconds",
+        "proxies_require_listening": true,
+        "results": [
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/input-passing-vehicle.wav",
+            "text": " The buzzers were triggered as muscles and complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.9373793005943298,
+            "speaker_window_cosines": [
+              0.9373793005943298
+            ],
+            "speaker_window_min_cosine": 0.9373793005943298,
+            "si_sdr_db_waveform_proxy": 14.961988715589152,
+            "evaluation_seconds": 8.677174340002239,
+            "paired_intelligibility": {
+              "stoi": 0.9181491930767133,
+              "estoi": 0.7817609274068655,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.3405740261077881,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.5,
+            "known_silence_noise_reduction_db": 0.0
+          },
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/output/passing-vehicle.wav",
+            "text": " The buzzers were triggered as muscles into complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.8699712157249451,
+            "speaker_window_cosines": [
+              0.8699712157249451
+            ],
+            "speaker_window_min_cosine": 0.8699712157249451,
+            "si_sdr_db_waveform_proxy": 9.538678008675003,
+            "evaluation_seconds": 8.588457967998693,
+            "paired_intelligibility": {
+              "stoi": 0.936955346223222,
+              "estoi": 0.8320883460753697,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.2593819499015808,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.4,
+            "wer_vs_input_asr": 0.1111111111111111,
+            "known_silence_noise_reduction_db": -5.363446939289718
+          }
+        ]
+      },
+      "reliability": "single_synthetic_fixture_only"
+    },
+    {
+      "name": "reverberation",
+      "instruction": "Reduce room reverberation. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+      "cue": "synthetic four-reflection room impulse response",
+      "encoder_seconds": 0.26157517099636607,
+      "devices": {
+        "qwen_audio_tower": "Vulkan0",
+        "qwen_language_and_fusion": "Vulkan0",
+        "generator": "Vulkan0",
+        "vae_decoder": "Vulkan0",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "seed": 42,
+      "quality": {
+        "evaluation_devices": {
+          "asr": "CPU",
+          "speaker": "CPU"
+        },
+        "speaker_aggregation": "mean of normalized embeddings in consecutive windows up to 30 seconds",
+        "proxies_require_listening": true,
+        "results": [
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/input-reverberation.wav",
+            "text": " The buzzers were triggered as muscles and complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.9311954975128174,
+            "speaker_window_cosines": [
+              0.9311954975128174
+            ],
+            "speaker_window_min_cosine": 0.9311954975128174,
+            "si_sdr_db_waveform_proxy": 8.156798844678338,
+            "evaluation_seconds": 9.214329237001948,
+            "paired_intelligibility": {
+              "stoi": 0.9464893580547427,
+              "estoi": 0.8523662145456082,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.356056809425354,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.5,
+            "known_silence_noise_reduction_db": 0.0
+          },
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/output/reverberation.wav",
+            "text": " The buzzers were triggered as muscles into complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.8625483512878418,
+            "speaker_window_cosines": [
+              0.8625483512878418
+            ],
+            "speaker_window_min_cosine": 0.8625483512878418,
+            "si_sdr_db_waveform_proxy": 5.679814640454515,
+            "evaluation_seconds": 8.473224538000068,
+            "paired_intelligibility": {
+              "stoi": 0.9236157654148924,
+              "estoi": 0.8128988951996049,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.2406495213508606,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.4,
+            "wer_vs_input_asr": 0.1111111111111111,
+            "known_silence_noise_reduction_db": -1.603525517377444
+          }
+        ]
+      },
+      "reliability": "single_synthetic_fixture_only"
+    },
+    {
+      "name": "voice-isolation",
+      "instruction": "Isolate the voice and remove other environmental sounds. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+      "cue": "one speaker plus colored noise; no second speaker",
+      "encoder_seconds": 0.25031943997601047,
+      "devices": {
+        "qwen_audio_tower": "Vulkan0",
+        "qwen_language_and_fusion": "Vulkan0",
+        "generator": "Vulkan0",
+        "vae_decoder": "Vulkan0",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "seed": 42,
+      "quality": {
+        "evaluation_devices": {
+          "asr": "CPU",
+          "speaker": "CPU"
+        },
+        "speaker_aggregation": "mean of normalized embeddings in consecutive windows up to 30 seconds",
+        "proxies_require_listening": true,
+        "results": [
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/input-voice-isolation.wav",
+            "text": " The buzzers were triggered his muscles into complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.8401012420654297,
+            "speaker_window_cosines": [
+              0.8401012420654297
+            ],
+            "speaker_window_min_cosine": 0.8401012420654297,
+            "si_sdr_db_waveform_proxy": 14.973400926913804,
+            "evaluation_seconds": 12.537741116975667,
+            "paired_intelligibility": {
+              "stoi": 0.9047121112246743,
+              "estoi": 0.7364525912092885,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.3334108293056488,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.3,
+            "known_silence_noise_reduction_db": 0.0
+          },
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/output/voice-isolation.wav",
+            "text": " The buzzers were triggered as muscles and complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.7598981857299805,
+            "speaker_window_cosines": [
+              0.7598981857299805
+            ],
+            "speaker_window_min_cosine": 0.7598981857299805,
+            "si_sdr_db_waveform_proxy": 8.94924156097552,
+            "evaluation_seconds": 9.26676718701492,
+            "paired_intelligibility": {
+              "stoi": 0.8844321447560988,
+              "estoi": 0.7012563212911023,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.2354874610900879,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.5,
+            "wer_vs_input_asr": 0.2222222222222222,
+            "known_silence_noise_reduction_db": -0.24043719688841528
+          }
+        ]
+      },
+      "reliability": "single_synthetic_fixture_only"
+    },
+    {
+      "name": "clarity",
+      "instruction": "Enhance speech clarity. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+      "cue": "colored broadband noise",
+      "encoder_seconds": 0.25509074798901565,
+      "devices": {
+        "qwen_audio_tower": "Vulkan0",
+        "qwen_language_and_fusion": "Vulkan0",
+        "generator": "Vulkan0",
+        "vae_decoder": "Vulkan0",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "seed": 42,
+      "quality": {
+        "evaluation_devices": {
+          "asr": "CPU",
+          "speaker": "CPU"
+        },
+        "speaker_aggregation": "mean of normalized embeddings in consecutive windows up to 30 seconds",
+        "proxies_require_listening": true,
+        "results": [
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/input-clarity.wav",
+            "text": " The buzzers were triggered his muscles into complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.8401012420654297,
+            "speaker_window_cosines": [
+              0.8401012420654297
+            ],
+            "speaker_window_min_cosine": 0.8401012420654297,
+            "si_sdr_db_waveform_proxy": 14.973400926913804,
+            "evaluation_seconds": 9.073392740014242,
+            "paired_intelligibility": {
+              "stoi": 0.9047121112246743,
+              "estoi": 0.7364525912092884,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.3334108293056488,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.3,
+            "known_silence_noise_reduction_db": 0.0
+          },
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/output/clarity.wav",
+            "text": " The buzzers were, triggered his muscles into complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.721663773059845,
+            "speaker_window_cosines": [
+              0.721663773059845
+            ],
+            "speaker_window_min_cosine": 0.721663773059845,
+            "si_sdr_db_waveform_proxy": 9.326953939061278,
+            "evaluation_seconds": 8.766424198984168,
+            "paired_intelligibility": {
+              "stoi": 0.923500651194268,
+              "estoi": 0.8068106898102001,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.2723916172981262,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.3,
+            "wer_vs_input_asr": 0.0,
+            "known_silence_noise_reduction_db": 9.541112328722072
+          }
+        ]
+      },
+      "reliability": "single_synthetic_fixture_only"
+    },
+    {
+      "name": "studio",
+      "instruction": "Enhance the vocal to studio quality. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+      "cue": "synthetic reflections plus colored noise",
+      "encoder_seconds": 0.256651529984083,
+      "devices": {
+        "qwen_audio_tower": "Vulkan0",
+        "qwen_language_and_fusion": "Vulkan0",
+        "generator": "Vulkan0",
+        "vae_decoder": "Vulkan0",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "seed": 42,
+      "quality": {
+        "evaluation_devices": {
+          "asr": "CPU",
+          "speaker": "CPU"
+        },
+        "speaker_aggregation": "mean of normalized embeddings in consecutive windows up to 30 seconds",
+        "proxies_require_listening": true,
+        "results": [
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/input-studio.wav",
+            "text": " The buzzers were triggered as muscles and complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.9160485863685608,
+            "speaker_window_cosines": [
+              0.9160485863685608
+            ],
+            "speaker_window_min_cosine": 0.9160485863685608,
+            "si_sdr_db_waveform_proxy": 8.146424482639894,
+            "evaluation_seconds": 8.413848048017826,
+            "paired_intelligibility": {
+              "stoi": 0.9447208771067618,
+              "estoi": 0.8472128631465504,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.35719090700149536,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.5,
+            "known_silence_noise_reduction_db": 0.0
+          },
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/output/studio.wav",
+            "text": " The buzzers were triggered as muscles into complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.8360301852226257,
+            "speaker_window_cosines": [
+              0.8360301852226257
+            ],
+            "speaker_window_min_cosine": 0.8360301852226257,
+            "si_sdr_db_waveform_proxy": 5.60049949138781,
+            "evaluation_seconds": 10.102476087980904,
+            "paired_intelligibility": {
+              "stoi": 0.9230952914739531,
+              "estoi": 0.809246561056513,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.3069652318954468,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.4,
+            "wer_vs_input_asr": 0.1111111111111111,
+            "known_silence_noise_reduction_db": 11.882392906946562
+          }
+        ]
+      },
+      "reliability": "single_synthetic_fixture_only"
+    },
+    {
+      "name": "environment",
+      "instruction": "Remove unwanted environmental sounds. Preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+      "cue": "synthetic short noise impacts plus colored background",
+      "encoder_seconds": 0.25398665701504797,
+      "devices": {
+        "qwen_audio_tower": "Vulkan0",
+        "qwen_language_and_fusion": "Vulkan0",
+        "generator": "Vulkan0",
+        "vae_decoder": "Vulkan0",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "seed": 42,
+      "quality": {
+        "evaluation_devices": {
+          "asr": "CPU",
+          "speaker": "CPU"
+        },
+        "speaker_aggregation": "mean of normalized embeddings in consecutive windows up to 30 seconds",
+        "proxies_require_listening": true,
+        "results": [
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/input-environment.wav",
+            "text": " The buzzers were triggered his muscles into complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.9325726628303528,
+            "speaker_window_cosines": [
+              0.9325726628303528
+            ],
+            "speaker_window_min_cosine": 0.9325726628303528,
+            "si_sdr_db_waveform_proxy": 16.652464022863196,
+            "evaluation_seconds": 8.82025639800122,
+            "paired_intelligibility": {
+              "stoi": 0.91931169043827,
+              "estoi": 0.8717858031367477,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.364815890789032,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.3,
+            "known_silence_noise_reduction_db": 0.0
+          },
+          {
+            "file": "/home/cport/Git/AuK/artifacts/instructions/output/environment.wav",
+            "text": " The buzzers were triggered his muscles into complete relaxation.",
+            "seconds": 5.0,
+            "finite": true,
+            "speaker_cosine_vs_clean": 0.8403507471084595,
+            "speaker_window_cosines": [
+              0.8403507471084595
+            ],
+            "speaker_window_min_cosine": 0.8403507471084595,
+            "si_sdr_db_waveform_proxy": 9.149819356504885,
+            "evaluation_seconds": 8.344566065003164,
+            "paired_intelligibility": {
+              "stoi": 0.897564620417487,
+              "estoi": 0.8371680017525626,
+              "assumption": "sample-aligned clean reference"
+            },
+            "boundary_discontinuity": {
+              "seams": 0,
+              "max_adjacent_difference_at_seam": null,
+              "global_adjacent_difference_p999": 0.3040185868740082,
+              "seam_to_p999_ratio": null,
+              "scope": "fixed-window overlap centers; screens discontinuities, does not certify inaudible boundaries"
+            },
+            "wer_vs_ground_truth": 0.3,
+            "wer_vs_input_asr": 0.0,
+            "known_silence_noise_reduction_db": 0.22921299877187906
+          }
+        ]
+      },
+      "reliability": "single_synthetic_fixture_only"
+    }
+  ],
+  "not_demonstrated": [
+    "filler word removal: no validated filler fixture or native capability",
+    "pause shortening: application currently preserves exact duration"
+  ],
+  "requires_subjective_listening": true
+}

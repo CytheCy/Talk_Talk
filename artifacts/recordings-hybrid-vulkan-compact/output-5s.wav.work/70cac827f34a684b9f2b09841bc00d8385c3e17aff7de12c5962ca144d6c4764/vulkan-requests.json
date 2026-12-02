@@ -1,0 +1,12 @@
+[
+  {
+    "id": "000000",
+    "text": "Remove background noise and preserve the original speaker's voice, spoken words, pronunciation, timing, and emotional delivery.",
+    "audio": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-compact/output-5s.wav.work/70cac827f34a684b9f2b09841bc00d8385c3e17aff7de12c5962ca144d6c4764/vulkan-input/000000.wav",
+    "options": {
+      "seed": "42",
+      "reference_latents_f32": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-compact/output-5s.wav.work/70cac827f34a684b9f2b09841bc00d8385c3e17aff7de12c5962ca144d6c4764/vulkan-input/000000.f32",
+      "target_noise_f32": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-compact/output-5s.wav.work/70cac827f34a684b9f2b09841bc00d8385c3e17aff7de12c5962ca144d6c4764/vulkan-input/000000-target-noise.f32"
+    }
+  }
+]

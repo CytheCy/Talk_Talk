@@ -1,0 +1,32 @@
+{
+  "evaluation_devices": {
+    "asr": "CPU",
+    "speaker": "CPU"
+  },
+  "proxies_require_listening": true,
+  "results": [
+    {
+      "file": "/home/cport/Git/AuK/artifacts/evaluation/input-60s.wav",
+      "text": " Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel. Nor is Mr. Quilter's manner less interesting than his matter. He tells us that at this festive season of the year, with Christmas and roast beef looming before us, symbolies drawn from eating and its results occur most readily to the mind. He has grave doubts whether Sir Frederick Layton's work is really Greek after all, and can discover in it but little of walkie-ithica. He laments most bitterly the divorce that has been made between decorative art and what we usually call pictures, makes a customary appeal to the last judgment and reminds us that in the great days of art Michelangelo was the furnishing upholsterer. Gallico went to the big gong and pounded on it just as Virgo used to do, but no one answered the summons.",
+      "seconds": 60.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.9238330721855164,
+      "si_sdr_db_waveform_proxy": 15.005866046189919,
+      "evaluation_seconds": 57.891511744004674,
+      "wer_vs_ground_truth": 0.06,
+      "known_silence_noise_reduction_db": 0.0
+    },
+    {
+      "file": "/home/cport/Git/AuK/artifacts/recordings-hybrid-vulkan-balanced/output-60s.wav",
+      "text": " Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel. Nor is Mr. Quilter's manner less interesting than his matter. He tells us that at this festive season of the year, with Christmas and roast beef looming before us, similes drawn from eating and its results occur most readily to the mind. He has grave doubts whether Sir Frederick Layton's work is really Greek after all, and can discover in it but little of rocky Ithaca. He laments most bitterly the divorce that has been made between decorative art and what we usually call pictures, makes a customary appeal to the last judgment and reminds us that in the great days of art Michelangelo was the furnishing upholsterer. Gallico went to the big gong and pounded on it just as Virgo used to do, but no one answered the summons.",
+      "seconds": 60.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.9388484358787537,
+      "si_sdr_db_waveform_proxy": 7.736093102447143,
+      "evaluation_seconds": 88.03473774099257,
+      "wer_vs_ground_truth": 0.04,
+      "wer_vs_input_asr": 0.020134228187919462,
+      "known_silence_noise_reduction_db": 12.84162477145655
+    }
+  ]
+}

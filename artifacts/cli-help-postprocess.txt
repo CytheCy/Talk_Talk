@@ -1,0 +1,25 @@
+usage: auk-local edit [-h] --input INPUT --instruction INSTRUCTION --output
+                      OUTPUT
+                      [--device {cpu,gpu,hybrid,cpu-reference,gpu-prioritized,npu-prioritized,balanced,lowest-memory}]
+                      [--gpu-backend {openvino,vulkan}]
+                      [--quality {reference,compact,balanced}]
+                      [--component NAME=DEVICE]
+                      [--postprocess {none,original-phase}]
+                      [--suppression-strength SUPPRESSION_STRENGTH]
+                      [--seed SEED] [--resume]
+
+options:
+  -h, --help            show this help message and exit
+  --input INPUT
+  --instruction INSTRUCTION
+  --output OUTPUT
+  --device {cpu,gpu,hybrid,cpu-reference,gpu-prioritized,npu-prioritized,balanced,lowest-memory}
+  --gpu-backend {openvino,vulkan}
+  --quality {reference,compact,balanced}
+  --component NAME=DEVICE
+  --postprocess {none,original-phase}
+                        Optional classical suppression using original phase;
+                        separate from native AuK
+  --suppression-strength SUPPRESSION_STRENGTH
+  --seed SEED
+  --resume

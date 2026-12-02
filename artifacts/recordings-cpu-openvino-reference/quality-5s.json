@@ -1,0 +1,32 @@
+{
+  "evaluation_devices": {
+    "asr": "CPU",
+    "speaker": "CPU"
+  },
+  "proxies_require_listening": true,
+  "results": [
+    {
+      "file": "/home/cport/Git/AuK/artifacts/evaluation/input-5s.wav",
+      "text": " The buzzer's work triggered his muscles into complete relaxation.",
+      "seconds": 5.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.8491625785827637,
+      "si_sdr_db_waveform_proxy": 14.973908250418855,
+      "evaluation_seconds": 7.680194169981405,
+      "wer_vs_ground_truth": 0.1,
+      "known_silence_noise_reduction_db": 0.0
+    },
+    {
+      "file": "/home/cport/Git/AuK/artifacts/recordings-cpu-openvino-reference/output-5s.wav",
+      "text": " The buzzers were triggered his muscles into complete relaxation.",
+      "seconds": 5.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.8119775056838989,
+      "si_sdr_db_waveform_proxy": 8.954562322081808,
+      "evaluation_seconds": 7.704274115007138,
+      "wer_vs_ground_truth": 0.3,
+      "wer_vs_input_asr": 0.3,
+      "known_silence_noise_reduction_db": 32.06972141406969
+    }
+  ]
+}

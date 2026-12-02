@@ -1,0 +1,9 @@
+{'base_revision': '790742b71a4430120daf2b2099192abae449eb9f', 'base_vae_sha256': '0f5857fd0d6b916d161c73fef433e0ccb42484a2dad3aa08e8a51975e29a0645', 'flash_vae_sha256': '0f5857fd0d6b916d161c73fef433e0ccb42484a2dad3aa08e8a51975e29a0645', 'same_trained_vae': True}
+Downloading auk-base-q8_0.gguf
+Verified auk-base-q8_0.gguf
+Verified auk-vae-f32.gguf
+Verified config/auk-base.yaml
+Verified config/auk-flash.yaml
+Verified qwen2.5-omni-3b-q8_0.gguf
+Verified tokenizer/tokenizer.json
+Verified tokenizer/tokenizer_config.json
