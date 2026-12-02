@@ -10,7 +10,9 @@ if [[ -z ${AUK_HARDWARE_LOCK_HELD:-} ]]; then
     exec 9>"${AUK_HARDWARE_LOCK_FILE:-$auk_root/cache/hardware.lock}"
     if ! flock -n 9; then
         echo 'Waiting for the active AuK hardware job' >&2
-        flock 9
+        trap 'exit 130' INT
+        until flock -w 0.25 9; do :; done
+        trap - INT
     fi
     export AUK_HARDWARE_LOCK_HELD=1
 fi

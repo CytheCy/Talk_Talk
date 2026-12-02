@@ -53,3 +53,7 @@ For optional CPU noise suppression with RNNoise, install its pinned local librar
 .venv/bin/python scripts/setup_rnnoise.py
 ./auk-local denoise --input recording.wav --output suppressed.wav --strength 0.4
 ```
+
+### Fedora KDE desktop app
+
+Run `./auk-gui` to open the Qt editor. It uses Fedora's system Python with PySide6 and runs inference in the existing project environment. The window provides file pickers, WAV and FLAC output, editable instruction presets, device and precision selection, progress, cancellation, and chunk recovery. Run `scripts/install_desktop.sh` to add **AuK Audio Editor** to your desktop and personal application menu.
