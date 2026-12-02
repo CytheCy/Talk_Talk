@@ -11,6 +11,7 @@ import numpy as np
 import soundfile as sf
 import torch
 from .audio import windows,stitch
+from .recovery import load_chunk
 from .engine import Engine,ROOT
 
 def main():
@@ -20,11 +21,13 @@ def main():
     edit=sub.add_parser('edit')
     edit.add_argument('--input',required=True);edit.add_argument('--instruction',required=True);edit.add_argument('--output',required=True)
     edit.add_argument('--device',choices=['cpu','gpu','hybrid','cpu-reference','gpu-prioritized','npu-prioritized','balanced','lowest-memory'],default=None)
+    edit.add_argument('--gpu-backend',choices=['openvino','vulkan'])
+    edit.add_argument('--quality',choices=['reference','compact','balanced'])
     edit.add_argument('--component',action='append',default=[],metavar='NAME=DEVICE')
     edit.add_argument('--seed',type=int,default=None);edit.add_argument('--resume',action='store_true')
     benchmark=sub.add_parser('benchmark',help='Synthetic operator execution and timing; not AuK audio evaluation')
     benchmark.add_argument('--device',choices=['CPU','GPU','NPU'])
-    benchmark.add_argument('--output',default='artifacts/benchmark.json')
+    benchmark.add_argument('--output',default=str(ROOT/'artifacts/benchmark.json'))
     sub.add_parser('diagnose');sub.add_parser('download-models')
     args=p.parse_args()
     for handler in logging.getLogger().handlers:
@@ -43,6 +46,8 @@ def main():
         return subprocess.call([sys.executable,str(ROOT/'scripts/download_models.py')])
     configuration=json.loads(Path(args.config).read_text())
     args.device=args.device or configuration.get('profile','hybrid')
+    args.gpu_backend=args.gpu_backend or configuration.get('gpu_backend','openvino')
+    args.quality=args.quality or configuration.get('quality','reference')
     args.seed=args.seed if args.seed is not None else configuration.get('seed',42)
     assignments=dict(configuration.get('components',{}))
     for assignment in args.component:
@@ -55,17 +60,30 @@ def main():
     if sr!=24000:
         import torchaudio
         x=torchaudio.functional.resample(torch.from_numpy(x),sr,24000).numpy();sr=24000
-    key=hashlib.sha256(source.read_bytes()+json.dumps(dict(instruction=args.instruction,device=args.device,assignments=assignments,seed=args.seed,revision='575b92f0895f75180bf2cbd35f2e176c5732b8ed',format=1),sort_keys=True).encode()).hexdigest()
+    implementation=[ROOT/'auk_local'/name for name in ['engine.py','blocks.py','vulkan.py','audio.py']]
+    implementation += [ROOT/'config/auk-external-latents.json',ROOT/'patches/audio-cpp-external-latents.patch']
+    sources=[ROOT/'models'/name/'source.json' for name in ['AuK-Flash','Qwen2.5-Omni-3B','AuK-GGUF']]
+    fingerprint=hashlib.sha256(b''.join(path.read_bytes() for path in implementation+sources if path.exists())).hexdigest()
+    settings=dict(instruction=args.instruction,device=args.device,gpu_backend=args.gpu_backend,quality=args.quality,assignments=assignments,seed=args.seed,engine_fingerprint=fingerprint,format=3)
+    with source.open('rb') as stream:digest=hashlib.file_digest(stream,'sha256')
+    digest.update(json.dumps(settings,sort_keys=True).encode());key=digest.hexdigest()
     cache=destination.with_name(destination.name+'.work')/key;cache.mkdir(parents=True,exist_ok=True)
     engine=None;chunks=[];reports=[];start_time=time.perf_counter()
     spans=list(windows(len(x),120000,12000))
+    use_vulkan=args.gpu_backend=='vulkan' and args.device not in ['cpu','cpu-reference','lowest-memory']
+    if use_vulkan:
+        from .vulkan import VulkanBatchEngine
+        backend=VulkanBatchEngine(args.device,assignments,args.quality)
+        backend.run(x,sr,args.instruction,args.seed,spans,cache,args.resume)
     for index,(start,end) in enumerate(spans):
         path=cache/f'{index:06}.wav';metadata=cache/f'{index:06}.json'
-        if args.resume and path.exists() and metadata.exists():
-            y,_=sf.read(path,dtype='float32');report=json.loads(metadata.read_text())
+        recovered=load_chunk(path,metadata,sr,end-start,args.seed+index) if args.resume or use_vulkan else None
+        if recovered is not None:
+            y,report=recovered
         else:
+            if use_vulkan:raise RuntimeError('Vulkan did not produce a valid completed chunk')
             if engine is None:
-                with contextlib.redirect_stdout(sys.stderr):engine=Engine(args.device,assignments=assignments)
+                with contextlib.redirect_stdout(sys.stderr):engine=Engine(args.device,assignments=assignments,quality=args.quality)
             block=np.pad(x[start:end],(0,120000-(end-start)))
             with contextlib.redirect_stdout(sys.stderr):
                 y,out_sr,report=engine.edit(torch.from_numpy(block[None]),sr,args.instruction,args.seed+index)
@@ -73,9 +91,11 @@ def main():
             y=y.squeeze().detach().numpy()[:end-start]
             if len(y)!=end-start or not np.isfinite(y).all():raise RuntimeError('Invalid generated chunk')
             temporary=path.with_suffix('.tmp.wav');sf.write(temporary,y,sr,subtype='FLOAT');temporary.replace(path)
-            metadata.write_text(json.dumps(report,indent=2)+'\n')
+            report['audio_sha256']=hashlib.sha256(path.read_bytes()).hexdigest()
+            partial=metadata.with_suffix('.json.part');partial.write_text(json.dumps(report,indent=2)+'\n');partial.replace(metadata)
         chunks.append((start,y));reports.append(report)
-        print(json.dumps(dict(event='progress',completed=index+1,total=len(spans),elapsed_seconds=time.perf_counter()-start_time,estimated_remaining_seconds=(time.perf_counter()-start_time)/(index+1)*(len(spans)-index-1),devices=report['devices'])),file=sys.stderr,flush=True)
+        if not use_vulkan:
+            print(json.dumps(dict(event='progress',completed=index+1,total=len(spans),elapsed_seconds=time.perf_counter()-start_time,estimated_remaining_seconds=(time.perf_counter()-start_time)/(index+1)*(len(spans)-index-1),devices=report['devices'])),file=sys.stderr,flush=True)
     output=stitch(chunks,len(x),12000)
     if source_sr!=sr:
         import torchaudio
@@ -84,7 +104,7 @@ def main():
     destination.parent.mkdir(parents=True,exist_ok=True)
     temporary=destination.with_name(destination.stem+'.tmp'+destination.suffix)
     sf.write(temporary,output,source_sr);temporary.replace(destination)
-    report=dict(output=str(destination),sample_rate=source_sr,samples=len(output),profile=args.device,seed=args.seed,chunks=reports,total_seconds=time.perf_counter()-start_time,quality_validated=False)
+    report=dict(output=str(destination),sample_rate=source_sr,samples=len(output),profile=args.device,gpu_backend=args.gpu_backend,quality=args.quality,seed=args.seed,chunks=reports,total_seconds=time.perf_counter()-start_time,quality_validated=False)
     Path(str(destination)+'.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))
     return 0
 

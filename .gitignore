@@ -13,3 +13,5 @@ artifacts/**/*.xml
 artifacts/**/*.npy
 artifacts/**/*.pt
 artifacts/**/*.wav
+
+artifacts/**/*.f32

@@ -1,0 +1,26 @@
+2026-12-01 10:17:59,481 - INFO - Detected AuK-Flash release — locking sampling to the 4-step / CFG-off recipe.
+2026-12-01 10:17:59,481 - INFO - Loading Qwen text encoder from /home/cport/Git/AuK/models/Qwen2.5-Omni-3B ...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:02,  1.03s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.41it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.97it/s]
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+2026-12-01 10:18:02,178 - INFO - Loading VAE from /home/cport/Git/AuK/models/AuK-Flash/vae.safetensors ...
+2026-12-01 10:18:02,185 - INFO - BigVGANFlowVAE Config:
+2026-12-01 10:18:02,185 - INFO -   upsample_rates: [5, 4, 3, 2, 2, 2]
+2026-12-01 10:18:02,185 - INFO -   upsample_kernel_sizes: [10, 8, 6, 4, 4, 4]
+2026-12-01 10:18:02,185 - INFO -   upsample_initial_channel: 1536
+2026-12-01 10:18:02,185 - INFO -   resblock_kernel_sizes: [3, 7, 11]
+2026-12-01 10:18:02,185 - INFO -   resblock_dilation_sizes: [[1, 3, 5], [1, 3, 5], [1, 3, 5]]
+2026-12-01 10:18:02,185 - INFO -   downsample_rates: [2, 2, 2, 3, 4, 5]
+2026-12-01 10:18:02,186 - INFO -   downsample_channels: [12, 24, 48, 96, 192, 384, 768]
+2026-12-01 10:18:02,186 - INFO -   snake_logscale: True
+2026-12-01 10:18:02,186 - INFO -   latent_dim: 64
+2026-12-01 10:18:02,186 - INFO -   use_vae: True
+2026-12-01 10:18:02,186 - INFO -   causal: True
+2026-12-01 10:18:02,186 - INFO -   flow_hidden_channels: 256
+2026-12-01 10:18:02,186 - INFO -   act_causal: True
+/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+2026-12-01 10:18:05,057 - INFO - Building CFMEdit model ...
+{"event": "progress", "completed": 1, "total": 4, "elapsed_seconds": 94.37390540601336, "estimated_remaining_seconds": 283.121721912059, "devices": {"qwen": "CPU", "generator": "GPU", "vae_decoder": "CPU", "vae_encoder": [{"stage": 0, "device": "GPU"}, {"stage": 2, "device": "GPU"}, {"stage": 3, "device": "GPU"}, {"stage": 5, "device": "GPU"}, {"stage": 6, "device": "GPU"}, {"stage": 8, "device": "GPU"}, {"stage": 9, "device": "GPU"}, {"stage": 11, "device": "GPU"}, {"stage": 12, "device": "GPU"}, {"stage": 14, "device": "GPU"}, {"stage": 15, "device": "GPU"}, {"stage": 17, "device": "NPU"}, {"stage": 18, "device": "NPU"}, {"stage": 20, "device": "NPU"}]}}
+{"error": "cancelled", "resume": true}

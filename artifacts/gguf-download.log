@@ -1,0 +1,6 @@
+Verified auk-flash-f16.gguf
+Verified auk-flash-q8_0.gguf
+Verified auk-vae-f32.gguf
+Verified config/auk-base.yaml
+Verified config/auk-flash.yaml
+Downloading qwen2.5-omni-3b-bf16.gguf

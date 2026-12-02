@@ -1,0 +1,18 @@
+{
+  "metric": "ASR agreement proxy, not ground truth",
+  "results": [
+    {
+      "file": "input-15s.wav",
+      "text": " Sorry. I know it's really late right now. I walked past that shop tonight and they were playing our song. I found out today the project was cancelled. Nobody even told me.",
+      "normalized": "sorryiknowitsreallylaterightnowiwalkedpastthatshoptonightandtheywereplayingoursongifoundouttodaytheprojectwascancellednobodyeventoldme",
+      "seconds": 12.257895727991126
+    },
+    {
+      "file": "hybrid-15s.wav",
+      "text": " Sorry. I know it's really late right now. I walked past that shop tonight and they were playing our song. I found out today the project was cancelled. Nobody even told me.",
+      "normalized": "sorryiknowitsreallylaterightnowiwalkedpastthatshoptonightandtheywereplayingoursongifoundouttodaytheprojectwascancellednobodyeventoldme",
+      "seconds": 11.31504448998021,
+      "character_error_rate_vs_input_asr": 0.0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+family=auk
+task=gen
+mode=offline
+request_index=0
+request_id=cpu
+[TIMING] request.cpu.wall_ms 14310.7
+audio_out=artifacts/trained-encoder/vulkan-handoff/audio/cpu.wav
+request_index=1
+request_id=npu
+[TIMING] request.npu.wall_ms 11489.3
+audio_out=artifacts/trained-encoder/vulkan-handoff/audio/npu.wav

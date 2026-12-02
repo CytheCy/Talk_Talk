@@ -1,0 +1,37 @@
+{
+  "repository": "hf-internal-testing/librispeech_asr_dummy",
+  "revision": "5be91486e11a2d616f4ec5db8d3fd248585ac07a",
+  "speaker_id": 1272,
+  "sample_rate": 16000,
+  "duration": 30,
+  "added_noise_snr_db": 15,
+  "unique_source_utterances": 4,
+  "source_utterances_repeated": false,
+  "utterances": [
+    {
+      "id": "1272-128104-0000",
+      "text": "MISTER QUILTER IS THE APOSTLE OF THE MIDDLE CLASSES AND WE ARE GLAD TO WELCOME HIS GOSPEL",
+      "start": 0.0,
+      "end": 5.855
+    },
+    {
+      "id": "1272-128104-0001",
+      "text": "NOR IS MISTER QUILTER'S MANNER LESS INTERESTING THAN HIS MATTER",
+      "start": 6.055,
+      "end": 10.87
+    },
+    {
+      "id": "1272-128104-0002",
+      "text": "HE TELLS US THAT AT THIS FESTIVE SEASON OF THE YEAR WITH CHRISTMAS AND ROAST BEEF LOOMING BEFORE US SIMILES DRAWN FROM EATING AND ITS RESULTS OCCUR MOST READILY TO THE MIND",
+      "start": 11.07,
+      "end": 23.555
+    },
+    {
+      "id": "1272-141231-0018",
+      "text": "A RED HAIRED MOUNTAIN OF A MAN WITH AN APPARENTLY INEXHAUSTIBLE STORE OF ENERGY",
+      "start": 23.755,
+      "end": 29.755
+    }
+  ],
+  "transcript": "MISTER QUILTER IS THE APOSTLE OF THE MIDDLE CLASSES AND WE ARE GLAD TO WELCOME HIS GOSPEL NOR IS MISTER QUILTER'S MANNER LESS INTERESTING THAN HIS MATTER HE TELLS US THAT AT THIS FESTIVE SEASON OF THE YEAR WITH CHRISTMAS AND ROAST BEEF LOOMING BEFORE US SIMILES DRAWN FROM EATING AND ITS RESULTS OCCUR MOST READILY TO THE MIND A RED HAIRED MOUNTAIN OF A MAN WITH AN APPARENTLY INEXHAUSTIBLE STORE OF ENERGY"
+}

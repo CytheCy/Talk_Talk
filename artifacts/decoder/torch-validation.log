@@ -1,0 +1,17 @@
+2026-12-01 15:57:01,628 - INFO - BigVGANFlowVAE Config:
+2026-12-01 15:57:01,628 - INFO -   upsample_rates: [5, 4, 3, 2, 2, 2]
+2026-12-01 15:57:01,628 - INFO -   upsample_kernel_sizes: [10, 8, 6, 4, 4, 4]
+2026-12-01 15:57:01,628 - INFO -   upsample_initial_channel: 1536
+2026-12-01 15:57:01,628 - INFO -   resblock_kernel_sizes: [3, 7, 11]
+2026-12-01 15:57:01,628 - INFO -   resblock_dilation_sizes: [[1, 3, 5], [1, 3, 5], [1, 3, 5]]
+2026-12-01 15:57:01,628 - INFO -   downsample_rates: [2, 2, 2, 3, 4, 5]
+2026-12-01 15:57:01,628 - INFO -   downsample_channels: [12, 24, 48, 96, 192, 384, 768]
+2026-12-01 15:57:01,628 - INFO -   snake_logscale: True
+2026-12-01 15:57:01,628 - INFO -   latent_dim: 64
+2026-12-01 15:57:01,628 - INFO -   use_vae: True
+2026-12-01 15:57:01,628 - INFO -   causal: True
+2026-12-01 15:57:01,628 - INFO -   flow_hidden_channels: 256
+2026-12-01 15:57:01,628 - INFO -   act_causal: True
+/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+{'seconds': 5.693178523011738, 'shape': [120000], 'relative_l2': 0.0012116071302443743, 'max_abs_error': 0.0006298273801803589}

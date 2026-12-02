@@ -1,0 +1,47 @@
+[
+  {
+    "device": "CPU",
+    "hint": "f32",
+    "relative_l2": 9.055098416865803e-06,
+    "max_error": 0.0009441673755645752,
+    "compile_seconds": 0.3499734050128609,
+    "infer_seconds": 0.2228686029848177
+  },
+  {
+    "device": "CPU",
+    "hint": "f16",
+    "relative_l2": 9.055098416865803e-06,
+    "max_error": 0.0009441673755645752,
+    "compile_seconds": 0.22958250000374392,
+    "infer_seconds": 0.3804900379909668
+  },
+  {
+    "device": "GPU",
+    "hint": "f32",
+    "relative_l2": 9.021145160659216e-06,
+    "max_error": 0.0013008713722229004,
+    "compile_seconds": 2.543423855997389,
+    "infer_seconds": 0.23098396099521779
+  },
+  {
+    "device": "GPU",
+    "hint": "f16",
+    "relative_l2": 0.07510644942522049,
+    "max_error": 3.441840887069702,
+    "compile_seconds": 0.605871309991926,
+    "infer_seconds": 0.1331985889992211
+  },
+  {
+    "device": "NPU",
+    "hint": "f32",
+    "error": "Exception from src/inference/src/cpp/core.cpp:110:\nException from src/inference/src/dev/plugin.cpp:53:\nException from src/plugins/intel_npu/src/al/include/intel_npu/config/config.hpp:397:\nFailed to parse 'INFERENCE_PRECISION_HINT' option : Exception from src/plugins/intel_npu/src/al/include/intel_npu/config/options.hpp:167:\nWrong value f32 for property key INFERENCE_PRECISION_HINT. Supported values: f16, i8\n\n\n\n"
+  },
+  {
+    "device": "NPU",
+    "hint": "f16",
+    "relative_l2": 0.06378094851970673,
+    "max_error": 7.638113021850586,
+    "compile_seconds": 16.022913434018847,
+    "infer_seconds": 0.23291431899997406
+  }
+]

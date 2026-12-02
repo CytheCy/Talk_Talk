@@ -1,0 +1,443 @@
+[  0%] Built target ggml-base
+[  5%] Built target sentencepiece-static
+[  5%] Performing build step for 'vulkan-shaders-gen'
+[  8%] Built target ggml-cpu
+[ 10%] Built target yaml_vendor
+[ 10%] Built target cjson_vendor
+[100%] Built target vulkan-shaders-gen
+[ 10%] Performing install step for 'vulkan-shaders-gen'
+-- Up-to-date: /home/cport/Git/AuK/build/audio-vulkan/Release/./vulkan-shaders-gen
+[ 10%] Completed 'vulkan-shaders-gen'
+[ 10%] Built target vulkan-shaders-gen
+[ 10%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/ggml-vulkan.cpp.o
+[ 10%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/conv2d_mm.comp.cpp.o
+[ 10%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/conv_transpose_1d.comp.cpp.o
+[ 10%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/copy.comp.cpp.o
+[ 10%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/copy_from_quant.comp.cpp.o
+[ 10%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/copy_to_quant.comp.cpp.o
+[ 10%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/copy_transpose.comp.cpp.o
+[ 10%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/cos.comp.cpp.o
+[ 10%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/count_equal.comp.cpp.o
+[ 10%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/count_experts.comp.cpp.o
+[ 10%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/cumsum.comp.cpp.o
+[ 10%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/cumsum_multipass1.comp.cpp.o
+[ 10%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/cumsum_multipass2.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_f32.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_iq1_m.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_iq1_s.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_iq2_s.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_iq2_xs.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_iq2_xxs.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_iq3_s.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_iq3_xxs.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_iq4_nl.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_iq4_xs.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_mxfp4.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_nvfp4.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_q1_0.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_q2_k.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_q3_k.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_q4_0.comp.cpp.o
+[ 13%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_q4_1.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_q4_k.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_q5_0.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_q5_1.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_q5_k.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_q6_k.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/dequant_q8_0.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/diag.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/diag_mask_inf.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/div.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/elu.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/exp.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/fill.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/flash_attn.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/flash_attn_cm1.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/flash_attn_cm2.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/flash_attn_mask_opt.comp.cpp.o
+[ 16%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/flash_attn_split_k_reduce.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/floor.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/gated_delta_net.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/geglu.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/geglu_erf.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/geglu_quick.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/gelu.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/gelu_erf.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/gelu_quick.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/get_rows.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/get_rows_quant.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/group_norm.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/hardsigmoid.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/hardswish.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/im2col.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/im2col_3d.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/l2_norm.comp.cpp.o
+[ 18%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/leaky_relu.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/log.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_split_k_reduce.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vec.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vec_iq1_m.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vec_iq1_s.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vec_iq2_s.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vec_iq2_xs.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vec_iq2_xxs.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vec_iq3_s.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vec_iq3_xxs.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vec_nc.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vec_p021.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vec_q2_k.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vec_q3_k.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vec_q4_k.comp.cpp.o
+[ 21%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vec_q5_k.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vec_q6_k.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mat_vecq.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mm.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mm_cm2.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/mul_mmq.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/multi_add.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/neg.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/norm.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/opt_step_adamw.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/opt_step_sgd.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/pad.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/pad_reflect_1d.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/pointwise_epilogue.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/pool2d.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/quantize_q8_1.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/reglu.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/relu.comp.cpp.o
+[ 24%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/repeat.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/repeat_back.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/rms_norm.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/rms_norm_back.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/rms_norm_partials.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/roll.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/rope_multi.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/rope_neox.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/rope_norm.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/rope_vision.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/round.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/round_bf16.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/round_bf16_strided.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/scale.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/sgn.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/sigmoid.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/sigmoid_strided.comp.cpp.o
+[ 27%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/silu.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/silu_back.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/sin.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/soft_max.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/soft_max_back.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/soft_max_large1.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/soft_max_large2.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/soft_max_large3.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/softplus.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/solve_tri.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/sqrt.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/square.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/ssm_conv.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/ssm_conv_causal.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/ssm_scan.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/ssm_scan_mamba1.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/ssm_scan_mamba1_compact.comp.cpp.o
+[ 29%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/step.comp.cpp.o
+[ 32%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/sub.comp.cpp.o
+[ 32%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/sum_rows.comp.cpp.o
+[ 32%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/swiglu.comp.cpp.o
+[ 32%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/swiglu_oai.comp.cpp.o
+[ 32%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/tanh.comp.cpp.o
+[ 32%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/timestep_embedding.comp.cpp.o
+[ 32%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/topk_argsort.comp.cpp.o
+[ 32%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/topk_moe.comp.cpp.o
+[ 32%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/topk_nary_search.comp.cpp.o
+[ 32%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/tri.comp.cpp.o
+[ 32%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/trunc.comp.cpp.o
+[ 32%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/upscale.comp.cpp.o
+[ 32%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/wkv6.comp.cpp.o
+[ 32%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/wkv7.comp.cpp.o
+[ 32%] Building CXX object ggml/src/ggml-vulkan/CMakeFiles/ggml-vulkan.dir/xielu.comp.cpp.o
+[ 32%] Linking CXX static library libggml-vulkan.a
+[ 62%] Built target ggml-vulkan
+[ 62%] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-dl.cpp.o
+[ 62%] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-reg.cpp.o
+[ 62%] Linking CXX static library libggml.a
+[ 62%] Built target ggml
+[ 62%] Building CXX object CMakeFiles/engine_model_silero_vad.dir/src/models/silero_vad/assets.cpp.o
+[ 62%] Building CXX object CMakeFiles/engine_core.dir/src/framework/assets/resource_bundle.cpp.o
+[ 62%] Building CXX object CMakeFiles/engine_model_silero_vad.dir/src/models/silero_vad/runtime.cpp.o
+[ 62%] Building CXX object CMakeFiles/engine_core.dir/src/framework/model_spec/package.cpp.o
+[ 62%] Building CXX object CMakeFiles/engine_model_silero_vad.dir/src/models/silero_vad/session.cpp.o
+[ 62%] Building CXX object CMakeFiles/engine_core.dir/src/framework/model_spec/options.cpp.o
+[ 62%] Built target engine_model_silero_vad
+[ 62%] Building CXX object CMakeFiles/engine_model_marblenet_vad.dir/src/models/marblenet_vad/assets.cpp.o
+[ 62%] Building CXX object CMakeFiles/engine_core.dir/src/framework/model_spec/schema.cpp.o
+[ 62%] Building CXX object CMakeFiles/engine_model_marblenet_vad.dir/src/models/marblenet_vad/runtime.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/assets/tensor_source.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_model_marblenet_vad.dir/src/models/marblenet_vad/session.cpp.o
+[ 64%] Built target engine_model_marblenet_vad
+[ 64%] Building CXX object CMakeFiles/engine_model_auk.dir/src/community_models/auk/audio_conditioning.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_model_auk.dir/src/community_models/auk/conditioning.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_model_auk.dir/src/community_models/auk/flow.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/assets/gguf_metadata.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/assets/weight_norm_folding.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_model_auk.dir/src/community_models/auk/vae.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/assets/weight_adapter.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_model_auk.dir/src/community_models/auk/session.cpp.o
+[ 64%] Built target engine_model_auk
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/assets/weight_adapter_source.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/assets/torch_bin.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/assets/bundled_assets.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/core/module.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/core/backend.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/core/attention_fallback.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/core/deferred_tensor_writer.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/core/graph_workspace.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/core/prepared_graph.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/core/execution_context.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/moe_engine/moe_engine.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/moe_engine/moe_prepared_graph.cpp.o
+[ 64%] Building CXX object CMakeFiles/engine_core.dir/src/framework/moe_engine/expert_math.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/moe_engine/expert_storage.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/moe_engine/expert_execution.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/moe_engine/moe_policy.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/moe_engine/placement_policy.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/moe_engine/cache_policy.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/moe_options.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/core/host_memory.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/core/load_progress.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/model.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/model_spec/metadata.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/session.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/task_vocabulary.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/partial_text.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/chat/history.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/chat/reply.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/chat/session.cpp.o
+[ 67%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/artifacts.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/cache.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/graph_executor.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/graph_optimizer.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/host_ops.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/decoders/ctc_host_decoder.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/kv_cache.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/bounded_static_kv_decode.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/greedy_causal_decoder.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/options.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/session_base.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/workspace.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/midi/midi_file.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/io/filesystem.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/io/disk_cache.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/vision/media/image.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/vision/media/processing.cpp.o
+[ 70%] Building CXX object CMakeFiles/engine_core.dir/src/framework/vision/media/video.cpp.o
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/vision/modules/face_modules.cpp.o
+In file included from /home/cport/Git/AuK/upstream/audio.cpp/src/framework/vision/media/image.cpp:13:
+/home/cport/Git/AuK/upstream/audio.cpp/src/framework/vision/media/../../../../external/ggml/examples/stb_image.h: In function ‘int stbi__parse_png_file(stbi__png*, int, int)’:
+/home/cport/Git/AuK/upstream/audio.cpp/src/framework/vision/media/../../../../external/ggml/examples/stb_image.h:5166:56: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+ 5166 |                   for (k = 0; k < s->img_n; ++k) tc[k] = (stbi_uc)(stbi__get16be(s) & 255) * stbi__depth_scale_table[z->depth]; // non 8-bit images will be larger
+      |                                                  ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/cport/Git/AuK/upstream/audio.cpp/src/framework/vision/media/../../../../external/ggml/examples/stb_image.h:5082:25: note: at offset 3 into destination object ‘tc’ of size 3
+ 5082 |    stbi_uc has_trans=0, tc[3]={0};
+      |                         ^~
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/vision/modules/wan_video_vae_modules.cpp.o
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/vision/runtimes/cav_mae_st_conditioner_runtime.cpp.o
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/vision/runtimes/liveportrait_runtime.cpp.o
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/vision/runtimes/ltx_video_vae_runtime.cpp.o
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/vision/runtimes/open_clip_conditioner_runtime.cpp.o
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/vision/runtimes/synchformer_conditioner_runtime.cpp.o
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/text/espeak_phonemizer.cpp.o
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/text/espeak_data.cpp.o
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/io/config.cpp.o
+/home/cport/Git/AuK/upstream/audio.cpp/src/framework/text/espeak_data.cpp: In function ‘std::filesystem::__cxx11::path engine::audio::materialize_espeak_data(const std::filesystem::__cxx11::path&)’:
+/home/cport/Git/AuK/upstream/audio.cpp/src/framework/text/espeak_data.cpp:165:44: warning: ignoring attributes on template argument ‘int (*)(FILE*)’ [-Wignored-attributes]
+  165 |     std::unique_ptr<FILE, decltype(&fclose)> input(fopen(package.c_str(), "rb"), fclose);
+      |                                            ^
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/io/json.cpp.o
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/io/text.cpp.o
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/text/chinese_normalization.cpp.o
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/text/chinese_variant.cpp.o
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/text/chunking.cpp.o
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/text/subtitle.cpp.o
+[ 72%] Building CXX object CMakeFiles/engine_core.dir/src/framework/text/moss_tts_normalization.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/text/text_normalization.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/text/unicode_normalization.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/io/yaml.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/io/binary.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/io/safetensors.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/debug/trace.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/debug/profiler.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/rknn/engine.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/rknn/engine_resources.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/decoders/moss_tts_delay/backbone.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/decoders/moss_tts_delay/config.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/decoders/moss_tts_delay/delay_decoder.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/decoders/moss_tts_delay/heads.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/decoders/moss_tts_delay/prompt.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/decoders/tdt_decoder_runner.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/decoders/tdt_decoder_greedy_customized.cpp.o
+[ 75%] Building CXX object CMakeFiles/engine_core.dir/src/framework/decoders/tdt_decoder_greedy_duration_loop.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/decoders/tdt_decoder_greedy_separate_heads.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/linear_module.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/packed_linear_weights.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/convnext_modules.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/vocoders/vocos_vocoder.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/primitive_modules.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/activation_modules.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/norm_modules.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/lookup_modules.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/multi_codebook_embedding.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/structural_modules.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/asr_helpers.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/conv_modules.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/zipformer_modules.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/speech_encoders/whisper_embedding.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/speech_decoders/ming_flow_runtime.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/speech_encoders/whisper_frontend.cpp.o
+[ 78%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/speaker_encoders/campplus_encoder.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/speech_encoders/s3_tokenizer.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/nemo_nano_codec_runtime.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/pitch_extractors/rmvpe_pitch_extractor.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/vocoders/bigvgan_vocoder.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/vocoders/hifigan_vocoder.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/vocoders/hift_vocoder.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/speech_encoders/wav2vec2_encoder.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/speech_encoders/wav2vec2_bert_encoder.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/speech_encoders/wavlm_encoder.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/speech_encoders/sanm.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/optimizations/fast_conv_modules.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/optimizations/fast_projection_modules.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/recurrent_modules.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/streaming_conv_modules.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/attention/positional_encoding.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/gated_delta_net_module.cpp.o
+[ 81%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/mamba_modules.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/feed_forward_modules.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/attention/self_attention.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/attention/longformer_attention.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/attention/longformer_attention_gpu.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/attention/common_relative_attention.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/attention/relative_attention.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/attention/scaled_dot_product_attention.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/attention/grouped_query_attention.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/attention/projected_grouped_self_attention.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/attention/streaming_frame_attention_cache.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/transformers/decoder.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/transformers/causal_decoder.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/transformers/causal_decoder_runtime.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/transformers/dit.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/transformers/dit_runtime.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/speech_encoders/lfm3_audio_encoder_runtime.cpp.o
+[ 83%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/speech_encoders/rope_transformer_encoder_runtime.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/transformers/lfm_decoder_runtime.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/transformers/qwen35_decoder_runtime.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/text_encoders/qwen3_vl_encoder_runtime.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/speech_encoders/qwen3_audio_encoder_runtime.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/attention/cross_attention.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/transformers/transformer_blocks.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/conditioning_modules.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/conformer_modules.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/ebranchformer_modules.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/sampling/device_denoiser_runtime.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/sampling/flow_sampler_runtime.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/predictor_modules.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/positional_modules.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/text_encoders/t5_base_encoder.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/text_encoders/t5_encoder_runtime.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/text_encoders/t5_gemma_encoder.cpp.o
+[ 86%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/transformers/gemma_decoder.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/optimizations/fast_kv_modules.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/src/framework/tokenizers/hf_tokenizer_json.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/src/framework/tokenizers/llama_bpe.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/src/framework/tokenizers/qwen_bpe_bundle.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/external/llama_tokenizer/bpe-core.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/external/llama_tokenizer/unicode.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/external/llama_tokenizer/unicode-data.cpp.o
+/home/cport/Git/AuK/upstream/audio.cpp/external/llama_tokenizer/unicode.cpp:22:20: warning: ‘std::string unicode_cpts_to_utf8(const std::vector<unsigned int>&)’ defined but not used [-Wunused-function]
+   22 | static std::string unicode_cpts_to_utf8(const std::vector<uint32_t> & cps) {
+      |                    ^~~~~~~~~~~~~~~~~~~~
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/src/framework/tokenizers/sentencepiece.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/fft.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/kaldi_fbank.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/activity.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/probability_segmenter.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/activity_graph.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/chunking.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/conversion.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/utilities/deepfilternet2.cpp.o
+[ 89%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/dsp.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/nemo_mel_frontend.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/mel_spectrogram_frontend.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/reference_audio_frontend.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/utilities/flashsr.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/utilities/gtcrn.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/istft_graph.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/mixing.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/resampling.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/output.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/utilities/rnnoise.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/utilities/utility_api.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/waveform_ops.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/wav_reader.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/wav_writer.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/audio/utilities/zipenhancer.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/runtime/flow_kv_cache.cpp.o
+[ 91%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/speaker_encoders/ecapa_tdnn_runtime.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/modules/speaker_encoders/titanet_runtime.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/fsq_audio_codec_runtime.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/heartcodec_runtime.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/fish_dac_codec_runtime.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/mel_latent_vae44k_runtime.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/mimi_codec_runtime.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/mimi_latent_decoder_runtime.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/moss_audio_tokenizer_codec_runtime.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/neural_audio.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/oobleck_audio_vae_runtime.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/redae_codec_runtime.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/qwen3_audio_tokenizer_encoder.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/qwen3_audio_tokenizer_decoder.cpp.o
+/home/cport/Git/AuK/upstream/audio.cpp/src/framework/codecs/qwen3_audio_tokenizer_decoder.cpp: In member function ‘engine::runtime::AudioBuffer engine::codecs::Qwen3SpeechTokenizerDecoderRuntime::decode(const engine::codecs::Qwen3SpeechCodes&) const’:
+/home/cport/Git/AuK/upstream/audio.cpp/src/framework/codecs/qwen3_audio_tokenizer_decoder.cpp:1375:13: warning: variable ‘chunks’ set but not used [-Wunused-but-set-variable=]
+ 1375 |     int64_t chunks = 0;
+      |             ^~~~~~
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/snac_decoder_runtime.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/ming_audio_vae_runtime.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/codecs/s3gen_runtime.cpp.o
+[ 94%] Building CXX object CMakeFiles/engine_core.dir/src/framework/conditioners/clap_audio_conditioner_runtime.cpp.o
+[ 97%] Building CXX object CMakeFiles/engine_core.dir/src/framework/conditioners/musicgen_style_conditioner_runtime.cpp.o
+[ 97%] Building CXX object CMakeFiles/engine_core.dir/src/framework/conditioners/musiccoca_runtime.cpp.o
+[ 97%] Building CXX object CMakeFiles/engine_core.dir/src/models/controlfoley/flow_denoiser.cpp.o
+[ 97%] Building CXX object CMakeFiles/engine_core.dir/src/framework/sampling/greedy_decode.cpp.o
+[ 97%] Building CXX object CMakeFiles/engine_core.dir/src/framework/sampling/diffusion_math.cpp.o
+[ 97%] Building CXX object CMakeFiles/engine_core.dir/src/framework/sampling/hf_sampler.cpp.o
+[ 97%] Building CXX object CMakeFiles/engine_core.dir/src/framework/sampling/noise.cpp.o
+[ 97%] Building CXX object CMakeFiles/engine_core.dir/src/framework/sampling/torch_random.cpp.o
+/home/cport/Git/AuK/upstream/audio.cpp/src/framework/sampling/torch_random.cpp: In function ‘void engine::sampling::torch_cuda_sample_topk_exponential_pairs(const void*, int64_t, int64_t, float, int64_t, const uint64_t*, const uint64_t*, uint64_t, const TorchCudaSamplingPolicy&, int32_t*)’:
+/home/cport/Git/AuK/upstream/audio.cpp/src/framework/sampling/torch_random.cpp:486:14: warning: unused parameter ‘offset_step_blocks’ [-Wunused-parameter]
+  486 |     uint64_t offset_step_blocks,
+      |     ~~~~~~~~~^~~~~~~~~~~~~~~~~~
+[ 97%] Built target engine_core
+[ 97%] Building CXX object CMakeFiles/engine_runtime.dir/src/framework/runtime/registry.cpp.o
+[ 97%] Linking CXX static library libengine_runtime.a
+[ 97%] Built target engine_runtime
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/common/base64.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/common/build_info.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/cli/main.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/cli/args.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/cli/batch.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/cli/request.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/streaming/pcm_source.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/streaming/streaming.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/recipe/streaming_tempo.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/recipe/recipe.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/recipe/plugins/any_tts.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/recipe/plugins/cross_language_dubbing.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/recipe/plugins/speaking_avatar.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/recipe/cli_recipe.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/workflow/execution.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/workflow/file_sink.cpp.o
+[ 97%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/workflow/pipeline.cpp.o
+[100%] Building CXX object CMakeFiles/audiocpp_cli.dir/app/workflow/workflow.cpp.o
+[100%] Linking CXX executable bin/audiocpp_cli
+[100%] Built target audiocpp_cli

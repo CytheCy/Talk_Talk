@@ -1,0 +1,78 @@
+{
+  "output": "artifacts/reference/cli-hybrid-5s.wav",
+  "sample_rate": 24000,
+  "samples": 120000,
+  "profile": "hybrid",
+  "seed": 42,
+  "chunks": [
+    {
+      "inference_seconds": 76.95669541499228,
+      "devices": {
+        "qwen": "CPU",
+        "generator": "GPU",
+        "vae_decoder": "CPU",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "seed": 42
+    }
+  ],
+  "total_seconds": 86.2033900420065,
+  "quality_validated": false
+}

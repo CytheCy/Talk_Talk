@@ -1,0 +1,19 @@
+{
+  "repository": "hf-internal-testing/librispeech_asr_dummy",
+  "revision": "5be91486e11a2d616f4ec5db8d3fd248585ac07a",
+  "speaker_id": 1272,
+  "sample_rate": 16000,
+  "duration": 5,
+  "added_noise_snr_db": 15,
+  "unique_source_utterances": 1,
+  "source_utterances_repeated": false,
+  "utterances": [
+    {
+      "id": "1272-141231-0006",
+      "text": "THE BUZZER'S WHIRR TRIGGERED HIS MUSCLES INTO COMPLETE RELAXATION",
+      "start": 0.0,
+      "end": 4.93
+    }
+  ],
+  "transcript": "THE BUZZER'S WHIRR TRIGGERED HIS MUSCLES INTO COMPLETE RELAXATION"
+}

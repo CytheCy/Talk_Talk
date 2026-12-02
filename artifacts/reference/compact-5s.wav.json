@@ -1,0 +1,100 @@
+{
+  "output": "artifacts/reference/compact-5s.wav",
+  "sample_rate": 24000,
+  "samples": 120000,
+  "profile": "hybrid",
+  "quality": "compact",
+  "seed": 42,
+  "chunks": [
+    {
+      "inference_seconds": 85.92357081899536,
+      "devices": {
+        "qwen": "CPU",
+        "generator": {
+          "linear_layers": "GPU FP16",
+          "attention_and_normalization": "CPU FP32"
+        },
+        "vae_decoder": "CPU",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "seed": 42,
+      "component_times": {
+        "vae_encode": [
+          0.28442962298868224
+        ],
+        "qwen_conditioning": [
+          32.36602878299891
+        ],
+        "generator_step": [
+          32.07239319800283,
+          6.798765666026156,
+          4.2488860090088565,
+          4.133337494014995
+        ],
+        "vae_decode": [
+          5.543491049000295
+        ]
+      },
+      "audio_sha256": "d3f55446eb5e0fc5520eb4ab2d8eb42d8ae60c7c8852ca4bd05daa36f6046cfc"
+    }
+  ],
+  "total_seconds": 104.21098460702342,
+  "quality_validated": false
+}

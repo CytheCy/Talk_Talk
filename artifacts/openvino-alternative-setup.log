@@ -1,0 +1,8 @@
+Collecting openvino==2026.4.1
+  Using cached openvino-2026.4.1-22982-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (13 kB)
+Using cached openvino-2026.4.1-22982-cp312-cp312-manylinux_2_28_x86_64.whl (59.1 MB)
+Installing collected packages: openvino
+Successfully installed openvino-2026.4.1
+
+[notice] A new release of pip is available: 26.0.1 -> 26.3
+[notice] To update, run: /home/cport/Git/AuK/.venv/bin/python -m pip install --upgrade pip

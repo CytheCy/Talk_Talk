@@ -1,0 +1,44 @@
+-- The C compiler identification is GNU 16.2.1
+-- The CXX compiler identification is GNU 16.2.1
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenMP_CXX: -fopenmp (found version "5.2")
+-- Found OpenMP: TRUE (found version "5.2") found components: CXX
+-- Using ggml source: /home/cport/Git/AuK/upstream/audio.cpp/external/ggml
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/cc
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- CMAKE_SYSTEM_PROCESSOR: x86_64
+-- GGML_SYSTEM_ARCH: x86
+-- Including CPU backend
+-- Found OpenMP_C: -fopenmp (found version "5.2")
+-- Found OpenMP_CXX: -fopenmp (found version "5.2")
+-- Found OpenMP: TRUE (found version "5.2")
+-- x86 detected
+-- Adding CPU backend variant ggml-cpu: -march=native 
+-- ggml version: 0.12.0
+-- ggml commit:  80b1a58
+CMake Deprecation Warning at external/sentencepiece/CMakeLists.txt:15 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- VERSION: 0.2.1
+-- audio.cpp model composite: full selected [moss_transcribe_diarize;universr;sam_audio;mossformer2;tf_gridnet;apollo;sidon;tone_color_vc;firered_vad;pulsevad;earshot_vad;smart_turn;ced;lfm_d1_omni;ast_audioset;roformer;demucs;kokoro_tts;omnivoice;reuse;realtime_reuse;voice_isolator;glm_tts;kroko_asr;open_wake_word;micro_wake_word;sherpa_kws;outetts;voxtral_tts;kugelaudio;maya1;parakeet_tdt;personaplex;sanotts;inflect_v2;tiny_voca;kale_tts;piper_tts;kitten_tts2;reverb;kitten_tts;audio_flamingo;nemotron_transcribe;samsone;f5_tts;zipvoice;minimax_h3;latentsync;soulx_flashhead;liveavatar;minimax_music3;neutts;moss_soundeffect;echo_tts;nemo_conformer_ctc;pocket_tts;pocket_tts_small;miocodec;miotts;moss;moss_ttsd;moss_tts_v15;moss_voicegen;dettato;talkinghead;foundation_1;ditto;rosvot;muscriptor;voxcpm2;voxcpm1;vibevoice;vibevoice_asr;voxtral_realtime;fish_audio;ming3_audio;ming3_tts;plapre;fish_drama3;zonos3;zonos2;audio8_tts;magpie_tts;confucius4_tts;dots_tts;dramabox;fun_asr_nano;sense_asr;heartmula;mulacover;higgs_audio_stt;higgs_audio_tts;hviske_asr;hviske_asr_v6;irodori_tts;index_tts2;nemotron_asr;gigaam_asr;crisperwhisper;owsm;owsm_ctc;cohere_asr;canary_asr;moonshine_asr;qwen3_tts;vieneu_v3_turbo;qwen3_asr;confucius4_r2t2;qwen3_forced_aligner;mms_forced_aligner;sortformer_diar;sortformer_diar_v2;nemotron_3_diar;stable_audio;yue2;sheetsage2;auk;supertonic;citrinet_asr;granite_speech5;granite5asr;niagara_asr;edda_asr;whistle_asr;audio8_asr;vevo2;seed_vc;meanvc2;rvc;chatterbox;chatterbox_turbo;ace_step;sopro_tts;soulx_singer;soprano_tts;voxmel_tts;m5_tts;mira_tts;magenta_realtime_2;midashenglm_gen;audiosr;builtin_audio_utils;controlfoley;fireredtts3;firered_audio;index_echo;cosyvoice3;breeze_tts;vibeasr;lfm2_audio;lfm3_audio;xtts_v2] linked [moss_transcribe_diarize;universr;sam_audio;mossformer2;tf_gridnet;apollo;sidon;tone_color_vc;firered_vad;pulsevad;earshot_vad;smart_turn;ced;lfm_d1_omni;ast_audioset;roformer;demucs;kokoro_tts;omnivoice;reuse;realtime_reuse;voice_isolator;glm_tts;kroko_asr;open_wake_word;micro_wake_word;sherpa_kws;outetts;voxtral_tts;kugelaudio;maya1;parakeet_tdt;personaplex;sanotts;inflect_v2;tiny_voca;kale_tts;piper_tts;kitten_tts2;reverb;kitten_tts;audio_flamingo;nemotron_transcribe;samsone;f5_tts;zipvoice;minimax_h3;latentsync;soulx_flashhead;liveavatar;minimax_music3;neutts;moss_soundeffect;echo_tts;nemo_conformer_ctc;pocket_tts;pocket_tts_small;miocodec;miotts;moss;moss_ttsd;moss_tts_v15;moss_voicegen;dettato;talkinghead;foundation_1;ditto;rosvot;muscriptor;voxcpm2;voxcpm1;vibevoice;vibevoice_asr;voxtral_realtime;fish_audio;ming3_audio;ming3_tts;plapre;fish_drama3;zonos3;zonos2;audio8_tts;magpie_tts;confucius4_tts;dots_tts;dramabox;fun_asr_nano;sense_asr;heartmula;mulacover;higgs_audio_stt;higgs_audio_tts;hviske_asr;hviske_asr_v6;irodori_tts;index_tts2;nemotron_asr;gigaam_asr;crisperwhisper;owsm;owsm_ctc;cohere_asr;canary_asr;moonshine_asr;qwen3_tts;vieneu_v3_turbo;qwen3_asr;confucius4_r2t2;qwen3_forced_aligner;mms_forced_aligner;sortformer_diar;sortformer_diar_v2;nemotron_3_diar;stable_audio;yue2;sheetsage2;auk;supertonic;citrinet_asr;granite_speech5;granite5asr;niagara_asr;edda_asr;whistle_asr;audio8_asr;vevo2;seed_vc;meanvc2;rvc;chatterbox;chatterbox_turbo;ace_step;sopro_tts;soulx_singer;soprano_tts;voxmel_tts;m5_tts;mira_tts;magenta_realtime_2;midashenglm_gen;audiosr;builtin_audio_utils;controlfoley;fireredtts3;firered_audio;index_echo;cosyvoice3;breeze_tts;vibeasr;lfm2_audio;lfm3_audio;xtts_v2]
+-- Configuring done (9.6s)
+-- Generating done (0.6s)
+-- Build files have been written to: /home/cport/Git/AuK/build/audio-cpu

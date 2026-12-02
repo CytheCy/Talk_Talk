@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
 set -euo pipefail
 auk_root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
-cd "$auk_root"
+export PYTHONPATH="$auk_root${PYTHONPATH:+:$PYTHONPATH}"
 exec scripts/with-hardware.sh .venv/bin/python -m auk_local "$@"

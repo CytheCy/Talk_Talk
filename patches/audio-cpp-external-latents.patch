@@ -1,0 +1,97 @@
+diff --git a/src/community_models/auk/session.cpp b/src/community_models/auk/session.cpp
+index 8be5bd6..c66bee5 100644
+--- a/src/community_models/auk/session.cpp
++++ b/src/community_models/auk/session.cpp
+@@ -12,6 +12,7 @@
+ #include <yaml.h>
+ 
+ #include <cmath>
++#include <fstream>
+ #include <algorithm>
+ #include <limits>
+ #include <string_view>
+@@ -200,6 +201,9 @@ runtime::TaskResult AukSession::run(const runtime::TaskRequest & request) {
+         if (reference_input) throw std::runtime_error("AuK accepts only one reference: audio_input or speaker audio");
+         reference_input = &*request.voice->speaker->audio;
+     }
++    if (runtime::find_option(request.options, {"reference_latents_f32"}) && !reference_input) {
++        throw std::runtime_error("External AuK reference latents require source audio");
++    }
+     const auto duration = runtime::find_option(request.options, {"duration_sec"});
+     if (!duration && !reference_input) throw std::runtime_error("AuK no-reference synthesis requires an explicit duration");
+     // Float option parsing can turn 0.1 seconds into six frames instead of five.
+@@ -257,16 +261,36 @@ runtime::TaskResult AukSession::run(const runtime::TaskRequest & request) {
+             audio.samples, audio.sample_rate, audio.channels, 24000, resampling);
+         debug::timing_log_scalar("auk.stage.reference_resample_ms", debug::elapsed_ms(stage_started));
+         stage_started = std::chrono::steady_clock::now();
+-        if (!reference_encoder_) {
+-            reference_encoder_ = std::make_unique<VAEEncoderRuntime>(execution, *assets_->vae, reference_audio.size());
++        if (const auto external = runtime::find_option(request.options, {"reference_latents_f32"})) {
++            if (reference_audio.empty() || reference_audio.size() % 480 != 0) {
++                throw std::runtime_error("External AuK latents require whole 20 ms reference frames");
++            }
++            reference_frames = static_cast<int64_t>(reference_audio.size() / 480);
++            valid_reference_frames = reference_frames;
++            reference_latents.resize(static_cast<size_t>(reference_frames) * 64);
++            std::ifstream input(*external, std::ios::binary);
++            const auto bytes = static_cast<std::streamsize>(reference_latents.size() * sizeof(float));
++            if (!input.read(reinterpret_cast<char *>(reference_latents.data()), bytes) ||
++                input.peek() != std::char_traits<char>::eof()) {
++                throw std::runtime_error("External AuK latent file must contain exactly frames * 64 float32 values");
++            }
++            if (!std::all_of(reference_latents.begin(), reference_latents.end(),
++                             [](float value) { return std::isfinite(value); })) {
++                throw std::runtime_error("External AuK latents contain nonfinite values");
++            }
++            debug::timing_log_scalar("auk.stage.reference_encoder_external", 1);
+         } else {
+-            reference_encoder_->prepare(reference_audio.size());
++            if (!reference_encoder_) {
++                reference_encoder_ = std::make_unique<VAEEncoderRuntime>(execution, *assets_->vae, reference_audio.size());
++            } else {
++                reference_encoder_->prepare(reference_audio.size());
++            }
++            reference_frames = reference_encoder_->frames();
++            valid_reference_frames = std::min<int64_t>(reference_audio.size() / 480, reference_frames);
++            // Encoder and target noise use separate seed resets, as in the seeded Python baseline.
++            const auto encoder_noise = sampling::generate_torch_cuda_tensor_iterator_randn(reference_frames * 64, seed, 0, policy);
++            reference_latents = reference_encoder_->encode(reference_audio, encoder_noise);
+         }
+-        reference_frames = reference_encoder_->frames();
+-        valid_reference_frames = std::min<int64_t>(reference_audio.size() / 480, reference_frames);
+-        // Encoder and target noise use separate seed resets, as in the seeded Python baseline.
+-        const auto encoder_noise = sampling::generate_torch_cuda_tensor_iterator_randn(reference_frames * 64, seed, 0, policy);
+-        reference_latents = reference_encoder_->encode(reference_audio, encoder_noise);
+         debug::timing_log_scalar("auk.stage.vae_encoder_ms", debug::elapsed_ms(stage_started));
+         if (!duration) frames = std::max<int64_t>(1, valid_reference_frames);
+     }
+@@ -310,11 +334,28 @@ runtime::TaskResult AukSession::run(const runtime::TaskRequest & request) {
+         debug::timing_log_scalar("auk.stage.prepare_ms", debug::elapsed_ms(stage_started));
+     }
+     stage_started = std::chrono::steady_clock::now();
+-    const auto noise = sampling::generate_torch_cuda_tensor_iterator_randn(frames * 64, seed, 0, policy);
++    auto noise = sampling::generate_torch_cuda_tensor_iterator_randn(frames * 64, seed, 0, policy);
++    if (const auto external = runtime::find_option(request.options, {"target_noise_f32"})) {
++        std::ifstream input(*external, std::ios::binary);
++        const auto bytes = static_cast<std::streamsize>(noise.size() * sizeof(float));
++        if (!input.read(reinterpret_cast<char *>(noise.data()), bytes) ||
++            input.peek() != std::char_traits<char>::eof() ||
++            !std::all_of(noise.begin(), noise.end(), [](float value) { return std::isfinite(value); })) {
++            throw std::runtime_error("External AuK target noise must contain exactly frames * 64 finite float32 values");
++        }
++        debug::timing_log_scalar("auk.stage.target_noise_external", 1);
++    }
+     debug::timing_log_scalar("auk.stage.target_noise_ms", debug::elapsed_ms(stage_started));
+     stage_started = std::chrono::steady_clock::now();
+     const auto latents = flow_->sample(noise, conditioning, steps, sway, guidance, reference_latents, assets_->flash);
+     debug::timing_log_scalar("auk.stage.flow_ms", debug::elapsed_ms(stage_started));
++    if (const auto capture = runtime::find_option(request.options, {"generated_latents_f32"})) {
++        std::ofstream output(*capture, std::ios::binary);
++        if (!output.write(reinterpret_cast<const char *>(latents.data()),
++                          static_cast<std::streamsize>(latents.size() * sizeof(float)))) {
++            throw std::runtime_error("Failed to capture AuK generated latents");
++        }
++    }
+     stage_started = std::chrono::steady_clock::now();
+     runtime::TaskResult result;
+     result.audio_output = runtime::AudioBuffer{24000, 1, decoder_->decode(latents)};

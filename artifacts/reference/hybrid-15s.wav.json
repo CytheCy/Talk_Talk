@@ -1,0 +1,319 @@
+{
+  "output": "artifacts/reference/hybrid-15s.wav",
+  "sample_rate": 24000,
+  "samples": 360000,
+  "profile": "hybrid",
+  "seed": 42,
+  "chunks": [
+    {
+      "inference_seconds": 86.52390965801897,
+      "devices": {
+        "qwen": "CPU",
+        "generator": "GPU",
+        "vae_decoder": "CPU",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "seed": 42
+    },
+    {
+      "inference_seconds": 75.35922330801259,
+      "devices": {
+        "qwen": "CPU",
+        "generator": "GPU",
+        "vae_decoder": "CPU",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "seed": 43
+    },
+    {
+      "inference_seconds": 81.32148377099656,
+      "devices": {
+        "qwen": "CPU",
+        "generator": {
+          "transformer_blocks": "GPU",
+          "embedding_and_orchestration": "CPU"
+        },
+        "vae_decoder": "CPU",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "seed": 44,
+      "component_times": {
+        "vae_encode": [
+          0.3311576709966175
+        ],
+        "qwen_conditioning": [
+          29.450662651011953
+        ],
+        "generator_step": [
+          23.99090519399033,
+          6.230267779988935,
+          6.009151584992651,
+          5.949363252992043
+        ],
+        "vae_decode": [
+          8.514939012995455
+        ]
+      }
+    },
+    {
+      "inference_seconds": 59.50910936499713,
+      "devices": {
+        "qwen": "CPU",
+        "generator": {
+          "transformer_blocks": "GPU",
+          "embedding_and_orchestration": "CPU"
+        },
+        "vae_decoder": "CPU",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "seed": 45,
+      "component_times": {
+        "vae_encode": [
+          0.4009152090002317
+        ],
+        "qwen_conditioning": [
+          27.90451399097219
+        ],
+        "generator_step": [
+          6.587268778006546,
+          6.001224272011314,
+          5.948295542009873,
+          6.085879708989523
+        ],
+        "vae_decode": [
+          6.412187968002399
+        ]
+      }
+    }
+  ],
+  "total_seconds": 147.70260225000675,
+  "quality_validated": false
+}

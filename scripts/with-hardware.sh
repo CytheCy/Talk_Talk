@@ -7,7 +7,7 @@ export OCL_ICD_VENDORS="$auk_root/.local/gpu/vendors"
 # Keep the lock in the supervising process; nested project commands inherit the marker.
 mkdir -p "$auk_root/cache"
 if [[ -z ${AUK_HARDWARE_LOCK_HELD:-} ]]; then
-    exec 9>"$auk_root/cache/hardware.lock"
+    exec 9>"${AUK_HARDWARE_LOCK_FILE:-$auk_root/cache/hardware.lock}"
     if ! flock -n 9; then
         echo 'Waiting for the active AuK hardware job' >&2
         flock 9

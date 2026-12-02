@@ -1,0 +1,2 @@
+000000000180cd70 T vclAllocatedExecutableCreate
+00000000017c9b50 T vclCompilerCreate

@@ -1,0 +1,8 @@
+{'iteration': 0, 'seconds': 24.756553958985023, 'relative_l2': 7.322877308979514e-07, 'passed': True}
+{'iteration': 1, 'seconds': 6.415876519022277, 'relative_l2': 7.322877308979514e-07, 'passed': True}
+{'iteration': 2, 'seconds': 6.435389989026589, 'relative_l2': 7.322877308979514e-07, 'passed': True}
+{'iteration': 3, 'seconds': 5.93420551600866, 'relative_l2': 7.322877308979514e-07, 'passed': True}
+{'iteration': 4, 'seconds': 6.148748795007123, 'relative_l2': 7.322877308979514e-07, 'passed': True}
+{'iteration': 5, 'seconds': 6.475014572002692, 'relative_l2': 7.322877308979514e-07, 'passed': True}
+{'iteration': 6, 'seconds': 6.465690684999572, 'relative_l2': 7.322877308979514e-07, 'passed': True}
+{'iteration': 7, 'seconds': 6.501753001997713, 'relative_l2': 7.322877308979514e-07, 'passed': True}

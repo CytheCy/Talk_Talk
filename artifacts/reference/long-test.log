@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/cport/Git/AuK/scripts/test_cancellation_resume.py", line 17, in <module>
+    if result.returncode:raise RuntimeError(f'Resume failed: {result.returncode}')
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Resume failed: -15

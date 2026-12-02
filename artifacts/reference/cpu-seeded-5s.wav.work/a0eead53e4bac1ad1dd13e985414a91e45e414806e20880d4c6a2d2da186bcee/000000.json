@@ -1,0 +1,10 @@
+{
+  "inference_seconds": 76.74003242500476,
+  "devices": {
+    "qwen": "CPU",
+    "generator": "CPU",
+    "vae_decoder": "CPU",
+    "vae_encoder": "CPU"
+  },
+  "seed": 42
+}

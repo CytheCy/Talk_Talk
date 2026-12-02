@@ -1,0 +1,22 @@
+{
+  "input": "artifacts/reference/cpu-control-5s.wav",
+  "output": "artifacts/reference/compact-5s.wav",
+  "sample_rates": [
+    24000,
+    24000
+  ],
+  "durations": [
+    5.0,
+    5.0
+  ],
+  "finite": true,
+  "input_rms": 0.03532765060663223,
+  "output_rms": 0.03535034880042076,
+  "peak": 0.3133544921875,
+  "clipped_fraction": 0.0,
+  "word_preservation": null,
+  "speaker_identity": null,
+  "noise_reduction": null,
+  "subjective_review_required": true,
+  "waveform_rmse": 0.00024512727395631373
+}

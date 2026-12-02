@@ -1,0 +1,31 @@
+{
+  "repository": "hf-internal-testing/librispeech_asr_dummy",
+  "revision": "5be91486e11a2d616f4ec5db8d3fd248585ac07a",
+  "speaker_id": 1272,
+  "sample_rate": 16000,
+  "duration": 15,
+  "added_noise_snr_db": 15,
+  "unique_source_utterances": 3,
+  "source_utterances_repeated": false,
+  "utterances": [
+    {
+      "id": "1272-128104-0000",
+      "text": "MISTER QUILTER IS THE APOSTLE OF THE MIDDLE CLASSES AND WE ARE GLAD TO WELCOME HIS GOSPEL",
+      "start": 0.0,
+      "end": 5.855
+    },
+    {
+      "id": "1272-128104-0001",
+      "text": "NOR IS MISTER QUILTER'S MANNER LESS INTERESTING THAN HIS MATTER",
+      "start": 6.055,
+      "end": 10.87
+    },
+    {
+      "id": "1272-141231-0017",
+      "text": "HE ASKED THE HANDLER WHO WAS KNEADING HIS ACHING MUSCLES",
+      "start": 11.07,
+      "end": 14.805
+    }
+  ],
+  "transcript": "MISTER QUILTER IS THE APOSTLE OF THE MIDDLE CLASSES AND WE ARE GLAD TO WELCOME HIS GOSPEL NOR IS MISTER QUILTER'S MANNER LESS INTERESTING THAN HIS MATTER HE ASKED THE HANDLER WHO WAS KNEADING HIS ACHING MUSCLES"
+}

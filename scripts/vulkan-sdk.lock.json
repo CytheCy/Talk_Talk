@@ -1,0 +1,22 @@
+[
+  {
+    "filename": "glslc-2026.1-1.fc44.x86_64.rpm",
+    "sha256": "554f2ce536a67f20b250152986791d75fa4a0126944aa23b76a27158e09e2d06",
+    "url": "https://kojipkgs.fedoraproject.org/packages/shaderc/2026.1/1.fc44/x86_64/glslc-2026.1-1.fc44.x86_64.rpm"
+  },
+  {
+    "filename": "vulkan-headers-1.4.341.0-1.fc44.noarch.rpm",
+    "sha256": "b466a7e3525dbd55f12193b0b24ca913fc3f7c473bb02838af5adbc448c4cd8f",
+    "url": "https://kojipkgs.fedoraproject.org/packages/vulkan-headers/1.4.341.0/1.fc44/noarch/vulkan-headers-1.4.341.0-1.fc44.noarch.rpm"
+  },
+  {
+    "filename": "vulkan-loader-devel-1.4.341.0-1.fc44.x86_64.rpm",
+    "sha256": "b626558808e42b8e935cf81d6fe53ef4f997809aa0a9aacdb7e391d4d868c0d9",
+    "url": "https://kojipkgs.fedoraproject.org/packages/vulkan-loader/1.4.341.0/1.fc44/x86_64/vulkan-loader-devel-1.4.341.0-1.fc44.x86_64.rpm"
+  },
+  {
+    "filename": "spirv-headers-devel-1.5.5-45.fc44.noarch.rpm",
+    "sha256": "6c40fc4e5f7e6f54255821243fb176e4a9ba936f09ec8463f3de2b14addfd213",
+    "url": "https://kojipkgs.fedoraproject.org/packages/spirv-headers/1.5.5/45.fc44/noarch/spirv-headers-devel-1.5.5-45.fc44.noarch.rpm"
+  }
+]

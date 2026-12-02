@@ -1,0 +1,4 @@
+family=auk
+task=gen
+mode=offline
+audio_out=artifacts/reference/vulkan-5s.wav

@@ -1,0 +1,21 @@
+{
+  "input": "artifacts/reference/input-15s.wav",
+  "output": "artifacts/reference/hybrid-15s.wav",
+  "sample_rates": [
+    24000,
+    24000
+  ],
+  "durations": [
+    15.0,
+    15.0
+  ],
+  "finite": true,
+  "input_rms": 0.021158186718821526,
+  "output_rms": 0.02059277892112732,
+  "peak": 0.250396728515625,
+  "clipped_fraction": 0.0,
+  "word_preservation": null,
+  "speaker_identity": null,
+  "noise_reduction": null,
+  "subjective_review_required": true
+}

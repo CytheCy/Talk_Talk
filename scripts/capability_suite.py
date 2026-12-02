@@ -75,7 +75,8 @@ def graph(case, dtype, dynamic):
 def run(args):
     model,data = graph(args.case,args.dtype,args.dynamic)
     core = ov.Core()
-    reference = core.compile_model(model.clone(),'CPU',{'INFERENCE_PRECISION_HINT':'f32'})([data])[0].copy()
+    reference_model,_ = graph(args.case,args.dtype,args.dynamic)
+    reference = core.compile_model(reference_model,'CPU',{'INFERENCE_PRECISION_HINT':'f32'})([data])[0].copy()
     start = time.perf_counter()
     compiled = core.compile_model(model,args.device)
     compilation = time.perf_counter()-start

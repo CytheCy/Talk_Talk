@@ -1,0 +1,22 @@
+{
+  "input": "artifacts/trained-encoder/vulkan-handoff/audio/cpu.wav",
+  "output": "artifacts/trained-encoder/vulkan-handoff/audio/npu.wav",
+  "sample_rates": [
+    24000,
+    24000
+  ],
+  "durations": [
+    5.0,
+    5.0
+  ],
+  "finite": true,
+  "input_rms": 0.030619153752923012,
+  "output_rms": 0.030514229089021683,
+  "peak": 0.33502197265625,
+  "clipped_fraction": 0.0,
+  "word_preservation": null,
+  "speaker_identity": null,
+  "noise_reduction": null,
+  "subjective_review_required": true,
+  "waveform_rmse": 0.00028784479945898056
+}

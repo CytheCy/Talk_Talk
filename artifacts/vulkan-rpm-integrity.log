@@ -1,0 +1,4 @@
+cache/vulkan-rpms/glslc-2026.1-1.fc44.x86_64.rpm: digests signatures OK
+cache/vulkan-rpms/libshaderc-2026.1-1.fc44.x86_64.rpm: digests signatures OK
+cache/vulkan-rpms/vulkan-loader-devel-1.4.341.0-1.fc44.x86_64.rpm: digests signatures OK
+cache/vulkan-rpms/vulkan-headers-1.4.341.0-1.fc44.noarch.rpm: digests signatures OK

@@ -1,0 +1,8 @@
+Collecting audioread==3.1.0
+  Using cached audioread-3.1.0-py3-none-any.whl.metadata (9.0 kB)
+Using cached audioread-3.1.0-py3-none-any.whl (23 kB)
+Installing collected packages: audioread
+Successfully installed audioread-3.1.0
+
+[notice] A new release of pip is available: 26.0.1 -> 26.3
+[notice] To update, run: /home/cport/Git/AuK/.venv/bin/python -m pip install --upgrade pip

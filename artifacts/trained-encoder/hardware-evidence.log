@@ -1,0 +1,1063 @@
+NPU_LOG: [API] zeDriverGet(pCount: 0, phDrivers: nullptr)..
+NPU_LOG: *ERROR* [driver.cpp:134] Invalid init status: ZE_RESULT_ERROR_UNINITIALIZED
+NPU_LOG: [API] zeDriverGet(pCount: 0, phDrivers: nullptr) = 2013265921 [ZE_RESULT_ERROR_UNINITIALIZED]
+NPU_LOG: [API] zeInitDrivers(pCount: 0, phDrivers: nullptr, desc {stype: 0x20021, pNext: 0, flags: 0xffffffff})..
+NPU_LOG: [DRIVER][driver.cpp:104] OS interface updated
+NPU_LOG: [DEVICE][os_interface.cpp:40] OS interface set.
+NPU_LOG: [CACHE][disk_cache.cpp:82] Cache is initialized, path: /home/cport/.cache/ze_intel_npu_cache, max size: 4294967296
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_VERSION, arg:(version_major: 0, version_minor: 0, version_patchlevel: 0, name_len: 0, name: null, date_len: 0, date: null, desc_len: 0, desc: null))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_VERSION, arg:(version_major: 1, version_minor: 0, version_patchlevel: 0, name_len: 9, name: null, date_len: 1, date: null, desc_len: 45, desc: null)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_VERSION, arg:(version_major: 1, version_minor: 0, version_patchlevel: 0, name_len: 9, name: , date_len: 0, date: null, desc_len: 0, desc: null))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_VERSION, arg:(version_major: 1, version_minor: 0, version_patchlevel: 0, name_len: 9, name: intel_vpu, date_len: 1, date: null, desc_len: 45, desc: null)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_DEVICE_ID (0), index: 0, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_DEVICE_ID (0), index: 0, value: 32029)) = 0
+NPU_LOG: [DEVICE][vpu_device.cpp:34] PCI device ID: 0x7d1d
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_DEVICE_REVISION (1), index: 0, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_DEVICE_REVISION (1), index: 0, value: 4)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_NUM_CONTEXTS (4), index: 0, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_NUM_CONTEXTS (4), index: 0, value: 64)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_CORE_CLOCK_RATE (3), index: 0, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_CORE_CLOCK_RATE (3), index: 0, value: 1400000000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_PLATFORM_TYPE (2), index: 0, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_PLATFORM_TYPE (2), index: 0, value: 0)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_FW_API_VERSION (8), index: 7, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_FW_API_VERSION (8), index: 7, value: 458752)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_FW_API_VERSION (8), index: 3, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_FW_API_VERSION (8), index: 3, value: 262159)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_FW_API_VERSION (8), index: 4, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_FW_API_VERSION (8), index: 4, value: 196649)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_TILE_CONFIG (11), index: 0, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_TILE_CONFIG (11), index: 0, value: 0)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_PREEMPT_BUFFER_SIZE (14), index: 0, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_PREEMPT_BUFFER_SIZE (14), index: 0, value: 12652544)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GET_CAP, arg:(capability: 0x5, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GET_CAP, arg:(capability: 0x5, value: 0x3)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_CAPABILITIES (13), index: DRM_IVPU_CAP_METRIC_STREAMER (1), value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_CAPABILITIES (13), index: DRM_IVPU_CAP_METRIC_STREAMER (1), value: 1)) = 0
+NPU_LOG: [MISC][vpu_driver_api.cpp:197] Capability from index: DRM_IVPU_CAP_METRIC_STREAMER (0x1) is set
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_CAPABILITIES (13), index: DRM_IVPU_CAP_DMA_MEMORY_RANGE (2), value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_CAPABILITIES (13), index: DRM_IVPU_CAP_DMA_MEMORY_RANGE (2), value: 1)) = 0
+NPU_LOG: [MISC][vpu_driver_api.cpp:197] Capability from index: DRM_IVPU_CAP_DMA_MEMORY_RANGE (0x2) is set
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_CAPABILITIES (13), index: DRM_IVPU_CAP_MANAGE_CMDQ (3), value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_CAPABILITIES (13), index: DRM_IVPU_CAP_MANAGE_CMDQ (3), value: 1)) = 0
+NPU_LOG: [MISC][vpu_driver_api.cpp:197] Capability from index: DRM_IVPU_CAP_MANAGE_CMDQ (0x3) is set
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_FW_API_VERSION (8), index: 4, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_FW_API_VERSION (8), index: 4, value: 196649)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_FW_API_VERSION (8), index: 3, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_FW_API_VERSION (8), index: 3, value: 262159)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_FW_API_VERSION (8), index: 7, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_FW_API_VERSION (8), index: 7, value: 458752)) = 0
+NPU_LOG: [DEVICE][vpu_device.cpp:262] VPU device initialized successfully (/dev/accel/accel0)
+NPU_LOG: [DRIVER][driver.cpp:115] 1 VPU device(s) found.
+NPU_LOG: [MISC][driver.cpp:85] Driver version: npu-linux-driver-dev-1.32.0.dev-0
+NPU_LOG: [MISC][driver.cpp:86] Compiler version: 7.29(2026.1.0-21140-b7f9dbfa794-0402.163712-DCI-01a807a7f7a.7.6)
+NPU_LOG: [MISC][driver.cpp:89] Device JSM Command Job API version: 4.15
+NPU_LOG: [MISC][driver.cpp:92] Device NNRT version: 7.0
+NPU_LOG: [MISC][driver.cpp:95] Device JSM API version: 3.41
+NPU_LOG: [API] zeInitDrivers(pCount: 0x1, phDrivers: nullptr, desc {stype: 0x20021, pNext: 0, flags: 0xffffffff}) = 0
+NPU_LOG: [API] zeInitDrivers(pCount: 0x1, phDrivers: 0, desc {stype: 0x20021, pNext: 0, flags: 0xffffffff})..
+NPU_LOG: [API] zeInitDrivers(pCount: 0x1, phDrivers: 0x562739f28ba0, desc {stype: 0x20021, pNext: 0, flags: 0xffffffff}) = 0
+NPU_LOG: [API] zeDriverGetExtensionProperties(hDriver: 0x562739f28ba0, pCount: 0, pExtensionProperties: nullptr)..
+NPU_LOG: [API] zeDriverGetExtensionProperties(hDriver: 0x562739f28ba0, pCount: 0xc, pExtensionProperties: nullptr) = 0
+NPU_LOG: [API] zeDriverGetExtensionProperties(hDriver: 0x562739f28ba0, pCount: 0xc, pExtensionProperties {name:                                                                                                                                                                                                                                                                 , version: 0})..
+NPU_LOG: [API] zeDriverGetExtensionProperties(hDriver: 0x562739f28ba0, pCount: 0xc, pExtensionProperties {name:         ‘      Æžsb   AÚÜ>ýÎAeDriverGetExtensionProperties(hDriver: 0x562739f28ba0, pCount: 0xc, pExtensionProperties {name:                                                                                                                                 , version: 0}) = 0
+NPU_LOG: [API] zeDriverGetProperties(hDriver: 0x562739f28ba0, pDriverProperties {stype: 0x1, pNext: 0x562739e18270, uuid {id: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0}, driverVersion: 0})..
+NPU_LOG: [DRIVER][driver_handle.cpp:77] Driver properties returned successfully
+NPU_LOG: [API] zeDriverGetProperties(hDriver: 0x562739f28ba0, pDriverProperties {stype: 0x1, pNext: 0x562739e18270, uuid {id: 0x1 0x7d 0xe9 0x31 0x6b 0x4d 0x4f 0xd4 0xaa 0x9b 0x5b 0xed 0x77 0xfc 0x8e 0x89}, driverVersion: 0x6a0e4b00}) = 0
+NPU_LOG: [API] zeDeviceGet(hDriver: 0x562739f28ba0, pCount: 0, phDevices: nullptr)..
+NPU_LOG: [API] zeDeviceGet(hDriver: 0x562739f28ba0, pCount: 0x1, phDevices: nullptr) = 0
+NPU_LOG: [API] zeDeviceGet(hDriver: 0x562739f28ba0, pCount: 0x1, phDevices: 0)..
+NPU_LOG: [API] zeDeviceGet(hDriver: 0x562739f28ba0, pCount: 0x1, phDevices: 0x56273a82cc40) = 0
+NPU_LOG: [API] zeDeviceGetProperties(hDevice: 0x56273a82cc40, pDeviceProperties {stype: 0x3, pNext: 0, type: 0, vendorId: 0, deviceId: 0, flags: 0, subdeviceId: 0, coreClockRate: 0, maxMemAllocSize: 0, maxHardwareContexts: 0, maxCommandQueuePriority: 0, numThreadsPerEU: 0, physicalEUSimdWidth: 0, numEUsPerSubslice: 0, numSubslicesPerSlice: 0, numSlices: 0, timerResolution: 0, timestampValidBits: 0, kernelTimestampValidBits: 0, uuid {id: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0}, name:                                                                                                                                                                                                                                                                 })..
+NPU_LOG: [API] zeDeviceGetProperties(hDevice: 0x56273a82cc40, pDeviceProperties {stype: 0x3, pNext: 0, type: 0x5, vendorId: 0x8086, deviceId: 0x7d1d, flags: 0x1, subdeviceId: 0x4, coreClockRate: 0x53724e00, maxMemAllocSize: 0x7b7a56000, maxHardwareContexts: 0x40, maxCommandQueuePriority: 0x2, numThreadsPerEU: 0x1, physicalEUSimdWidth: 0x1000, numEUsPerSubslice: 0x1000, numSubslicesPerSlice: 0x1, numSlices: 0x2, timerResolution: 0x1a, timestampValidBits: 0x40, kernelTimestampValidBits: 0, uuid {id: 0x80 0xd1 0xd1 0x1e 0xb7 0x38 0x11 0xea 0xb3 0xde 0x2 0x42 0xac 0x13 0 0x4}, name: Intel(R) AI Boost                                                                                                                                                                                                                                               }) = 0
+NPU_LOG: [API] zeInitDrivers(pCount: 0, phDrivers: nullptr, desc {stype: 0x20021, pNext: 0, flags: 0x2})..
+NPU_LOG: [API] zeInitDrivers(pCount: 0x1, phDrivers: nullptr, desc {stype: 0x20021, pNext: 0, flags: 0x2}) = 0
+NPU_LOG: [API] zeInitDrivers(pCount: 0, phDrivers: nullptr, desc {stype: 0x20021, pNext: 0, flags: 0x2})..
+NPU_LOG: [API] zeInitDrivers(pCount: 0x1, phDrivers: nullptr, desc {stype: 0x20021, pNext: 0, flags: 0x2}) = 0
+NPU_LOG: [API] zeInitDrivers(pCount: 0x1, phDrivers: 0, desc {stype: 0x20021, pNext: 0, flags: 0x2})..
+NPU_LOG: [API] zeInitDrivers(pCount: 0x1, phDrivers: 0x562739f28ba0, desc {stype: 0x20021, pNext: 0, flags: 0x2}) = 0
+NPU_LOG: [API] zeDriverGetProperties(hDriver: 0x562739f28ba0, pDriverProperties {stype: 0x1, pNext: 0, uuid {id: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0}, driverVersion: 0})..
+NPU_LOG: [DRIVER][driver_handle.cpp:77] Driver properties returned successfully
+NPU_LOG: [API] zeDriverGetProperties(hDriver: 0x562739f28ba0, pDriverProperties {stype: 0x1, pNext: 0, uuid {id: 0x1 0x7d 0xe9 0x31 0x6b 0x4d 0x4f 0xd4 0xaa 0x9b 0x5b 0xed 0x77 0xfc 0x8e 0x89}, driverVersion: 0x6a0e4b00}) = 0
+NPU_LOG: [API] zeDriverGetApiVersion(hDriver: 0x562739f28ba0, version: 0)..
+NPU_LOG: [API] zeDriverGetApiVersion(hDriver: 0x562739f28ba0, version: 0x1000f) = 0
+NPU_LOG: [API] zeDriverGetExtensionProperties(hDriver: 0x562739f28ba0, pCount: 0, pExtensionProperties: nullptr)..
+NPU_LOG: [API] zeDriverGetExtensionProperties(hDriver: 0x562739f28ba0, pCount: 0xc, pExtensionProperties: nullptr) = 0
+NPU_LOG: [API] zeDriverGetExtensionProperties(hDriver: 0x562739f28ba0, pCount: 0xc, pExtensionProperties {name:                                                                                                                                                                                                                                                                 , version: 0})..
+NPU_LOG: [API] zeDriverGetExtensionProperties(hDriver: 0x562739f28ba0, pCount: 0xc, pExtensionProperties {name: @      ‘      Æžsb   AÚÜ>ýÎAeDriverGetExtensionProperties(hDriver: 0x562739f28ba0, pCount: 0xc, pExtensionProperties {name:                                                                                                                                 , version: 0}) = 0
+NPU_LOG: [API] zeDriverGetExtensionFunctionAddress(hDriver: 0x562739f28ba0, name: ZE_extension_graph, ppFunctionAddress: 0x7fff406cc1c0)..
+NPU_LOG: [API] zeDriverGetExtensionFunctionAddress(hDriver: 0x562739f28ba0, name: ZE_extension_graph, ppFunctionAddress: 0x7fff406cc1c0) = 0
+NPU_LOG: [API] zeDriverGetExtensionFunctionAddress(hDriver: 0x562739f28ba0, name: ZE_extension_command_queue_npu, ppFunctionAddress: 0x7fff406cc1c8)..
+NPU_LOG: [API] zeDriverGetExtensionFunctionAddress(hDriver: 0x562739f28ba0, name: ZE_extension_command_queue_npu, ppFunctionAddress: 0x7fff406cc1c8) = 0
+NPU_LOG: [API] zeDriverGetExtensionFunctionAddress(hDriver: 0x562739f28ba0, name: ZE_extension_profiling_data, ppFunctionAddress: 0x7fff406cc1d0)..
+NPU_LOG: [API] zeDriverGetExtensionFunctionAddress(hDriver: 0x562739f28ba0, name: ZE_extension_profiling_data, ppFunctionAddress: 0x7fff406cc1d0) = 0
+NPU_LOG: [API] zeDriverGetExtensionFunctionAddress(hDriver: 0x562739f28ba0, name: ZE_extension_context_npu, ppFunctionAddress: 0x7fff406cc1d8)..
+NPU_LOG: [API] zeDriverGetExtensionFunctionAddress(hDriver: 0x562739f28ba0, name: ZE_extension_context_npu, ppFunctionAddress: 0x7fff406cc1d8) = 0
+NPU_LOG: [API] zeDeviceGet(hDriver: 0x562739f28ba0, pCount: 0x1, phDevices: 0)..
+NPU_LOG: [API] zeDeviceGet(hDriver: 0x562739f28ba0, pCount: 0x1, phDevices: 0x56273a82cc40) = 0
+NPU_LOG: [API] zeContextCreate(hDriver: 0x562739f28ba0, desc {stype: 0xd, pNext: 0, flags: 0}, phContext: 0)..
+NPU_LOG: [DEVICE][vpu_device_context.cpp:30] VPUDeviceContext is created
+NPU_LOG: [API] zeContextCreate(hDriver: 0x562739f28ba0, desc {stype: 0xd, pNext: 0, flags: 0}, phContext: 0x5627399e5c20) = 0
+NPU_LOG: [API] zeDeviceGetExternalMemoryProperties(hDevice: 0x56273a82cc40, pExternalMemoryProperties {stype: 0xc, pNext: 0, memoryAllocationImportTypes: 0, memoryAllocationExportTypes: 0, imageImportTypes: 0, imageExportTypes: 0})..
+NPU_LOG: [API] zeDeviceGetExternalMemoryProperties(hDevice: 0x56273a82cc40, pExternalMemoryProperties {stype: 0xc, pNext: 0, memoryAllocationImportTypes: 0x2, memoryAllocationExportTypes: 0x2, imageImportTypes: 0, imageExportTypes: 0}) = 0
+NPU_LOG: [API] zeDeviceGetProperties(hDevice: 0x56273a82cc40, pDeviceProperties {stype: 0x3, pNext: 0, type: 0, vendorId: 0, deviceId: 0, flags: 0, subdeviceId: 0, coreClockRate: 0, maxMemAllocSize: 0, maxHardwareContexts: 0, maxCommandQueuePriority: 0, numThreadsPerEU: 0, physicalEUSimdWidth: 0, numEUsPerSubslice: 0, numSubslicesPerSlice: 0, numSlices: 0, timerResolution: 0, timestampValidBits: 0, kernelTimestampValidBits: 0, uuid {id: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0}, name:                                                                                                                                                                                                                                                                 })..
+NPU_LOG: [API] zeDeviceGetProperties(hDevice: 0x56273a82cc40, pDeviceProperties {stype: 0x3, pNext: 0, type: 0x5, vendorId: 0x8086, deviceId: 0x7d1d, flags: 0x1, subdeviceId: 0x4, coreClockRate: 0x53724e00, maxMemAllocSize: 0x7b7a56000, maxHardwareContexts: 0x40, maxCommandQueuePriority: 0x2, numThreadsPerEU: 0x1, physicalEUSimdWidth: 0x1000, numEUsPerSubslice: 0x1000, numSubslicesPerSlice: 0x1, numSlices: 0x2, timerResolution: 0x1a, timestampValidBits: 0x40, kernelTimestampValidBits: 0, uuid {id: 0x80 0xd1 0xd1 0x1e 0xb7 0x38 0x11 0xea 0xb3 0xde 0x2 0x42 0xac 0x13 0 0x4}, name: Intel(R) AI Boost                                                                                                                                                                                                                                               }) = 0
+NPU_LOG: [API] zeDevicePciGetPropertiesExt(hDevice: 0x56273a82cc40, pPciProperties {stype: 0x10008, pNext: 0, address {domain: 0, bus: 0, device: 0, function: 0}, maxSpeed {genVersion: 0, width: 0, maxBandwidth: 0}})..
+NPU_LOG: [DEVICE][vpu_driver_api.cpp:377] Device path: /sys/dev/char/261:0
+NPU_LOG: [DEVICE][vpu_driver_api.cpp:378] Device path link: ../../devices/pci0000:00/0000:00:0b.0/accel/accel0
+NPU_LOG: [DEVICE][device.cpp:542] Device BDF: 0000:00:0b.0
+NPU_LOG: [API] zeDevicePciGetPropertiesExt(hDevice: 0x56273a82cc40, pPciProperties {stype: 0x10008, pNext: 0, address {domain: 0, bus: 0, device: 0xb, function: 0}, maxSpeed {genVersion: 0, width: 0, maxBandwidth: 0}}) = 0
+NPU_LOG: [API_EXT] zeDeviceGetGraphProperties(hDevice: 0x562739ec68f0, *pDeviceGraphProperties {stype: 0x1, pNext: 0, graphExtensionVersion: 0, compilerVersion {major: 0, minor: 0}, graphFormatsSupported: 0, maxOVOpsetVersionSupported: 0})..
+NPU_LOG: [API_EXT] zeDeviceGetGraphProperties(hDevice: 0x56273a82cc40, *pDeviceGraphProperties {stype: 0x1, pNext: 0, graphExtensionVersion: 0x10010, compilerVersion {major: 0x7, minor: 0x1d}, graphFormatsSupported: 0x2, maxOVOpsetVersionSupported: 0xb}) = 0
+NPU_LOG: [API_EXT] zeGraphCompilerGetSupportedOptions(type: 0x1, pSize: 0, pSupportedOptions: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerGetSupportedOptions(type: 0x1, pSize: 0x148, pSupportedOptions: nullptr) = 0
+NPU_LOG: [API_EXT] zeGraphCompilerGetSupportedOptions(type: 0x1, pSize: 0x148, pSupportedOptions: )..
+NPU_LOG: [API_EXT] zeGraphCompilerGetSupportedOptions(type: 0x1, pSize: 0x148, pSupportedOptions: NPU_TURBO EXECUTION_MODE_HINT PERFORMANCE_HINT NPU_COMPILATION_MODE_PARAMS PERFORMANCE_HINT_NUM_REQUESTS INFERENCE_PRECISION_HINT NPU_MAX_TILES NPU_PLATFORM PERF_COUNT NPU_COMPILER_TYPE DEVICE_ID LOG_LEVEL NPU_TILES NPU_COMPILER_DYNAMIC_QUANTIZATION COMPILATION_NUM_THREADS NPU_QDQ_OPTIMIZATION NPU_QDQ_OPTIMIZATION_AGGRESSIVE ) = 0
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_DYNAMIC_SHAPE_TO_STATIC, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_DYNAMIC_SHAPE_TO_STATIC, pValue: nullptr) = 0
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_WEIGHTLESS_BLOB, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_WEIGHTLESS_BLOB, pValue: nullptr) = 2013265923 [ZE_RESULT_ERROR_UNSUPPORTED_FEATURE]
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_DMA_ENGINES, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_DMA_ENGINES, pValue: nullptr) = 0
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_COMPILATION_MODE, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_COMPILATION_MODE, pValue: nullptr) = 0
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_SEPARATE_WEIGHTS_VERSION, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_SEPARATE_WEIGHTS_VERSION, pValue: nullptr) = 2013265923 [ZE_RESULT_ERROR_UNSUPPORTED_FEATURE]
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_ENABLE_STRIDES_FOR, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_ENABLE_STRIDES_FOR, pValue: nullptr) = 2013265923 [ZE_RESULT_ERROR_UNSUPPORTED_FEATURE]
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_BACKEND_COMPILATION_PARAMS, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_BACKEND_COMPILATION_PARAMS, pValue: nullptr) = 0
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: CACHE_MODE, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: CACHE_MODE, pValue: nullptr) = 2013265923 [ZE_RESULT_ERROR_UNSUPPORTED_FEATURE]
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_BATCH_MODE, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_BATCH_MODE, pValue: nullptr) = 0
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_MODEL_SERIALIZER_VERSION, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_MODEL_SERIALIZER_VERSION, pValue: nullptr) = 0
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_STEPPING, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_STEPPING, pValue: nullptr) = 0
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_BATCH_COMPILER_MODE_SETTINGS, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_BATCH_COMPILER_MODE_SETTINGS, pValue: nullptr) = 0
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: WS_COMPILE_CALL_NUMBER, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: WS_COMPILE_CALL_NUMBER, pValue: nullptr) = 2013265923 [ZE_RESULT_ERROR_UNSUPPORTED_FEATURE]
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_USE_BASE_MODEL_SERIALIZER, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_USE_BASE_MODEL_SERIALIZER, pValue: nullptr) = 2013265923 [ZE_RESULT_ERROR_UNSUPPORTED_FEATURE]
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_TURBO, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_TURBO, pValue: nullptr) = 0
+NPU_LOG: [API_EXT] zeGraphCreate2(hContext: 0x562739ec69d0, hDevice: 0x562739ec68f0, desc {stype: 0xe, pNext: 0x7fff406cc380, format: 0x2, inputSize: 0xb4176b, pInput: 0x56273a917e20, pBuildFlags: --inputs_precisions="0:FP32" --inputs_layouts="0:CHW" --outputs_precisions="0:FP32" --outputs_layouts="0:CHW" --config NPU_MODEL_SERIALIZER_VERSION="ALL_WEIGHTS_COPY" NPU_MAX_TILES="2" NPU_STEPPING="4" NPU_BATCH_MODE="COMPILER" NPU_PLATFORM="3720", flags: 0}, phGraph: 0)..
+NPU_LOG: [GRAPH][graph.cpp:694] ze_graph_desc_2_t = format: 0x2, pInput: 0x56273a917e20, inputSize: 11802475, flags: 0, pBuildFlags: --inputs_precisions="0:FP32" --inputs_layouts="0:CHW" --outputs_precisions="0:FP32" --outputs_layouts="0:CHW" --config NPU_MODEL_SERIALIZER_VERSION="ALL_WEIGHTS_COPY" NPU_MAX_TILES="2" NPU_STEPPING="4" NPU_BATCH_MODE="COMPILER" NPU_PLATFORM="3720"
+NPU_LOG: [CACHE][disk_cache.cpp:166] Cache hit using 699cce923332cac48836b1721cee8f71d7502852fa80cda13314a8209ba5a9776bd55f7cd38523b8 key
+NPU_LOG: [DEVICE][vpu_device_context.cpp:153] Could not find a pointer 0x7fcf12000000 in VPUDeviceContext 0x562739ec66d0
+NPU_LOG: [CONTEXT][vpu_device_context.cpp:202] User pointer memory type is not supported
+NPU_LOG: [GRAPH][graph.cpp:638] Got NGraph blob, buffer not imported, cpu va: 0x7fcf12000000, size: 6001792
+NPU_LOG: [GRAPH][graph.cpp:119] Graph created - 0x562739d839a0
+NPU_LOG: [API_EXT] zeGraphCreate2(hContext: 0x5627399e5c20, hDevice: 0x56273a82cc40, desc {stype: 0xe, pNext: 0x7fff406cc380, format: 0x2, inputSize: 0xb4176b, pInput: 0x56273a917e20, pBuildFlags: --inputs_precisions="0:FP32" --inputs_layouts="0:CHW" --outputs_precisions="0:FP32" --outputs_layouts="0:CHW" --config NPU_MODEL_SERIALIZER_VERSION="ALL_WEIGHTS_COPY" NPU_MAX_TILES="2" NPU_STEPPING="4" NPU_BATCH_MODE="COMPILER" NPU_PLATFORM="3720", flags: 0}, phGraph: 0x562739d839a0) = 0
+NPU_LOG: [API_EXT] zeGraphGetProperties(hGraph: 0x562739d839a0, pGraphProperties {stype: 0x3, pNext: 0, numGraphArgs: 0})..
+NPU_LOG: [API_EXT] zeGraphGetProperties(hGraph: 0x562739d839a0, pGraphProperties {stype: 0x3, pNext: 0, numGraphArgs: 0x2}) = 0
+NPU_LOG: [API_EXT] zeGraphGetArgumentProperties3(hGraph: 0x562739d839a0, argIndex: 0, pGraphArgumentProperties {stype: 0xd, pNext: 0x7fff406c3970, name: , type: 0, dims: 0 0 0 0 0, networkPrecision: 0, networkLayout: 0, devicePrecision: 0, deviceLayout: 0, quantReverseScale: 0, quantZeroPoint: 0, dims_count: 0, debug_friendly_name: , associated_tensor_names_count: 0})..
+NPU_LOG: [API_EXT] zeGraphGetArgumentProperties3(hGraph: 0x562739d839a0, argIndex: 0, pGraphArgumentProperties {stype: 0xd, pNext: 0x7fff406c3970, name: inputs, type: 0, dims: 0x1 0x180 0x4e2 0x1 0x1, networkPrecision: 0x1, networkLayout: 0x80, devicePrecision: 0x1, deviceLayout: 0x80, quantReverseScale: 1, quantZeroPoint: 0, dims_count: 0x3, debug_friendly_name: inputs, associated_tensor_names_count: 0x1}) = 0
+NPU_LOG: [API_EXT] zeGraphGetArgumentMetadata(hGraph: 0x562739d839a0, argIndex: 0, pGraphArgumentMetadata {stype: 0x6, pNext: 0, type: 0, friendly_name: , data_type: 0, shape: 0 0 0 0 0 0 0 0, shape_size: 0, tensor_names_count: 0, input_name: })..
+NPU_LOG: [API_EXT] zeGraphGetArgumentMetadata(hGraph: 0x562739d839a0, argIndex: 0, pGraphArgumentMetadata {stype: 0x6, pNext: 0, type: 0, friendly_name: inputs, data_type: 0x5, shape: 0x1 0x180 0x4e2 0 0 0 0 0, shape_size: 0x3, tensor_names_count: 0x1, input_name: inputs}) = 0
+NPU_LOG: [API_EXT] zeGraphGetArgumentProperties3(hGraph: 0x562739d839a0, argIndex: 0x1, pGraphArgumentProperties {stype: 0xd, pNext: 0x7fff406c3970, name: , type: 0, dims: 0 0 0 0 0, networkPrecision: 0, networkLayout: 0, devicePrecision: 0, deviceLayout: 0, quantReverseScale: 0, quantZeroPoint: 0, dims_count: 0, debug_friendly_name: , associated_tensor_names_count: 0})..
+NPU_LOG: [API_EXT] zeGraphGetArgumentProperties3(hGraph: 0x562739d839a0, argIndex: 0x1, pGraphArgumentProperties {stype: 0xd, pNext: 0x7fff406c3970, name: __module.layer/aten::_convolution/Add, type: 0x1, dims: 0x1 0x300 0xfa 0x1 0x1, networkPrecision: 0x1, networkLayout: 0x80, devicePrecision: 0x1, deviceLayout: 0x80, quantReverseScale: 0, quantZeroPoint: 0, dims_count: 0x3, debug_friendly_name: Result_54692, associated_tensor_names_count: 0}) = 0
+NPU_LOG: [API_EXT] zeGraphGetArgumentMetadata(hGraph: 0x562739d839a0, argIndex: 0x1, pGraphArgumentMetadata {stype: 0x6, pNext: 0, type: 0, friendly_name: , data_type: 0, shape: 0 0 0 0 0 0 0 0, shape_size: 0, tensor_names_count: 0, input_name: })..
+NPU_LOG: [API_EXT] zeGraphGetArgumentMetadata(hGraph: 0x562739d839a0, argIndex: 0x1, pGraphArgumentMetadata {stype: 0x6, pNext: 0, type: 0x1, friendly_name: Result_54692, data_type: 0x5, shape: 0x1 0x300 0xfa 0 0 0 0 0, shape_size: 0x3, tensor_names_count: 0, input_name: __module.layer/aten::_convolution/Add}) = 0
+NPU_LOG: [API] zeDeviceGetCommandQueueGroupProperties(hDevice: 0x56273a82cc40, pCount: 0, pCommandQueueGroupProperties: nullptr)..
+NPU_LOG: [API] zeDeviceGetCommandQueueGroupProperties(hDevice: 0x56273a82cc40, pCount: 0x1, pCommandQueueGroupProperties: nullptr) = 0
+NPU_LOG: [API] zeDeviceGetCommandQueueGroupProperties(hDevice: 0x56273a82cc40, pCount: 0x1, pCommandQueueGroupProperties {stype: 0x6, pNext: 0, flags: 0, maxMemoryFillPatternSize: 0, numQueues: 0})..
+NPU_LOG: [API] zeDeviceGetCommandQueueGroupProperties(hDevice: 0x56273a82cc40, pCount: 0x1, pCommandQueueGroupProperties {stype: 0x6, pNext: 0, flags: 0x3, maxMemoryFillPatternSize: 0x4, numQueues: 0x1}) = 0
+NPU_LOG: [API] zeCommandQueueCreate(hContext: 0x5627399e5c20, hDevice: 0x56273a82cc40, desc {stype: 0xe, pNext: 0, ordinal: 0, index: 0, flags: 0, mode: 0, priority: 0}, phCommandQueue: 0)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_CREATE, arg: (cmdq_id: 0, priority: DRM_IVPU_JOB_PRIORITY_NORMAL (2), flags: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_CREATE, arg: (cmdq_id: 1, priority: DRM_IVPU_JOB_PRIORITY_NORMAL (2), flags: 0)) = 0
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:147] CommandQueue created - 0x56273a913f70
+NPU_LOG: [API] zeCommandQueueCreate(hContext: 0x5627399e5c20, hDevice: 0x56273a82cc40, desc {stype: 0xe, pNext: 0, ordinal: 0, index: 0, flags: 0, mode: 0, priority: 0}, phCommandQueue: 0x56273a913f70) = 0
+NPU_LOG: [API_EXT] zeGraphGetProperties2(hGraph: 0x562739d839a0, pGraphProperties {stype: 0x10, pNext: 0, numGraphArgs: 0, initStageRequired: 0})..
+NPU_LOG: [API_EXT] zeGraphGetProperties2(hGraph: 0x562739d839a0, pGraphProperties {stype: 0x10, pNext: 0, numGraphArgs: 0x2, initStageRequired: 0x2}) = 0
+NPU_LOG: [API_EXT] zeGraphInitialize(hGraph: 0x562739d839a0)..
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0xea600, alignment: 0x40, procFlags: 0x20000003
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xea600, flags: 0x20006, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xea600, flags: 0x20006, handle: 0x1, vpu_addr: 0x200000000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 1, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 1, flags: 0x20006, vpu_addr: 0x200000000, mmap_offset: 0x108838000, size: 0xeb000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd040011000, vpu_addr: 0x200000000, size: 0xea600
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x17e0, alignment: 0x400, procFlags: 0x40000000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x17e0, flags: 0x20003, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x17e0, flags: 0x20003, handle: 0x2, vpu_addr: 0x180000000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 2, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 2, flags: 0x20003, vpu_addr: 0x180000000, mmap_offset: 0x1077e5000, size: 0x2000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd19cee9000, vpu_addr: 0x180000000, size: 0x17e0
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd19cee9000, to.vpu_addr: 0x180000000 from: 0x7fcf12006000, count: 0x17e0
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0xf80, alignment: 0x40, procFlags: 0x20000006
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xf80, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xf80, flags: 0x20002, handle: 0x3, vpu_addr: 0xa0000000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 3, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 3, flags: 0x20002, vpu_addr: 0xa0000000, mmap_offset: 0x1077e7000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd1cd729000, vpu_addr: 0xa0000000, size: 0xf80
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd1cd729000, to.vpu_addr: 0xa0000000 from: 0x7fcf12007800, count: 0xf80
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x900, alignment: 0x40, procFlags: 0x20000006
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x900, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x900, flags: 0x20002, handle: 0x4, vpu_addr: 0xa0001000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 4, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 4, flags: 0x20002, vpu_addr: 0xa0001000, mmap_offset: 0x1077e8000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd1cd628000, vpu_addr: 0xa0001000, size: 0x900
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd1cd628000, to.vpu_addr: 0xa0001000 from: 0x7fcf12008780, count: 0x900
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x180, alignment: 0x40, procFlags: 0x4
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x180, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x180, flags: 0x20002, handle: 0x5, vpu_addr: 0xa0002000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 5, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 5, flags: 0x20002, vpu_addr: 0xa0002000, mmap_offset: 0x1077e9000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd1ccc92000, vpu_addr: 0xa0002000, size: 0x180
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd1ccc92000, to.vpu_addr: 0xa0002000 from: 0x7fcf12009080, count: 0x180
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x5a3000, alignment: 0x40, procFlags: 0x20000002
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x5a3000, flags: 0x20006, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x5a3000, flags: 0x20006, handle: 0x6, vpu_addr: 0x2000f0000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 6, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 6, flags: 0x20006, vpu_addr: 0x2000f0000, mmap_offset: 0x108923000, size: 0x5a3000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fcf11a5d000, vpu_addr: 0x2000f0000, size: 0x5a3000
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fcf11a5d000, to.vpu_addr: 0x2000f0000 from: 0x7fcf12012ac0, count: 0x5a3000
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x6550, alignment: 0x400, procFlags: 0x40000000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x6550, flags: 0x20003, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x6550, flags: 0x20003, handle: 0x7, vpu_addr: 0x180002000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 7, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 7, flags: 0x20003, vpu_addr: 0x180002000, mmap_offset: 0x1077ea000, size: 0x7000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd16eaa1000, vpu_addr: 0x180002000, size: 0x6550
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd16eaa1000, to.vpu_addr: 0x180002000 from: 0x7fcf12009400, count: 0x6550
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0, alignment: 0x400, procFlags: 0x40000001
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1, flags: 0x20001, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1, flags: 0x20001, handle: 0x8, vpu_addr: 0x180009000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 8, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 8, flags: 0x20001, vpu_addr: 0x180009000, mmap_offset: 0x1077f1000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:92] Zero-sized buffer, returning only vpu address: 0x180009000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 8))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 8)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: (nil), to.vpu_addr: 0x180009000 from: 0x7fcf12000000, count: 0
+NPU_LOG: [GRAPH][elf_parser.cpp:166] Zero copy, skipping
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x5e8, alignment: 0x40, procFlags: 0x40000000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x5e8, flags: 0x20003, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x5e8, flags: 0x20003, handle: 0x8, vpu_addr: 0x180009000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 8, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 8, flags: 0x20003, vpu_addr: 0x180009000, mmap_offset: 0x1077f1000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd1be9cd000, vpu_addr: 0x180009000, size: 0x5e8
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd1be9cd000, to.vpu_addr: 0x180009000 from: 0x7fcf1200fc00, count: 0x5e8
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0xc0, alignment: 0x40, procFlags: 0x20000004
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xc0, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xc0, flags: 0x20002, handle: 0x9, vpu_addr: 0xa0003000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 9, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 9, flags: 0x20002, vpu_addr: 0xa0003000, mmap_offset: 0x1077f2000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd1be996000, vpu_addr: 0xa0003000, size: 0xc0
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd1be996000, to.vpu_addr: 0xa0003000 from: 0x7fcf12010200, count: 0xc0
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x200, alignment: 0x40, procFlags: 0x20000004
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x200, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x200, flags: 0x20002, handle: 0xa, vpu_addr: 0xa0004000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 10, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 10, flags: 0x20002, vpu_addr: 0xa0004000, mmap_offset: 0x1077f3000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd1bdf58000, vpu_addr: 0xa0004000, size: 0x200
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd1bdf58000, to.vpu_addr: 0xa0004000 from: 0x7fcf120102c0, count: 0x200
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x1c0, alignment: 0x40, procFlags: 0x4
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1c0, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1c0, flags: 0x20002, handle: 0xb, vpu_addr: 0xa0005000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 11, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 11, flags: 0x20002, vpu_addr: 0xa0005000, mmap_offset: 0x1077f4000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd1bc6b3000, vpu_addr: 0xa0005000, size: 0x1c0
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd1bc6b3000, to.vpu_addr: 0xa0005000 from: 0x7fcf120104c0, count: 0x1c0
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x1c80, alignment: 0x40, procFlags: 0x20000004
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1c80, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1c80, flags: 0x20002, handle: 0xc, vpu_addr: 0xa0006000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 12, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 12, flags: 0x20002, vpu_addr: 0xa0006000, mmap_offset: 0x1077f5000, size: 0x2000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd19c73f000, vpu_addr: 0xa0006000, size: 0x1c80
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd19c73f000, to.vpu_addr: 0xa0006000 from: 0x7fcf12010680, count: 0x1c80
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x600, alignment: 0x40, procFlags: 0x20000004
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x600, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x600, flags: 0x20002, handle: 0xd, vpu_addr: 0xa0008000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 13, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 13, flags: 0x20002, vpu_addr: 0xa0008000, mmap_offset: 0x1077f7000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd1bbccd000, vpu_addr: 0xa0008000, size: 0x600
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd1bbccd000, to.vpu_addr: 0xa0008000 from: 0x7fcf12012300, count: 0x600
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x180, alignment: 0x40, procFlags: 0x4
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x180, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x180, flags: 0x20002, handle: 0xe, vpu_addr: 0xa0009000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 14, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 14, flags: 0x20002, vpu_addr: 0xa0009000, mmap_offset: 0x1077f8000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd1bbccb000, vpu_addr: 0xa0009000, size: 0x180
+NPU_LOG: [API_EXT] zeGraphInitialize(hGraph: 0x562739d839a0) = 0
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_TURBO, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_TURBO, pValue: nullptr) = 0
+NPU_LOG: [API_EXT] zeGraphCreate2(hContext: 0x562739ec69d0, hDevice: 0x562739ec68f0, desc {stype: 0xe, pNext: 0x7fff406cc380, format: 0x2, inputSize: 0x5111f9f, pInput: 0x7fcf05eee010, pBuildFlags: --inputs_precisions="0:FP32" --inputs_layouts="0:CHW" --outputs_precisions="0:FP32" --outputs_layouts="0:CHW" --config NPU_MODEL_SERIALIZER_VERSION="ALL_WEIGHTS_COPY" NPU_MAX_TILES="2" NPU_STEPPING="4" NPU_BATCH_MODE="COMPILER" NPU_PLATFORM="3720", flags: 0}, phGraph: 0)..
+NPU_LOG: [GRAPH][graph.cpp:694] ze_graph_desc_2_t = format: 0x2, pInput: 0x7fcf05eee010, inputSize: 85008287, flags: 0, pBuildFlags: --inputs_precisions="0:FP32" --inputs_layouts="0:CHW" --outputs_precisions="0:FP32" --outputs_layouts="0:CHW" --config NPU_MODEL_SERIALIZER_VERSION="ALL_WEIGHTS_COPY" NPU_MAX_TILES="2" NPU_STEPPING="4" NPU_BATCH_MODE="COMPILER" NPU_PLATFORM="3720"
+NPU_LOG: [CACHE][disk_cache.cpp:166] Cache hit using 76297582d996474eabda2e55a692c650ee76248ab880cdb19f8b86d08e8799466bd55f7cd38523b8 key
+NPU_LOG: [DEVICE][vpu_device_context.cpp:153] Could not find a pointer 0x7fcf03400000 in VPUDeviceContext 0x562739ec66d0
+NPU_LOG: [CONTEXT][vpu_device_context.cpp:202] User pointer memory type is not supported
+NPU_LOG: [GRAPH][graph.cpp:638] Got NGraph blob, buffer not imported, cpu va: 0x7fcf03400000, size: 43936512
+NPU_LOG: [GRAPH][graph.cpp:119] Graph created - 0x56273a0405f0
+NPU_LOG: [API_EXT] zeGraphCreate2(hContext: 0x5627399e5c20, hDevice: 0x56273a82cc40, desc {stype: 0xe, pNext: 0x7fff406cc380, format: 0x2, inputSize: 0x5111f9f, pInput: 0x7fcf05eee010, pBuildFlags: --inputs_precisions="0:FP32" --inputs_layouts="0:CHW" --outputs_precisions="0:FP32" --outputs_layouts="0:CHW" --config NPU_MODEL_SERIALIZER_VERSION="ALL_WEIGHTS_COPY" NPU_MAX_TILES="2" NPU_STEPPING="4" NPU_BATCH_MODE="COMPILER" NPU_PLATFORM="3720", flags: 0}, phGraph: 0x56273a0405f0) = 0
+NPU_LOG: [API_EXT] zeGraphGetProperties(hGraph: 0x56273a0405f0, pGraphProperties {stype: 0x3, pNext: 0, numGraphArgs: 0})..
+NPU_LOG: [API_EXT] zeGraphGetProperties(hGraph: 0x56273a0405f0, pGraphProperties {stype: 0x3, pNext: 0, numGraphArgs: 0x2}) = 0
+NPU_LOG: [API_EXT] zeGraphGetArgumentProperties3(hGraph: 0x56273a0405f0, argIndex: 0, pGraphArgumentProperties {stype: 0xd, pNext: 0x7fff406c3970, name: , type: 0, dims: 0 0 0 0 0, networkPrecision: 0, networkLayout: 0, devicePrecision: 0, deviceLayout: 0, quantReverseScale: 0, quantZeroPoint: 0, dims_count: 0, debug_friendly_name: , associated_tensor_names_count: 0})..
+NPU_LOG: [API_EXT] zeGraphGetArgumentProperties3(hGraph: 0x56273a0405f0, argIndex: 0, pGraphArgumentProperties {stype: 0xd, pNext: 0x7fff406c3970, name: x, type: 0, dims: 0x1 0x300 0xfa 0x1 0x1, networkPrecision: 0x1, networkLayout: 0x80, devicePrecision: 0x1, deviceLayout: 0x80, quantReverseScale: 1, quantZeroPoint: 0, dims_count: 0x3, debug_friendly_name: x, associated_tensor_names_count: 0x1}) = 0
+NPU_LOG: [API_EXT] zeGraphGetArgumentMetadata(hGraph: 0x56273a0405f0, argIndex: 0, pGraphArgumentMetadata {stype: 0x6, pNext: 0, type: 0, friendly_name: , data_type: 0, shape: 0 0 0 0 0 0 0 0, shape_size: 0, tensor_names_count: 0, input_name: })..
+NPU_LOG: [API_EXT] zeGraphGetArgumentMetadata(hGraph: 0x56273a0405f0, argIndex: 0, pGraphArgumentMetadata {stype: 0x6, pNext: 0, type: 0, friendly_name: x, data_type: 0x5, shape: 0x1 0x300 0xfa 0 0 0 0 0, shape_size: 0x3, tensor_names_count: 0x1, input_name: x}) = 0
+NPU_LOG: [API_EXT] zeGraphGetArgumentProperties3(hGraph: 0x56273a0405f0, argIndex: 0x1, pGraphArgumentProperties {stype: 0xd, pNext: 0x7fff406c3970, name: , type: 0, dims: 0 0 0 0 0, networkPrecision: 0, networkLayout: 0, devicePrecision: 0, deviceLayout: 0, quantReverseScale: 0, quantZeroPoint: 0, dims_count: 0, debug_friendly_name: , associated_tensor_names_count: 0})..
+NPU_LOG: [API_EXT] zeGraphGetArgumentProperties3(hGraph: 0x56273a0405f0, argIndex: 0x1, pGraphArgumentProperties {stype: 0xd, pNext: 0x7fff406c3970, name: aten::add/Add_5, type: 0x1, dims: 0x1 0x300 0xfa 0x1 0x1, networkPrecision: 0x1, networkLayout: 0x80, devicePrecision: 0x1, deviceLayout: 0x80, quantReverseScale: 0, quantZeroPoint: 0, dims_count: 0x3, debug_friendly_name: Result_57779, associated_tensor_names_count: 0}) = 0
+NPU_LOG: [API_EXT] zeGraphGetArgumentMetadata(hGraph: 0x56273a0405f0, argIndex: 0x1, pGraphArgumentMetadata {stype: 0x6, pNext: 0, type: 0, friendly_name: , data_type: 0, shape: 0 0 0 0 0 0 0 0, shape_size: 0, tensor_names_count: 0, input_name: })..
+NPU_LOG: [API_EXT] zeGraphGetArgumentMetadata(hGraph: 0x56273a0405f0, argIndex: 0x1, pGraphArgumentMetadata {stype: 0x6, pNext: 0, type: 0x1, friendly_name: Result_57779, data_type: 0x5, shape: 0x1 0x300 0xfa 0 0 0 0 0, shape_size: 0x3, tensor_names_count: 0, input_name: aten::add/Add_5}) = 0
+NPU_LOG: [API] zeDeviceGetCommandQueueGroupProperties(hDevice: 0x56273a82cc40, pCount: 0, pCommandQueueGroupProperties: nullptr)..
+NPU_LOG: [API] zeDeviceGetCommandQueueGroupProperties(hDevice: 0x56273a82cc40, pCount: 0x1, pCommandQueueGroupProperties: nullptr) = 0
+NPU_LOG: [API] zeDeviceGetCommandQueueGroupProperties(hDevice: 0x56273a82cc40, pCount: 0x1, pCommandQueueGroupProperties {stype: 0x6, pNext: 0, flags: 0, maxMemoryFillPatternSize: 0, numQueues: 0})..
+NPU_LOG: [API] zeDeviceGetCommandQueueGroupProperties(hDevice: 0x56273a82cc40, pCount: 0x1, pCommandQueueGroupProperties {stype: 0x6, pNext: 0, flags: 0x3, maxMemoryFillPatternSize: 0x4, numQueues: 0x1}) = 0
+NPU_LOG: [API] zeCommandQueueCreate(hContext: 0x5627399e5c20, hDevice: 0x56273a82cc40, desc {stype: 0xe, pNext: 0, ordinal: 0, index: 0, flags: 0, mode: 0, priority: 0}, phCommandQueue: 0)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_CREATE, arg: (cmdq_id: 0, priority: DRM_IVPU_JOB_PRIORITY_NORMAL (2), flags: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_CREATE, arg: (cmdq_id: 2, priority: DRM_IVPU_JOB_PRIORITY_NORMAL (2), flags: 0)) = 0
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:147] CommandQueue created - 0x56273a89b350
+NPU_LOG: [API] zeCommandQueueCreate(hContext: 0x5627399e5c20, hDevice: 0x56273a82cc40, desc {stype: 0xe, pNext: 0, ordinal: 0, index: 0, flags: 0, mode: 0, priority: 0}, phCommandQueue: 0x56273a89b350) = 0
+NPU_LOG: [API_EXT] zeGraphGetProperties2(hGraph: 0x56273a0405f0, pGraphProperties {stype: 0x10, pNext: 0, numGraphArgs: 0, initStageRequired: 0})..
+NPU_LOG: [API_EXT] zeGraphGetProperties2(hGraph: 0x56273a0405f0, pGraphProperties {stype: 0x10, pNext: 0, numGraphArgs: 0x2, initStageRequired: 0x2}) = 0
+NPU_LOG: [API_EXT] zeGraphInitialize(hGraph: 0x56273a0405f0)..
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x348c00, alignment: 0x40, procFlags: 0x20000003
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x348c00, flags: 0x20006, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x348c00, flags: 0x20006, handle: 0xf, vpu_addr: 0x2006a0000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 15, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 15, flags: 0x20006, vpu_addr: 0x2006a0000, mmap_offset: 0x108ec6000, size: 0x349000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fcf264b7000, vpu_addr: 0x2006a0000, size: 0x348c00
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x17e0, alignment: 0x400, procFlags: 0x40000000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x17e0, flags: 0x20003, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x17e0, flags: 0x20003, handle: 0x10, vpu_addr: 0x18000a000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 16, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 16, flags: 0x20003, vpu_addr: 0x18000a000, mmap_offset: 0x1077fa000, size: 0x2000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd18376b000, vpu_addr: 0x18000a000, size: 0x17e0
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd18376b000, to.vpu_addr: 0x18000a000 from: 0x7fcf03406000, count: 0x17e0
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x5b80, alignment: 0x40, procFlags: 0x20000006
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x5b80, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x5b80, flags: 0x20002, handle: 0x11, vpu_addr: 0xa000a000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 17, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 17, flags: 0x20002, vpu_addr: 0xa000a000, mmap_offset: 0x1077fc000, size: 0x6000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd173e02000, vpu_addr: 0xa000a000, size: 0x5b80
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd173e02000, to.vpu_addr: 0xa000a000 from: 0x7fcf03407800, count: 0x5b80
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x3b00, alignment: 0x40, procFlags: 0x20000006
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x3b00, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x3b00, flags: 0x20002, handle: 0x12, vpu_addr: 0xa0010000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 18, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 18, flags: 0x20002, vpu_addr: 0xa0010000, mmap_offset: 0x107802000, size: 0x4000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd18085d000, vpu_addr: 0xa0010000, size: 0x3b00
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd18085d000, to.vpu_addr: 0xa0010000 from: 0x7fcf0340d380, count: 0x3b00
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x870, alignment: 0x40, procFlags: 0x4
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x870, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x870, flags: 0x20002, handle: 0x13, vpu_addr: 0xa0014000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 19, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 19, flags: 0x20002, vpu_addr: 0xa0014000, mmap_offset: 0x107806000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd19f8ca000, vpu_addr: 0xa0014000, size: 0x870
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd19f8ca000, to.vpu_addr: 0xa0014000 from: 0x7fcf03410e80, count: 0x870
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x299ec00, alignment: 0x40, procFlags: 0x20000002
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x299ec00, flags: 0x20006, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x299ec00, flags: 0x20006, handle: 0x14, vpu_addr: 0x2009f0000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 20, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 20, flags: 0x20006, vpu_addr: 0x2009f0000, mmap_offset: 0x10920f000, size: 0x299f000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fcf08661000, vpu_addr: 0x2009f0000, size: 0x299ec00
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fcf08661000, to.vpu_addr: 0x2009f0000 from: 0x7fcf0342ee80, count: 0x299ec00
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x6550, alignment: 0x400, procFlags: 0x40000000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x6550, flags: 0x20003, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x6550, flags: 0x20003, handle: 0x15, vpu_addr: 0x18000c000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 21, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 21, flags: 0x20003, vpu_addr: 0x18000c000, mmap_offset: 0x107807000, size: 0x7000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd14aa3f000, vpu_addr: 0x18000c000, size: 0x6550
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd14aa3f000, to.vpu_addr: 0x18000c000 from: 0x7fcf03411800, count: 0x6550
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0, alignment: 0x400, procFlags: 0x40000001
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1, flags: 0x20001, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1, flags: 0x20001, handle: 0x16, vpu_addr: 0x180013000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 22, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 22, flags: 0x20001, vpu_addr: 0x180013000, mmap_offset: 0x10780e000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:92] Zero-sized buffer, returning only vpu address: 0x180013000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 22))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 22)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: (nil), to.vpu_addr: 0x180013000 from: 0x7fcf03400000, count: 0
+NPU_LOG: [GRAPH][elf_parser.cpp:166] Zero copy, skipping
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x2e8, alignment: 0x40, procFlags: 0x40000000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x2e8, flags: 0x20003, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x2e8, flags: 0x20003, handle: 0x16, vpu_addr: 0x180013000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 22, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 22, flags: 0x20003, vpu_addr: 0x180013000, mmap_offset: 0x10780e000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd19eeb6000, vpu_addr: 0x180013000, size: 0x2e8
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd19eeb6000, to.vpu_addr: 0x180013000 from: 0x7fcf03418000, count: 0x2e8
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x60, alignment: 0x40, procFlags: 0x20000004
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x60, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x60, flags: 0x20002, handle: 0x17, vpu_addr: 0xa0015000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 23, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 23, flags: 0x20002, vpu_addr: 0xa0015000, mmap_offset: 0x10780f000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd19dc03000, vpu_addr: 0xa0015000, size: 0x60
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd19dc03000, to.vpu_addr: 0xa0015000 from: 0x7fcf03418300, count: 0x60
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x100, alignment: 0x40, procFlags: 0x20000004
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x100, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x100, flags: 0x20002, handle: 0x18, vpu_addr: 0xa0016000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 24, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 24, flags: 0x20002, vpu_addr: 0xa0016000, mmap_offset: 0x107810000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd19dc01000, vpu_addr: 0xa0016000, size: 0x100
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd19dc01000, to.vpu_addr: 0xa0016000 from: 0x7fcf03418380, count: 0x100
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x1c0, alignment: 0x40, procFlags: 0x4
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1c0, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1c0, flags: 0x20002, handle: 0x19, vpu_addr: 0xa0017000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 25, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 25, flags: 0x20002, vpu_addr: 0xa0017000, mmap_offset: 0x107811000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd19cee8000, vpu_addr: 0xa0017000, size: 0x1c0
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd19cee8000, to.vpu_addr: 0xa0017000 from: 0x7fcf03418480, count: 0x1c0
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x10a00, alignment: 0x40, procFlags: 0x20000004
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x10a00, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x10a00, flags: 0x20002, handle: 0x1a, vpu_addr: 0xa0020000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 26, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 26, flags: 0x20002, vpu_addr: 0xa0020000, mmap_offset: 0x1086c0000, size: 0x11000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd0e87c6000, vpu_addr: 0xa0020000, size: 0x10a00
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd0e87c6000, to.vpu_addr: 0xa0020000 from: 0x7fcf03418640, count: 0x10a00
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x5c80, alignment: 0x40, procFlags: 0x20000004
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x5c80, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x5c80, flags: 0x20002, handle: 0x1b, vpu_addr: 0xa0018000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 27, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 27, flags: 0x20002, vpu_addr: 0xa0018000, mmap_offset: 0x107812000, size: 0x6000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd170f41000, vpu_addr: 0xa0018000, size: 0x5c80
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd170f41000, to.vpu_addr: 0xa0018000 from: 0x7fcf03429040, count: 0x5c80
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x180, alignment: 0x40, procFlags: 0x4
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x180, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x180, flags: 0x20002, handle: 0x1c, vpu_addr: 0xa001e000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 28, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 28, flags: 0x20002, vpu_addr: 0xa001e000, mmap_offset: 0x107818000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd19bc42000, vpu_addr: 0xa001e000, size: 0x180
+NPU_LOG: [API_EXT] zeGraphInitialize(hGraph: 0x56273a0405f0) = 0
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_TURBO, pValue: nullptr)..
+NPU_LOG: [API_EXT] zeGraphCompilerIsOptionSupported(type: 0x1, pOption: NPU_TURBO, pValue: nullptr) = 0
+NPU_LOG: [API_EXT] zeGraphCreate2(hContext: 0x562739ec69d0, hDevice: 0x562739ec68f0, desc {stype: 0xe, pNext: 0x7fff406cc380, format: 0x2, inputSize: 0x120d62, pInput: 0x56273a917e20, pBuildFlags: --inputs_precisions="0:FP32" --inputs_layouts="0:CHW" --outputs_precisions="0:FP32" --outputs_layouts="0:CHW" --config NPU_MODEL_SERIALIZER_VERSION="ALL_WEIGHTS_COPY" NPU_MAX_TILES="2" NPU_STEPPING="4" NPU_BATCH_MODE="COMPILER" NPU_PLATFORM="3720", flags: 0}, phGraph: 0)..
+NPU_LOG: [GRAPH][graph.cpp:694] ze_graph_desc_2_t = format: 0x2, pInput: 0x56273a917e20, inputSize: 1183074, flags: 0, pBuildFlags: --inputs_precisions="0:FP32" --inputs_layouts="0:CHW" --outputs_precisions="0:FP32" --outputs_layouts="0:CHW" --config NPU_MODEL_SERIALIZER_VERSION="ALL_WEIGHTS_COPY" NPU_MAX_TILES="2" NPU_STEPPING="4" NPU_BATCH_MODE="COMPILER" NPU_PLATFORM="3720"
+NPU_LOG: [CACHE][disk_cache.cpp:166] Cache hit using 124f368fb6cfa9ad90be4935c9f3b16b73a7dbda7abdaf64c7c17f30b54a52956bd55f7cd38523b8 key
+NPU_LOG: [DEVICE][vpu_device_context.cpp:153] Could not find a pointer 0x7fcf274ac000 in VPUDeviceContext 0x562739ec66d0
+NPU_LOG: [CONTEXT][vpu_device_context.cpp:202] User pointer memory type is not supported
+NPU_LOG: [GRAPH][graph.cpp:638] Got NGraph blob, buffer not imported, cpu va: 0x7fcf274ac000, size: 663040
+NPU_LOG: [GRAPH][graph.cpp:119] Graph created - 0x56273a37b150
+NPU_LOG: [API_EXT] zeGraphCreate2(hContext: 0x5627399e5c20, hDevice: 0x56273a82cc40, desc {stype: 0xe, pNext: 0x7fff406cc380, format: 0x2, inputSize: 0x120d62, pInput: 0x56273a917e20, pBuildFlags: --inputs_precisions="0:FP32" --inputs_layouts="0:CHW" --outputs_precisions="0:FP32" --outputs_layouts="0:CHW" --config NPU_MODEL_SERIALIZER_VERSION="ALL_WEIGHTS_COPY" NPU_MAX_TILES="2" NPU_STEPPING="4" NPU_BATCH_MODE="COMPILER" NPU_PLATFORM="3720", flags: 0}, phGraph: 0x56273a37b150) = 0
+NPU_LOG: [API_EXT] zeGraphGetProperties(hGraph: 0x56273a37b150, pGraphProperties {stype: 0x3, pNext: 0, numGraphArgs: 0})..
+NPU_LOG: [API_EXT] zeGraphGetProperties(hGraph: 0x56273a37b150, pGraphProperties {stype: 0x3, pNext: 0, numGraphArgs: 0x2}) = 0
+NPU_LOG: [API_EXT] zeGraphGetArgumentProperties3(hGraph: 0x56273a37b150, argIndex: 0, pGraphArgumentProperties {stype: 0xd, pNext: 0x7fff406c3970, name: , type: 0, dims: 0 0 0 0 0, networkPrecision: 0, networkLayout: 0, devicePrecision: 0, deviceLayout: 0, quantReverseScale: 0, quantZeroPoint: 0, dims_count: 0, debug_friendly_name: , associated_tensor_names_count: 0})..
+NPU_LOG: [API_EXT] zeGraphGetArgumentProperties3(hGraph: 0x56273a37b150, argIndex: 0, pGraphArgumentProperties {stype: 0xd, pNext: 0x7fff406c3970, name: inputs, type: 0, dims: 0x1 0x300 0xfa 0x1 0x1, networkPrecision: 0x1, networkLayout: 0x80, devicePrecision: 0x1, deviceLayout: 0x80, quantReverseScale: 1, quantZeroPoint: 0, dims_count: 0x3, debug_friendly_name: inputs, associated_tensor_names_count: 0x1}) = 0
+NPU_LOG: [API_EXT] zeGraphGetArgumentMetadata(hGraph: 0x56273a37b150, argIndex: 0, pGraphArgumentMetadata {stype: 0x6, pNext: 0, type: 0, friendly_name: , data_type: 0, shape: 0 0 0 0 0 0 0 0, shape_size: 0, tensor_names_count: 0, input_name: })..
+NPU_LOG: [API_EXT] zeGraphGetArgumentMetadata(hGraph: 0x56273a37b150, argIndex: 0, pGraphArgumentMetadata {stype: 0x6, pNext: 0, type: 0, friendly_name: inputs, data_type: 0x5, shape: 0x1 0x300 0xfa 0 0 0 0 0, shape_size: 0x3, tensor_names_count: 0x1, input_name: inputs}) = 0
+NPU_LOG: [API_EXT] zeGraphGetArgumentProperties3(hGraph: 0x56273a37b150, argIndex: 0x1, pGraphArgumentProperties {stype: 0xd, pNext: 0x7fff406c3970, name: , type: 0, dims: 0 0 0 0 0, networkPrecision: 0, networkLayout: 0, devicePrecision: 0, deviceLayout: 0, quantReverseScale: 0, quantZeroPoint: 0, dims_count: 0, debug_friendly_name: , associated_tensor_names_count: 0})..
+NPU_LOG: [API_EXT] zeGraphGetArgumentProperties3(hGraph: 0x56273a37b150, argIndex: 0x1, pGraphArgumentProperties {stype: 0xd, pNext: 0x7fff406c3970, name: __module.layer/aten::_convolution/Add, type: 0x1, dims: 0x1 0x80 0xfa 0x1 0x1, networkPrecision: 0x1, networkLayout: 0x80, devicePrecision: 0x1, deviceLayout: 0x80, quantReverseScale: 0, quantZeroPoint: 0, dims_count: 0x3, debug_friendly_name: Result_63464, associated_tensor_names_count: 0}) = 0
+NPU_LOG: [API_EXT] zeGraphGetArgumentMetadata(hGraph: 0x56273a37b150, argIndex: 0x1, pGraphArgumentMetadata {stype: 0x6, pNext: 0, type: 0, friendly_name: , data_type: 0, shape: 0 0 0 0 0 0 0 0, shape_size: 0, tensor_names_count: 0, input_name: })..
+NPU_LOG: [API_EXT] zeGraphGetArgumentMetadata(hGraph: 0x56273a37b150, argIndex: 0x1, pGraphArgumentMetadata {stype: 0x6, pNext: 0, type: 0x1, friendly_name: Result_63464, data_type: 0x5, shape: 0x1 0x80 0xfa 0 0 0 0 0, shape_size: 0x3, tensor_names_count: 0, input_name: __module.layer/aten::_convolution/Add}) = 0
+NPU_LOG: [API] zeDeviceGetCommandQueueGroupProperties(hDevice: 0x56273a82cc40, pCount: 0, pCommandQueueGroupProperties: nullptr)..
+NPU_LOG: [API] zeDeviceGetCommandQueueGroupProperties(hDevice: 0x56273a82cc40, pCount: 0x1, pCommandQueueGroupProperties: nullptr) = 0
+NPU_LOG: [API] zeDeviceGetCommandQueueGroupProperties(hDevice: 0x56273a82cc40, pCount: 0x1, pCommandQueueGroupProperties {stype: 0x6, pNext: 0, flags: 0, maxMemoryFillPatternSize: 0, numQueues: 0})..
+NPU_LOG: [API] zeDeviceGetCommandQueueGroupProperties(hDevice: 0x56273a82cc40, pCount: 0x1, pCommandQueueGroupProperties {stype: 0x6, pNext: 0, flags: 0x3, maxMemoryFillPatternSize: 0x4, numQueues: 0x1}) = 0
+NPU_LOG: [API] zeCommandQueueCreate(hContext: 0x5627399e5c20, hDevice: 0x56273a82cc40, desc {stype: 0xe, pNext: 0, ordinal: 0, index: 0, flags: 0, mode: 0, priority: 0}, phCommandQueue: 0)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_CREATE, arg: (cmdq_id: 0, priority: DRM_IVPU_JOB_PRIORITY_NORMAL (2), flags: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_CREATE, arg: (cmdq_id: 3, priority: DRM_IVPU_JOB_PRIORITY_NORMAL (2), flags: 0)) = 0
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:147] CommandQueue created - 0x56273a7b0f80
+NPU_LOG: [API] zeCommandQueueCreate(hContext: 0x5627399e5c20, hDevice: 0x56273a82cc40, desc {stype: 0xe, pNext: 0, ordinal: 0, index: 0, flags: 0, mode: 0, priority: 0}, phCommandQueue: 0x56273a7b0f80) = 0
+NPU_LOG: [API_EXT] zeGraphGetProperties2(hGraph: 0x56273a37b150, pGraphProperties {stype: 0x10, pNext: 0, numGraphArgs: 0, initStageRequired: 0})..
+NPU_LOG: [API_EXT] zeGraphGetProperties2(hGraph: 0x56273a37b150, pGraphProperties {stype: 0x10, pNext: 0, numGraphArgs: 0x2, initStageRequired: 0x2}) = 0
+NPU_LOG: [API_EXT] zeGraphInitialize(hGraph: 0x56273a37b150)..
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x5dc00, alignment: 0x40, procFlags: 0x20000003
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x5dc00, flags: 0x20006, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x5dc00, flags: 0x20006, handle: 0x1d, vpu_addr: 0x203390000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 29, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 29, flags: 0x20006, vpu_addr: 0x203390000, mmap_offset: 0x1086d1000, size: 0x5e000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd0e801c000, vpu_addr: 0x203390000, size: 0x5dc00
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x17e0, alignment: 0x400, procFlags: 0x40000000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x17e0, flags: 0x20003, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x17e0, flags: 0x20003, handle: 0x1e, vpu_addr: 0x180014000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 30, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 30, flags: 0x20003, vpu_addr: 0x180014000, mmap_offset: 0x10781a000, size: 0x2000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd183769000, vpu_addr: 0x180014000, size: 0x17e0
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd183769000, to.vpu_addr: 0x180014000 from: 0x7fcf274b2000, count: 0x17e0
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x600, alignment: 0x40, procFlags: 0x20000006
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x600, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x600, flags: 0x20002, handle: 0x1f, vpu_addr: 0xa001f000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 31, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 31, flags: 0x20002, vpu_addr: 0xa001f000, mmap_offset: 0x10781c000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd19b280000, vpu_addr: 0xa001f000, size: 0x600
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd19b280000, to.vpu_addr: 0xa001f000 from: 0x7fcf274b3800, count: 0x600
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x480, alignment: 0x40, procFlags: 0x20000006
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x480, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x480, flags: 0x20002, handle: 0x20, vpu_addr: 0xa0031000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 32, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 32, flags: 0x20002, vpu_addr: 0xa0031000, mmap_offset: 0x10781d000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd198e3c000, vpu_addr: 0xa0031000, size: 0x480
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd198e3c000, to.vpu_addr: 0xa0031000 from: 0x7fcf274b3e00, count: 0x480
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x90, alignment: 0x40, procFlags: 0x4
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x90, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x90, flags: 0x20002, handle: 0x21, vpu_addr: 0xa0032000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 33, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 33, flags: 0x20002, vpu_addr: 0xa0032000, mmap_offset: 0x10872f000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd198b6d000, vpu_addr: 0xa0032000, size: 0x90
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd198b6d000, to.vpu_addr: 0xa0032000 from: 0x7fcf274b4280, count: 0x90
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x90800, alignment: 0x40, procFlags: 0x20000002
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x90800, flags: 0x20006, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x90800, flags: 0x20006, handle: 0x22, vpu_addr: 0x2033f0000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 34, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 34, flags: 0x20006, vpu_addr: 0x2033f0000, mmap_offset: 0x10bbae000, size: 0x91000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fcf2741b000, vpu_addr: 0x2033f0000, size: 0x90800
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fcf2741b000, to.vpu_addr: 0x2033f0000 from: 0x7fcf274bbe00, count: 0x90800
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x6550, alignment: 0x400, procFlags: 0x40000000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x6550, flags: 0x20003, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x6550, flags: 0x20003, handle: 0x23, vpu_addr: 0x180016000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 35, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 35, flags: 0x20003, vpu_addr: 0x180016000, mmap_offset: 0x108730000, size: 0x7000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd14753f000, vpu_addr: 0x180016000, size: 0x6550
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd14753f000, to.vpu_addr: 0x180016000 from: 0x7fcf274b4400, count: 0x6550
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0, alignment: 0x400, procFlags: 0x40000001
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1, flags: 0x20001, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1, flags: 0x20001, handle: 0x24, vpu_addr: 0x18001d000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 36, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 36, flags: 0x20001, vpu_addr: 0x18001d000, mmap_offset: 0x108737000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:92] Zero-sized buffer, returning only vpu address: 0x18001d000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 36))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 36)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: (nil), to.vpu_addr: 0x18001d000 from: 0x7fcf274ac000, count: 0
+NPU_LOG: [GRAPH][elf_parser.cpp:166] Zero copy, skipping
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x5e8, alignment: 0x40, procFlags: 0x40000000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x5e8, flags: 0x20003, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x5e8, flags: 0x20003, handle: 0x24, vpu_addr: 0x18001d000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 36, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 36, flags: 0x20003, vpu_addr: 0x18001d000, mmap_offset: 0x108737000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd197851000, vpu_addr: 0x18001d000, size: 0x5e8
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd197851000, to.vpu_addr: 0x18001d000 from: 0x7fcf274bac00, count: 0x5e8
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0xc0, alignment: 0x40, procFlags: 0x20000004
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xc0, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xc0, flags: 0x20002, handle: 0x25, vpu_addr: 0xa0033000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 37, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 37, flags: 0x20002, vpu_addr: 0xa0033000, mmap_offset: 0x108738000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd183016000, vpu_addr: 0xa0033000, size: 0xc0
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd183016000, to.vpu_addr: 0xa0033000 from: 0x7fcf274bb200, count: 0xc0
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x200, alignment: 0x40, procFlags: 0x20000004
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x200, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x200, flags: 0x20002, handle: 0x26, vpu_addr: 0xa0034000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 38, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 38, flags: 0x20002, vpu_addr: 0xa0034000, mmap_offset: 0x108739000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd183015000, vpu_addr: 0xa0034000, size: 0x200
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd183015000, to.vpu_addr: 0xa0034000 from: 0x7fcf274bb2c0, count: 0x200
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x1c0, alignment: 0x40, procFlags: 0x4
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1c0, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1c0, flags: 0x20002, handle: 0x27, vpu_addr: 0xa0035000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 39, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 39, flags: 0x20002, vpu_addr: 0xa0035000, mmap_offset: 0x10873a000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd18085c000, vpu_addr: 0xa0035000, size: 0x1c0
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd18085c000, to.vpu_addr: 0xa0035000 from: 0x7fcf274bb4c0, count: 0x1c0
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x4c0, alignment: 0x40, procFlags: 0x20000004
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x4c0, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x4c0, flags: 0x20002, handle: 0x28, vpu_addr: 0xa0036000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 40, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 40, flags: 0x20002, vpu_addr: 0xa0036000, mmap_offset: 0x10873b000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd17f22e000, vpu_addr: 0xa0036000, size: 0x4c0
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd17f22e000, to.vpu_addr: 0xa0036000 from: 0x7fcf274bb680, count: 0x4c0
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x100, alignment: 0x40, procFlags: 0x20000004
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x100, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x100, flags: 0x20002, handle: 0x29, vpu_addr: 0xa0037000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 41, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 41, flags: 0x20002, vpu_addr: 0xa0037000, mmap_offset: 0x10873c000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd17f22d000, vpu_addr: 0xa0037000, size: 0x100
+NPU_LOG: [GRAPH][elf_parser.cpp:158] Copy to.cpu_addr: 0x7fd17f22d000, to.vpu_addr: 0xa0037000 from: 0x7fcf274bbb40, count: 0x100
+NPU_LOG: [GRAPH][elf_parser.cpp:76] Allocate: size: 0x180, alignment: 0x40, procFlags: 0x4
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x180, flags: 0x20002, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x180, flags: 0x20002, handle: 0x2a, vpu_addr: 0xa0038000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 42, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 42, flags: 0x20002, vpu_addr: 0xa0038000, mmap_offset: 0x10873d000, size: 0x1000)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:107] Allocated: cpu_addr: 0x7fd17f22c000, vpu_addr: 0xa0038000, size: 0x180
+NPU_LOG: [API_EXT] zeGraphInitialize(hGraph: 0x56273a37b150) = 0
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0x4}, size: 0x1d5000, alignment: 0x1000, pptr: 0x56273a9036f8)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1d5000, flags: 0x20006, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1d5000, flags: 0x20006, handle: 0x2b, vpu_addr: 0x203490000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 43, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 43, flags: 0x20006, vpu_addr: 0x203490000, mmap_offset: 0x10bc3f000, size: 0x1d5000)) = 0
+NPU_LOG: [DEVICE][vpu_device_context.cpp:88] Create BO: 0x56273a8d5130, cpu: 0x7fcf0d7ae000, vpu: 0x203490000
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0x4}, size: 0x1d5000, alignment: 0x1000, pptr: 0x56273a9036f8) = 0
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf0d7ae000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0, id: 0, pageSize: 0}, phDevice: nullptr)..
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf0d7ae000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0x1, id: 0x2e, pageSize: 0x1000}, phDevice: nullptr) = 0
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x56273b65e560, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0, id: 0, pageSize: 0}, phDevice: nullptr)..
+NPU_LOG: [DEVICE][vpu_device_context.cpp:153] Could not find a pointer 0x56273b65e560 in VPUDeviceContext 0x562739ec66d0
+NPU_LOG: [CONTEXT][memory.cpp:141] Pointer 0x56273b65e560 has not been allocated by Context 0x5627399e5c20
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x56273b65e560, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0, id: 0, pageSize: 0}, phDevice: nullptr) = 1879113729 [ZE_RESULT_ERROR_NOT_AVAILABLE]
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0x4}, size: 0x1d5000, alignment: 0x1000, pptr: 0x562739d5cd98)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1d5000, flags: 0x20006, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x1d5000, flags: 0x20006, handle: 0x2c, vpu_addr: 0x203670000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 44, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 44, flags: 0x20006, vpu_addr: 0x203670000, mmap_offset: 0x10be14000, size: 0x1d5000)) = 0
+NPU_LOG: [DEVICE][vpu_device_context.cpp:88] Create BO: 0x56273a7b1480, cpu: 0x7fcf0d5d9000, vpu: 0x203670000
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0x4}, size: 0x1d5000, alignment: 0x1000, pptr: 0x562739d5cd98) = 0
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf0d5d9000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0, id: 0, pageSize: 0}, phDevice: nullptr)..
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf0d5d9000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0x1, id: 0x2f, pageSize: 0x1000}, phDevice: nullptr) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf0d7ae000)..
+NPU_LOG: [DEVICE][vpu_device_context.cpp:128] Free BO: 0x56273a8d5130, cpu: 0x7fcf0d7ae000, vpu: 0x203490000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 43))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 43)) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf0d7ae000) = 0
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0}, size: 0xbc000, alignment: 0x1000, pptr: 0x56273a9036f8)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xbc000, flags: 0x6, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xbc000, flags: 0x6, handle: 0x2b, vpu_addr: 0x203490000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 43, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 43, flags: 0x6, vpu_addr: 0x203490000, mmap_offset: 0x10bc3f000, size: 0xbc000)) = 0
+NPU_LOG: [DEVICE][vpu_device_context.cpp:88] Create BO: 0x56273a8d5130, cpu: 0x7fcf26ee8000, vpu: 0x203490000
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0}, size: 0xbc000, alignment: 0x1000, pptr: 0x56273a9036f8) = 0
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf26ee8000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0, id: 0, pageSize: 0}, phDevice: nullptr)..
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf26ee8000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0x1, id: 0x30, pageSize: 0x1000}, phDevice: nullptr) = 0
+NPU_LOG: [API] zeCommandListCreate(hContext: 0x5627399e5c20, hDevice: 0x56273a82cc40, desc {stype: 0xf, pNext: 0x7fff406cbc30, commandQueueGroupOrdinal: 0, flags: 0}, phCommandList: 0)..
+NPU_LOG: [CMDLIST][cmdlist.cpp:83] CommandList created - 0x562739fb00f0
+NPU_LOG: [API] zeCommandListCreate(hContext: 0x5627399e5c20, hDevice: 0x56273a82cc40, desc {stype: 0xf, pNext: 0x7fff406cbc30, commandQueueGroupOrdinal: 0, flags: 0}, phCommandList: 0x562739fb00f0) = 0
+NPU_LOG: [API] zeCommandListGetNextCommandIdExp(hCommandList: 0x562739fb00f0, desc {stype: 0x20017, pNext: 0, flags: 0x80}, pCommandId: 0)..
+NPU_LOG: [API] zeCommandListGetNextCommandIdExp(hCommandList: 0x562739fb00f0, desc {stype: 0x20017, pNext: 0, flags: 0x80}, pCommandId: 0) = 0
+NPU_LOG: [API] zeFenceCreate(hCommandQueue: 0x56273a913f70, desc {stype: 0x12, pNext: 0, flags: 0}, phFence: 0)..
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:182] Fence created - 0x56273a4e0c90
+NPU_LOG: [API] zeFenceCreate(hCommandQueue: 0x56273a913f70, desc {stype: 0x12, pNext: 0, flags: 0}, phFence: 0x56273a4e0c90) = 0
+NPU_LOG: [API_EXT] zeGraphSetArgumentValue(hGraph: 0x562739d839a0, argIndex: 0, pArgValue: 0x7fcf0d5d9000)..
+NPU_LOG: [API_EXT] zeGraphSetArgumentValue(hGraph: 0x562739d839a0, argIndex: 0, pArgValue: 0x7fcf0d5d9000) = 0
+NPU_LOG: [API_EXT] zeGraphSetArgumentValue(hGraph: 0x562739d839a0, argIndex: 0x1, pArgValue: 0x7fcf26ee8000)..
+NPU_LOG: [API_EXT] zeGraphSetArgumentValue(hGraph: 0x562739d839a0, argIndex: 0x1, pArgValue: 0x7fcf26ee8000) = 0
+NPU_LOG: [API_EXT] zeAppendGraphExecute(hCommandList: 0x562739fb03f0, hGraph: 0x562739d839a0, hProfilingQuery: 0, hSignalEvent: 0, numWaitEvents: 0, phWaitEvents: nullptr)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_UNIQUE_INFERENCE_ID (10), index: 0, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_UNIQUE_INFERENCE_ID (10), index: 0, value: 130)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:936] HostParsedInference[0x562739ed3c20]->applyInputOutput: input size: 1, output size: 1, profiling size: 0
+NPU_LOG: [VPU_CMD][inference_execute.cpp:60] VPUInferenceExecute command created - hpi: 0x562739ed3c20, inference_id: 130
+NPU_LOG: [CMDLIST][cmdlist.cpp:598] Successfully appended graph execute command to CommandList
+NPU_LOG: [API_EXT] zeAppendGraphExecute(hCommandList: 0x562739fb03f0, hGraph: 0x562739d839a0, hProfilingQuery: 0, hSignalEvent: 0, numWaitEvents: 0, phWaitEvents: nullptr) = 0
+NPU_LOG: [API] zeCommandListClose(hCommandList: 0x562739fb00f0)..
+NPU_LOG: [VPU_JOB][job.cpp:48] Schedule commands, number of commands 1
+NPU_LOG: [VPU_JOB][job.cpp:54] Passing 1 commands to command buffer
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x150, flags: 0x2, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x150, flags: 0x2, handle: 0x2d, vpu_addr: 0xa0039000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 45, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 45, flags: 0x2, vpu_addr: 0xa0039000, mmap_offset: 0x10873e000, size: 0x1000)) = 0
+NPU_LOG: [VPU_CMD][command_buffer.cpp:152] Attempting append a command 0x306 (size: 32) to command buffer
+NPU_LOG: [VPU_CMD][command_buffer.cpp:181] Command appended to command buffer: cmdOffset: 224
+NPU_LOG: [VPU_CMD][command_buffer.cpp:152] Attempting append a command 0x1 (size: 24) to command buffer
+NPU_LOG: [VPU_CMD][command_buffer.cpp:181] Command appended to command buffer: cmdOffset: 256
+NPU_LOG: [VPU_CMD][command_buffer.cpp:359] Start command buffer printing(Create):
+	&vpu_cmd_buffer_header_t: 0x7fd17f22b080, (vpu: 0xa0039080)
+	cmd_buffer_size: 0x98, api_version: 0x4.0xf, cmd_offset: 0x60, context_save_area_address: 0xa0039000
+
+NPU_LOG: [VPU_CMD][command_buffer.cpp:446] Command 0: Inference Execute (size 32 bytes)
+	inference_id = 130, host_mapped_inference.address = 0xa0009000, host_mapped_inference.size = 0x180
+NPU_LOG: [VPU_CMD][command_buffer.cpp:465] Command 1: NOP (size: 24 bytes)
+NPU_LOG: [VPU_CMD][command_buffer.cpp:474] Stop command buffer printing
+NPU_LOG: [API] zeCommandListClose(hCommandList: 0x562739fb00f0) = 0
+NPU_LOG: [API] zeCommandQueueExecuteCommandLists(hCommandQueue: 0x56273a913f70, numCommandLists: 0x1, phCommandLists: 0x562739fb00f0, hFence: 0x56273a4e0c90)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xc11000, flags: 0x20000, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xc11000, flags: 0x20000, handle: 0x2e, vpu_addr: 0xa0040000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 46, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 46, flags: 0x20000, vpu_addr: 0xa0040000, mmap_offset: 0x10bfe9000, size: 0xc11000)) = 0
+NPU_LOG: [CONTEXT][vpu_device_context.cpp:404] Returning new preemption buffer: handle 46, size: 12652544
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_SUBMIT, arg: (buffers_ptr: 0x56273a4e3fd0, buffer_count: 18, cmdq_id: 1, flags: 0, commands_offset: 128, preempt_buffer_index: 17))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_SUBMIT, arg: (buffers_ptr: 0x56273a4e3fd0, buffer_count: 18, cmdq_id: 1, flags: 0, commands_offset: 128, preempt_buffer_index: 17)) = 0
+NPU_LOG: [DEVICE][vpu_command_queue.cpp:64] Buffers execution successfully triggered
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:265] VPUJob 0x562739ed8c70 submitted from phCommandList[0]: 0x562739fb00f0
+NPU_LOG: [API] zeCommandQueueExecuteCommandLists(hCommandQueue: 0x56273a913f70, numCommandLists: 0x1, phCommandLists: 0x562739fb00f0, hFence: 0x56273a4e0c90) = 0
+NPU_LOG: [API] zeFenceHostSynchronize(hFence: 0x56273a4e0c90, timeout: 0xffffffffffffffff)..
+NPU_LOG: [FENCE][fence.cpp:32] Fence synchronize - 0x56273a4e0c90
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_WAIT, arg: (handle: 45, flags: 0, timeout_ns: 9223372036854775807, job_status: 4294967295))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_WAIT, arg: (handle: 45, flags: 0, timeout_ns: 9223372036854775807, job_status: 0)) = 0
+NPU_LOG: [VPU_CMD][command_buffer.cpp:304] Wait completed: ret = 0, errno = 0, commandBuffer: 0x562739ed5500
+NPU_LOG: [VPU_JOB][job.cpp:160] Compute command buffer (0x562739ed5500): execution is completed with success
+NPU_LOG: [API] zeFenceHostSynchronize(hFence: 0x56273a4e0c90, timeout: 0xffffffffffffffff) = 0
+NPU_LOG: [API] zeFenceReset(hFence: 0x56273a4e0c90)..
+NPU_LOG: [FENCE][fence.cpp:44] Fence reset - 0x56273a4e0c90
+NPU_LOG: [API] zeFenceReset(hFence: 0x56273a4e0c90) = 0
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0x4}, size: 0xbc000, alignment: 0x1000, pptr: 0x56273a798f58)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xbc000, flags: 0x20006, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xbc000, flags: 0x20006, handle: 0x2f, vpu_addr: 0x203550000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 47, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 47, flags: 0x20006, vpu_addr: 0x203550000, mmap_offset: 0x10bcfb000, size: 0xbc000)) = 0
+NPU_LOG: [DEVICE][vpu_device_context.cpp:88] Create BO: 0x56273a5a95e0, cpu: 0x7fcf25a24000, vpu: 0x203550000
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0x4}, size: 0xbc000, alignment: 0x1000, pptr: 0x56273a798f58) = 0
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf25a24000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0, id: 0, pageSize: 0}, phDevice: nullptr)..
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf25a24000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0x1, id: 0x33, pageSize: 0x1000}, phDevice: nullptr) = 0
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x56273adf2160, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0, id: 0, pageSize: 0}, phDevice: nullptr)..
+NPU_LOG: [DEVICE][vpu_device_context.cpp:153] Could not find a pointer 0x56273adf2160 in VPUDeviceContext 0x562739ec66d0
+NPU_LOG: [CONTEXT][memory.cpp:141] Pointer 0x56273adf2160 has not been allocated by Context 0x5627399e5c20
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x56273adf2160, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0, id: 0, pageSize: 0}, phDevice: nullptr) = 1879113729 [ZE_RESULT_ERROR_NOT_AVAILABLE]
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0x4}, size: 0xbc000, alignment: 0x1000, pptr: 0x56273a69a878)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xbc000, flags: 0x20006, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xbc000, flags: 0x20006, handle: 0x30, vpu_addr: 0x203850000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 48, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 48, flags: 0x20006, vpu_addr: 0x203850000, mmap_offset: 0x10cbfa000, size: 0xbc000)) = 0
+NPU_LOG: [DEVICE][vpu_device_context.cpp:88] Create BO: 0x56273a4f6ce0, cpu: 0x7fcf0e99b000, vpu: 0x203850000
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0x4}, size: 0xbc000, alignment: 0x1000, pptr: 0x56273a69a878) = 0
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf0e99b000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0, id: 0, pageSize: 0}, phDevice: nullptr)..
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf0e99b000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0x1, id: 0x34, pageSize: 0x1000}, phDevice: nullptr) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf25a24000)..
+NPU_LOG: [DEVICE][vpu_device_context.cpp:128] Free BO: 0x56273a5a95e0, cpu: 0x7fcf25a24000, vpu: 0x203550000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 47))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 47)) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf25a24000) = 0
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0}, size: 0xbc000, alignment: 0x1000, pptr: 0x56273a798f58)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xbc000, flags: 0x6, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xbc000, flags: 0x6, handle: 0x2f, vpu_addr: 0x203550000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 47, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 47, flags: 0x6, vpu_addr: 0x203550000, mmap_offset: 0x10bcfb000, size: 0xbc000)) = 0
+NPU_LOG: [DEVICE][vpu_device_context.cpp:88] Create BO: 0x56273a5a95e0, cpu: 0x7fcf25a24000, vpu: 0x203550000
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0}, size: 0xbc000, alignment: 0x1000, pptr: 0x56273a798f58) = 0
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf25a24000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0, id: 0, pageSize: 0}, phDevice: nullptr)..
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf25a24000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0x1, id: 0x35, pageSize: 0x1000}, phDevice: nullptr) = 0
+NPU_LOG: [API] zeCommandListCreate(hContext: 0x5627399e5c20, hDevice: 0x56273a82cc40, desc {stype: 0xf, pNext: 0x7fff406cbc30, commandQueueGroupOrdinal: 0, flags: 0}, phCommandList: 0)..
+NPU_LOG: [CMDLIST][cmdlist.cpp:83] CommandList created - 0x56273a4eafd0
+NPU_LOG: [API] zeCommandListCreate(hContext: 0x5627399e5c20, hDevice: 0x56273a82cc40, desc {stype: 0xf, pNext: 0x7fff406cbc30, commandQueueGroupOrdinal: 0, flags: 0}, phCommandList: 0x56273a4eafd0) = 0
+NPU_LOG: [API] zeCommandListGetNextCommandIdExp(hCommandList: 0x56273a4eafd0, desc {stype: 0x20017, pNext: 0, flags: 0x80}, pCommandId: 0)..
+NPU_LOG: [API] zeCommandListGetNextCommandIdExp(hCommandList: 0x56273a4eafd0, desc {stype: 0x20017, pNext: 0, flags: 0x80}, pCommandId: 0) = 0
+NPU_LOG: [API] zeFenceCreate(hCommandQueue: 0x56273a89b350, desc {stype: 0x12, pNext: 0, flags: 0}, phFence: 0)..
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:182] Fence created - 0x56273a4e5080
+NPU_LOG: [API] zeFenceCreate(hCommandQueue: 0x56273a89b350, desc {stype: 0x12, pNext: 0, flags: 0}, phFence: 0x56273a4e5080) = 0
+NPU_LOG: [API_EXT] zeGraphSetArgumentValue(hGraph: 0x56273a0405f0, argIndex: 0, pArgValue: 0x7fcf0e99b000)..
+NPU_LOG: [API_EXT] zeGraphSetArgumentValue(hGraph: 0x56273a0405f0, argIndex: 0, pArgValue: 0x7fcf0e99b000) = 0
+NPU_LOG: [API_EXT] zeGraphSetArgumentValue(hGraph: 0x56273a0405f0, argIndex: 0x1, pArgValue: 0x7fcf25a24000)..
+NPU_LOG: [API_EXT] zeGraphSetArgumentValue(hGraph: 0x56273a0405f0, argIndex: 0x1, pArgValue: 0x7fcf25a24000) = 0
+NPU_LOG: [API_EXT] zeAppendGraphExecute(hCommandList: 0x56273a4eb2d0, hGraph: 0x56273a0405f0, hProfilingQuery: 0, hSignalEvent: 0, numWaitEvents: 0, phWaitEvents: nullptr)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_UNIQUE_INFERENCE_ID (10), index: 0, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_UNIQUE_INFERENCE_ID (10), index: 0, value: 131)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:936] HostParsedInference[0x562739ee10d0]->applyInputOutput: input size: 1, output size: 1, profiling size: 0
+NPU_LOG: [VPU_CMD][inference_execute.cpp:60] VPUInferenceExecute command created - hpi: 0x562739ee10d0, inference_id: 131
+NPU_LOG: [CMDLIST][cmdlist.cpp:598] Successfully appended graph execute command to CommandList
+NPU_LOG: [API_EXT] zeAppendGraphExecute(hCommandList: 0x56273a4eb2d0, hGraph: 0x56273a0405f0, hProfilingQuery: 0, hSignalEvent: 0, numWaitEvents: 0, phWaitEvents: nullptr) = 0
+NPU_LOG: [API] zeCommandListClose(hCommandList: 0x56273a4eafd0)..
+NPU_LOG: [VPU_JOB][job.cpp:48] Schedule commands, number of commands 1
+NPU_LOG: [VPU_JOB][job.cpp:54] Passing 1 commands to command buffer
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x150, flags: 0x2, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x150, flags: 0x2, handle: 0x31, vpu_addr: 0xa003a000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 49, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 49, flags: 0x2, vpu_addr: 0xa003a000, mmap_offset: 0x10873f000, size: 0x1000)) = 0
+NPU_LOG: [VPU_CMD][command_buffer.cpp:152] Attempting append a command 0x306 (size: 32) to command buffer
+NPU_LOG: [VPU_CMD][command_buffer.cpp:181] Command appended to command buffer: cmdOffset: 224
+NPU_LOG: [VPU_CMD][command_buffer.cpp:152] Attempting append a command 0x1 (size: 24) to command buffer
+NPU_LOG: [VPU_CMD][command_buffer.cpp:181] Command appended to command buffer: cmdOffset: 256
+NPU_LOG: [VPU_CMD][command_buffer.cpp:359] Start command buffer printing(Create):
+	&vpu_cmd_buffer_header_t: 0x7fd17f22a080, (vpu: 0xa003a080)
+	cmd_buffer_size: 0x98, api_version: 0x4.0xf, cmd_offset: 0x60, context_save_area_address: 0xa003a000
+
+NPU_LOG: [VPU_CMD][command_buffer.cpp:446] Command 0: Inference Execute (size 32 bytes)
+	inference_id = 131, host_mapped_inference.address = 0xa001e000, host_mapped_inference.size = 0x180
+NPU_LOG: [VPU_CMD][command_buffer.cpp:465] Command 1: NOP (size: 24 bytes)
+NPU_LOG: [VPU_CMD][command_buffer.cpp:474] Stop command buffer printing
+NPU_LOG: [API] zeCommandListClose(hCommandList: 0x56273a4eafd0) = 0
+NPU_LOG: [API] zeCommandQueueExecuteCommandLists(hCommandQueue: 0x56273a89b350, numCommandLists: 0x1, phCommandLists: 0x56273a4eafd0, hFence: 0x56273a4e5080)..
+NPU_LOG: [CONTEXT][vpu_device_context.cpp:388] Reusing preemption buffer: handle 46, size: 12652544
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_SUBMIT, arg: (buffers_ptr: 0x56273a4eb4b0, buffer_count: 18, cmdq_id: 2, flags: 0, commands_offset: 128, preempt_buffer_index: 17))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_SUBMIT, arg: (buffers_ptr: 0x56273a4eb4b0, buffer_count: 18, cmdq_id: 2, flags: 0, commands_offset: 128, preempt_buffer_index: 17)) = 0
+NPU_LOG: [DEVICE][vpu_command_queue.cpp:64] Buffers execution successfully triggered
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:265] VPUJob 0x56273a4dbc10 submitted from phCommandList[0]: 0x56273a4eafd0
+NPU_LOG: [API] zeCommandQueueExecuteCommandLists(hCommandQueue: 0x56273a89b350, numCommandLists: 0x1, phCommandLists: 0x56273a4eafd0, hFence: 0x56273a4e5080) = 0
+NPU_LOG: [API] zeFenceHostSynchronize(hFence: 0x56273a4e5080, timeout: 0xffffffffffffffff)..
+NPU_LOG: [FENCE][fence.cpp:32] Fence synchronize - 0x56273a4e5080
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_WAIT, arg: (handle: 49, flags: 0, timeout_ns: 9223372036854775807, job_status: 4294967295))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_WAIT, arg: (handle: 49, flags: 0, timeout_ns: 9223372036854775807, job_status: 0)) = 0
+NPU_LOG: [VPU_CMD][command_buffer.cpp:304] Wait completed: ret = 0, errno = 0, commandBuffer: 0x56273a4f9270
+NPU_LOG: [VPU_JOB][job.cpp:160] Compute command buffer (0x56273a4f9270): execution is completed with success
+NPU_LOG: [API] zeFenceHostSynchronize(hFence: 0x56273a4e5080, timeout: 0xffffffffffffffff) = 0
+NPU_LOG: [API] zeFenceReset(hFence: 0x56273a4e5080)..
+NPU_LOG: [FENCE][fence.cpp:44] Fence reset - 0x56273a4e5080
+NPU_LOG: [API] zeFenceReset(hFence: 0x56273a4e5080) = 0
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0x4}, size: 0xbc000, alignment: 0x1000, pptr: 0x56273a4ebb98)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xbc000, flags: 0x20006, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xbc000, flags: 0x20006, handle: 0x32, vpu_addr: 0x203910000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 50, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 50, flags: 0x20006, vpu_addr: 0x203910000, mmap_offset: 0x10ccb6000, size: 0xbc000)) = 0
+NPU_LOG: [DEVICE][vpu_device_context.cpp:88] Create BO: 0x56273a86c1c0, cpu: 0x7fcf0e21c000, vpu: 0x203910000
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0x4}, size: 0xbc000, alignment: 0x1000, pptr: 0x56273a4ebb98) = 0
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf0e21c000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0, id: 0, pageSize: 0}, phDevice: nullptr)..
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf0e21c000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0x1, id: 0x37, pageSize: 0x1000}, phDevice: nullptr) = 0
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x56273b8ee980, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0, id: 0, pageSize: 0}, phDevice: nullptr)..
+NPU_LOG: [DEVICE][vpu_device_context.cpp:153] Could not find a pointer 0x56273b8ee980 in VPUDeviceContext 0x562739ec66d0
+NPU_LOG: [CONTEXT][memory.cpp:141] Pointer 0x56273b8ee980 has not been allocated by Context 0x5627399e5c20
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x56273b8ee980, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0, id: 0, pageSize: 0}, phDevice: nullptr) = 1879113729 [ZE_RESULT_ERROR_NOT_AVAILABLE]
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0x4}, size: 0xbc000, alignment: 0x1000, pptr: 0x56273a86c9c8)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xbc000, flags: 0x20006, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0xbc000, flags: 0x20006, handle: 0x33, vpu_addr: 0x2039d0000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 51, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 51, flags: 0x20006, vpu_addr: 0x2039d0000, mmap_offset: 0x10cd72000, size: 0xbc000)) = 0
+NPU_LOG: [DEVICE][vpu_device_context.cpp:88] Create BO: 0x56273a86ca70, cpu: 0x7fcf0d8c7000, vpu: 0x2039d0000
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0x4}, size: 0xbc000, alignment: 0x1000, pptr: 0x56273a86c9c8) = 0
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf0d8c7000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0, id: 0, pageSize: 0}, phDevice: nullptr)..
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fcf0d8c7000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0x1, id: 0x38, pageSize: 0x1000}, phDevice: nullptr) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf0e21c000)..
+NPU_LOG: [DEVICE][vpu_device_context.cpp:128] Free BO: 0x56273a86c1c0, cpu: 0x7fcf0e21c000, vpu: 0x203910000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 50))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 50)) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf0e21c000) = 0
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0}, size: 0x20000, alignment: 0x1000, pptr: 0x56273a4ebb98)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x20000, flags: 0x6, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x20000, flags: 0x6, handle: 0x32, vpu_addr: 0x203610000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 50, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 50, flags: 0x6, vpu_addr: 0x203610000, mmap_offset: 0x108740000, size: 0x20000)) = 0
+NPU_LOG: [DEVICE][vpu_device_context.cpp:88] Create BO: 0x56273a86c1c0, cpu: 0x7fd0e87a6000, vpu: 0x203610000
+NPU_LOG: [API] zeMemAllocHost(hContext: 0x5627399e5c20, host_desc {stype: 0x16, pNext: 0, flags: 0}, size: 0x20000, alignment: 0x1000, pptr: 0x56273a4ebb98) = 0
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fd0e87a6000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0, id: 0, pageSize: 0}, phDevice: nullptr)..
+NPU_LOG: [API] zeMemGetAllocProperties(hContext: 0x5627399e5c20, ptr: 0x7fd0e87a6000, pMemAllocProperties {stype: 0x17, pNext: 0, type: 0x1, id: 0x39, pageSize: 0x1000}, phDevice: nullptr) = 0
+NPU_LOG: [API] zeCommandListCreate(hContext: 0x5627399e5c20, hDevice: 0x56273a82cc40, desc {stype: 0xf, pNext: 0x7fff406cbc30, commandQueueGroupOrdinal: 0, flags: 0}, phCommandList: 0)..
+NPU_LOG: [CMDLIST][cmdlist.cpp:83] CommandList created - 0x56273a86cd20
+NPU_LOG: [API] zeCommandListCreate(hContext: 0x5627399e5c20, hDevice: 0x56273a82cc40, desc {stype: 0xf, pNext: 0x7fff406cbc30, commandQueueGroupOrdinal: 0, flags: 0}, phCommandList: 0x56273a86cd20) = 0
+NPU_LOG: [API] zeCommandListGetNextCommandIdExp(hCommandList: 0x56273a86cd20, desc {stype: 0x20017, pNext: 0, flags: 0x80}, pCommandId: 0)..
+NPU_LOG: [API] zeCommandListGetNextCommandIdExp(hCommandList: 0x56273a86cd20, desc {stype: 0x20017, pNext: 0, flags: 0x80}, pCommandId: 0) = 0
+NPU_LOG: [API] zeFenceCreate(hCommandQueue: 0x56273a7b0f80, desc {stype: 0x12, pNext: 0, flags: 0}, phFence: 0)..
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:182] Fence created - 0x56273a86c460
+NPU_LOG: [API] zeFenceCreate(hCommandQueue: 0x56273a7b0f80, desc {stype: 0x12, pNext: 0, flags: 0}, phFence: 0x56273a86c460) = 0
+NPU_LOG: [API_EXT] zeGraphSetArgumentValue(hGraph: 0x56273a37b150, argIndex: 0, pArgValue: 0x7fcf0d8c7000)..
+NPU_LOG: [API_EXT] zeGraphSetArgumentValue(hGraph: 0x56273a37b150, argIndex: 0, pArgValue: 0x7fcf0d8c7000) = 0
+NPU_LOG: [API_EXT] zeGraphSetArgumentValue(hGraph: 0x56273a37b150, argIndex: 0x1, pArgValue: 0x7fd0e87a6000)..
+NPU_LOG: [API_EXT] zeGraphSetArgumentValue(hGraph: 0x56273a37b150, argIndex: 0x1, pArgValue: 0x7fd0e87a6000) = 0
+NPU_LOG: [API_EXT] zeAppendGraphExecute(hCommandList: 0x56273a79e090, hGraph: 0x56273a37b150, hProfilingQuery: 0, hSignalEvent: 0, numWaitEvents: 0, phWaitEvents: nullptr)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_UNIQUE_INFERENCE_ID (10), index: 0, value: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_GET_PARAM, arg: (param: DRM_IVPU_PARAM_UNIQUE_INFERENCE_ID (10), index: 0, value: 132)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:936] HostParsedInference[0x56273a86dfc0]->applyInputOutput: input size: 1, output size: 1, profiling size: 0
+NPU_LOG: [VPU_CMD][inference_execute.cpp:60] VPUInferenceExecute command created - hpi: 0x56273a86dfc0, inference_id: 132
+NPU_LOG: [CMDLIST][cmdlist.cpp:598] Successfully appended graph execute command to CommandList
+NPU_LOG: [API_EXT] zeAppendGraphExecute(hCommandList: 0x56273a79e090, hGraph: 0x56273a37b150, hProfilingQuery: 0, hSignalEvent: 0, numWaitEvents: 0, phWaitEvents: nullptr) = 0
+NPU_LOG: [API] zeCommandListClose(hCommandList: 0x56273a86cd20)..
+NPU_LOG: [VPU_JOB][job.cpp:48] Schedule commands, number of commands 1
+NPU_LOG: [VPU_JOB][job.cpp:54] Passing 1 commands to command buffer
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x150, flags: 0x2, handle: 0, vpu_addr: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_CREATE, arg: (size: 0x150, flags: 0x2, handle: 0x34, vpu_addr: 0xa003b000)) = 0
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 52, flags: 0, vpu_addr: 0, mmap_offset: 0, size: 0))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_INFO, arg: (handle: 52, flags: 0x2, vpu_addr: 0xa003b000, mmap_offset: 0x108760000, size: 0x1000)) = 0
+NPU_LOG: [VPU_CMD][command_buffer.cpp:152] Attempting append a command 0x306 (size: 32) to command buffer
+NPU_LOG: [VPU_CMD][command_buffer.cpp:181] Command appended to command buffer: cmdOffset: 224
+NPU_LOG: [VPU_CMD][command_buffer.cpp:152] Attempting append a command 0x1 (size: 24) to command buffer
+NPU_LOG: [VPU_CMD][command_buffer.cpp:181] Command appended to command buffer: cmdOffset: 256
+NPU_LOG: [VPU_CMD][command_buffer.cpp:359] Start command buffer printing(Create):
+	&vpu_cmd_buffer_header_t: 0x7fd17f0c1080, (vpu: 0xa003b080)
+	cmd_buffer_size: 0x98, api_version: 0x4.0xf, cmd_offset: 0x60, context_save_area_address: 0xa003b000
+
+NPU_LOG: [VPU_CMD][command_buffer.cpp:446] Command 0: Inference Execute (size 32 bytes)
+	inference_id = 132, host_mapped_inference.address = 0xa0038000, host_mapped_inference.size = 0x180
+NPU_LOG: [VPU_CMD][command_buffer.cpp:465] Command 1: NOP (size: 24 bytes)
+NPU_LOG: [VPU_CMD][command_buffer.cpp:474] Stop command buffer printing
+NPU_LOG: [API] zeCommandListClose(hCommandList: 0x56273a86cd20) = 0
+NPU_LOG: [API] zeCommandQueueExecuteCommandLists(hCommandQueue: 0x56273a7b0f80, numCommandLists: 0x1, phCommandLists: 0x56273a86cd20, hFence: 0x56273a86c460)..
+NPU_LOG: [CONTEXT][vpu_device_context.cpp:388] Reusing preemption buffer: handle 46, size: 12652544
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_SUBMIT, arg: (buffers_ptr: 0x56273a79e270, buffer_count: 18, cmdq_id: 3, flags: 0, commands_offset: 128, preempt_buffer_index: 17))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_SUBMIT, arg: (buffers_ptr: 0x56273a79e270, buffer_count: 18, cmdq_id: 3, flags: 0, commands_offset: 128, preempt_buffer_index: 17)) = 0
+NPU_LOG: [DEVICE][vpu_command_queue.cpp:64] Buffers execution successfully triggered
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:265] VPUJob 0x56273a79e020 submitted from phCommandList[0]: 0x56273a86cd20
+NPU_LOG: [API] zeCommandQueueExecuteCommandLists(hCommandQueue: 0x56273a7b0f80, numCommandLists: 0x1, phCommandLists: 0x56273a86cd20, hFence: 0x56273a86c460) = 0
+NPU_LOG: [API] zeFenceHostSynchronize(hFence: 0x56273a86c460, timeout: 0xffffffffffffffff)..
+NPU_LOG: [FENCE][fence.cpp:32] Fence synchronize - 0x56273a86c460
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_WAIT, arg: (handle: 52, flags: 0, timeout_ns: 9223372036854775807, job_status: 4294967295))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_BO_WAIT, arg: (handle: 52, flags: 0, timeout_ns: 9223372036854775807, job_status: 0)) = 0
+NPU_LOG: [VPU_CMD][command_buffer.cpp:304] Wait completed: ret = 0, errno = 0, commandBuffer: 0x56273a386320
+NPU_LOG: [VPU_JOB][job.cpp:160] Compute command buffer (0x56273a386320): execution is completed with success
+NPU_LOG: [API] zeFenceHostSynchronize(hFence: 0x56273a86c460, timeout: 0xffffffffffffffff) = 0
+NPU_LOG: [API] zeFenceReset(hFence: 0x56273a86c460)..
+NPU_LOG: [FENCE][fence.cpp:44] Fence reset - 0x56273a86c460
+NPU_LOG: [API] zeFenceReset(hFence: 0x56273a86c460) = 0
+NPU_LOG: [API] zeFenceDestroy(hFence: 0x56273a86c460)..
+NPU_LOG: [FENCE][fence.cpp:26] Fence destroy - 0x56273a86c460
+NPU_LOG: [API] zeFenceDestroy(hFence: 0x56273a86c460) = 0
+NPU_LOG: [API] zeCommandListDestroy(hCommandList: 0x56273a86cd20)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 52))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 52)) = 0
+NPU_LOG: [CMDLIST][cmdlist.cpp:101] CommandList destroyed
+NPU_LOG: [API] zeCommandListDestroy(hCommandList: 0x56273a86cd20) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf0d8c7000)..
+NPU_LOG: [DEVICE][vpu_device_context.cpp:128] Free BO: 0x56273a86ca70, cpu: 0x7fcf0d8c7000, vpu: 0x2039d0000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 51))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 51)) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf0d8c7000) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fd0e87a6000)..
+NPU_LOG: [DEVICE][vpu_device_context.cpp:128] Free BO: 0x56273a86c1c0, cpu: 0x7fd0e87a6000, vpu: 0x203610000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 50))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 50)) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fd0e87a6000) = 0
+NPU_LOG: [API_EXT] zeGraphDestroy(hGraph: 0x56273a37b150)..
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd17f22c000, vpu: 0xa0038000, size: 384
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 42))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 42)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd0e801c000, vpu: 0x203390000, size: 384000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 29))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 29)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd183769000, vpu: 0x180014000, size: 6112
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 30))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 30)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd19b280000, vpu: 0xa001f000, size: 1536
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 31))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 31)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd198e3c000, vpu: 0xa0031000, size: 1152
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 32))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 32)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd198b6d000, vpu: 0xa0032000, size: 144
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 33))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 33)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fcf2741b000, vpu: 0x2033f0000, size: 591872
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 34))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 34)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd14753f000, vpu: 0x180016000, size: 25936
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 35))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 35)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: (nil), vpu: 0x18001d000, size: 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd197851000, vpu: 0x18001d000, size: 1512
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 36))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 36)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd183016000, vpu: 0xa0033000, size: 192
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 37))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 37)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd183015000, vpu: 0xa0034000, size: 512
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 38))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 38)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd18085c000, vpu: 0xa0035000, size: 448
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 39))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 39)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd17f22e000, vpu: 0xa0036000, size: 1216
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 40))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 40)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd17f22d000, vpu: 0xa0037000, size: 256
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 41))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 41)) = 0
+NPU_LOG: [GRAPH][graph.cpp:129] Graph destroyed - 0x56273a37b150
+NPU_LOG: [API_EXT] zeGraphDestroy(hGraph: 0x56273a37b150) = 0
+NPU_LOG: [API] zeCommandQueueDestroy(hCommandQueue: 0x56273a7b0f80)..
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:289] CommandQueue synchronize - 0x56273a7b0f80
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:295] No CommandList submitted
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 46))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 46)) = 0
+NPU_LOG: [CONTEXT][vpu_device_context.cpp:430] Pruned preemption buffers, remaining count: 0
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:67] CommandQueue destroyed - 0x56273a7b0f80
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_DESTROY, arg: (cmdq_id: 3))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_DESTROY, arg: (cmdq_id: 3)) = 0
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:156] CommandQueue destroyed - 0x56273a7b0f80
+NPU_LOG: [API] zeCommandQueueDestroy(hCommandQueue: 0x56273a7b0f80) = 0
+NPU_LOG: [API] zeFenceDestroy(hFence: 0x56273a4e5080)..
+NPU_LOG: [FENCE][fence.cpp:26] Fence destroy - 0x56273a4e5080
+NPU_LOG: [API] zeFenceDestroy(hFence: 0x56273a4e5080) = 0
+NPU_LOG: [API] zeCommandListDestroy(hCommandList: 0x56273a4eafd0)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 49))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 49)) = 0
+NPU_LOG: [CMDLIST][cmdlist.cpp:101] CommandList destroyed
+NPU_LOG: [API] zeCommandListDestroy(hCommandList: 0x56273a4eafd0) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf0e99b000)..
+NPU_LOG: [DEVICE][vpu_device_context.cpp:128] Free BO: 0x56273a4f6ce0, cpu: 0x7fcf0e99b000, vpu: 0x203850000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 48))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 48)) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf0e99b000) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf25a24000)..
+NPU_LOG: [DEVICE][vpu_device_context.cpp:128] Free BO: 0x56273a5a95e0, cpu: 0x7fcf25a24000, vpu: 0x203550000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 47))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 47)) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf25a24000) = 0
+NPU_LOG: [API_EXT] zeGraphDestroy(hGraph: 0x56273a0405f0)..
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd19bc42000, vpu: 0xa001e000, size: 384
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 28))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 28)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fcf264b7000, vpu: 0x2006a0000, size: 3443712
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 15))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 15)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd18376b000, vpu: 0x18000a000, size: 6112
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 16))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 16)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd173e02000, vpu: 0xa000a000, size: 23424
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 17))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 17)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd18085d000, vpu: 0xa0010000, size: 15104
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 18))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 18)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd19f8ca000, vpu: 0xa0014000, size: 2160
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 19))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 19)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fcf08661000, vpu: 0x2009f0000, size: 43641856
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 20))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 20)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd14aa3f000, vpu: 0x18000c000, size: 25936
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 21))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 21)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: (nil), vpu: 0x180013000, size: 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd19eeb6000, vpu: 0x180013000, size: 744
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 22))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 22)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd19dc03000, vpu: 0xa0015000, size: 96
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 23))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 23)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd19dc01000, vpu: 0xa0016000, size: 256
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 24))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 24)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd19cee8000, vpu: 0xa0017000, size: 448
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 25))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 25)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd0e87c6000, vpu: 0xa0020000, size: 68096
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 26))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 26)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd170f41000, vpu: 0xa0018000, size: 23680
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 27))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 27)) = 0
+NPU_LOG: [GRAPH][graph.cpp:129] Graph destroyed - 0x56273a0405f0
+NPU_LOG: [API_EXT] zeGraphDestroy(hGraph: 0x56273a0405f0) = 0
+NPU_LOG: [API] zeCommandQueueDestroy(hCommandQueue: 0x56273a89b350)..
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:289] CommandQueue synchronize - 0x56273a89b350
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:295] No CommandList submitted
+NPU_LOG: [CONTEXT][vpu_device_context.cpp:430] Pruned preemption buffers, remaining count: 0
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:67] CommandQueue destroyed - 0x56273a89b350
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_DESTROY, arg: (cmdq_id: 2))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_DESTROY, arg: (cmdq_id: 2)) = 0
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:156] CommandQueue destroyed - 0x56273a89b350
+NPU_LOG: [API] zeCommandQueueDestroy(hCommandQueue: 0x56273a89b350) = 0
+NPU_LOG: [API] zeFenceDestroy(hFence: 0x56273a4e0c90)..
+NPU_LOG: [FENCE][fence.cpp:26] Fence destroy - 0x56273a4e0c90
+NPU_LOG: [API] zeFenceDestroy(hFence: 0x56273a4e0c90) = 0
+NPU_LOG: [API] zeCommandListDestroy(hCommandList: 0x562739fb00f0)..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 45))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 45)) = 0
+NPU_LOG: [CMDLIST][cmdlist.cpp:101] CommandList destroyed
+NPU_LOG: [API] zeCommandListDestroy(hCommandList: 0x562739fb00f0) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf0d5d9000)..
+NPU_LOG: [DEVICE][vpu_device_context.cpp:128] Free BO: 0x56273a7b1480, cpu: 0x7fcf0d5d9000, vpu: 0x203670000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 44))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 44)) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf0d5d9000) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf26ee8000)..
+NPU_LOG: [DEVICE][vpu_device_context.cpp:128] Free BO: 0x56273a8d5130, cpu: 0x7fcf26ee8000, vpu: 0x203490000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 43))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 43)) = 0
+NPU_LOG: [API] zeMemFree(hContext: 0x5627399e5c20, ptr: 0x7fcf26ee8000) = 0
+NPU_LOG: [API_EXT] zeGraphDestroy(hGraph: 0x562739d839a0)..
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd1bbccb000, vpu: 0xa0009000, size: 384
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 14))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 14)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd040011000, vpu: 0x200000000, size: 960000
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 1))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 1)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd19cee9000, vpu: 0x180000000, size: 6112
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 2))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 2)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd1cd729000, vpu: 0xa0000000, size: 3968
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 3))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 3)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd1cd628000, vpu: 0xa0001000, size: 2304
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 4))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 4)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd1ccc92000, vpu: 0xa0002000, size: 384
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 5))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 5)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fcf11a5d000, vpu: 0x2000f0000, size: 5910528
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 6))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 6)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd16eaa1000, vpu: 0x180002000, size: 25936
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 7))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 7)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: (nil), vpu: 0x180009000, size: 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd1be9cd000, vpu: 0x180009000, size: 1512
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 8))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 8)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd1be996000, vpu: 0xa0003000, size: 192
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 9))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 9)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd1bdf58000, vpu: 0xa0004000, size: 512
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 10))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 10)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd1bc6b3000, vpu: 0xa0005000, size: 448
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 11))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 11)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd19c73f000, vpu: 0xa0006000, size: 7296
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 12))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 12)) = 0
+NPU_LOG: [GRAPH][elf_parser.cpp:125] Deallocate: cpu: 0x7fd1bbccd000, vpu: 0xa0008000, size: 1536
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 13))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_GEM_CLOSE, arg:(handle: 13)) = 0
+NPU_LOG: [GRAPH][graph.cpp:129] Graph destroyed - 0x562739d839a0
+NPU_LOG: [API_EXT] zeGraphDestroy(hGraph: 0x562739d839a0) = 0
+NPU_LOG: [API] zeCommandQueueDestroy(hCommandQueue: 0x56273a913f70)..
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:289] CommandQueue synchronize - 0x56273a913f70
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:295] No CommandList submitted
+NPU_LOG: [CONTEXT][vpu_device_context.cpp:430] Pruned preemption buffers, remaining count: 0
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:67] CommandQueue destroyed - 0x56273a913f70
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:55] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_DESTROY, arg: (cmdq_id: 1))..
+NPU_LOG: [IOCTL][vpu_driver_api.cpp:61] ioctl(fd: 3, request: DRM_IOCTL_IVPU_CMDQ_DESTROY, arg: (cmdq_id: 1)) = 0
+NPU_LOG: [CMDQUEUE][cmdqueue.cpp:156] CommandQueue destroyed - 0x56273a913f70
+NPU_LOG: [API] zeCommandQueueDestroy(hCommandQueue: 0x56273a913f70) = 0
+NPU_LOG: [API] zeContextDestroy(hContext: 0x5627399e5c20)..
+NPU_LOG: [API] zeContextDestroy(hContext: 0x5627399e5c20) = 0

@@ -1,0 +1,102 @@
+{
+  "_id": "621ffdd236468d709f1834ac",
+  "id": "hf-internal-testing/librispeech_asr_dummy",
+  "author": "hf-internal-testing",
+  "sha": "5be91486e11a2d616f4ec5db8d3fd248585ac07a",
+  "lastModified": "2024-06-19T14:41:44.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "size_categories:n<1K",
+    "format:parquet",
+    "modality:audio",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us"
+  ],
+  "downloads": 145608,
+  "likes": 14,
+  "cardData": {
+    "dataset_info": {
+      "config_name": "clean",
+      "features": [
+        {
+          "name": "file",
+          "dtype": "string"
+        },
+        {
+          "name": "audio",
+          "dtype": {
+            "audio": {
+              "sampling_rate": 16000
+            }
+          }
+        },
+        {
+          "name": "text",
+          "dtype": "string"
+        },
+        {
+          "name": "speaker_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "chapter_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "id",
+          "dtype": "string"
+        }
+      ],
+      "splits": [
+        {
+          "name": "validation",
+          "num_bytes": 9677021,
+          "num_examples": 73
+        }
+      ],
+      "download_size": 9192059,
+      "dataset_size": 9677021
+    },
+    "configs": [
+      {
+        "config_name": "clean",
+        "data_files": [
+          {
+            "split": "validation",
+            "path": "clean/validation-*"
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "957b2579c6ef20995a09efd9a17f8fd90606f5ed",
+      "size": 1174
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "97e59234e92670b95782219a7ef2b213477d3cf1",
+      "size": 520
+    },
+    {
+      "rfilename": "clean/validation-00000-of-00001.parquet",
+      "blobId": "6714a80769ab6bdf3c98fcf709097c62ffbca226",
+      "size": 9192059,
+      "lfs": {
+        "sha256": "4e69a06fa5edc90921e5e7e39a7084881f8b3ed9c805c574f4f39c6fde27c603",
+        "size": 9192059,
+        "pointerSize": 132
+      }
+    }
+  ],
+  "createdAt": "2022-03-02T23:29:22.000Z",
+  "usedStorage": 146219999
+}

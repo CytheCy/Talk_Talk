@@ -1,0 +1,7 @@
+{
+  "samples": 40,
+  "relative_l2": 0.05343187169670414,
+  "max_abs_error": 2.1185881347656235,
+  "first_reference": -0.29287248849868774,
+  "first_vulkan": -0.68597
+}

@@ -1,0 +1,21 @@
+{
+  "output": "artifacts/reference/cpu-seeded-5s.wav",
+  "sample_rate": 24000,
+  "samples": 120000,
+  "profile": "cpu",
+  "seed": 42,
+  "chunks": [
+    {
+      "inference_seconds": 76.74003242500476,
+      "devices": {
+        "qwen": "CPU",
+        "generator": "CPU",
+        "vae_decoder": "CPU",
+        "vae_encoder": "CPU"
+      },
+      "seed": 42
+    }
+  ],
+  "total_seconds": 0.008144120016368106,
+  "quality_validated": false
+}

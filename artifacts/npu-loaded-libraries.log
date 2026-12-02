@@ -1,0 +1,1045 @@
+    557698:	find library=libpython3.12.so.1.0 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3:/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2:/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib/glibc-hwcaps/x86-64-v3:/home/cport/Git/AuK/.local/gpu/usr/local/lib/glibc-hwcaps/x86-64-v2:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3/libpython3.12.so.1.0
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2/libpython3.12.so.1.0
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3/libpython3.12.so.1.0
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2/libpython3.12.so.1.0
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/glibc-hwcaps/x86-64-v3/libpython3.12.so.1.0
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/glibc-hwcaps/x86-64-v2/libpython3.12.so.1.0
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libpython3.12.so.1.0
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libpython3.12.so.1.0
+    557698:	
+    557698:	find library=libc.so.6 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libc.so.6
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libc.so.6
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libc.so.6
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libc.so.6
+    557698:	
+    557698:	find library=libm.so.6 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libm.so.6
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libm.so.6
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libm.so.6
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libm.so.6
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/ld-linux-x86-64.so.2
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libc.so.6
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libm.so.6
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libpython3.12.so.1.0
+    557698:	
+    557698:	
+    557698:	initialize program: .venv/bin/python
+    557698:	
+    557698:	
+    557698:	transferring control: .venv/bin/python
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_csv.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/math.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	find library=libz.so.1 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libz.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libz.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libz.so.1
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libz.so.1
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libz.so.1
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/binascii.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/zlib.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	find library=libbz2.so.1 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libbz2.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libbz2.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libbz2.so.1
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libbz2.so.1
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libbz2.so.1
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_bz2.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	find library=liblzma.so.5 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/liblzma.so.5
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/liblzma.so.5
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/liblzma.so.5
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/liblzma.so.5
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/liblzma.so.5
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_lzma.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_struct.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_opcode.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_bisect.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_random.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_sha2.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_socket.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/select.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/array.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_datetime.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_json.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/fcntl.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_posixsubprocess.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	find library=libscipy_openblas64_-32a4b2a6.so [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/glibc-hwcaps/x86-64-v3:/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/glibc-hwcaps/x86-64-v2:/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/glibc-hwcaps/x86-64-v3/libscipy_openblas64_-32a4b2a6.so
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/glibc-hwcaps/x86-64-v2/libscipy_openblas64_-32a4b2a6.so
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/libscipy_openblas64_-32a4b2a6.so
+    557698:	
+    557698:	find library=libstdc++.so.6 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/libstdc++.so.6
+    557698:	    (no such file)
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libstdc++.so.6
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libstdc++.so.6
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libstdc++.so.6
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libstdc++.so.6
+    557698:	
+    557698:	find library=libgcc_s.so.1 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/libgcc_s.so.1
+    557698:	    (no such file)
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libgcc_s.so.1
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libgcc_s.so.1
+    557698:	
+    557698:	find library=libpthread.so.0 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/libpthread.so.0
+    557698:	    (no such file)
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/libpthread.so.0
+    557698:	    (no such file)
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libpthread.so.0
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libpthread.so.0
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libpthread.so.0
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libpthread.so.0
+    557698:	
+    557698:	find library=libgfortran-040039e1-0352e75f.so.5.0.0 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/libgfortran-040039e1-0352e75f.so.5.0.0
+    557698:	
+    557698:	find library=libquadmath-96973f99-934c22de.so.0.0.0 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/libquadmath-96973f99-934c22de.so.0.0.0
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/libquadmath-96973f99-934c22de.so.0.0.0
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libgcc_s.so.1
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/libgfortran-040039e1-0352e75f.so.5.0.0
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libpthread.so.0
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libstdc++.so.6
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/libscipy_openblas64_-32a4b2a6.so
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_contextvars.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_pickle.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	find library=libffi.so.8 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libffi.so.8
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libffi.so.8
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libffi.so.8
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libffi.so.8
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libffi.so.8
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_ctypes.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/linalg/_umath_linalg.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	find library=libopenvino.so.2600 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/glibc-hwcaps/x86-64-v3:/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/glibc-hwcaps/x86-64-v2:/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_pyopenvino.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/glibc-hwcaps/x86-64-v3/libopenvino.so.2600
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/glibc-hwcaps/x86-64-v2/libopenvino.so.2600
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libopenvino.so.2600
+    557698:	
+    557698:	find library=libdl.so.2 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_pyopenvino.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libdl.so.2
+    557698:	    (no such file)
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libdl.so.2
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libdl.so.2
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libdl.so.2
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libdl.so.2
+    557698:	
+    557698:	find library=libtbb.so.12 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_pyopenvino.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libtbb.so.12
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libdl.so.2
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libtbb.so.12
+    557698:	
+    557698:	find library=libtbbmalloc.so.2 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_pyopenvino.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libtbbmalloc.so.2
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libtbbmalloc.so.2
+    557698:	
+    557698:	find library=libtcm.so.1 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_pyopenvino.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libtcm.so.1
+    557698:	    (no such file)
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_pyopenvino.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libtcm.so.1
+    557698:	    (no such file)
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libtcm.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libtcm.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libtcm.so.1
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	 search path=/lib64/glibc-hwcaps/x86-64-v3:/lib64/glibc-hwcaps/x86-64-v2:/lib64:/usr/lib64/glibc-hwcaps/x86-64-v3:/usr/lib64/glibc-hwcaps/x86-64-v2:/usr/lib64		(system search path)
+    557698:	  trying file=/lib64/glibc-hwcaps/x86-64-v3/libtcm.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/lib64/glibc-hwcaps/x86-64-v2/libtcm.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/lib64/libtcm.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/usr/lib64/glibc-hwcaps/x86-64-v3/libtcm.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/usr/lib64/glibc-hwcaps/x86-64-v2/libtcm.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/usr/lib64/libtcm.so.1
+    557698:	    (no such file)
+    557698:	
+    557698:	    (no such file)
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libopenvino.so.2600
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_pyopenvino.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	find library=libuuid.so.1 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libuuid.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libuuid.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libuuid.so.1
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libuuid.so.1
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libuuid.so.1
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_uuid.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	find library=libcrypto.so.3 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libcrypto.so.3
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libcrypto.so.3
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libcrypto.so.3
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libcrypto.so.3
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libcrypto.so.3
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_hashlib.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	find library=libb2.so.1 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libb2.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libb2.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libb2.so.1
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libb2.so.1
+    557698:	
+    557698:	find library=libgomp.so.1 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libgomp.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libgomp.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libgomp.so.1
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libgomp.so.1
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libgomp.so.1
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libb2.so.1
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_blake2.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	find library=libssl.so.3 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libssl.so.3
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libssl.so.3
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libssl.so.3
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libssl.so.3
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libssl.so.3
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_ssl.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	find library=libopenvino_tensorflow_frontend.so.2600 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/frontend/tensorflow/../../../openvino/libs/glibc-hwcaps/x86-64-v3:/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/frontend/tensorflow/../../../openvino/libs/glibc-hwcaps/x86-64-v2:/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/frontend/tensorflow/../../../openvino/libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/frontend/tensorflow/py_tensorflow_frontend.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/frontend/tensorflow/../../../openvino/libs/glibc-hwcaps/x86-64-v3/libopenvino_tensorflow_frontend.so.2600
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/frontend/tensorflow/../../../openvino/libs/glibc-hwcaps/x86-64-v2/libopenvino_tensorflow_frontend.so.2600
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/frontend/tensorflow/../../../openvino/libs/libopenvino_tensorflow_frontend.so.2600
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/frontend/tensorflow/../../../openvino/libs/libopenvino_tensorflow_frontend.so.2600
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/frontend/tensorflow/py_tensorflow_frontend.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_heapq.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_queue.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/_bounded_integers.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/bit_generator.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/_common.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /usr/lib64/python3.12/lib-dynload/_multiprocessing.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/_generator.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/_pcg64.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/_mt19937.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/_philox.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/_sfc64.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/mtrand.cpython-312-x86_64-linux-gnu.so
+    557698:	
+    557758:	
+    557758:	calling init: /usr/lib64/python3.12/lib-dynload/unicodedata.cpython-312-x86_64-linux-gnu.so
+    557758:	
+    557758:	find library=libnss_myhostname.so.2 [0]; searching
+    557758:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557758:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libnss_myhostname.so.2
+    557758:	    (no such file)
+    557758:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libnss_myhostname.so.2
+    557758:	    (no such file)
+    557758:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libnss_myhostname.so.2
+    557758:	    (no such file)
+    557758:	 search cache=/etc/ld.so.cache
+    557758:	  trying file=/lib64/libnss_myhostname.so.2
+    557758:	
+    557758:	
+    557758:	calling init: /lib64/libnss_myhostname.so.2
+    557758:	
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_endaliasent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_endetherent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_endgrent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_endhostent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_endnetent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_endnetgrent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_endprotoent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_endpwent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_endrpcent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_endservent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_endsgent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_endspent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getaliasbyname_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getaliasent_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getcanonname_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getetherent_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getgrent_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getgrgid_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getgrnam_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_gethostent_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_gethostton_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getnetbyaddr_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getnetbyname_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getnetent_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getnetgrent_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getntohost_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getprotobyname_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getprotobynumber_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getprotoent_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getpublickey (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getpwent_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getpwnam_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getpwuid_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getrpcbyname_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getrpcbynumber_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getrpcent_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getsecretkey (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getservbyname_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getservbyport_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getservent_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getsgent_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getsgnam_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getspent_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_getspnam_r (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_initgroups_dyn (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_netname2user (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_setaliasent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_setetherent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_setgrent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_sethostent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_setnetent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_setnetgrent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_setprotoent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_setpwent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_setrpcent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_setservent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_setsgent (fatal)
+    557758:	/lib64/libnss_myhostname.so.2: error: symbol lookup error: undefined symbol: _nss_myhostname_setspent (fatal)
+    557758:	find library=libnss_mdns4_minimal.so.2 [0]; searching
+    557758:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557758:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libnss_mdns4_minimal.so.2
+    557758:	    (no such file)
+    557758:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libnss_mdns4_minimal.so.2
+    557758:	    (no such file)
+    557758:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libnss_mdns4_minimal.so.2
+    557758:	    (no such file)
+    557758:	 search cache=/etc/ld.so.cache
+    557758:	  trying file=/lib64/libnss_mdns4_minimal.so.2
+    557758:	
+    557758:	
+    557758:	calling init: /lib64/libnss_mdns4_minimal.so.2
+    557758:	
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_endaliasent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_endetherent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_endgrent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_endhostent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_endnetent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_endnetgrent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_endprotoent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_endpwent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_endrpcent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_endservent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_endsgent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_endspent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getaliasbyname_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getaliasent_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getcanonname_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getetherent_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getgrent_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getgrgid_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getgrnam_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_gethostbyaddr2_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_gethostent_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_gethostton_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getnetbyaddr_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getnetbyname_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getnetent_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getnetgrent_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getntohost_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getprotobyname_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getprotobynumber_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getprotoent_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getpublickey (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getpwent_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getpwnam_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getpwuid_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getrpcbyname_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getrpcbynumber_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getrpcent_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getsecretkey (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getservbyname_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getservbyport_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getservent_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getsgent_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getsgnam_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getspent_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_getspnam_r (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_initgroups_dyn (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_netname2user (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_setaliasent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_setetherent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_setgrent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_sethostent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_setnetent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_setnetgrent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_setprotoent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_setpwent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_setrpcent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_setservent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_setsgent (fatal)
+    557758:	/lib64/libnss_mdns4_minimal.so.2: error: symbol lookup error: undefined symbol: _nss_mdns4_minimal_setspent (fatal)
+    557758:	find library=libnss_resolve.so.2 [0]; searching
+    557758:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557758:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libnss_resolve.so.2
+    557758:	    (no such file)
+    557758:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libnss_resolve.so.2
+    557758:	    (no such file)
+    557758:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libnss_resolve.so.2
+    557758:	    (no such file)
+    557758:	 search cache=/etc/ld.so.cache
+    557758:	  trying file=/lib64/libnss_resolve.so.2
+    557758:	
+    557758:	
+    557758:	calling init: /lib64/libnss_resolve.so.2
+    557758:	
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_endaliasent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_endetherent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_endgrent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_endhostent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_endnetent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_endnetgrent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_endprotoent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_endpwent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_endrpcent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_endservent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_endsgent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_endspent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getaliasbyname_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getaliasent_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getcanonname_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getetherent_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getgrent_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getgrgid_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getgrnam_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_gethostent_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_gethostton_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getnetbyaddr_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getnetbyname_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getnetent_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getnetgrent_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getntohost_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getprotobyname_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getprotobynumber_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getprotoent_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getpublickey (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getpwent_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getpwnam_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getpwuid_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getrpcbyname_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getrpcbynumber_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getrpcent_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getsecretkey (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getservbyname_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getservbyport_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getservent_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getsgent_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getsgnam_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getspent_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_getspnam_r (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_initgroups_dyn (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_netname2user (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_setaliasent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_setetherent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_setgrent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_sethostent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_setnetent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_setnetgrent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_setprotoent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_setpwent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_setrpcent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_setservent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_setsgent (fatal)
+    557758:	/lib64/libnss_resolve.so.2: error: symbol lookup error: undefined symbol: _nss_resolve_setspent (fatal)
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libopenvino_auto_batch_plugin.so
+    557698:	
+    557698:	/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libopenvino_auto_batch_plugin.so: error: symbol lookup error: undefined symbol: create_extensions (fatal)
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libopenvino_intel_npu_plugin.so
+    557698:	
+    557698:	find library=libze_loader.so.1 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_pyopenvino.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libze_loader.so.1
+    557698:	    (no such file)
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libze_loader.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libze_loader.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libze_loader.so.1
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libze_loader.so.1
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libze_loader.so.1
+    557698:	
+    557698:	find library=libze_tracing_layer.so.1 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libze_tracing_layer.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libze_tracing_layer.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libze_tracing_layer.so.1
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libze_tracing_layer.so.1
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libze_tracing_layer.so.1
+    557698:	
+    557698:	find library=libze_intel_npu.so.1 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libze_intel_npu.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libze_intel_npu.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libze_intel_npu.so.1
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libze_intel_npu.so.1
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libze_intel_npu.so.1
+    557698:	
+    557698:	/lib64/libze_intel_npu.so.1: error: symbol lookup error: undefined symbol: zeGetExecutableGraphProcAddrTable (fatal)
+    557698:	/lib64/libze_intel_npu.so.1: error: symbol lookup error: undefined symbol: zeGetGraphProcAddrTable (fatal)
+    557698:	/lib64/libze_intel_npu.so.1: error: symbol lookup error: undefined symbol: zerGetGlobalProcAddrTable (fatal)
+    557698:	find library=libnpu_driver_compiler.so [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libnpu_driver_compiler.so
+    557698:	
+    557698:	find library=libzstd.so.1 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libzstd.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libzstd.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libzstd.so.1
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libzstd.so.1
+    557698:	
+    557698:	
+    557698:	calling init: /lib64/libzstd.so.1
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libnpu_driver_compiler.so
+    557698:	
+    557698:	find library=libirml.so.1 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_pyopenvino.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libirml.so.1
+    557698:	    (no such file)
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_pyopenvino.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libirml.so.1
+    557698:	    (no such file)
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libirml.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libirml.so.1
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libirml.so.1
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	  trying file=/lib64/libirml.so.1
+    557698:	
+    557698:	    (no such file)
+    557698:	find library=libiomp5.so [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_pyopenvino.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libiomp5.so
+    557698:	    (no such file)
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_pyopenvino.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libiomp5.so
+    557698:	    (no such file)
+    557698:	 search path=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu:/home/cport/Git/AuK/.local/gpu/usr/local/lib		(LD_LIBRARY_PATH)
+    557698:	  trying file=/home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libiomp5.so
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/lib/x86_64-linux-gnu/libiomp5.so
+    557698:	    (no such file)
+    557698:	  trying file=/home/cport/Git/AuK/.local/gpu/usr/local/lib/libiomp5.so
+    557698:	    (no such file)
+    557698:	 search cache=/etc/ld.so.cache
+    557698:	 search path=/lib64:/usr/lib64		(system search path)
+    557698:	  trying file=/lib64/libiomp5.so
+    557698:	    (no such file)
+    557698:	  trying file=/usr/lib64/libiomp5.so
+    557698:	    (no such file)
+    557698:	
+    557698:	find library=libhwloc.so.15 [0]; searching
+    557698:	 search path=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs		(RPATH from file /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_pyopenvino.cpython-312-x86_64-linux-gnu.so)
+    557698:	  trying file=/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libhwloc.so.15
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libhwloc.so.15
+    557698:	
+    557698:	
+    557698:	calling init: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libtbbbind_2_5.so.3
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libze_loader.so.1 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libze_tracing_layer.so.1 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libze_intel_npu.so.1 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.local/npu/usr/lib/x86_64-linux-gnu/libnpu_driver_compiler.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libzstd.so.1 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libopenvino_intel_npu_plugin.so [0]
+    557698:	
+{"requested_device": "NPU", "execution_devices": ["NPU"], "graph": "matmul", "compile_seconds": 0.029276121000293642, "first_infer_seconds": 0.012515095004346222, "median_warm_seconds": 0.0006651499861618504, "max_abs_error_vs_cpu_or_numpy": 0.00037276744842529297, "passed": true}
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libtbbbind_2_5.so.3 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libhwloc.so.15 [0]
+    557698:	
+    557698:	
+    557698:	calling fini:  [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libpython3.12.so.1.0 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_csv.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/math.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/binascii.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/zlib.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_bz2.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libbz2.so.1 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_lzma.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/liblzma.so.5 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_struct.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_opcode.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_bisect.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_random.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_sha2.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_socket.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/select.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/array.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_datetime.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_json.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/fcntl.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_posixsubprocess.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_contextvars.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_pickle.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_ctypes.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libffi.so.8 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/linalg/_umath_linalg.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libtbbmalloc.so.2 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_uuid.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libuuid.so.1 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_hashlib.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_blake2.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libb2.so.1 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libgomp.so.1 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_ssl.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libssl.so.3 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libcrypto.so.3 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/frontend/tensorflow/py_tensorflow_frontend.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/frontend/tensorflow/../../../openvino/libs/libopenvino_tensorflow_frontend.so.2600 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_heapq.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_queue.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/_bounded_integers.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/bit_generator.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/_common.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /usr/lib64/python3.12/lib-dynload/_multiprocessing.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/_generator.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/_pcg64.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/_mt19937.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/_philox.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/_sfc64.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/random/mtrand.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libopenvino_auto_batch_plugin.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_pyopenvino.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libopenvino.so.2600 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/../openvino/libs/libtbb.so.12 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libstdc++.so.6 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/libscipy_openblas64_-32a4b2a6.so [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/libgfortran-040039e1-0352e75f.so.5.0.0 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libz.so.1 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/numpy/_core/../../numpy.libs/libquadmath-96973f99-934c22de.so.0.0.0 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libpthread.so.0 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libgcc_s.so.1 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libm.so.6 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libdl.so.2 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/libc.so.6 [0]
+    557698:	
+    557698:	
+    557698:	calling fini: /lib64/ld-linux-x86-64.so.2 [0]
+    557698:	

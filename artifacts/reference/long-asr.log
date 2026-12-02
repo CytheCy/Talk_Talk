@@ -1,0 +1,6 @@
+Waiting for the active AuK hardware job
+`torch_dtype` is deprecated! Use `dtype` instead!
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+{'file': 'input-15s.wav', 'text': " Sorry. I know it's really late right now. I walked past that shop tonight and they were playing our song. I found out today the project was cancelled. Nobody even told me.", 'normalized': 'sorryiknowitsreallylaterightnowiwalkedpastthatshoptonightandtheywereplayingoursongifoundouttodaytheprojectwascancellednobodyeventoldme', 'seconds': 12.257895727991126}
+{'file': 'hybrid-15s.wav', 'text': " Sorry. I know it's really late right now. I walked past that shop tonight and they were playing our song. I found out today the project was cancelled. Nobody even told me.", 'normalized': 'sorryiknowitsreallylaterightnowiwalkedpastthatshoptonightandtheywereplayingoursongifoundouttodaytheprojectwascancellednobodyeventoldme', 'seconds': 11.31504448998021, 'character_error_rate_vs_input_asr': 0.0}

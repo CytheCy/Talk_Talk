@@ -1,0 +1,87 @@
+{
+  "inference_seconds": 59.50910936499713,
+  "devices": {
+    "qwen": "CPU",
+    "generator": {
+      "transformer_blocks": "GPU",
+      "embedding_and_orchestration": "CPU"
+    },
+    "vae_decoder": "CPU",
+    "vae_encoder": [
+      {
+        "stage": 0,
+        "device": "GPU"
+      },
+      {
+        "stage": 2,
+        "device": "GPU"
+      },
+      {
+        "stage": 3,
+        "device": "GPU"
+      },
+      {
+        "stage": 5,
+        "device": "GPU"
+      },
+      {
+        "stage": 6,
+        "device": "GPU"
+      },
+      {
+        "stage": 8,
+        "device": "GPU"
+      },
+      {
+        "stage": 9,
+        "device": "GPU"
+      },
+      {
+        "stage": 11,
+        "device": "GPU"
+      },
+      {
+        "stage": 12,
+        "device": "GPU"
+      },
+      {
+        "stage": 14,
+        "device": "GPU"
+      },
+      {
+        "stage": 15,
+        "device": "GPU"
+      },
+      {
+        "stage": 17,
+        "device": "NPU"
+      },
+      {
+        "stage": 18,
+        "device": "NPU"
+      },
+      {
+        "stage": 20,
+        "device": "NPU"
+      }
+    ]
+  },
+  "seed": 45,
+  "component_times": {
+    "vae_encode": [
+      0.4009152090002317
+    ],
+    "qwen_conditioning": [
+      27.90451399097219
+    ],
+    "generator_step": [
+      6.587268778006546,
+      6.001224272011314,
+      5.948295542009873,
+      6.085879708989523
+    ],
+    "vae_decode": [
+      6.412187968002399
+    ]
+  }
+}

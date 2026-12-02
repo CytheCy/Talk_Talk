@@ -13,7 +13,6 @@ scripts/with-hardware.sh .venv/bin/python scripts/bootstrap_reference.py
 scripts/with-hardware.sh .venv/bin/python scripts/convert_vae_encoder.py --device GPU
 scripts/with-hardware.sh .venv/bin/python scripts/partition_encoder.py
 scripts/with-hardware.sh .venv/bin/python scripts/test_encoder_placement.py
-scripts/with-hardware.sh .venv/bin/python scripts/convert_generator_dynamic.py
-scripts/with-hardware.sh .venv/bin/python scripts/lift_generator_convolution.py --source dynamic-step.xml --output dynamic-conv2d.xml
-scripts/with-hardware.sh .venv/bin/python scripts/check_generator.py --device GPU --model dynamic-conv2d.xml
+scripts/with-hardware.sh .venv/bin/python scripts/export_generator_blocks.py
+scripts/with-hardware.sh .venv/bin/python scripts/validate_generator_blocks.py
 .venv/bin/python -m unittest discover -s tests

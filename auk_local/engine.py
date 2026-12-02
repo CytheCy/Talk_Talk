@@ -1,6 +1,7 @@
 from pathlib import Path
 import json
 import threading
+import logging
 import time
 import numpy as np
 import torch
@@ -55,32 +56,9 @@ class Encoder(torch.nn.Module):
             data=np.where(data>=0,data,data*.2) if model is None else model([data])[0].copy()
         return torch.from_numpy(data)
 
-class Generator(torch.nn.Module):
-    def __init__(self,precision='f32'):
-        super().__init__();self.precision=precision;self.compiled=None;self.shapes=None;self.timings=[]
-    def clear_cache(self):pass
-    def forward(self,**kwargs):
-        if kwargs.get('cfg_infer') or kwargs.get('drop_audio_cond') or kwargs.get('drop_text'):
-            raise ValueError('Only the validated Flash conditional step is supported')
-        names=['x','text','time','c_mask','ref','ref_mask']
-        values={n:kwargs[n].detach().contiguous().numpy() for n in names}
-        shapes={n:list(v.shape) for n,v in values.items()}
-        if shapes['x']!=[1,250,64] or shapes['ref']!=[1,250,64]:
-            raise ValueError('Generator requires five-second windows')
-        if self.shapes!=shapes:
-            self.compiled=None
-            core=ov.Core();model=core.read_model(ROOT/'artifacts/generator/dynamic-conv2d.xml')
-            model.reshape(shapes)
-            self.compiled=core.compile_model(model,'GPU',{'INFERENCE_PRECISION_HINT':self.precision,'EXECUTION_MODE_HINT':'ACCURACY'})
-            devices=self.compiled.get_property('EXECUTION_DEVICES')
-            devices=[devices] if isinstance(devices,str) else list(devices)
-            if not devices or any(d.split('.')[0]!='GPU' for d in devices):raise RuntimeError(devices)
-            self.shapes=shapes
-        start=time.perf_counter();output=self.compiled(values)[0].copy();self.timings.append(time.perf_counter()-start)
-        return torch.from_numpy(output)
-
 class Engine:
-    def __init__(self,profile='cpu',capture=False,assignments=None):
+    def __init__(self,profile='cpu',capture=False,assignments=None,quality='reference'):
+        if quality not in ['reference','compact','balanced']:raise ValueError('Unverified quality mode')
         aliases={'cpu-reference':'cpu','gpu-prioritized':'gpu','balanced':'hybrid','npu-prioritized':'hybrid','lowest-memory':'cpu'}
         npu_start=15 if profile=='npu-prioritized' else 17
         profile=aliases.get(profile,profile)
@@ -98,15 +76,33 @@ class Engine:
             encoder=Encoder('gpu' if encoder_device=='GPU' else 'hybrid',npu_start=npu_start);self.model.vae_model.audio_encoder=encoder
             self.devices['vae_encoder']=encoder.placements
         if generator_device=='GPU':
-            if not (ROOT/'artifacts/generator/dynamic-conv2d.xml').exists():raise FileNotFoundError('Verified dynamic GPU generator export required')
-            self.model.model.transformer=Generator()
-            self.devices['generator']='GPU'
+            if not (ROOT/'artifacts/generator-blocks/block-29.xml').exists():raise FileNotFoundError('Verified GPU generator block exports required')
+            from .blocks import load_generator,load_linear_generator
+            self.model.model.transformer=load_linear_generator() if quality in ['compact','balanced'] else load_generator()
+            self.devices['generator']=({'linear_layers':'GPU FP16','attention_and_normalization':'CPU FP32'} if quality in ['compact','balanced'] else {'transformer_blocks':'GPU FP32','embedding_and_orchestration':'CPU'})
+        if quality in ['compact','balanced'] and generator_device!='GPU':raise ValueError('Compact mode requires GPU generator assignment')
+        self.component_times={}
+        def timed(owner,name,label):
+            original=getattr(owner,name)
+            def call(*a,**kw):
+                logging.info('Starting %s',label)
+                start=time.perf_counter();result=original(*a,**kw)
+                elapsed=time.perf_counter()-start
+                self.component_times.setdefault(label,[]).append(elapsed)
+                logging.info('Finished %s in %.3f seconds',label,elapsed)
+                return result
+            setattr(owner,name,call)
+        timed(self.model.vae_model,'encoding_and_normalization','vae_encode')
+        timed(self.model.model,'encode_text','qwen_conditioning')
+        timed(self.model.model.transformer,'forward','generator_step')
+        timed(self.model.vae_model,'inference_from_latents','vae_decode')
         if capture:
             import sys
             sys.path.insert(0,str(ROOT/'scripts'))
             from capture_generator import attach
             attach(self.model.model.transformer,ROOT/'artifacts/generator/inputs.pt')
     def edit(self,samples,sample_rate,instruction,seed=42):
+        self.component_times={}
         torch.manual_seed(seed)
         messages=[{'role':'user','content':[{'type':'text','text':instruction},{'type':'audio','audio':(samples,sample_rate)}]}]
         # The processor accepts audio paths; keep a temporary WAV for its separate 16 kHz path.
@@ -116,4 +112,4 @@ class Engine:
             messages[0]['content'][1]['audio']=str(path)
             start=time.perf_counter()
             audio,sr=self.model.generate(messages,audio=(samples,sample_rate),gen_seconds=samples.shape[-1]/sample_rate,seed=seed)
-        return audio,sr,dict(inference_seconds=time.perf_counter()-start,devices=self.devices,seed=seed)
+        return audio,sr,dict(inference_seconds=time.perf_counter()-start,devices=self.devices,seed=seed,component_times=self.component_times)

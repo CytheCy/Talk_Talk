@@ -1,0 +1,18 @@
+{
+  "metric": "ASR agreement proxy, not ground truth",
+  "results": [
+    {
+      "file": "cpu-control-5s.wav",
+      "text": "大學生利用漏洞免費吃肯德基獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲�",
+      "normalized": "大學生利用漏洞免費吃肯德基獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲獲",
+      "seconds": 18.40888006199384
+    },
+    {
+      "file": "compact-5s.wav",
+      "text": "大学生利用漏洞免费吃肯德基",
+      "normalized": "大学生利用漏洞免费吃肯德基",
+      "seconds": 8.690891414997168,
+      "character_error_rate_vs_input_asr": 0.8382352941176471
+    }
+  ]
+}

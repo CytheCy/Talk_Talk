@@ -1,0 +1,913 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_generator_blocks.py",
+    "--variant",
+    "generator-linears"
+  ],
+  "exit_code": 0,
+  "reason": null,
+  "total_seconds": 91.34517939802026,
+  "samples": [
+    {
+      "seconds": 0.010873049002839252,
+      "rss_bytes": 8511488,
+      "available_bytes": 25900924928,
+      "system_used_bytes": 7244914688,
+      "swap_used_bytes": 5100122112,
+      "process_cpu_percent": 0.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 1.0238723700167611,
+      "rss_bytes": 181403648,
+      "available_bytes": 25736638464,
+      "system_used_bytes": 7409201152,
+      "swap_used_bytes": 5100109824,
+      "process_cpu_percent": 196.5,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 2.0471817500074394,
+      "rss_bytes": 244125696,
+      "available_bytes": 25671290880,
+      "system_used_bytes": 7474548736,
+      "swap_used_bytes": 5100077056,
+      "process_cpu_percent": 193.5,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 3.0552695660153404,
+      "rss_bytes": 313327616,
+      "available_bytes": 26002669568,
+      "system_used_bytes": 7143170048,
+      "swap_used_bytes": 5100064768,
+      "process_cpu_percent": 81.3,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 4.062037163996138,
+      "rss_bytes": 358486016,
+      "available_bytes": 25906319360,
+      "system_used_bytes": 7239520256,
+      "swap_used_bytes": 5100064768,
+      "process_cpu_percent": 88.4,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 5.074077291006688,
+      "rss_bytes": 1189163008,
+      "available_bytes": 25539186688,
+      "system_used_bytes": 7606652928,
+      "swap_used_bytes": 5100052480,
+      "process_cpu_percent": 106.7,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 6.084440976002952,
+      "rss_bytes": 2085670912,
+      "available_bytes": 25205882880,
+      "system_used_bytes": 7939956736,
+      "swap_used_bytes": 5100052480,
+      "process_cpu_percent": 98.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 7.0944249750173185,
+      "rss_bytes": 3001200640,
+      "available_bytes": 25033027584,
+      "system_used_bytes": 8112812032,
+      "swap_used_bytes": 5100052480,
+      "process_cpu_percent": 99.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 8.107518525008345,
+      "rss_bytes": 3892228096,
+      "available_bytes": 24526327808,
+      "system_used_bytes": 8619511808,
+      "swap_used_bytes": 5100052480,
+      "process_cpu_percent": 98.7,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 9.121152122999774,
+      "rss_bytes": 4721504256,
+      "available_bytes": 24191369216,
+      "system_used_bytes": 8954470400,
+      "swap_used_bytes": 5100052480,
+      "process_cpu_percent": 97.7,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 10.133227951999288,
+      "rss_bytes": 5535346688,
+      "available_bytes": 23746031616,
+      "system_used_bytes": 9399808000,
+      "swap_used_bytes": 5100036096,
+      "process_cpu_percent": 96.8,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 11.143753750016913,
+      "rss_bytes": 6421565440,
+      "available_bytes": 23388315648,
+      "system_used_bytes": 9757523968,
+      "swap_used_bytes": 5100036096,
+      "process_cpu_percent": 94.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 12.154501386015909,
+      "rss_bytes": 7278690304,
+      "available_bytes": 23253331968,
+      "system_used_bytes": 9892507648,
+      "swap_used_bytes": 5100036096,
+      "process_cpu_percent": 95.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 13.165006587019889,
+      "rss_bytes": 7956979712,
+      "available_bytes": 23269113856,
+      "system_used_bytes": 9876725760,
+      "swap_used_bytes": 5100036096,
+      "process_cpu_percent": 97.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 14.174874137010192,
+      "rss_bytes": 8439418880,
+      "available_bytes": 23358926848,
+      "system_used_bytes": 9786912768,
+      "swap_used_bytes": 5100032000,
+      "process_cpu_percent": 96.1,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 15.185206355992705,
+      "rss_bytes": 8932151296,
+      "available_bytes": 22921953280,
+      "system_used_bytes": 10223886336,
+      "swap_used_bytes": 5100027904,
+      "process_cpu_percent": 96.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 16.19765877100872,
+      "rss_bytes": 9474068480,
+      "available_bytes": 22804455424,
+      "system_used_bytes": 10341384192,
+      "swap_used_bytes": 5100023808,
+      "process_cpu_percent": 97.8,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 17.215229766996345,
+      "rss_bytes": 9741864960,
+      "available_bytes": 22492422144,
+      "system_used_bytes": 10653417472,
+      "swap_used_bytes": 5100023808,
+      "process_cpu_percent": 114.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 18.22935296400101,
+      "rss_bytes": 9839833088,
+      "available_bytes": 22437199872,
+      "system_used_bytes": 10708639744,
+      "swap_used_bytes": 5100023808,
+      "process_cpu_percent": 243.6,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 19.241911890014308,
+      "rss_bytes": 9726820352,
+      "available_bytes": 22600876032,
+      "system_used_bytes": 10544963584,
+      "swap_used_bytes": 5100011520,
+      "process_cpu_percent": 179.7,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 20.253814854018856,
+      "rss_bytes": 9684721664,
+      "available_bytes": 22395297792,
+      "system_used_bytes": 10750541824,
+      "swap_used_bytes": 5100007424,
+      "process_cpu_percent": 208.5,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 21.26577935399837,
+      "rss_bytes": 9535836160,
+      "available_bytes": 22314332160,
+      "system_used_bytes": 10831507456,
+      "swap_used_bytes": 5100007424,
+      "process_cpu_percent": 238.2,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 22.279871408012696,
+      "rss_bytes": 9555890176,
+      "available_bytes": 22361100288,
+      "system_used_bytes": 10784739328,
+      "swap_used_bytes": 5100007424,
+      "process_cpu_percent": 230.7,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 23.292123271006858,
+      "rss_bytes": 9417498624,
+      "available_bytes": 22104010752,
+      "system_used_bytes": 11041828864,
+      "swap_used_bytes": 5100007424,
+      "process_cpu_percent": 198.6,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 24.304328908998286,
+      "rss_bytes": 9337724928,
+      "available_bytes": 22086094848,
+      "system_used_bytes": 11059744768,
+      "swap_used_bytes": 5100003328,
+      "process_cpu_percent": 203.5,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 25.315807664010208,
+      "rss_bytes": 9272360960,
+      "available_bytes": 21882523648,
+      "system_used_bytes": 11263315968,
+      "swap_used_bytes": 5099991040,
+      "process_cpu_percent": 212.6,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 26.327679105015704,
+      "rss_bytes": 9158889472,
+      "available_bytes": 21958094848,
+      "system_used_bytes": 11187744768,
+      "swap_used_bytes": 5099991040,
+      "process_cpu_percent": 194.7,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 27.34044396801619,
+      "rss_bytes": 9160327168,
+      "available_bytes": 21692956672,
+      "system_used_bytes": 11452882944,
+      "swap_used_bytes": 5099991040,
+      "process_cpu_percent": 201.4,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 28.353649077005684,
+      "rss_bytes": 9043763200,
+      "available_bytes": 21897965568,
+      "system_used_bytes": 11247874048,
+      "swap_used_bytes": 5099986944,
+      "process_cpu_percent": 222.1,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 29.368864904012298,
+      "rss_bytes": 9000845312,
+      "available_bytes": 21749030912,
+      "system_used_bytes": 11396808704,
+      "swap_used_bytes": 5099982848,
+      "process_cpu_percent": 182.3,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 30.385163789993385,
+      "rss_bytes": 9005740032,
+      "available_bytes": 21550329856,
+      "system_used_bytes": 11595509760,
+      "swap_used_bytes": 5099958272,
+      "process_cpu_percent": 227.3,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 31.396336778998375,
+      "rss_bytes": 8835338240,
+      "available_bytes": 21423624192,
+      "system_used_bytes": 11722215424,
+      "swap_used_bytes": 5099958272,
+      "process_cpu_percent": 224.5,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 32.41088177400525,
+      "rss_bytes": 8783413248,
+      "available_bytes": 21332307968,
+      "system_used_bytes": 11813531648,
+      "swap_used_bytes": 5099941888,
+      "process_cpu_percent": 207.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 33.42768153201905,
+      "rss_bytes": 8782127104,
+      "available_bytes": 21140172800,
+      "system_used_bytes": 12005666816,
+      "swap_used_bytes": 5099937792,
+      "process_cpu_percent": 207.5,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 34.44177728501381,
+      "rss_bytes": 8792350720,
+      "available_bytes": 20975587328,
+      "system_used_bytes": 12170252288,
+      "swap_used_bytes": 5099937792,
+      "process_cpu_percent": 229.8,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 35.457139639998786,
+      "rss_bytes": 8647086080,
+      "available_bytes": 21305151488,
+      "system_used_bytes": 11840688128,
+      "swap_used_bytes": 5099905024,
+      "process_cpu_percent": 195.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 36.471888004016364,
+      "rss_bytes": 8733147136,
+      "available_bytes": 20778147840,
+      "system_used_bytes": 12367691776,
+      "swap_used_bytes": 5099905024,
+      "process_cpu_percent": 219.7,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 37.4860623459972,
+      "rss_bytes": 8490565632,
+      "available_bytes": 21051473920,
+      "system_used_bytes": 12094365696,
+      "swap_used_bytes": 5099905024,
+      "process_cpu_percent": 226.8,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 38.50386761201662,
+      "rss_bytes": 8499798016,
+      "available_bytes": 20750438400,
+      "system_used_bytes": 12395401216,
+      "swap_used_bytes": 5099905024,
+      "process_cpu_percent": 222.1,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 39.51990370900603,
+      "rss_bytes": 8371585024,
+      "available_bytes": 20890529792,
+      "system_used_bytes": 12255309824,
+      "swap_used_bytes": 5099782144,
+      "process_cpu_percent": 187.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 40.53118471999187,
+      "rss_bytes": 8451076096,
+      "available_bytes": 20491374592,
+      "system_used_bytes": 12654465024,
+      "swap_used_bytes": 5099728896,
+      "process_cpu_percent": 217.5,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 41.54727034200914,
+      "rss_bytes": 8353480704,
+      "available_bytes": 20488527872,
+      "system_used_bytes": 12657311744,
+      "swap_used_bytes": 5099728896,
+      "process_cpu_percent": 185.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 42.563444488012465,
+      "rss_bytes": 8258617344,
+      "available_bytes": 20426117120,
+      "system_used_bytes": 12719722496,
+      "swap_used_bytes": 5099716608,
+      "process_cpu_percent": 218.5,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 43.58027923901682,
+      "rss_bytes": 8274063360,
+      "available_bytes": 20371574784,
+      "system_used_bytes": 12774264832,
+      "swap_used_bytes": 5099712512,
+      "process_cpu_percent": 214.4,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 44.59688361000735,
+      "rss_bytes": 8245645312,
+      "available_bytes": 20155424768,
+      "system_used_bytes": 12990414848,
+      "swap_used_bytes": 5099458560,
+      "process_cpu_percent": 221.4,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 45.61219107900979,
+      "rss_bytes": 8129953792,
+      "available_bytes": 20000104448,
+      "system_used_bytes": 13145735168,
+      "swap_used_bytes": 5099458560,
+      "process_cpu_percent": 199.9,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 46.62624957301887,
+      "rss_bytes": 8082874368,
+      "available_bytes": 20191637504,
+      "system_used_bytes": 12954202112,
+      "swap_used_bytes": 5099458560,
+      "process_cpu_percent": 214.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 47.64258817699738,
+      "rss_bytes": 8037507072,
+      "available_bytes": 19751313408,
+      "system_used_bytes": 13394526208,
+      "swap_used_bytes": 5099450368,
+      "process_cpu_percent": 207.6,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 48.66222813099739,
+      "rss_bytes": 7986126848,
+      "available_bytes": 19640442880,
+      "system_used_bytes": 13505396736,
+      "swap_used_bytes": 5099450368,
+      "process_cpu_percent": 157.9,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 49.680076938995626,
+      "rss_bytes": 7935299584,
+      "available_bytes": 19702980608,
+      "system_used_bytes": 13442859008,
+      "swap_used_bytes": 5099446272,
+      "process_cpu_percent": 211.2,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 50.69665330700809,
+      "rss_bytes": 7920762880,
+      "available_bytes": 19674058752,
+      "system_used_bytes": 13471780864,
+      "swap_used_bytes": 5099438080,
+      "process_cpu_percent": 216.4,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 51.71383672699449,
+      "rss_bytes": 7821627392,
+      "available_bytes": 19495108608,
+      "system_used_bytes": 13650731008,
+      "swap_used_bytes": 5099421696,
+      "process_cpu_percent": 198.6,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 52.73129813099513,
+      "rss_bytes": 7932551168,
+      "available_bytes": 19418812416,
+      "system_used_bytes": 13727027200,
+      "swap_used_bytes": 5099421696,
+      "process_cpu_percent": 256.5,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 53.745368976000464,
+      "rss_bytes": 7915835392,
+      "available_bytes": 19119599616,
+      "system_used_bytes": 14026240000,
+      "swap_used_bytes": 5099417600,
+      "process_cpu_percent": 257.4,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 54.757869683991885,
+      "rss_bytes": 7826481152,
+      "available_bytes": 18990596096,
+      "system_used_bytes": 14155243520,
+      "swap_used_bytes": 5099397120,
+      "process_cpu_percent": 239.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 55.77648537399364,
+      "rss_bytes": 7943733248,
+      "available_bytes": 18794291200,
+      "system_used_bytes": 14351548416,
+      "swap_used_bytes": 5099397120,
+      "process_cpu_percent": 255.3,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 56.79377896999358,
+      "rss_bytes": 7842488320,
+      "available_bytes": 18781655040,
+      "system_used_bytes": 14364184576,
+      "swap_used_bytes": 5099384832,
+      "process_cpu_percent": 250.6,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 57.81190966401482,
+      "rss_bytes": 7919239168,
+      "available_bytes": 18680889344,
+      "system_used_bytes": 14464950272,
+      "swap_used_bytes": 5099380736,
+      "process_cpu_percent": 258.3,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 58.829853018018184,
+      "rss_bytes": 7826300928,
+      "available_bytes": 18440232960,
+      "system_used_bytes": 14705606656,
+      "swap_used_bytes": 5099380736,
+      "process_cpu_percent": 238.8,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 59.848154364008224,
+      "rss_bytes": 7828340736,
+      "available_bytes": 18264100864,
+      "system_used_bytes": 14881738752,
+      "swap_used_bytes": 5099376640,
+      "process_cpu_percent": 255.2,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 60.86516477400437,
+      "rss_bytes": 7940100096,
+      "available_bytes": 18158964736,
+      "system_used_bytes": 14986874880,
+      "swap_used_bytes": 5099376640,
+      "process_cpu_percent": 256.6,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 61.88292023900431,
+      "rss_bytes": 7936655360,
+      "available_bytes": 18246000640,
+      "system_used_bytes": 14899838976,
+      "swap_used_bytes": 5099372544,
+      "process_cpu_percent": 283.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 62.90003358401009,
+      "rss_bytes": 7956148224,
+      "available_bytes": 18087964672,
+      "system_used_bytes": 15057874944,
+      "swap_used_bytes": 5099372544,
+      "process_cpu_percent": 291.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 63.91998819401488,
+      "rss_bytes": 7980077056,
+      "available_bytes": 18109018112,
+      "system_used_bytes": 15036821504,
+      "swap_used_bytes": 5099372544,
+      "process_cpu_percent": 321.7,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 64.93661410201457,
+      "rss_bytes": 7997759488,
+      "available_bytes": 18161868800,
+      "system_used_bytes": 14983970816,
+      "swap_used_bytes": 5099352064,
+      "process_cpu_percent": 305.8,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 65.95349593300489,
+      "rss_bytes": 7998787584,
+      "available_bytes": 18081251328,
+      "system_used_bytes": 15064588288,
+      "swap_used_bytes": 5099352064,
+      "process_cpu_percent": 306.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 66.97181121801259,
+      "rss_bytes": 8006021120,
+      "available_bytes": 18172878848,
+      "system_used_bytes": 14972960768,
+      "swap_used_bytes": 5099323392,
+      "process_cpu_percent": 314.2,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 67.98520573801943,
+      "rss_bytes": 8007872512,
+      "available_bytes": 18125881344,
+      "system_used_bytes": 15019958272,
+      "swap_used_bytes": 5099233280,
+      "process_cpu_percent": 293.1,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 69.0025937280152,
+      "rss_bytes": 8008949760,
+      "available_bytes": 18350624768,
+      "system_used_bytes": 14795214848,
+      "swap_used_bytes": 5099233280,
+      "process_cpu_percent": 299.9,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 70.01396065700101,
+      "rss_bytes": 8008949760,
+      "available_bytes": 18328662016,
+      "system_used_bytes": 14817177600,
+      "swap_used_bytes": 5099196416,
+      "process_cpu_percent": 305.4,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 71.03065876601613,
+      "rss_bytes": 8009908224,
+      "available_bytes": 18331869184,
+      "system_used_bytes": 14813970432,
+      "swap_used_bytes": 5099196416,
+      "process_cpu_percent": 311.7,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 72.04658751899842,
+      "rss_bytes": 8016977920,
+      "available_bytes": 18416787456,
+      "system_used_bytes": 14729052160,
+      "swap_used_bytes": 5099180032,
+      "process_cpu_percent": 315.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 73.06460647200583,
+      "rss_bytes": 8017776640,
+      "available_bytes": 18415362048,
+      "system_used_bytes": 14730477568,
+      "swap_used_bytes": 5099180032,
+      "process_cpu_percent": 314.3,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 74.07936554899788,
+      "rss_bytes": 8018063360,
+      "available_bytes": 18414080000,
+      "system_used_bytes": 14731759616,
+      "swap_used_bytes": 5099180032,
+      "process_cpu_percent": 308.4,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 75.09620358701795,
+      "rss_bytes": 8018063360,
+      "available_bytes": 18409271296,
+      "system_used_bytes": 14736568320,
+      "swap_used_bytes": 5099159552,
+      "process_cpu_percent": 316.7,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 76.11466496301,
+      "rss_bytes": 8018083840,
+      "available_bytes": 18405240832,
+      "system_used_bytes": 14740598784,
+      "swap_used_bytes": 5099155456,
+      "process_cpu_percent": 321.1,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 77.13175584501005,
+      "rss_bytes": 8018083840,
+      "available_bytes": 18404065280,
+      "system_used_bytes": 14741774336,
+      "swap_used_bytes": 5099155456,
+      "process_cpu_percent": 315.5,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 78.1499760360166,
+      "rss_bytes": 8019435520,
+      "available_bytes": 18402840576,
+      "system_used_bytes": 14742999040,
+      "swap_used_bytes": 5099155456,
+      "process_cpu_percent": 317.3,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 79.16715006201412,
+      "rss_bytes": 8019664896,
+      "available_bytes": 18530508800,
+      "system_used_bytes": 14615330816,
+      "swap_used_bytes": 5098799104,
+      "process_cpu_percent": 300.8,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 80.18393901901436,
+      "rss_bytes": 8019664896,
+      "available_bytes": 18595770368,
+      "system_used_bytes": 14550069248,
+      "swap_used_bytes": 5098778624,
+      "process_cpu_percent": 304.8,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 81.20033368599252,
+      "rss_bytes": 8019808256,
+      "available_bytes": 18672095232,
+      "system_used_bytes": 14473744384,
+      "swap_used_bytes": 5098770432,
+      "process_cpu_percent": 313.9,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 82.21796245701262,
+      "rss_bytes": 8019808256,
+      "available_bytes": 18671300608,
+      "system_used_bytes": 14474539008,
+      "swap_used_bytes": 5098770432,
+      "process_cpu_percent": 316.4,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 83.2345934130135,
+      "rss_bytes": 8020037632,
+      "available_bytes": 18671116288,
+      "system_used_bytes": 14474723328,
+      "swap_used_bytes": 5098770432,
+      "process_cpu_percent": 300.1,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 84.25120901199989,
+      "rss_bytes": 8020037632,
+      "available_bytes": 18669137920,
+      "system_used_bytes": 14476701696,
+      "swap_used_bytes": 5098754048,
+      "process_cpu_percent": 303.0,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 85.2680810370075,
+      "rss_bytes": 8020037632,
+      "available_bytes": 18665955328,
+      "system_used_bytes": 14479884288,
+      "swap_used_bytes": 5098741760,
+      "process_cpu_percent": 317.6,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 86.28469315700931,
+      "rss_bytes": 8020213760,
+      "available_bytes": 18664247296,
+      "system_used_bytes": 14481592320,
+      "swap_used_bytes": 5098741760,
+      "process_cpu_percent": 311.4,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 87.30053664301522,
+      "rss_bytes": 8020467712,
+      "available_bytes": 18662477824,
+      "system_used_bytes": 14483361792,
+      "swap_used_bytes": 5098725376,
+      "process_cpu_percent": 315.9,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 88.31712039999547,
+      "rss_bytes": 8020467712,
+      "available_bytes": 18661965824,
+      "system_used_bytes": 14483873792,
+      "swap_used_bytes": 5098725376,
+      "process_cpu_percent": 317.3,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 89.3363005979918,
+      "rss_bytes": 8021737472,
+      "available_bytes": 18696224768,
+      "system_used_bytes": 14449614848,
+      "swap_used_bytes": 5098725376,
+      "process_cpu_percent": 310.2,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    },
+    {
+      "seconds": 90.34486532400479,
+      "rss_bytes": 868806656,
+      "available_bytes": 22597472256,
+      "system_used_bytes": 10548367360,
+      "swap_used_bytes": 5098717184,
+      "process_cpu_percent": 129.7,
+      "gpu_utilization": null,
+      "npu_utilization": null
+    }
+  ]
+}

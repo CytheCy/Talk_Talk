@@ -1,0 +1,135 @@
+{
+  "_id": "6a87f30aa3a9beb9f84b965f",
+  "id": "tencent/AuK-Flash",
+  "private": false,
+  "pipeline_tag": "text-to-speech",
+  "tags": [
+    "speech",
+    "text-to-speech",
+    "zero-shot-tts",
+    "voice-cloning",
+    "speech-generation",
+    "speech-editing",
+    "speech-enhancement",
+    "source-separation",
+    "speech-separation",
+    "instruction-guided",
+    "diffusion",
+    "distillation",
+    "few-step-inference",
+    "zh",
+    "en",
+    "arxiv:2609.08936",
+    "base_model:tencent/AuK",
+    "base_model:finetune:tencent/AuK",
+    "license:mit",
+    "region:us"
+  ],
+  "downloads": 644,
+  "likes": 107,
+  "modelId": "tencent/AuK-Flash",
+  "author": "tencent",
+  "sha": "575b92f0895f75180bf2cbd35f2e176c5732b8ed",
+  "lastModified": "2026-09-09T05:08:40.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "mit",
+    "language": [
+      "zh",
+      "en"
+    ],
+    "pipeline_tag": "text-to-speech",
+    "tags": [
+      "speech",
+      "text-to-speech",
+      "zero-shot-tts",
+      "voice-cloning",
+      "speech-generation",
+      "speech-editing",
+      "speech-enhancement",
+      "source-separation",
+      "speech-separation",
+      "instruction-guided",
+      "diffusion",
+      "distillation",
+      "few-step-inference"
+    ],
+    "base_model": "tencent/AuK"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "80e2a77eb7788ce20789b004eb100e1f1caca514",
+      "size": 1630
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "b31579283157c96863764d672053fd95017de0d9",
+      "size": 1653
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "c4ef18b736e38e29a231f2ec35b7f764bea073fe",
+      "size": 9725
+    },
+    {
+      "rfilename": "assets/arch.png",
+      "blobId": "3c0c2c3eb597b0ac2249751475135c836faf9cda",
+      "size": 861271,
+      "lfs": {
+        "sha256": "1512b37ee0a642be4ec67a79b37152b87900f63dc9176585a891d42ebaef891a",
+        "size": 861271,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "assets/performance.png",
+      "blobId": "cd0074972c8ae1d6275957e389a6ba66031bf4d3",
+      "size": 2249748,
+      "lfs": {
+        "sha256": "d194d8dd5157b6564be2e88a9b289b749485eeb160224b7ca5fa4c5468a88541",
+        "size": 2249748,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "auk_flash.safetensors",
+      "blobId": "28f5e99dba95452250f0278c73743446c2e3dbba",
+      "size": 6122209092,
+      "lfs": {
+        "sha256": "9b3ec1400a9ebcc87ee540ebfad0aeeb08e4f210149e190b1469fd8eeb977fe4",
+        "size": 6122209092,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "config.yaml",
+      "blobId": "5fa37ab7a036c5182554625b469f9e1f9174424e",
+      "size": 1322
+    },
+    {
+      "rfilename": "vae.safetensors",
+      "blobId": "8885289a84518a1ebba109c800d9a36696a1f341",
+      "size": 637322604,
+      "lfs": {
+        "sha256": "0f5857fd0d6b916d161c73fef433e0ccb42484a2dad3aa08e8a51975e29a0645",
+        "size": 637322604,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "spaces": [
+    "hf-audio/open_tts_leaderboard",
+    "tencent/AuK",
+    "hugging-apps/drbaph-auk-comfyui",
+    "ramu23/AuK",
+    "akhaliq/AuK",
+    "goooooooooooooooooo/AuK",
+    "dawood/open-tts-leaderboard"
+  ],
+  "createdAt": "2026-08-21T06:41:14.000Z",
+  "usedStorage": 6762642715
+}

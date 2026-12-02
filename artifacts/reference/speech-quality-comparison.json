@@ -1,0 +1,38 @@
+{
+  "evaluation_devices": {
+    "asr": "CPU",
+    "speaker": "CPU"
+  },
+  "proxies_require_listening": true,
+  "results": [
+    {
+      "file": "artifacts/reference/input-15s.wav",
+      "text": " Sorry. I know it's really late right now. I walked past that shop tonight and they were playing our song. I found out today the project was cancelled. Nobody even told me.",
+      "seconds": 15.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.9999999403953552,
+      "si_sdr_db_waveform_proxy": 140.14836485370145,
+      "evaluation_seconds": 8.309436137002194
+    },
+    {
+      "file": "artifacts/reference/hybrid-15s.wav",
+      "text": " Sorry. I know it's really late right now. I walked past that shop tonight and they were playing our song. I found out today the project was cancelled. Nobody even told me.",
+      "seconds": 15.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.9699004888534546,
+      "si_sdr_db_waveform_proxy": 4.986442005994773,
+      "evaluation_seconds": 8.719543679995695,
+      "wer_vs_input_asr": 0.0
+    },
+    {
+      "file": "artifacts/reference/vulkan-hybrid-15s.wav",
+      "text": " Sorry, I know it's really late right now. I walked past that shop tonight and they were playing our song. I found out today the project was canceled. Nobody even told me.",
+      "seconds": 15.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.7382124066352844,
+      "si_sdr_db_waveform_proxy": -1.5950994886859529,
+      "evaluation_seconds": 9.194895594002446,
+      "wer_vs_input_asr": 0.0
+    }
+  ]
+}

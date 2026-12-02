@@ -1,5 +1,27 @@
-........
+.........
 ----------------------------------------------------------------------
-Ran 8 tests in 18.844s
+Ran 9 tests in 10.439s
 
 OK
+_does_not_deadlock (test_launcher.LauncherTests.test_nested_launcher_does_not_deadlock)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/cport/Git/AuK/tests/test_launcher.py", line 12, in test_nested_launcher_does_not_deadlock
+    def test_nested_launcher_does_not_deadlock(self):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/usr/lib64/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['/home/cport/Git/AuK/scripts/with-hardware.sh', '/home/cport/Git/AuK/scripts/with-hardware.sh', '/home/cport/Git/AuK/.venv/bin/python', '-c', 'print("nested-ok")']' timed out after 10 seconds
+
+----------------------------------------------------------------------
+Ran 9 tests in 22.382s
+
+FAILED (errors=1)

@@ -1,0 +1,18 @@
+Collecting openvino==2026.0.0
+  Downloading openvino-2026.0.0-20965-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (12 kB)
+Collecting numpy
+  Using cached numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+  Downloading numpy-2.4.6-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting openvino-telemetry>=2023.2.1 (from openvino==2026.0.0)
+  Using cached openvino_telemetry-2026.5.0-py3-none-any.whl.metadata (6.1 kB)
+Downloading openvino-2026.0.0-20965-cp312-cp312-manylinux_2_28_x86_64.whl (53.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 53.4/53.4 MB 55.6 MB/s  0:00:00
+Downloading numpy-2.4.6-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.6/16.6 MB 56.7 MB/s  0:00:00
+Using cached openvino_telemetry-2026.5.0-py3-none-any.whl (27 kB)
+Installing collected packages: openvino-telemetry, numpy, openvino
+
+Successfully installed numpy-2.4.6 openvino-2026.0.0 openvino-telemetry-2026.5.0
+
+[notice] A new release of pip is available: 26.0.1 -> 26.3
+[notice] To update, run: /home/cport/Git/AuK/.venv/bin/python -m pip install --upgrade pip

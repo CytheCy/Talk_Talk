@@ -1,0 +1,7 @@
+family=auk
+task=gen
+mode=offline
+request_index=0
+request_id=capture
+[TIMING] request.capture.wall_ms 24433.5
+audio_out=artifacts/decoder/capture.wav

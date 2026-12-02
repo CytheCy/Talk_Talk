@@ -1,0 +1,38 @@
+{
+  "output": "artifacts/reference/cpu-control-5s.wav",
+  "sample_rate": 24000,
+  "samples": 120000,
+  "profile": "cpu",
+  "seed": 42,
+  "chunks": [
+    {
+      "inference_seconds": 64.46827126800781,
+      "devices": {
+        "qwen": "CPU",
+        "generator": "CPU",
+        "vae_decoder": "CPU",
+        "vae_encoder": "CPU"
+      },
+      "seed": 42,
+      "component_times": {
+        "vae_encode": [
+          0.6745545750018209
+        ],
+        "qwen_conditioning": [
+          27.801544084009947
+        ],
+        "generator_step": [
+          8.31577455700608,
+          6.341275210987078,
+          6.148461382981623,
+          6.344850455003325
+        ],
+        "vae_decode": [
+          8.073527010012185
+        ]
+      }
+    }
+  ],
+  "total_seconds": 69.89277903697803,
+  "quality_validated": false
+}

@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/home/cport/Git/AuK/scripts/capability_suite.py", line 122, in <module>
+    if __name__ == '__main__':main()
+                              ^^^^^^
+  File "/home/cport/Git/AuK/scripts/capability_suite.py", line 104, in main
+    print(json.dumps(run(a)));return
+                     ^^^^^^
+  File "/home/cport/Git/AuK/scripts/capability_suite.py", line 88, in run
+    start=time.perf_counter();out=compiled([data])[0].copy();times.append(time.perf_counter()-start)
+                                  ^^^^^^^^^^^^^^^^
+  File "/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_ov_api.py", line 470, in __call__
+    return self._infer_request.infer(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_ov_api.py", line 202, in infer
+    return OVDict(super().infer(_data_dispatch(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Exception from src/inference/src/cpp/infer_request.cpp:224:
+Check 'is_dynamic || port.get_shape() == tensor->get_shape()' failed at src/plugins/intel_cpu/src/infer_request.cpp:672:
+The output tensor size is not equal to the model output type: got [1,4,64,64] expecting [1,4,4,16,64].
+
+

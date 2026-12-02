@@ -1,0 +1,16 @@
+family=auk
+task=gen
+mode=offline
+request_index=0
+request_id=000001
+[TIMING] request.000001.wall_ms 15985.1
+audio_out=/home/cport/Git/AuK/artifacts/reference/vulkan-hybrid-15s.wav.work/41e12164903e7068bafc91a07770718849c1d9dec630226963d37ab384fa6bde/vulkan-output/000001.wav
+request_index=1
+request_id=000002
+[TIMING] request.000002.wall_ms 11557.9
+audio_out=/home/cport/Git/AuK/artifacts/reference/vulkan-hybrid-15s.wav.work/41e12164903e7068bafc91a07770718849c1d9dec630226963d37ab384fa6bde/vulkan-output/000002.wav
+request_index=2
+request_id=000003
+[TIMING] request.000003.wall_ms 11486.5
+audio_out=/home/cport/Git/AuK/artifacts/reference/vulkan-hybrid-15s.wav.work/41e12164903e7068bafc91a07770718849c1d9dec630226963d37ab384fa6bde/vulkan-output/000003.wav
+batch_manifest_out=/home/cport/Git/AuK/artifacts/reference/vulkan-hybrid-15s.wav.work/41e12164903e7068bafc91a07770718849c1d9dec630226963d37ab384fa6bde/vulkan-manifest.json

@@ -1,0 +1,28 @@
+{
+  "evaluation_devices": {
+    "asr": "CPU",
+    "speaker": "CPU"
+  },
+  "proxies_require_listening": true,
+  "results": [
+    {
+      "file": "artifacts/reference/input-15s.wav",
+      "text": " Sorry. I know it's really late right now. I walked past that shop tonight and they were playing our song. I found out today the project was cancelled. Nobody even told me.",
+      "seconds": 15.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.9999999403953552,
+      "si_sdr_db_waveform_proxy": 140.14836485370145,
+      "evaluation_seconds": 8.228239975986071
+    },
+    {
+      "file": "artifacts/reference/vulkan-f16-15s.wav",
+      "text": " Sorry. I know it's really late right now. I walked past that shop tonight and they were playing our song. I found out today the project was cancelled. Nobody even told me.",
+      "seconds": 15.0,
+      "finite": true,
+      "speaker_cosine_vs_clean": 0.7514755129814148,
+      "si_sdr_db_waveform_proxy": -1.6253887887470202,
+      "evaluation_seconds": 8.86143430499942,
+      "wer_vs_input_asr": 0.0
+    }
+  ]
+}

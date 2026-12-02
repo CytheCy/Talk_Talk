@@ -1,0 +1,26 @@
+[ERROR] 09:51:19.347 [vpux-compiler] Got Diagnostic at loc(fused<{name = "main", type = "Func"}>["main"]) : ConvertTransposedConv2DToConv2D Pass failed : Only 2D transposed convolution is supported
+loc(fused<{name = "main", type = "Func"}>["main"]): error: ConvertTransposedConv2DToConv2D Pass failed : Only 2D transposed convolution is supported
+[ERROR] 09:51:19.347 [vpux-compiler] Failed Pass ConvertTransposedConv2DToConv2D on Operation loc(fused<{name = "main", type = "Func"}>["main"])
+Traceback (most recent call last):
+  File "/home/cport/Git/AuK/scripts/probe_runtime.py", line 133, in <module>
+    main()
+  File "/home/cport/Git/AuK/scripts/probe_runtime.py", line 112, in main
+    test_device(args.device, args.graph)
+  File "/home/cport/Git/AuK/scripts/probe_runtime.py", line 81, in test_device
+    compiled = core.compile_model(model, device)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cport/Git/AuK/.venv/lib64/python3.12/site-packages/openvino/_ov_api.py", line 646, in compile_model
+    super().compile_model(model, device_name, {} if config is None else config),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Exception from src/inference/src/cpp/core.cpp:110:
+Exception from src/inference/src/dev/plugin.cpp:53:
+Exception from src/plugins/intel_npu/src/plugin/src/plugin.cpp:879:
+Exception from src/plugins/intel_npu/src/compiler_adapter/src/ze_graph_ext_wrappers.cpp:405:
+L0 pfnCreate2 result: ZE_RESULT_ERROR_INVALID_ARGUMENT, code 0x78000004 - generic error code for invalid arguments . [NPU_DRV] Driver reports a failure from vclAllocatedExecutableCreate2, return code: 2013265924
+[NPU_VCL] Compiler returned msg:
+Compilation failed
+
+
+
+
+
