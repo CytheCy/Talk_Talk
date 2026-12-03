@@ -1,7 +1,8 @@
 # Talk Talk — local seven-stage audio cleanup
 
-The desktop application has seven tabs: Noise Removal, Unwanted Sounds, Filler
-Words, Pauses, Audio Editing, Voice Leveling, and Export. Processing is local;
+The desktop application has eight tabs: Noise Removal, Unwanted Sounds, Filler
+Words, Pauses, Audio Editing, Voice Leveling, Stills, and Video. Audio Export is
+available from the File menu. Audio processing is local;
 reviewed decisions, source/output timelines and verified audio artifacts persist
 in project state. `./audio-cleanup` runs the same services without the GUI.
 
@@ -99,6 +100,43 @@ transcript, prompt model, endpoint, or art direction starts a new storyboard.
 Earlier images remain in the gallery. Cancel stops after the current request
 returns (up to 180 seconds for prompts or 300 seconds for an image), preserving
 completed work. Audio rendering and export remain separate from still generation.
+
+### Video timeline and Kdenlive export
+
+The final **Video** tab uses the current verified **Voice Leveling** output.
+Generate sentence stills in **Stills**, then click **Build Timeline from Stills +
+Leveled Audio**. The timeline places images using retained word timestamps on the
+edited audio timeline, including shortened pauses. Fully removed sentences are
+omitted. The first still covers leading audio, each still holds until the next
+sentence starts, and the last covers the end. Missing stills stop the build and
+identify the sentence to generate. A changed audio artifact requires rebuilding.
+
+Click the thumbnail timeline or drag the playback slider to seek. **Play / Pause**
+previews narration with moving stills. Every still starts with a camera movement;
+choose zoom in/out, horizontal, vertical or diagonal pans, or a static hold in its
+row. Choose an earlier generated image version or edit a still's start time in
+seconds; cuts snap to video frames and remain consecutive. The timeline zoom
+slider controls horizontal magnification. Cuts, versions and movements save with
+the project. Rebuilding resets cuts and selects the latest generated images while
+preserving camera choices for the same transcript.
+
+**Export to Kdenlive…** lets you choose a destination folder. It creates a new
+`Talk Talk Video/` package (numbered if already present), containing a native
+`.kdenlive` project and a `media/` folder with the selected stills and leveled
+narration. Images have separate editable Transform keyframes and narration has
+its own audio track. The preview and export share camera geometry. Output is
+1920 × 1080 at 30 fps, with images cropped to fill the frame. Move the whole
+package together; media paths are relative. Existing exports are preserved and
+cancelled or failed packages are removed. Open the project in Kdenlive 23.04 or
+newer to continue editing or render a video file.
+
+The native exporter was adapted from `/home/cport/Git/prose_to_video`. Automated
+checks cover edited-word timing, camera framing, GUI edits/reopening, cancellation,
+and an MLT render after relocating the package and deleting the original media:
+
+```bash
+QT_QPA_PLATFORM=offscreen /usr/bin/python3 -m unittest discover -s tests -p 'test_video.py' -v
+```
 
 ### Unwanted Sounds pipeline stage
 
