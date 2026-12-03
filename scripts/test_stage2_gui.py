@@ -108,8 +108,10 @@ class ReviewTests(unittest.TestCase):
         self.assertEqual(window.pipeline.active['path'],str(clean))
         self.assertEqual(window.tabs.count(),7)
         self.assertFalse(hasattr(window,'destination'))
+        self.assertFalse(hasattr(window,'format'))
         managed = window.intermediate_output(self.source,'Remove noise')
         self.assertEqual(managed.parent,window.pipeline.path.parent/'intermediates')
+        self.assertEqual(managed.suffix,'.wav')
         self.assertNotEqual(managed,self.source)
         window.resume.setChecked(True)
         self.assertEqual(window.intermediate_output(self.source,'Remove noise'),managed)
@@ -119,7 +121,6 @@ class ReviewTests(unittest.TestCase):
         alias=self.root/'alias.wav'
         alias.hardlink_to(self.source)
         window.source.setText(str(self.source))
-        window.format.setCurrentText('WAV')
         with patch.object(window,'intermediate_output',return_value=alias), patch.object(QMessageBox,'warning') as warning:
             window.start_job()
         warning.assert_called_once()

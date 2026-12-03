@@ -9,12 +9,14 @@ import sys
 import uuid
 from time import monotonic
 
-from PySide6.QtCore import QProcess, QSettings, Qt, QTimer, QUrl
-from PySide6.QtGui import QDesktopServices, QIcon
+from PySide6.QtCore import QProcess, QRectF, QSettings, QSize, Qt, QTimer, QUrl
+from PySide6.QtGui import QDesktopServices, QIcon, QPainter, QPixmap
+from PySide6.QtSvg import QSvgRenderer
 from PySide6.QtWidgets import (
     QApplication, QCheckBox, QComboBox, QFileDialog, QFormLayout, QGroupBox,
     QHBoxLayout, QLabel, QLineEdit, QMessageBox, QPlainTextEdit, QProgressBar,
-    QPushButton, QVBoxLayout, QWidget, QTabWidget, QScrollArea,
+    QPushButton, QVBoxLayout, QWidget, QTabWidget, QScrollArea, QSplitter,
+    QToolButton, QDialog,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -27,6 +29,7 @@ from auk_local.pipeline import Pipeline
 from auk_local.unwanted_gui import UnwantedTab
 from auk_local.filler_gui import FillerTab
 from auk_local.pause_gui import PauseTab
+from auk_local.window_chrome import FramelessWindow, WindowMenuBar
 AUDIO_FILTER = 'Audio (*.wav *.flac *.ogg *.mp3 *.aiff *.aif);;All files (*)'
 PRESETS = {
     'Remove background noise': 'Remove background noise.',
@@ -47,8 +50,8 @@ PROFILES = {
 }
 
 
-class Window(QWidget):
-    def __init__(self):
+class Window(FramelessWindow):
+    def __init__(self, project_path=None):
         super().__init__()
         self.setWindowTitle('Talk Talk')
         self.setWindowIcon(QIcon.fromTheme('audio-x-generic'))
@@ -70,28 +73,59 @@ class Window(QWidget):
         self.timer.timeout.connect(self.update_timing)
 
         state_dir = Path(os.environ.get('XDG_STATE_HOME', str(Path.home()/'.local/state'))) / 'auk-local'
-        self.pipeline = Pipeline(state_dir/'pipeline.json')
+        self.pipeline = Pipeline(project_path or state_dir/'pipeline.json')
+        self.is_project = project_path is not None
+        if self.is_project:
+            self.setWindowTitle(f'Talk Talk · {self.pipeline.path.parent.name}')
         from auk_local.automation import GUIProjectLease
         self.project_lease = GUIProjectLease(self.pipeline)
         outer = QVBoxLayout(self)
+        self.menu_bar = WindowMenuBar(self)
+        outer.setMenuBar(self.menu_bar)
+        file_menu = self.menu_bar.addMenu('&File')
+        project_action = file_menu.addAction('&Project…')
+        project_action.triggered.connect(self.show_project)
+        open_action = file_menu.addAction('&Open Project…')
+        open_action.setShortcut('Ctrl+O')
+        open_action.triggered.connect(self.open_project)
+        audio_action = file_menu.addAction('Open &Audio…')
+        audio_action.setShortcut('Ctrl+Shift+O')
+        audio_action.triggered.connect(self.choose_input)
+        file_menu.aboutToShow.connect(lambda: [action.setEnabled(not self.project_busy())
+                                             for action in (project_action, open_action, audio_action)])
+        file_menu.addSeparator()
+        exit_action = file_menu.addAction('E&xit')
+        exit_action.setShortcut('Ctrl+Q')
+        exit_action.triggered.connect(self.close)
+        settings_menu = self.menu_bar.addMenu('&Settings')
+        self.workspace = QSplitter(Qt.Orientation.Horizontal)
+        outer.addWidget(self.workspace)
         self.tabs = QTabWidget()
-        outer.addWidget(self.tabs)
+        self.workspace.addWidget(self.tabs)
+        self.panel_toggle = QToolButton()
+        self.panel_toggle.setCheckable(True)
+        self.panel_toggle.setAccessibleName('Toggle pipeline panel')
+        self.panel_toggle.setToolTip('Show pipeline panel')
+        self.panel_toggle.setIconSize(QSize(24, 24))
+        svg = '''<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M15 3v18"/></svg>'''
+        svg = svg.replace('currentColor', self.panel_toggle.palette().buttonText().color().name())
+        pixmap = QPixmap(QSize(24, 24) * self.devicePixelRatioF())
+        pixmap.setDevicePixelRatio(self.devicePixelRatioF())
+        pixmap.fill(Qt.GlobalColor.transparent)
+        painter = QPainter(pixmap)
+        # Render in logical coordinates; the painter applies display scaling.
+        QSvgRenderer(svg.encode()).render(painter, QRectF(0, 0, 24, 24))
+        painter.end()
+        self.panel_toggle.setIcon(QIcon(pixmap))
+        self.tabs.setCornerWidget(self.panel_toggle, Qt.Corner.TopRightCorner)
         noise = QWidget()
         self.tabs.addTab(noise, 'Noise Removal')
         layout = QVBoxLayout(noise)
         layout.setContentsMargins(22, 20, 22, 20)
-        files = QGroupBox('Files')
-        file_form = QFormLayout(files)
-        self.source = QLineEdit(placeholderText='Choose an audio recording')
-        self.source.editingFinished.connect(self.inspect_input)
-        file_form.addRow('Input audio', self.file_row(self.source, self.choose_input))
-        self.format = QComboBox()
-        self.format.addItems(['WAV', 'FLAC'])
-        self.format.setCurrentText(self.settings.value('format', 'WAV'))
-        file_form.addRow('Output format', self.format)
-        file_form.addRow(QLabel('Processed audio is saved automatically and used in Unwanted Sounds.'))
-        layout.addWidget(files)
-        self.input_metadata = QLabel('No input selected.')
+        self.source = QLineEdit(self)
+        self.source.hide()
+        self.input_metadata = QLabel('Choose File → Project to select a project folder and import source audio.')
+        self.input_metadata.setWordWrap(True)
         layout.addWidget(self.input_metadata)
 
         editing = QGroupBox('Editing')
@@ -127,7 +161,7 @@ class Window(QWidget):
         self.update_quality()
         layout.addWidget(editing)
 
-        self.status = QLabel('Choose a recording to begin.')
+        self.status = QLabel()
         self.status.setWordWrap(True)
         layout.addWidget(self.status)
         self.bar = QProgressBar()
@@ -150,7 +184,7 @@ class Window(QWidget):
         actions.addWidget(self.cancel)
         actions.addWidget(self.start)
         layout.addLayout(actions)
-        self.forms = (files, editing)
+        self.forms = (editing,)
         self.unwanted = UnwantedTab(self.pipeline)
         scroll = QScrollArea()
         scroll.setWidgetResizable(True)
@@ -181,7 +215,22 @@ class Window(QWidget):
         export_scroll = QScrollArea(); export_scroll.setWidgetResizable(True); export_scroll.setWidget(self.export)
         self.tabs.addTab(export_scroll, 'Export')
         self.pipeline_controls = PipelineControls(self)
-        outer.addWidget(self.pipeline_controls)
+        self.pipeline_panel = QScrollArea()
+        self.pipeline_panel.setWidgetResizable(True)
+        self.pipeline_panel.setMinimumWidth(300)
+        self.pipeline_panel.setWidget(self.pipeline_controls)
+        self.workspace.addWidget(self.pipeline_panel)
+        self.workspace.setCollapsible(0, False)
+        self.workspace.setCollapsible(1, False)
+        self.workspace.setStretchFactor(0, 1)
+        self.workspace.setStretchFactor(1, 0)
+        self.workspace.setSizes([800, 340])
+        self.pipeline_panel.hide()
+        self.panel_toggle.toggled.connect(self.toggle_pipeline_panel)
+        panel_action = settings_menu.addAction('Show &Pipeline Panel')
+        panel_action.setCheckable(True)
+        panel_action.toggled.connect(self.panel_toggle.setChecked)
+        self.panel_toggle.toggled.connect(panel_action.setChecked)
         self.unwanted.invalidated.connect(self.pauses.invalidate)
         self.unwanted.inspected.connect(lambda audio, kind: self.pauses.load(audio['path']) if kind != 'original' else None)
 
@@ -201,6 +250,72 @@ class Window(QWidget):
             self.instruction.setPlainText(saved.get('instruction', self.instruction.toPlainText()))
             self.quality.setCurrentIndex(saved.get('quality', 0))
             self.resume.setChecked(saved.get('resume', True))
+            self.profile.setCurrentText(saved.get('profile', self.profile.currentText()))
+        for control, signal in ((self.preset, 'currentTextChanged'), (self.instruction, 'textChanged'),
+                                (self.profile, 'currentTextChanged'), (self.quality, 'currentIndexChanged'),
+                                (self.resume, 'toggled')):
+            getattr(control, signal).connect(self.save_noise_settings)
+
+    def save_noise_settings(self, *_):
+        self.pipeline.data['noise_settings'] = dict(
+            preset=self.preset.currentText(), instruction=self.instruction.toPlainText(),
+            profile=self.profile.currentText(), quality=self.quality.currentIndex(),
+            resume=self.resume.isChecked())
+        self.pipeline.save()
+
+    def project_busy(self):
+        return (self.process.state() != QProcess.ProcessState.NotRunning
+                or any(tab.busy() for tab in (self.unwanted, self.fillers, self.pauses))
+                or bool(self.editing.job or self.leveling.job or self.export.job or self.pipeline_controls.job))
+
+    def show_project(self):
+        if not self.project_busy():
+            ProjectDialog(self).exec()
+
+    def open_project(self):
+        folder = QFileDialog.getExistingDirectory(self, 'Open Project',
+                                                  str(self.pipeline.path.parent))
+        if folder:
+            self.load_project(Path(folder) / 'pipeline.json')
+
+    def load_project(self, path):
+        if self.project_busy():
+            QMessageBox.warning(self, 'Project busy', 'Wait for the active operation before changing projects.')
+            return None
+        path = Path(path).resolve()
+        if self.is_project and path == self.pipeline.path:
+            return self
+        try:
+            if not path.is_file():
+                raise ValueError('This folder does not contain a Talk Talk project (pipeline.json).')
+            replacement = Window(path)
+        except (OSError, ValueError, RuntimeError, KeyError, TypeError) as exc:
+            QMessageBox.warning(self, 'Cannot open project', str(exc))
+            return None
+        # Keep the new top-level window alive after the original launcher closes.
+        app = QApplication.instance()
+        windows = getattr(app, 'project_windows', [])
+        windows.append(replacement)
+        app.project_windows = windows
+        replacement.show()
+        self.close()
+        return replacement
+
+    def import_project_audio(self, path):
+        from auk_local.project import import_source
+        if self.project_busy():
+            raise ValueError('Wait for the active operation before importing audio.')
+        audio = import_source(self.pipeline, path)
+        self.source.setText(audio['path'])
+        self.pipeline.original(audio)
+        self.audio_inspected(audio, 'original')
+        self.output_path = None
+        self.open_output.setEnabled(False)
+        self.status.setText('Source imported. Changes are saved automatically.')
+
+    def toggle_pipeline_panel(self, visible):
+        self.pipeline_panel.setVisible(visible)
+        self.panel_toggle.setToolTip('Hide pipeline panel' if visible else 'Show pipeline panel')
 
     def upstream_changed(self):
         self.unwanted.invalidate()
@@ -228,15 +343,19 @@ class Window(QWidget):
             instruction += ' Preserve the original voice, spoken words, pronunciation, timing, and delivery.'
         self.instruction.setPlainText(instruction)
 
-    def suffix(self):
-        return '.' + self.format.currentText().lower()
-
     def choose_input(self):
         name, _ = QFileDialog.getOpenFileName(self, 'Open Audio', self.settings.value('folder', str(Path.home())), AUDIO_FILTER)
         if name:
-            self.source.setText(name)
             self.settings.setValue('folder', str(Path(name).parent))
-            self.inspect_input()
+            if self.is_project:
+                try:
+                    self.import_project_audio(name)
+                except (OSError, ValueError, RuntimeError) as exc:
+                    QMessageBox.warning(self, 'Import Source Audio', str(exc))
+            else:
+                dialog = ProjectDialog(self)
+                dialog.source.setText(name)
+                dialog.exec()
 
     def inspect_input(self):
         source = Path(self.source.text().strip()).expanduser()
@@ -245,20 +364,21 @@ class Window(QWidget):
 
     def intermediate_output(self, source, instruction):
         # Reuse unfinished work for the same input/settings, including after restart.
+        suffix = '.wav'
         stat = source.stat()
         signature = hashlib.sha256(json.dumps([
             str(source.resolve()), stat.st_size, stat.st_mtime_ns,
-            instruction, self.profile.currentText(), self.quality.currentIndex(), self.suffix(),
+            instruction, self.profile.currentText(), self.quality.currentIndex(), suffix,
         ]).encode()).hexdigest()
         directory = self.pipeline.path.parent / 'intermediates'
         previous = self.pipeline.data.get('noise_job', {})
         candidate = Path(previous.get('output', ''))
         if (self.resume.isChecked() and previous.get('signature') == signature
                 and candidate.parent.resolve() == directory.resolve()
-                and candidate.suffix == self.suffix() and not candidate.exists()):
+                and candidate.suffix == suffix and not candidate.exists()):
             output = candidate
         else:
-            output = directory / (source.stem + '-' + uuid.uuid4().hex + self.suffix())
+            output = directory / (source.stem + '-' + uuid.uuid4().hex + suffix)
         self.pipeline.data['noise_job'] = {'signature': signature, 'output': str(output)}
         return output.absolute()
 
@@ -285,11 +405,10 @@ class Window(QWidget):
         self.unwanted.invalidate()
         self.pipeline.data['stages']['noise'] = {'status': 'processing', 'input_path': str(source)}
         self.pipeline.data['noise_settings'] = dict(preset=self.preset.currentText(), instruction=instruction,
-            quality=self.quality.currentIndex(), resume=self.resume.isChecked())
+            quality=self.quality.currentIndex(), resume=self.resume.isChecked(), profile=self.profile.currentText())
         self.pipeline.save()
         profile = self.profile.currentText()
         self.settings.setValue('profile', profile)
-        self.settings.setValue('format', self.format.currentText())
         arguments = ['edit', '--input', str(source.absolute()), '--output', str(output), '--instruction', instruction, *PROFILES[profile]]
         if self.quality.isEnabled():
             arguments += ['--quality', 'compact' if self.quality.currentIndex() == 0 else 'balanced']
@@ -488,8 +607,67 @@ class Window(QWidget):
                     return
             self.leveling.player.stop()
             self.editing.player.stop()
+            for timer in self.findChildren(QTimer):
+                timer.stop()
             self.project_lease.close()
             event.accept()
+
+
+class ProjectDialog(QDialog):
+    def __init__(self, window):
+        super().__init__(window)
+        self.window = window
+        self.setWindowTitle('Project')
+        self.resize(640, 220)
+        layout = QVBoxLayout(self)
+        form = QFormLayout()
+        layout.addLayout(form)
+        self.folder = QLineEdit(str(window.pipeline.path.parent) if window.is_project else '')
+        form.addRow('Project folder', window.file_row(self.folder, self.choose_folder))
+        self.source = QLineEdit(window.source.text())
+        form.addRow('Source audio', window.file_row(self.source, self.choose_source))
+        note = QLabel('Source audio is copied into the project folder. All changes save automatically.')
+        note.setWordWrap(True)
+        layout.addWidget(note)
+        row = QHBoxLayout()
+        layout.addLayout(row)
+        load = QPushButton('Load Project')
+        load.clicked.connect(lambda: self.apply(False))
+        row.addWidget(load)
+        audio = QPushButton('Import Source Audio')
+        audio.clicked.connect(lambda: self.apply(True))
+        row.addWidget(audio)
+        close = QPushButton('Close')
+        close.clicked.connect(self.reject)
+        row.addWidget(close)
+
+    def choose_folder(self):
+        folder = QFileDialog.getExistingDirectory(self, 'Choose Project Folder', self.folder.text())
+        if folder:
+            self.folder.setText(folder)
+
+    def choose_source(self):
+        source, _ = QFileDialog.getOpenFileName(self, 'Import Source Audio', self.source.text(), AUDIO_FILTER)
+        if source:
+            self.source.setText(source)
+
+    def apply(self, with_audio):
+        from auk_local.project import create_project
+        try:
+            if not self.folder.text().strip():
+                raise ValueError('Choose a project folder first.')
+            if with_audio and not Path(self.source.text()).is_file():
+                raise ValueError('Choose a source audio file first.')
+            path = create_project(self.folder.text())
+            target = self.window.load_project(path)
+            if target is None:
+                return
+            self.window = target
+            if with_audio:
+                target.import_project_audio(self.source.text())
+            self.accept()
+        except (OSError, ValueError, RuntimeError) as exc:
+            QMessageBox.warning(self, 'Project', str(exc))
 
 
 def main():

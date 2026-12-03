@@ -5,6 +5,12 @@ Words, Pauses, Audio Editing, Voice Leveling, and Export. Processing is local;
 reviewed decisions, source/output timelines and verified audio artifacts persist
 in project state. `./audio-cleanup` runs the same services without the GUI.
 
+Use **File → Project…** to choose a project folder, then **Import Source Audio**
+to copy a recording into it. Settings and edit decisions save automatically to
+that folder's `pipeline.json`; processing artifacts stay alongside it. Use
+**File → Open Project…** (Ctrl+O) and select the folder to continue later.
+**File → Open Audio…** imports another recording into the loaded project.
+
 AuK-Flash edits audio locally on this Intel Meteor Lake laptop, with a trained VAE encoder split across the integrated GPU and NPU and Qwen, the four-step generator, and decoder on Vulkan. The default uses validated Q8 GGUF weights. The original PyTorch CPU reference and OpenVINO FP32 generator remain available. System libraries are unchanged.
 
 ```bash
@@ -153,3 +159,8 @@ installed on the host; Export introduces no new AI models or Python dependencies
 running model inference. Earlier stage reports document pinned model hashes,
 licenses and detailed installation. Setup can require network access; normal
 processing and export are entirely local once installed.
+
+Voice Leveling quality refinement keeps all seven stages and the existing default.
+See [Phrase-Aware Leveling and quality guards](docs/stage-6-voice-leveling.md),
+[recording, annotation and listening instructions](tests/fixtures/real_audio/README.md),
+and [measured refinement results](docs/quality-refinement-results.md).

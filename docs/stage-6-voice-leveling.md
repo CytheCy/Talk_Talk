@@ -334,3 +334,73 @@ and paths are recorded in `verification.json` under `prior_upstream_integrity` a
 - Listening excerpts: `artifacts/stage6/listening-samples/`.
 - Registered pipeline state: `artifacts/stage6/verified-pipeline.json` (API evidence; ordinary GUI use starts with its own Stage 5 render).
 - GUI screenshots: `artifacts/stage6/gui.png` and `voice-leveling-tab.png`.
+
+## Experimental quality refinement
+
+The existing Voice Leveling tab now selects Existing Dynamic Normalization,
+Phrase-Aware Leveling, Loudness Only, No Leveling, or optional Automatic Selection.
+The existing default remains Balanced Narration / Existing Dynamic Normalization.
+Three additional Phrase-Aware narration presets preserve natural emphasis at
+0.55 / 0.35 / 0.10 and permit 6 / 9 / 12 dB amplification. All retain safety caps.
+DSP controls relevant only to the selected method are hidden in the GUI.
+
+Phrase-Aware Leveling reads derived word timestamps in output time, maps cached
+Silero VAD through Stage 5, and excludes approved reductions and explicitly
+uncertain words. It joins VAD activity across short pauses; punctuation only splits
+with a real gap of at least 120 ms, while gaps of 350 ms split without punctuation.
+Each phrase uses a trimmed speech-active energy estimate on 10 ms blocks, excluding
+silence and unaligned non-speech. Complete speech-active 400 ms windows also
+provide median perceptually weighted EBU R128 momentary loudness when available;
+this is reported as context, not treated as phrase integrated LUFS.
+
+The requested speech RMS target is limited by a robust attainable quiet-speech
+reference so confident louder phrases do not gain volume while uncertain quiet
+fragments cannot be boosted. Gains preserve configurable natural emphasis and
+are bounded in both directions. Short phrases, explicit uncertainty and very
+quiet / possible whispered speech do not receive amplification. The -45 dBFS
+whisper heuristic is deliberately conservative and cannot classify vocal style.
+
+A linked scalar envelope preserves stereo imaging and applies to the original
+samples. Gain stays constant inside phrases except for safety ramps at protected
+boundaries. Conservative cap expansion, anticipation and bidirectional slew limits
+smooth those ramps. True-peak validation follows rendering; final uniform loudness
+correction obeys remaining protection and peak headroom. Safety may constrain the
+requested target. No inference, resynthesis, resampling or timing repair runs here.
+
+Loudness Only applies a single uniform gain and respects protection. If residual
+non-speech cannot be boosted, the target may remain unmet. No Leveling copies the
+Stage 5 file byte-for-byte, including its existing level and peaks.
+
+The versioned guard distinguishes critical timing, clipping, peak, excessive gain
+and protection failures from warnings about variation regression, large loss of
+dynamics and unmet loudness. Fixed analysis intervals intersect cached speech and
+word evidence and subtract reductions. Phrase RMS and speech-active window
+P10–P90 spreads, EBU R128 integrated LUFS/LRA/true peak, sample clipping,
+pointwise protection gain and transition rates are recorded. A one-phrase file
+has no meaningful inter-phrase spread; its reported `speech_variation_db` explicitly
+uses the window fallback. Comparisons must retain `speech_variation_method`.
+
+Automatic Selection requires an explicit nonempty list of authorized methods.
+It rejects critical failures and material regression in any variation measure,
+then ranks remaining candidates by warning count and phrase/window spread.
+This is a transparent numerical policy, not a naturalness classifier. Rejected
+attempts, chosen method and reasons are persisted. If none pass, exact Stage 5 is
+retained. Cancellation and resource failures are not converted into fallback.
+The existing opt-in `retain-edited` fallback also remains available independently.
+
+CLI example (quotes are required around method names):
+
+```sh
+./audio-cleanup stage --project project.json --stage leveling \
+  --leveling-method 'Phrase-Aware Leveling'
+./audio-cleanup stage --project project.json --stage leveling \
+  --leveling-method 'Automatic Selection' \
+  --authorize-leveling 'Existing Dynamic Normalization' \
+  --authorize-leveling 'Phrase-Aware Leveling' \
+  --authorize-leveling 'Loudness Only'
+```
+
+See [manual fixtures and listening workflow](../tests/fixtures/real_audio/README.md).
+Engine changes invalidate automation leveling cache signatures; preview keys also
+include transcript, timeline and edit-plan fingerprints. Existing projects remain
+readable and previously rendered artifacts remain on disk.

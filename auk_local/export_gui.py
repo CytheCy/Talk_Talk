@@ -6,7 +6,7 @@ import uuid
 from PySide6.QtCore import QProcess,QTimer,QUrl
 from PySide6.QtGui import QDesktopServices
 from PySide6.QtMultimedia import QMediaPlayer,QAudioOutput
-from PySide6.QtWidgets import QWidget,QVBoxLayout,QHBoxLayout,QFormLayout,QLabel,QComboBox,QLineEdit,QPushButton,QCheckBox,QPlainTextEdit,QFileDialog,QInputDialog,QMessageBox,QProgressBar,QGroupBox
+from PySide6.QtWidgets import QWidget,QVBoxLayout,QHBoxLayout,QFormLayout,QLabel,QComboBox,QLineEdit,QPushButton,QCheckBox,QPlainTextEdit,QFileDialog,QInputDialog,QMessageBox,QProgressBar,QGroupBox,QSizePolicy
 from .exporting import ExportSettings,Presets,capabilities,BUILTINS,warnings_for,summary,estimate_size
 from .pipeline import atomic_json
 ROOT=Path(__file__).resolve().parents[1]
@@ -57,6 +57,34 @@ class ExportTab(QWidget):
         self.worker=QProcess(self);self.worker.finished.connect(self.finished);self.worker.errorOccurred.connect(lambda _:self.status.setText(self.worker.errorString()))
         self.preset.currentTextChanged.connect(self.apply_preset);self.source_kind.currentTextChanged.connect(self.refresh)
         self.timer=QTimer(self);self.timer.timeout.connect(self.refresh);self.timer.start(1000);self.refresh()
+        # Preserve editable fields immediately, including partially typed numeric values.
+        self.project_fields = {**{'option.'+k: w for k, w in self.options.items()},
+                               **{'metadata.'+k: w for k, w in self.metadata.items()},
+                               **{'companion.'+k: w for k, w in self.companions.items()},
+                               **{'format.'+k: w for k, w in self.formats.items()},
+                               'destination': self.destination, 'filename': self.filename,
+                               'subtitle_words': self.subtitle_words, 'subtitle_seconds': self.subtitle_seconds,
+                               'standalone': self.standalone, 'source': self.source_kind}
+        stored = pipeline.data.get('export_ui', {})
+        for key, widget in self.project_fields.items():
+            if key in stored:
+                widget.blockSignals(True)
+                if isinstance(widget, QCheckBox): widget.setChecked(stored[key])
+                elif isinstance(widget, QComboBox): widget.setCurrentText(stored[key])
+                else: widget.setText(stored[key])
+                widget.blockSignals(False)
+        self.options_changed()
+        for widget in self.project_fields.values():
+            signal = widget.toggled if isinstance(widget, QCheckBox) else widget.currentTextChanged if isinstance(widget, QComboBox) else widget.textChanged
+            signal.connect(self.persist_project_fields)
+        self.refresh()
+
+    def persist_project_fields(self, *_):
+        self.pipeline.data['export_ui'] = {
+            key: widget.isChecked() if isinstance(widget, QCheckBox) else widget.currentText() if isinstance(widget, QComboBox) else widget.text()
+            for key, widget in self.project_fields.items()}
+        self.pipeline.save()
+
     def values(self):
         result={}
         defaults=ExportSettings()
@@ -77,6 +105,7 @@ class ExportTab(QWidget):
             if k in self.options:
                 w=self.options[k];w.blockSignals(True);w.setCurrentText(str(v)) if isinstance(w,QComboBox) else w.setText(str(v));w.blockSignals(False)
         self.pipeline.data['export_preset']=name;self.pipeline.save();self.options_changed()
+        if hasattr(self, 'project_fields'): self.persist_project_fields()
     def save_preset(self):
         try:self.presets.save(self.preset.currentText(),self.values())
         except Exception as exc:self.status.setText(str(exc))
@@ -183,14 +212,25 @@ class ExportTab(QWidget):
 class PipelineControls(QWidget):
     def __init__(self,window):
         super().__init__();self.window=window;self.p=window.pipeline;self.job=False;self.process=QProcess(self);self.process.finished.connect(self.finished)
-        layout=QVBoxLayout(self);row=QHBoxLayout();layout.addLayout(row)
+        layout=QVBoxLayout(self)
+        layout.addWidget(QLabel('Pipeline'))
+        row=QVBoxLayout();layout.addLayout(row)
         self.mode=QComboBox();self.mode.addItems(['manual','assisted','automatic']);self.mode.setCurrentText(self.p.data.get('automation_config',{}).get('mode','manual'));row.addWidget(self.mode)
         button('Run Pipeline',lambda:self.run(False),row);button('Pause After Current Stage',self.pause,row);button('Resume Pipeline',lambda:self.run(True),row);button('Cancel Pipeline',self.process.terminate,row);button('Restart Failed Stage',lambda:self.run(True),row)
-        self.settings=QPlainTextEdit();self.settings.setMaximumHeight(130)
+        layout.addWidget(QLabel('Settings'))
+        self.settings=QPlainTextEdit()
         from .automation import DEFAULTS
-        self.settings.setPlainText(json.dumps(self.p.data.get('automation_config',DEFAULTS),indent=2));layout.addWidget(self.settings)
-        self.status=QLabel('Pipeline: '+json.dumps(self.p.data.get('automation',{}).get('stages',{})));self.status.setWordWrap(True);layout.addWidget(self.status)
+        self.settings.setPlainText(self.p.data.get('automation_settings_text', json.dumps(self.p.data.get('automation_config',DEFAULTS),indent=2)));layout.addWidget(self.settings,1)
+        self.mode.setCurrentText(self.p.data.get('automation_mode', self.mode.currentText()))
+        self.mode.currentTextChanged.connect(self.persist)
+        self.settings.textChanged.connect(self.persist)
+        self.status=QLabel('Pipeline: '+json.dumps(self.p.data.get('automation',{}).get('stages',{})));self.status.setWordWrap(True);self.status.setSizePolicy(QSizePolicy.Policy.Ignored,QSizePolicy.Policy.Preferred);layout.addWidget(self.status)
         self.process.readyReadStandardError.connect(self.progress)
+    def persist(self, *_):
+        self.p.data['automation_settings_text'] = self.settings.toPlainText()
+        self.p.data['automation_mode'] = self.mode.currentText()
+        self.p.save()
+
     def run(self,resume):
         if self.job:return
         if self.window.process.state()!=QProcess.ProcessState.NotRunning or any(t.busy() for t in (self.window.unwanted,self.window.fillers,self.window.pauses)) or self.window.editing.job or self.window.leveling.job or self.window.export.job:

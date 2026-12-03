@@ -15,6 +15,9 @@ def main(argv=None):
     parser.add_argument('command',choices=['capabilities','create','status','run','stage','export','validate','report'])
     parser.add_argument('--project',default='cleanup-project.json');parser.add_argument('--input');parser.add_argument('--config');parser.add_argument('--stage',choices=['noise','unwanted','fillers','pauses','editing','leveling','export'])
     parser.add_argument('--mode',choices=['manual','assisted','automatic']);parser.add_argument('--resume',action='store_true');parser.add_argument('--output-dir');parser.add_argument('--filename');parser.add_argument('--export-preset',default='Video Narration');parser.add_argument('--preset',choices=['natural-narration','balanced-narration']);parser.add_argument('--source',choices=['original','denoised','edited','leveled'],default='leveled');parser.add_argument('--confirm-warnings',action='store_true');parser.add_argument('--output');parser.add_argument('--file');parser.add_argument('--request');parser.add_argument('--standalone',action='store_true')
+    from .leveling import METHODS
+    parser.add_argument('--leveling-method',choices=METHODS+('Automatic Selection',))
+    parser.add_argument('--authorize-leveling',action='append',choices=METHODS,default=[])
     args=parser.parse_args(argv);cancel=Event();signal.signal(signal.SIGTERM,lambda *_:cancel.set());signal.signal(signal.SIGINT,lambda *_:cancel.set())
     try:
         if args.command=='stage' and not args.stage:raise ValueError('--stage is required for the stage command')
@@ -27,6 +30,11 @@ def main(argv=None):
             if args.preset:
                 from .leveling import PRESETS
                 p.data['leveling_settings']=PRESETS[args.preset.replace('-',' ').title()];p.save()
+            if args.leveling_method:
+                from .leveling import Settings
+                values={**p.data.get('leveling_settings',{}),'method':args.leveling_method,'authorized_methods':args.authorize_leveling}
+                Settings(**values).validate()
+                with project_lock(p):p.data['leveling_settings']=values;p.save()
             if args.command=='create':
                 with project_lock(p):p.save()
             if args.command in ('create','status'):result=p.data

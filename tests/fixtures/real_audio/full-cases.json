@@ -1,0 +1,18 @@
+[
+  {
+    "name": "short-regression",
+    "description": "Previously regressing real five-second excerpt; not an independent speaker.",
+    "original": "artifacts/reference/input-5s.wav",
+    "denoised": "artifacts/stage6/fresh-denoised.wav",
+    "stage5_manifest": "/home/cport/Git/Talk_Talk/artifacts/stage6/fresh-edited/edited-0c681045-70c2-4300-a4b2-c01353af3949/manifest.json",
+    "vad": "artifacts/stage6/fresh-vad.json"
+  },
+  {
+    "name": "natural-15s",
+    "description": "Natural 15-second recording, same available source family; no human annotation.",
+    "original": "artifacts/reference/input-15s.wav",
+    "denoised": "artifacts/stage6/fresh-denoised.wav",
+    "stage5_manifest": "/home/cport/Git/Talk_Talk/artifacts/stage6/fresh-edited/edited-0c681045-70c2-4300-a4b2-c01353af3949/manifest.json",
+    "vad": "artifacts/stage6/fresh-vad.json"
+  }
+]

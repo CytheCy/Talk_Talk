@@ -85,6 +85,9 @@ class Orchestrator:
             'leveling':[self.p.leveling_input,d.get('leveling_settings'),d.get('vad')],
             'export':[self.p.export_input,config.get('export_settings'),config.get('companions'),config.get('output_dir'),config.get('filename'),d.get('export_settings')],
         }
+        if stage=='leveling':
+            from .leveling import ENGINE_VERSION
+            return digest([stage,settings[stage],ENGINE_VERSION])
         return digest([stage,settings[stage]])
 
     def cached(self,stage,signature):

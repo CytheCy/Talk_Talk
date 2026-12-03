@@ -42,6 +42,15 @@ class LevelingGUI(unittest.TestCase):
         with patch('auk_local.leveling_gui.QInputDialog.getText',return_value=('My voice',True)):self.tab.save_preset()
         self.assertIn('My voice',self.w.pipeline.data['leveling_presets'])
         self.tab.launch('render');self.wait();path=self.tab.output['path'];self.tab.clear_output();self.assertTrue(Path(path).exists());self.assertIsNone(self.w.pipeline.export_input)
+    def test_phrase_and_automatic_methods_persist(self):
+        self.tab.preset.setCurrentText('Phrase-Aware Natural Narration')
+        self.assertEqual(self.tab.settings()['method'],'Phrase-Aware Leveling')
+        self.tab.launch('render');self.wait();self.assertIsNotNone(self.w.pipeline.export_input,self.tab.status.text())
+        self.assertEqual(self.tab.output['selected_algorithm'],'Phrase-Aware Leveling')
+        self.tab.authorized['No Leveling'].setChecked(True);self.tab.options['method'].setCurrentText('Automatic Selection')
+        self.tab.launch('render');self.wait();self.assertIsNotNone(self.w.pipeline.export_input,self.tab.status.text())
+        self.assertEqual(self.tab.output['selected_algorithm'],'No Leveling')
+        self.assertEqual(self.w.pipeline.data['leveling_settings']['authorized_methods'],['No Leveling'])
     def test_no_input_no_fallback(self):
         self.w.pipeline.invalidate_editing();self.tab.refresh();self.assertIsNone(self.w.pipeline.leveling_input);self.tab.launch('render');self.assertIsNone(self.tab.job)
     def test_restore_output_and_preset_json(self):

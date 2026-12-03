@@ -9,7 +9,7 @@ from PySide6.QtMultimedia import QMediaPlayer,QAudioOutput
 from PySide6.QtWidgets import (QWidget,QVBoxLayout,QHBoxLayout,QLabel,QComboBox,QCheckBox,QGroupBox,QFormLayout,QTableWidget,QTableWidgetItem,QProgressBar,QSlider,QFileDialog,QInputDialog)
 from .unwanted_gui import Waveform,button,spin
 from .pipeline import atomic_json
-from .leveling import Settings,PRESETS,preset_save,regions
+from .leveling import Settings,PRESETS,METHODS,preset_save,regions
 from .edit_plan import digest
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -61,29 +61,38 @@ class LevelingTab(QWidget):
         row=QHBoxLayout();self.preset=QComboBox();self.custom=pipeline.data.setdefault('leveling_presets',{});self.preset.addItems([*PRESETS,*self.custom,'Custom']);row.addWidget(self.preset)
         for label,slot in [('Save Preset',self.save_preset),('Rename',self.rename_preset),('Delete',self.delete_preset),('Import',self.import_preset),('Export',self.export_preset)]:button(row,label,slot)
         layout.addLayout(row);self.options={};saved=Settings(**pipeline.data.get('leveling_settings',{}));self.preset.setCurrentText(saved.preset)
-        sections=[('Dynamic Voice Normalization',['dynamic','max_gain_db','rms_db'],['leveling_strength','frame_ms','smoothing','threshold_db','headroom_db','coupling']),('Compression',['compression','compressor_db','ratio'],['attack_ms','release_ms','knee_db','makeup_db','detection']),('Loudness Normalization',['loudness','target_lufs','true_peak'],['lra','policy','pcm']),('Speech and non-speech protection',['protect_non_speech','protect_reduced'],['speech_gain_db','noise_gain_db','activity_threshold','boundary_ms','fallback'])]
+        sections=[('Leveling method',['method'],[]),('Experimental Phrase-Aware Leveling',['target_speech_db','phrase_amplification_db','phrase_attenuation_db','minimum_phrase_seconds','transition_seconds','natural_emphasis'],[]),('Dynamic Voice Normalization',['dynamic','max_gain_db','rms_db'],['leveling_strength','frame_ms','smoothing','threshold_db','headroom_db','coupling']),('Compression',['compression','compressor_db','ratio'],['attack_ms','release_ms','knee_db','makeup_db','detection']),('Loudness Normalization',['loudness','target_lufs','true_peak'],['lra','policy','pcm']),('Speech and non-speech protection',['protect_non_speech','protect_reduced'],['speech_gain_db','noise_gain_db','activity_threshold','boundary_ms','fallback'])]
         descriptions={
             'leveling_strength':('Phrase leveling strength','Zero retains the FFmpeg candidate; one fully attenuates loud phrases toward the attainable quiet-speech reference.'),
             'dynamic':('Enable dynamic voice normalization','Local dynaudnorm gain follows phrases; smoothing retains syllabic expression.'),
             'max_gain_db':('Maximum amplification (dB)','Upper amplification requested from dynaudnorm.'),'rms_db':('Target RMS (dBFS)','Phrase RMS target before compression and integrated normalization.'),
             'frame_ms':('Analysis frame (ms)','Shorter frames follow faster changes.'),'smoothing':('Smoothing frames (odd)','Gaussian gain smoothing; larger values retain longer phrase dynamics.'),'threshold_db':('Minimum signal (dBFS)','Avoid amplifying frames below this energy threshold.'),'headroom_db':('Peak headroom (dBFS)','Maximum dynaudnorm frame peak.'),'coupling':('Couple channels','Use linked gain to preserve the stereo image.'),
             'compression':('Enable compression','Downward compression reduces loud peaks.'),'compressor_db':('Threshold (dBFS)','Compression starts above this level.'),'ratio':('Ratio','Larger ratios reduce loud sections more.'),'attack_ms':('Attack (ms)','Time to respond to loud sounds.'),'release_ms':('Release (ms)','Time to recover after loud sounds.'),'knee_db':('Knee (dB)','Width of soft transition into compression.'),'makeup_db':('Makeup gain (dB)','Additional gain after compression; protection still applies.'),'detection':('Detection','RMS follows energy; peak responds to transients.'),
-            'loudness':('Enable two-pass normalization','Measure post-compression audio then render using measured parameters.'),'target_lufs':('Integrated target (LUFS)','Default narration target: mono -19, stereo -16.'),'true_peak':('True peak ceiling (dBTP)','Independently measured after final speech protection.'),'lra':('Loudness range (LU)','Linear mode requires measured range to fit this target.'),'policy':('Normalization policy','Prefer linear or explicitly allow dynamic loudnorm. Fallback is reported.'),'pcm':('Output PCM','Lossless WAV precision; floating point avoids intermediate quantization.'),
+            'loudness':('Normalize integrated loudness','Use the selected method and independent loudness measurement; speech protection takes priority.'),'target_lufs':('Integrated target (LUFS)','Default narration target: mono -19, stereo -16.'),'true_peak':('True peak ceiling (dBTP)','Independently measured after final speech protection.'),'lra':('Loudness range (LU)','Linear mode requires measured range to fit this target.'),'policy':('Normalization policy','Prefer linear or explicitly allow dynamic loudnorm. Fallback is reported.'),'pcm':('Output PCM','Lossless WAV precision; floating point avoids intermediate quantization.'),
             'protect_non_speech':('Protect non-speech','Caps gain in regions without mapped speech evidence.'),'protect_reduced':('Protect previously reduced sounds','Never amplify mapped Stage 5 reductions; widen protection near boundaries.'),'speech_gain_db':('Quiet speech maximum gain (dB)','Final total gain bound after all operations.'),'noise_gain_db':('Non-speech maximum gain (dB)','Zero preserves residual noise and pauses at or below their edited level.'),'activity_threshold':('Minimum speech activity','Minimum cached VAD probability; no new inference runs.'),'boundary_ms':('Boundary smoothing (ms)','Smooth gain changes and expand protection at speech boundaries.')}
+        descriptions.update(dict(method=('Leveling method','Independent method; existing presets and defaults are retained.'),target_speech_db=('Target speech level (dBFS)','Robust speech-active phrase RMS target.'),phrase_amplification_db=('Maximum phrase amplification (dB)','Total phrase boost is also bounded by speech protection.'),phrase_attenuation_db=('Maximum phrase attenuation (dB)','Bound downward gain for ordinary phrases.'),minimum_phrase_seconds=('Minimum active phrase duration (s)','Short uncertain fragments are never amplified.'),transition_seconds=('Gain transition duration (s)','Anticipate boundaries and protected sounds.'),natural_emphasis=('Natural emphasis preservation','Zero approaches the target fully; one preserves measured phrase differences.')))
+        ranges_extra=dict(target_speech_db=(-60,-5,.5),phrase_amplification_db=(0,24,.5),phrase_attenuation_db=(0,30,.5),minimum_phrase_seconds=(.1,5,.1),transition_seconds=(.02,2,.02),natural_emphasis=(0,1,.05))
         descriptions['fallback']=('Quality regression fallback','Explicit opt-in: retain Stage 5 audio if speech variation materially worsens. Recorded in output manifest.')
         ranges=dict(leveling_strength=(0,1,.05),max_gain_db=(0,40,1),rms_db=(-70,0,.5),frame_ms=(10,8000,10),smoothing=(3,301,2),threshold_db=(-96,0,1),headroom_db=(-20,0,.1),compressor_db=(-60,0,.5),ratio=(1,20,.1),attack_ms=(.01,2000,1),release_ms=(.01,9000,10),knee_db=(0,18,.5),makeup_db=(0,36,.5),target_lufs=(-70,-5,.5),true_peak=(-9,0,.1),lra=(1,50,1),speech_gain_db=(0,40,1),noise_gain_db=(0,12,1),activity_threshold=(0,1,.05),boundary_ms=(10,2000,10))
+        ranges.update(ranges_extra)
+        self.method_groups={}
         for title,basic,advanced in sections:
-            group=QGroupBox(title);form=QFormLayout(group);layout.addWidget(group)
+            group=QGroupBox(title);form=QFormLayout(group);layout.addWidget(group);self.method_groups[title]=group
             advanced_group=QGroupBox('Advanced settings');advanced_form=QFormLayout(advanced_group);advanced_group.setVisible(False)
             for key in basic+advanced:
                 value=getattr(saved,key);label,tip=descriptions[key]
                 if type(value) is bool:w=QCheckBox();w.setChecked(value);signal=w.toggled
-                elif key in ('detection','policy','pcm','fallback'):
-                    w=QComboBox();w.addItems({'fallback':['none','retain-edited'],'detection':['rms','peak'],'policy':['linear','dynamic'],'pcm':['FLOAT','DOUBLE','PCM_24']}[key]);w.setCurrentText(value);signal=w.currentTextChanged
+                elif key in ('method','detection','policy','pcm','fallback'):
+                    w=QComboBox();w.addItems({'method':list(METHODS)+['Automatic Selection'],'fallback':['none','retain-edited'],'detection':['rms','peak'],'policy':['linear','dynamic'],'pcm':['FLOAT','DOUBLE','PCM_24']}[key]);w.setCurrentText(value);signal=w.currentTextChanged
                 else:
                     w=spin(value,*ranges[key]);signal=w.valueChanged
                 w.setToolTip(tip);self.options[key]=w;signal.connect(self.changed);(form if key in basic else advanced_form).addRow(label,w)
             toggle=QCheckBox('Show advanced settings');toggle.toggled.connect(advanced_group.setVisible);form.addRow(toggle);form.addRow(advanced_group)
+        self.authorization_group=QGroupBox('Methods authorized for automatic selection');authorization_layout=QVBoxLayout(self.authorization_group);self.authorized={}
+        for method in METHODS:
+            control=QCheckBox(method);control.setChecked(method in saved.authorized_methods);control.toggled.connect(self.changed);authorization_layout.addWidget(control);self.authorized[method]=control
+        layout.addWidget(self.authorization_group)
+        self.options['method'].currentTextChanged.connect(self.show_method_settings);self.show_method_settings()
         self.preset.currentTextChanged.connect(self.choose_preset)
         row=QHBoxLayout()
         for label,command in [('Analyze Input Audio','analyze'),('Preview Voice Leveling','preview'),('Render Leveled Audio','render')]:button(row,label,lambda checked=False,c=command:self.launch(c))
@@ -107,10 +116,17 @@ class LevelingTab(QWidget):
         self.source_wave.setToolTip('Click to seek; Shift-drag to select an audition region.')
         self.output_wave.setToolTip('Click to seek; Shift-drag to select an audition region.')
         self.loading=False;self.timer=QTimer(self);self.timer.timeout.connect(self.refresh);self.timer.start(500);self.refresh()
+    def show_method_settings(self,*_):
+        method=self.options['method'].currentText()
+        self.method_groups['Experimental Phrase-Aware Leveling'].setVisible(method in ('Phrase-Aware Leveling','Automatic Selection'))
+        for title in ('Dynamic Voice Normalization','Compression'):self.method_groups[title].setVisible(method in ('Existing Dynamic Normalization','Automatic Selection'))
+        self.authorization_group.setVisible(method=='Automatic Selection')
     def select_region(self,a,b):
         self.start.setValue(a);self.end.setValue(b);self.region.setCurrentText('Selected region')
     def settings(self):
-        values={k:w.isChecked() if isinstance(w,QCheckBox) else w.currentText() if isinstance(w,QComboBox) else w.value() for k,w in self.options.items()};values['preset']=self.preset.currentText();return values
+        values={k:w.isChecked() if isinstance(w,QCheckBox) else w.currentText() if isinstance(w,QComboBox) else w.value() for k,w in self.options.items()};values['preset']=self.preset.currentText();values['authorized_methods']=[m for m,w in self.authorized.items() if w.isChecked()]
+        from dataclasses import asdict
+        return asdict(Settings(**values))
     def changed(self,*_):
         if self.loading:return
         self.preset.blockSignals(True);self.preset.setCurrentText('Custom');self.preset.blockSignals(False);self.persist()
@@ -126,6 +142,7 @@ class LevelingTab(QWidget):
             if isinstance(w,QCheckBox):w.setChecked(v)
             elif isinstance(w,QComboBox):w.setCurrentText(v)
             else:w.setValue(v)
+        for method,control in self.authorized.items():control.setChecked(method in value['authorized_methods'])
         self.preset.setCurrentText(value['preset']);self.loading=False;self.persist()
     def choose_preset(self,name):
         if not self.loading and name!='Custom':
