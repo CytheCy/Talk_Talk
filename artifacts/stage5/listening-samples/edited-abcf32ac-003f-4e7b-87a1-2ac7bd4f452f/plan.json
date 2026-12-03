@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "engine_version": "1.0",
+  "source": {
+    "id": "34e6ada13f5f78409cb852a092dc863ed705412922bebaa459b60a9024e21366",
+    "path": "/home/cport/Git/Talk_Talk/artifacts/stage5/synthetic-actions-source.wav",
+    "duration": 8.0,
+    "sample_rate": 24000,
+    "channels": 1,
+    "stat": [
+      768080,
+      1796256104351338860,
+      73612393
+    ]
+  },
+  "settings": {
+    "crossfade_ms": 10,
+    "fade_in_ms": 3,
+    "fade_out_ms": 3,
+    "gain_transition_ms": 5,
+    "speech_margin_ms": 30,
+    "zero_crossing": false,
+    "curve": "linear",
+    "preset": "Standard"
+  },
+  "rows": [
+    {
+      "event": {
+        "source_id": "34e6ada13f5f78409cb852a092dc863ed705412922bebaa459b60a9024e21366",
+        "category": "synthetic breath",
+        "start": 5.2,
+        "end": 5.7,
+        "score": null,
+        "model": "YAMNet",
+        "model_version": "audioset-tflite-1",
+        "method": "overlapping-classification+energy",
+        "action": "Reduce Volume",
+        "gain_db": -12,
+        "enabled": true,
+        "manually_modified": false,
+        "speech_overlap": false,
+        "requires_review": false,
+        "id": "0f54e43e-7066-4f1c-b0e4-831f4b0a0246",
+        "stage": "unwanted",
+        "text": "",
+        "word_ids": [],
+        "review_status": "approved",
+        "conflicts": [],
+        "original_duration": null,
+        "target_duration": null,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {},
+        "dependencies": []
+      },
+      "start": 124800,
+      "end": 136800,
+      "included": true
+    }
+  ],
+  "operations": [
+    {
+      "action": "Reduce Volume",
+      "start": 124800,
+      "end": 136800,
+      "gain_db": -12,
+      "event_ids": [
+        "0f54e43e-7066-4f1c-b0e4-831f4b0a0246"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "removed": [],
+  "protected": [],
+  "boundary_fades": [],
+  "segments": [
+    {
+      "source_start": 0,
+      "source_end": 192000,
+      "output_start": 0,
+      "output_end": 192000,
+      "crossfade": 0
+    }
+  ],
+  "source_samples": 192000,
+  "output_samples": 192000,
+  "valid": true,
+  "hash": "22e7c28751c3b22c3fb76193f3148937ed9db14c47b4b1e740f4b484ad345ae3"
+}

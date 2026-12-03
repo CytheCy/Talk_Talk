@@ -1,0 +1,4 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+{"progress": 0, "message": "Preparing temporary 16 kHz mono analysis audio\u2026"}
+{"progress": 91, "message": "Classifying overlapping windows\u2026"}
+{"progress": 100, "message": "0 events ready for review."}

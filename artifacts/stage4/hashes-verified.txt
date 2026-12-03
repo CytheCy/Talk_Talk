@@ -1,0 +1,3 @@
+artifacts/reference/input-15s.wav: OK
+artifacts/stage3/auk-regression.wav: OK
+artifacts/stage3/long-repeated-fixture.wav: OK

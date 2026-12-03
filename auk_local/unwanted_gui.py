@@ -187,12 +187,6 @@ class UnwantedTab(QWidget):
         outer.addWidget(self.info)
         row = QHBoxLayout()
         button(row, 'Reopen Processed Audio…', self.reopen)
-        self.history = QComboBox()
-        self.history.addItem('Previously processed…', None)
-        for a in pipeline.data['history']:
-            self.history.addItem(a['path'], a['path'])
-        self.history.activated.connect(lambda i: self.load(self.history.itemData(i)) if self.history.itemData(i) else None)
-        row.addWidget(self.history)
         self.install_button = button(row, 'Install / Verify Model', self.install)
         outer.addLayout(row)
         playback = QHBoxLayout()
@@ -441,10 +435,6 @@ class UnwantedTab(QWidget):
                     self.pipeline.denoised(data['audio'])
                     self.events = []
                 self.audio = data['audio']
-                self.history.clear()
-                self.history.addItem('Previously processed…',None)
-                for previous in self.pipeline.data['history']:
-                    self.history.addItem(previous['path'],previous['path'])
                 self.wave.peaks = data['peaks']
                 self.wave.duration = self.audio['duration']
                 self.wave.span = max(.001,self.audio['duration'])

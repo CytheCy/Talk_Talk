@@ -1,0 +1,87 @@
+Failed to open VDPAU backend libvdpau_nvidia.so: cannot open shared object file: No such file or directory
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmp7lgiddm9/auk-local/editing/edited-80264240-46a5-4d19-ac9e-f33fa9011ff0/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmp7lgiddm9/auk-local/editing/edited-80264240-46a5-4d19-ac9e-f33fa9011ff0/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+FInput #0, wav, from '/tmp/tmp7lgiddm9/auk-local/leveling/leveled-86e48e11-3051-4e3c-9bf3-678d298a8155/leveled.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, stereo, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpy8o_d4xw/auk-local/editing/edited-caed3b25-a4d1-4fea-85e6-fb1032cd780a/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmp967ixeqx/auk-local/editing/edited-4fe04911-90d4-4c33-8454-10eaa8d51a2c/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmp967ixeqx/auk-local/editing/edited-4fe04911-90d4-4c33-8454-10eaa8d51a2c/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpaj_l2kce/auk-local/editing/edited-02f821c5-49d4-434b-b377-1e43fc60a312/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpaj_l2kce/auk-local/editing/edited-02f821c5-49d4-434b-b377-1e43fc60a312/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.
+======================================================================
+FAIL: test_handoff_render_playback_invalidation (__main__.LevelingGUI.test_handoff_render_playback_invalidation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/cport/Git/Talk_Talk/scripts/test_stage6_gui.py", line 33, in test_handoff_render_playback_invalidation
+    self.assertAlmostEqual(self.tab.player.position()/1000,1,delta=.1)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0.0 != 1 within 0.1 delta (1.0 difference)
+
+----------------------------------------------------------------------
+Ran 4 tests in 29.350s
+
+FAILED (failures=1)

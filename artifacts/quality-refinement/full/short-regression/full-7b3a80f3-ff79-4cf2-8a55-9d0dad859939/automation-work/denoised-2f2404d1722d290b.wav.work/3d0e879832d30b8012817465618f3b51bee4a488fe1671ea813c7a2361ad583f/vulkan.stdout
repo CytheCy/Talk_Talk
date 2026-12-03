@@ -1,0 +1,8 @@
+family=auk
+task=gen
+mode=offline
+request_index=0
+request_id=000000
+[TIMING] request.000000.wall_ms 19182.8
+audio_out=/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/short-regression/full-7b3a80f3-ff79-4cf2-8a55-9d0dad859939/automation-work/denoised-2f2404d1722d290b.wav.work/3d0e879832d30b8012817465618f3b51bee4a488fe1671ea813c7a2361ad583f/vulkan-output/000000.wav
+batch_manifest_out=/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/short-regression/full-7b3a80f3-ff79-4cf2-8a55-9d0dad859939/automation-work/denoised-2f2404d1722d290b.wav.work/3d0e879832d30b8012817465618f3b51bee4a488fe1671ea813c7a2361ad583f/vulkan-manifest.json

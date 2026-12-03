@@ -1,0 +1,30 @@
+test_approval_ambiguous_never (test_exporting.ExportTests.test_approval_ambiguous_never) ... ok
+test_atomic_cancel_and_failure (test_exporting.ExportTests.test_atomic_cancel_and_failure) ... ok
+test_bundle_and_transcript (test_exporting.ExportTests.test_bundle_and_transcript) ... ok
+test_capabilities (test_exporting.ExportTests.test_capabilities) ... ok
+test_cli (test_exporting.ExportTests.test_cli) ... ok
+test_collision_and_safe_name (test_exporting.ExportTests.test_collision_and_safe_name) ... ok
+test_corrupt_source (test_exporting.ExportTests.test_corrupt_source) ... ok
+test_encoders (test_exporting.ExportTests.test_encoders) ... ok
+test_invalid_config (test_exporting.ExportTests.test_invalid_config) ... ok
+test_lock (test_exporting.ExportTests.test_lock) ... ok
+test_metadata_resample_channels (test_exporting.ExportTests.test_metadata_resample_channels) ... ok
+test_missing_encoder_and_disk_space (test_exporting.ExportTests.test_missing_encoder_and_disk_space) ... ok
+test_only_dependent_settings_invalidate_cache (test_exporting.ExportTests.test_only_dependent_settings_invalidate_cache) ... ok
+test_orchestration_failure_and_cancel (test_exporting.ExportTests.test_orchestration_failure_and_cancel) ... ok
+test_orchestration_review_cache_resume (test_exporting.ExportTests.test_orchestration_review_cache_resume) ... ok
+test_peak_warning_measured (test_exporting.ExportTests.test_peak_warning_measured) ... ok
+test_presets_crud_roundtrip (test_exporting.ExportTests.test_presets_crud_roundtrip) ... ok
+test_quality_guard (test_exporting.ExportTests.test_quality_guard) ... ok
+test_recovery_marks_running_cancelled (test_exporting.ExportTests.test_recovery_marks_running_cancelled) ... ok
+test_stale_no_fallback (test_exporting.ExportTests.test_stale_no_fallback) ... ok
+test_standalone_and_explicit_overwrite (test_exporting.ExportTests.test_standalone_and_explicit_overwrite) ... ok
+test_subtitle_nonoverlap (test_exporting.ExportTests.test_subtitle_nonoverlap) ... ok
+test_uncertain_review_policy_blocks_destructive (test_exporting.ExportTests.test_uncertain_review_policy_blocks_destructive) ... ok
+test_warning_confirmation (test_exporting.ExportTests.test_warning_confirmation) ... ok
+test_wav_exact_and_integrity (test_exporting.ExportTests.test_wav_exact_and_integrity) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 34.557s
+
+OK

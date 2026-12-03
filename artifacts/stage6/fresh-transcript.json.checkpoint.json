@@ -1,0 +1,154 @@
+{
+  "key": {
+    "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+    "settings": {
+      "model": "small",
+      "backend": "ct2",
+      "timing": "attention",
+      "language": "en"
+    },
+    "revision": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7"
+  },
+  "blocks": [
+    {
+      "words": [
+        {
+          "text": "The",
+          "start": 0.62,
+          "end": 0.64,
+          "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+          "model": "nyralabs/CrisperWhisper2.0_small",
+          "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+          "segment_id": "0",
+          "confidence": 0.09559047967195511,
+          "alignment_confidence": null,
+          "classification": null,
+          "id": "8b2ba6df-23f1-4ddf-8e20-8802b992694d",
+          "normalized": "the",
+          "uncertain": false
+        },
+        {
+          "text": "university",
+          "start": 0.64,
+          "end": 1.06,
+          "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+          "model": "nyralabs/CrisperWhisper2.0_small",
+          "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+          "segment_id": "0",
+          "confidence": 0.2159028947353363,
+          "alignment_confidence": null,
+          "classification": null,
+          "id": "42c80f74-a503-427d-b9e9-d1d2b343b55c",
+          "normalized": "university",
+          "uncertain": false
+        },
+        {
+          "text": "uses",
+          "start": 1.06,
+          "end": 1.4,
+          "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+          "model": "nyralabs/CrisperWhisper2.0_small",
+          "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+          "segment_id": "0",
+          "confidence": 0.20995992422103882,
+          "alignment_confidence": null,
+          "classification": null,
+          "id": "a773c365-7c4e-4a9a-af52-70bf15dc3f04",
+          "normalized": "uses",
+          "uncertain": false
+        },
+        {
+          "text": "the",
+          "start": 1.4,
+          "end": 1.8,
+          "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+          "model": "nyralabs/CrisperWhisper2.0_small",
+          "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+          "segment_id": "0",
+          "confidence": 0.11276692897081375,
+          "alignment_confidence": null,
+          "classification": null,
+          "id": "ed52731f-32ea-4138-9b8e-38cf9c109926",
+          "normalized": "the",
+          "uncertain": false
+        },
+        {
+          "text": "loan",
+          "start": 1.8,
+          "end": 2.12,
+          "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+          "model": "nyralabs/CrisperWhisper2.0_small",
+          "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+          "segment_id": "0",
+          "confidence": 0.016896795481443405,
+          "alignment_confidence": null,
+          "classification": null,
+          "id": "eb8bd801-0ebe-4bbb-9ad2-4a4be6088b2e",
+          "normalized": "loan",
+          "uncertain": false
+        },
+        {
+          "text": "to",
+          "start": 2.12,
+          "end": 2.24,
+          "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+          "model": "nyralabs/CrisperWhisper2.0_small",
+          "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+          "segment_id": "0",
+          "confidence": 0.626127302646637,
+          "alignment_confidence": null,
+          "classification": null,
+          "id": "b6536231-ca79-4665-995d-839bc19be932",
+          "normalized": "to",
+          "uncertain": false
+        },
+        {
+          "text": "free",
+          "start": 2.24,
+          "end": 2.54,
+          "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+          "model": "nyralabs/CrisperWhisper2.0_small",
+          "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+          "segment_id": "0",
+          "confidence": 0.3824946880340576,
+          "alignment_confidence": null,
+          "classification": null,
+          "id": "bd975c38-eaf9-458e-88a0-49a3fd81585f",
+          "normalized": "free",
+          "uncertain": false
+        },
+        {
+          "text": "Chikun's",
+          "start": 2.54,
+          "end": 3.24,
+          "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+          "model": "nyralabs/CrisperWhisper2.0_small",
+          "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+          "segment_id": "0",
+          "confidence": 0.39536209404468536,
+          "alignment_confidence": null,
+          "classification": null,
+          "id": "a0456c5e-93d0-4454-a016-bb005f694db9",
+          "normalized": "chikun's",
+          "uncertain": false
+        },
+        {
+          "text": "goods.",
+          "start": 3.24,
+          "end": 4.0200000000000005,
+          "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+          "model": "nyralabs/CrisperWhisper2.0_small",
+          "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+          "segment_id": "0",
+          "confidence": 0.4885330870747566,
+          "alignment_confidence": null,
+          "classification": null,
+          "id": "ff287508-79cc-4338-a27d-28da01d15c20",
+          "normalized": "goods",
+          "uncertain": false
+        }
+      ],
+      "verbatim_text": "The university uses the loan to free Chikun's goods."
+    }
+  ]
+}

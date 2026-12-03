@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "engine_version": "1.0",
+  "source": {
+    "id": "119022e72996fd163b36c02d629d8d6de5b990dd7f4c0bc2b8c9c5a7aa653e5a",
+    "path": "/home/cport/Git/Talk_Talk/artifacts/stage6/controlled-real-speech.wav",
+    "duration": 48.0,
+    "sample_rate": 24000,
+    "channels": 1,
+    "stat": [
+      4608080,
+      1796257114468086251,
+      73613267
+    ]
+  },
+  "settings": {
+    "crossfade_ms": 10,
+    "fade_in_ms": 3,
+    "fade_out_ms": 3,
+    "gain_transition_ms": 5,
+    "speech_margin_ms": 30,
+    "zero_crossing": false,
+    "curve": "linear",
+    "preset": "Standard"
+  },
+  "rows": [
+    {
+      "event": {
+        "source_id": "119022e72996fd163b36c02d629d8d6de5b990dd7f4c0bc2b8c9c5a7aa653e5a",
+        "category": "Junction fixture",
+        "start": 1,
+        "end": 1.15,
+        "score": null,
+        "model": "YAMNet",
+        "model_version": "audioset-tflite-1",
+        "method": "overlapping-classification+energy",
+        "action": "Remove",
+        "gain_db": -12.0,
+        "enabled": true,
+        "manually_modified": false,
+        "speech_overlap": false,
+        "requires_review": false,
+        "id": "f2473745-c65e-4162-b576-7110d6693ba6",
+        "stage": "unwanted",
+        "text": "",
+        "word_ids": [],
+        "review_status": "approved",
+        "conflicts": [],
+        "original_duration": null,
+        "target_duration": null,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {},
+        "dependencies": []
+      },
+      "start": 24000,
+      "end": 27600,
+      "included": true
+    },
+    {
+      "event": {
+        "source_id": "119022e72996fd163b36c02d629d8d6de5b990dd7f4c0bc2b8c9c5a7aa653e5a",
+        "category": "Junction fixture",
+        "start": 17,
+        "end": 17.15,
+        "score": null,
+        "model": "YAMNet",
+        "model_version": "audioset-tflite-1",
+        "method": "overlapping-classification+energy",
+        "action": "Remove",
+        "gain_db": -12.0,
+        "enabled": true,
+        "manually_modified": false,
+        "speech_overlap": false,
+        "requires_review": false,
+        "id": "713583ea-5cc6-4f29-980d-66312a66b73e",
+        "stage": "unwanted",
+        "text": "",
+        "word_ids": [],
+        "review_status": "approved",
+        "conflicts": [],
+        "original_duration": null,
+        "target_duration": null,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {},
+        "dependencies": []
+      },
+      "start": 408000,
+      "end": 411600,
+      "included": true
+    },
+    {
+      "event": {
+        "source_id": "119022e72996fd163b36c02d629d8d6de5b990dd7f4c0bc2b8c9c5a7aa653e5a",
+        "category": "Breathing",
+        "start": 31,
+        "end": 32,
+        "score": null,
+        "model": "YAMNet",
+        "model_version": "audioset-tflite-1",
+        "method": "overlapping-classification+energy",
+        "action": "Reduce Volume",
+        "gain_db": -18,
+        "enabled": true,
+        "manually_modified": false,
+        "speech_overlap": false,
+        "requires_review": false,
+        "id": "c4390604-fb2b-414f-9878-c3dcdf33af6c",
+        "stage": "unwanted",
+        "text": "",
+        "word_ids": [],
+        "review_status": "approved",
+        "conflicts": [],
+        "original_duration": null,
+        "target_duration": null,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {},
+        "dependencies": []
+      },
+      "start": 744000,
+      "end": 768000,
+      "included": true
+    },
+    {
+      "event": {
+        "source_id": "119022e72996fd163b36c02d629d8d6de5b990dd7f4c0bc2b8c9c5a7aa653e5a",
+        "category": "Junction fixture",
+        "start": 36,
+        "end": 36.15,
+        "score": null,
+        "model": "YAMNet",
+        "model_version": "audioset-tflite-1",
+        "method": "overlapping-classification+energy",
+        "action": "Remove",
+        "gain_db": -12.0,
+        "enabled": true,
+        "manually_modified": false,
+        "speech_overlap": false,
+        "requires_review": false,
+        "id": "54168771-04ce-4c8b-a0db-8027b6f1f516",
+        "stage": "unwanted",
+        "text": "",
+        "word_ids": [],
+        "review_status": "approved",
+        "conflicts": [],
+        "original_duration": null,
+        "target_duration": null,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {},
+        "dependencies": []
+      },
+      "start": 864000,
+      "end": 867600,
+      "included": true
+    }
+  ],
+  "operations": [
+    {
+      "action": "Remove",
+      "start": 24000,
+      "end": 27600,
+      "event_ids": [
+        "f2473745-c65e-4162-b576-7110d6693ba6"
+      ]
+    },
+    {
+      "action": "Remove",
+      "start": 408000,
+      "end": 411600,
+      "event_ids": [
+        "713583ea-5cc6-4f29-980d-66312a66b73e"
+      ]
+    },
+    {
+      "action": "Reduce Volume",
+      "start": 744000,
+      "end": 768000,
+      "gain_db": -18,
+      "event_ids": [
+        "c4390604-fb2b-414f-9878-c3dcdf33af6c"
+      ]
+    },
+    {
+      "action": "Remove",
+      "start": 864000,
+      "end": 867600,
+      "event_ids": [
+        "54168771-04ce-4c8b-a0db-8027b6f1f516"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "removed": [
+    [
+      24000,
+      27600
+    ],
+    [
+      408000,
+      411600
+    ],
+    [
+      864000,
+      867600
+    ]
+  ],
+  "protected": [],
+  "boundary_fades": [],
+  "segments": [
+    {
+      "source_start": 0,
+      "source_end": 24000,
+      "output_start": 0,
+      "output_end": 24000,
+      "crossfade": 0
+    },
+    {
+      "source_start": 27600,
+      "source_end": 408000,
+      "output_start": 23760,
+      "output_end": 404160,
+      "crossfade": 240
+    },
+    {
+      "source_start": 411600,
+      "source_end": 864000,
+      "output_start": 403920,
+      "output_end": 856320,
+      "crossfade": 240
+    },
+    {
+      "source_start": 867600,
+      "source_end": 1152000,
+      "output_start": 856080,
+      "output_end": 1140480,
+      "crossfade": 240
+    }
+  ],
+  "source_samples": 1152000,
+  "output_samples": 1140480,
+  "valid": true,
+  "hash": "b071be0c9e911163b3406a2fb277db54d88a14fec6872f9d43f5b6a11cc27af2"
+}

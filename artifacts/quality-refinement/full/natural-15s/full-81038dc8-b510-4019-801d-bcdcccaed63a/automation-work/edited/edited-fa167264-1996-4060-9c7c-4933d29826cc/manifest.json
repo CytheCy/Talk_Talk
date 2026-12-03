@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "edited-fa167264-1996-4060-9c7c-4933d29826cc",
+  "source_id": "dccc4add77e105f066188e5af8bc1e4bfaaf850f268ab61af608676a7ef79a27",
+  "source_hash": "dccc4add77e105f066188e5af8bc1e4bfaaf850f268ab61af608676a7ef79a27",
+  "output_hash": "24422b393ce71c5dcfef331ebe43e14a0ed5f6e3c2570f43e5ad45f5c34acc7a",
+  "plan_hash": "89ff820f797c118ebbb9bfb2a66df761fa6667e40c37e03d3f0e8e9341622980",
+  "settings": {
+    "crossfade_ms": 10,
+    "fade_in_ms": 3,
+    "fade_out_ms": 3,
+    "gain_transition_ms": 5,
+    "speech_margin_ms": 30,
+    "zero_crossing": false,
+    "curve": "linear",
+    "preset": "Standard"
+  },
+  "created_at": "2026-12-03T01:25:11.484763+00:00",
+  "duration": 15.0,
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_count": 360000,
+  "pcm_format": "IEEE_FLOAT_32",
+  "ffmpeg_version": "ffmpeg version 8.1.3 Copyright (c) 2000-2026 the FFmpeg developers",
+  "engine_version": "1.0",
+  "path": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/edited/edited-fa167264-1996-4060-9c7c-4933d29826cc/edited.wav",
+  "timeline_path": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/edited/edited-fa167264-1996-4060-9c7c-4933d29826cc/timeline.json",
+  "transcript_path": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/edited/edited-fa167264-1996-4060-9c7c-4933d29826cc/transcript.json",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "soundfile": "0.14.0"
+  },
+  "cache_key": "05d1b92908edb4d5e102007a1626d47a0606135c93c74a20b1b2aad3a01be19a",
+  "temporary_preview": false,
+  "render_seconds": 0.3557368759975361
+}

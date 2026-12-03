@@ -1,0 +1,8 @@
+test_recovery_marks_running_cancelled (test_exporting.ExportTests.test_recovery_marks_running_cancelled) ... ok
+test_orchestration_review_cache_resume (test_exporting.ExportTests.test_orchestration_review_cache_resume) ... ok
+test_scoped_manual_rules_still_reject_uncertainty (test_exporting.ExportTests.test_scoped_manual_rules_still_reject_uncertainty) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.504s
+
+OK

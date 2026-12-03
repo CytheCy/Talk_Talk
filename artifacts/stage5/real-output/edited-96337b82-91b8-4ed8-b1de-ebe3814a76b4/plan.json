@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "engine_version": "1.0",
+  "source": {
+    "id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+    "path": "/home/cport/Git/Talk_Talk/artifacts/stage5/denoised.wav",
+    "duration": 5.0,
+    "sample_rate": 24000,
+    "channels": 1,
+    "stat": [
+      240044,
+      1796255729921614196,
+      73611870
+    ]
+  },
+  "settings": {
+    "crossfade_ms": 10,
+    "fade_in_ms": 3,
+    "fade_out_ms": 3,
+    "gain_transition_ms": 5,
+    "speech_margin_ms": 30,
+    "zero_crossing": false,
+    "curve": "linear",
+    "preset": "Standard"
+  },
+  "rows": [
+    {
+      "event": {
+        "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "category": "Beginning of recording",
+        "start": 0,
+        "end": 0.5,
+        "score": null,
+        "model": "Silero VAD",
+        "model_version": "6.2",
+        "method": "vad+transcript+energy+upstream",
+        "action": "Shorten Pause",
+        "gain_db": -12.0,
+        "enabled": true,
+        "manually_modified": true,
+        "speech_overlap": false,
+        "requires_review": false,
+        "id": "4153e1c9fdd577f48ad98eb6ded0c0cd",
+        "stage": "pauses",
+        "text": "",
+        "word_ids": [],
+        "review_status": "approved",
+        "conflicts": [],
+        "original_duration": 0.5,
+        "target_duration": 0.3,
+        "removal_intervals": [
+          [
+            0.15,
+            0.35
+          ]
+        ],
+        "estimated_savings": 0.19999999999999998,
+        "boundary_info": {
+          "status": "Review",
+          "transcript": true,
+          "energy_or_sound": false,
+          "dependency_signature": "d673aebe5ed7205723c9a041269419e86f96414497a0a9cd1068e64f897ef815",
+          "effective_duration": 0.5
+        },
+        "dependencies": []
+      },
+      "start": 0,
+      "end": 12000,
+      "included": true
+    },
+    {
+      "event": {
+        "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "category": "End of recording",
+        "start": 4.152,
+        "end": 5.0,
+        "score": null,
+        "model": "Silero VAD",
+        "model_version": "6.2",
+        "method": "vad+transcript+energy+upstream",
+        "action": "Shorten Pause",
+        "gain_db": -12.0,
+        "enabled": true,
+        "manually_modified": true,
+        "speech_overlap": false,
+        "requires_review": false,
+        "id": "e52b54f47be745fe2f76c6f68f399b55",
+        "stage": "pauses",
+        "text": "",
+        "word_ids": [],
+        "review_status": "approved",
+        "conflicts": [],
+        "original_duration": 0.8479999999999999,
+        "target_duration": 0.5,
+        "removal_intervals": [
+          [
+            4.402000000000001,
+            4.75
+          ]
+        ],
+        "estimated_savings": 0.347999999999999,
+        "boundary_info": {
+          "status": "Protected",
+          "transcript": true,
+          "energy_or_sound": false,
+          "dependency_signature": "d673aebe5ed7205723c9a041269419e86f96414497a0a9cd1068e64f897ef815",
+          "effective_duration": 0.8479999999999999
+        },
+        "dependencies": []
+      },
+      "start": 99648,
+      "end": 120000,
+      "included": true
+    }
+  ],
+  "operations": [
+    {
+      "action": "Remove",
+      "start": 3600,
+      "end": 8400,
+      "event_ids": [
+        "4153e1c9fdd577f48ad98eb6ded0c0cd"
+      ]
+    },
+    {
+      "action": "Remove",
+      "start": 105648,
+      "end": 114000,
+      "event_ids": [
+        "e52b54f47be745fe2f76c6f68f399b55"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "removed": [
+    [
+      3600,
+      8400
+    ],
+    [
+      105648,
+      114000
+    ]
+  ],
+  "protected": [
+    [
+      14160,
+      97488
+    ]
+  ],
+  "boundary_fades": [],
+  "segments": [
+    {
+      "source_start": 0,
+      "source_end": 3600,
+      "output_start": 0,
+      "output_end": 3600,
+      "crossfade": 0
+    },
+    {
+      "source_start": 8400,
+      "source_end": 105648,
+      "output_start": 3360,
+      "output_end": 100608,
+      "crossfade": 240
+    },
+    {
+      "source_start": 114000,
+      "source_end": 120000,
+      "output_start": 100368,
+      "output_end": 106368,
+      "crossfade": 240
+    }
+  ],
+  "source_samples": 120000,
+  "output_samples": 106368,
+  "valid": true,
+  "hash": "bf26039ea6267672bcb0f03e88ed7ea55bad69ea9a023e06205be2389a1ed340"
+}

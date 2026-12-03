@@ -1,0 +1,10 @@
+{
+  "version": "ffmpeg version 8.1.3 Copyright (c) 2000-2026 the FFmpeg developers",
+  "filters": [
+    "dynaudnorm",
+    "acompressor",
+    "loudnorm",
+    "ebur128",
+    "astats"
+  ]
+}

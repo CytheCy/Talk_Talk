@@ -1,0 +1,25 @@
+[
+  {
+    "name": "short-regression",
+    "description": "Previously regressing real five-second excerpt; not an independent speaker.",
+    "original": "artifacts/reference/input-5s.wav",
+    "denoised": "artifacts/stage6/fresh-denoised.wav",
+    "stage5_manifest": "/home/cport/Git/Talk_Talk/artifacts/stage6/fresh-edited/edited-0c681045-70c2-4300-a4b2-c01353af3949/manifest.json",
+    "vad": "artifacts/stage6/fresh-vad.json"
+  },
+  {
+    "name": "controlled-real-speech",
+    "description": "Real 15-second speech repeated at known .07/.35/1 gains, inserted synthetic breath; not independent narration.",
+    "original": "artifacts/stage6/controlled-real-speech.wav",
+    "stage5_manifest": "/home/cport/Git/Talk_Talk/artifacts/stage6/controlled-edited/edited-07295ecd-2367-478e-969f-c8a8fb990fe9/manifest.json",
+    "vad": "artifacts/stage6/controlled-vad.json"
+  },
+  {
+    "name": "natural-15s",
+    "description": "Fresh pipeline output; see full/comparison.json for inference timings.",
+    "original": "/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav",
+    "denoised": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav",
+    "stage5_manifest": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/edited/edited-fa167264-1996-4060-9c7c-4933d29826cc/manifest.json",
+    "vad": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/cached-vad.json"
+  }
+]

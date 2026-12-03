@@ -1,0 +1,8 @@
+family=auk
+task=gen
+mode=offline
+request_index=0
+request_id=000000
+[TIMING] request.000000.wall_ms 30342.4
+audio_out=/home/cport/Git/Talk_Talk/artifacts/stage4/auk-regression.wav.work/2ff7adeb6350a9fdee42da217d7cdb0789c5c22f12fd6ed53c51668b1b7a53b1/vulkan-output/000000.wav
+batch_manifest_out=/home/cport/Git/Talk_Talk/artifacts/stage4/auk-regression.wav.work/2ff7adeb6350a9fdee42da217d7cdb0789c5c22f12fd6ed53c51668b1b7a53b1/vulkan-manifest.json

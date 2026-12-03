@@ -1,0 +1,50 @@
+{
+  "short-regression": {
+    "engine_refresh": {
+      "status": "Completed"
+    },
+    "restarted_consecutive_runs": [
+      {
+        "status": "Completed"
+      },
+      {
+        "status": "Completed"
+      }
+    ],
+    "cache_signatures_unchanged": true
+  },
+  "natural-15s": {
+    "engine_refresh": {
+      "status": "Completed"
+    },
+    "restarted_consecutive_runs": [
+      {
+        "status": "Completed"
+      },
+      {
+        "status": "Completed"
+      }
+    ],
+    "cache_signatures_unchanged": true
+  },
+  "Phrase-Aware Leveling": {
+    "exit_code": 0,
+    "stdout": "{\"status\": \"Completed\"}\n",
+    "stderr": "{\"stage\": \"leveling\", \"status\": \"Outdated\"}\n{\"stage\": \"leveling\", \"status\": \"Running\", \"signature\": \"69bd4515f973fac6b34774ea150e5f2b86fd45bf2a389227e8e0741d2f28a569\", \"owner_pid\": 369189}\n{\"progress\": 0.02, \"message\": \"Measuring edited input\", \"elapsed\": 0.288872265999089}\n{\"progress\": 0.2, \"message\": \"Measuring and leveling spoken phrases\", \"elapsed\": 0.5140085649982211}\n{\"progress\": 0.8, \"message\": \"Independent final measurements\", \"elapsed\": 0.6103345369992894}\n{\"progress\": 1, \"message\": \"Verified output ready\", \"elapsed\": 1.0537408180025523}\n{\"stage\": \"leveling\", \"status\": \"Completed\", \"signature\": \"69bd4515f973fac6b34774ea150e5f2b86fd45bf2a389227e8e0741d2f28a569\", \"seconds\": 1.2650368499962497}\n"
+  },
+  "Automatic Selection": {
+    "exit_code": 0,
+    "stdout": "{\"status\": \"Completed\"}\n",
+    "stderr": "{\"stage\": \"leveling\", \"status\": \"Outdated\"}\n{\"stage\": \"leveling\", \"status\": \"Running\", \"signature\": \"d097a7583fef3250cabc88cdfd95686997ece877fc743b814f782536d439a50f\", \"owner_pid\": 369383}\n{\"progress\": 0.02, \"message\": \"Measuring edited input\", \"elapsed\": 0.32471141400310444}\n{\"progress\": 0.2, \"message\": \"Measuring and leveling spoken phrases\", \"elapsed\": 0.5508832330015139}\n{\"progress\": 0.8, \"message\": \"Independent final measurements\", \"elapsed\": 0.635902010006248}\n{\"progress\": 1, \"message\": \"Verified output ready\", \"elapsed\": 1.0284394990012515}\n{\"progress\": 0.02, \"message\": \"Measuring edited input\", \"elapsed\": 0.2969506020017434}\n{\"progress\": 0.8, \"message\": \"Independent final measurements\", \"elapsed\": 0.532696283000405}\n{\"progress\": 1, \"message\": \"Verified output ready\", \"elapsed\": 0.9214126209990354}\n{\"stage\": \"leveling\", \"status\": \"Completed\", \"signature\": \"d097a7583fef3250cabc88cdfd95686997ece877fc743b814f782536d439a50f\", \"seconds\": 2.108745703997556}\n"
+  },
+  "corrupt_input": {
+    "exit_code": 1,
+    "result": "{\"status\": \"Failed\", \"error\": \"Command '['ffprobe', '-v', 'error', '-select_streams', 'a:0', '-show_entries', 'stream=sample_rate,channels,duration:format=duration', '-of', 'json', '/tmp/tmpo3a8qe_a/corrupt.wav']' returned non-zero exit status 1.\"}\n"
+  },
+  "missing_model": {
+    "exit_code": 1,
+    "result": "{\"error\": \"Missing transcription model; Install / Verify Model first.\"}\n",
+    "existing_models_untouched": true
+  },
+  "upstream_unchanged": true
+}

@@ -1,0 +1,470 @@
+{
+  "version": 1,
+  "engine_version": "1.0",
+  "source": {
+    "id": "dccc4add77e105f066188e5af8bc1e4bfaaf850f268ab61af608676a7ef79a27",
+    "path": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav",
+    "duration": 15.0,
+    "sample_rate": 24000,
+    "channels": 1,
+    "stat": [
+      720044,
+      1796261098293183806,
+      73617886
+    ]
+  },
+  "settings": {
+    "crossfade_ms": 10,
+    "fade_in_ms": 3,
+    "fade_out_ms": 3,
+    "gain_transition_ms": 5,
+    "speech_margin_ms": 30,
+    "zero_crossing": false,
+    "curve": "linear",
+    "preset": "Standard"
+  },
+  "rows": [
+    {
+      "event": {
+        "source_id": "dccc4add77e105f066188e5af8bc1e4bfaaf850f268ab61af608676a7ef79a27",
+        "category": "Between sentences",
+        "start": 0.824,
+        "end": 1.46,
+        "score": null,
+        "model": "Silero VAD",
+        "model_version": "6.2",
+        "method": "vad+transcript+energy+upstream",
+        "action": "Shorten Pause",
+        "gain_db": -12.0,
+        "enabled": false,
+        "manually_modified": false,
+        "speech_overlap": false,
+        "requires_review": true,
+        "id": "57ffa0fcfb8e85fa8d853a3aa87da3b4",
+        "stage": "pauses",
+        "text": "",
+        "word_ids": [],
+        "review_status": "pending",
+        "conflicts": [],
+        "original_duration": 0.636,
+        "target_duration": 0.636,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {
+          "status": "Review",
+          "transcript": true,
+          "energy_or_sound": false,
+          "dependency_signature": "3038a31ba6581afa151484f7abd89327ea6969c6872414f563f5270664bfb4bd",
+          "effective_duration": 0.636
+        },
+        "dependencies": []
+      },
+      "start": 19776,
+      "end": 35040,
+      "included": false
+    },
+    {
+      "event": {
+        "source_id": "dccc4add77e105f066188e5af8bc1e4bfaaf850f268ab61af608676a7ef79a27",
+        "category": "Context-dependent words",
+        "start": 2.2,
+        "end": 2.48,
+        "score": 0.9982200860977173,
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "model_version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "method": "verbatim-token-sequence",
+        "action": "Remove",
+        "gain_db": -12.0,
+        "enabled": false,
+        "manually_modified": false,
+        "speech_overlap": false,
+        "requires_review": true,
+        "id": "7c62bd12-70e1-4960-92eb-b12aefc2f37b",
+        "stage": "fillers",
+        "text": "really",
+        "word_ids": [
+          "548e7185-bb23-4fef-9412-871010684a00"
+        ],
+        "review_status": "pending",
+        "conflicts": [],
+        "original_duration": null,
+        "target_duration": null,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {},
+        "dependencies": []
+      },
+      "start": 52800,
+      "end": 59520,
+      "included": false
+    },
+    {
+      "event": {
+        "source_id": "dccc4add77e105f066188e5af8bc1e4bfaaf850f268ab61af608676a7ef79a27",
+        "category": "Context-dependent words",
+        "start": 2.74,
+        "end": 2.96,
+        "score": 0.999435544013977,
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "model_version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "method": "verbatim-token-sequence",
+        "action": "Remove",
+        "gain_db": -12.0,
+        "enabled": false,
+        "manually_modified": false,
+        "speech_overlap": false,
+        "requires_review": true,
+        "id": "ea367d3f-e3be-4f2f-8cf6-a9b1d95340b5",
+        "stage": "fillers",
+        "text": "right",
+        "word_ids": [
+          "306f480b-4b0f-4421-ad06-c9c8ae6b33e5"
+        ],
+        "review_status": "pending",
+        "conflicts": [],
+        "original_duration": null,
+        "target_duration": null,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {},
+        "dependencies": []
+      },
+      "start": 65760,
+      "end": 71040,
+      "included": false
+    },
+    {
+      "event": {
+        "source_id": "dccc4add77e105f066188e5af8bc1e4bfaaf850f268ab61af608676a7ef79a27",
+        "category": "Between sentences",
+        "start": 3.48,
+        "end": 4.0,
+        "score": null,
+        "model": "Silero VAD",
+        "model_version": "6.2",
+        "method": "vad+transcript+energy+upstream",
+        "action": "Shorten Pause",
+        "gain_db": -12.0,
+        "enabled": false,
+        "manually_modified": false,
+        "speech_overlap": false,
+        "requires_review": true,
+        "id": "f4d2a72d42f37e009156247493b06e63",
+        "stage": "pauses",
+        "text": "",
+        "word_ids": [],
+        "review_status": "pending",
+        "conflicts": [],
+        "original_duration": 0.52,
+        "target_duration": 0.52,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {
+          "status": "Review",
+          "transcript": true,
+          "energy_or_sound": false,
+          "dependency_signature": "3038a31ba6581afa151484f7abd89327ea6969c6872414f563f5270664bfb4bd",
+          "effective_duration": 0.52
+        },
+        "dependencies": []
+      },
+      "start": 83520,
+      "end": 96000,
+      "included": false
+    },
+    {
+      "event": {
+        "source_id": "dccc4add77e105f066188e5af8bc1e4bfaaf850f268ab61af608676a7ef79a27",
+        "category": "Between sentences",
+        "start": 7.032,
+        "end": 7.38,
+        "score": null,
+        "model": "Silero VAD",
+        "model_version": "6.2",
+        "method": "vad+transcript+energy+upstream",
+        "action": "Shorten Pause",
+        "gain_db": -12.0,
+        "enabled": false,
+        "manually_modified": false,
+        "speech_overlap": false,
+        "requires_review": true,
+        "id": "7ab4b519546ceb771ccfaa97edc1f01b",
+        "stage": "pauses",
+        "text": "",
+        "word_ids": [],
+        "review_status": "pending",
+        "conflicts": [],
+        "original_duration": 0.34799999999999986,
+        "target_duration": 0.348,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {
+          "status": "Review",
+          "transcript": true,
+          "energy_or_sound": false,
+          "dependency_signature": "3038a31ba6581afa151484f7abd89327ea6969c6872414f563f5270664bfb4bd",
+          "effective_duration": 0.34799999999999986
+        },
+        "dependencies": []
+      },
+      "start": 168768,
+      "end": 177120,
+      "included": false
+    },
+    {
+      "event": {
+        "source_id": "dccc4add77e105f066188e5af8bc1e4bfaaf850f268ab61af608676a7ef79a27",
+        "category": "Vocal fillers",
+        "start": 7.5,
+        "end": 7.84,
+        "score": 0.7877089977264404,
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "model_version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "method": "verbatim-token-sequence",
+        "action": "Remove",
+        "gain_db": -12.0,
+        "enabled": false,
+        "manually_modified": false,
+        "speech_overlap": true,
+        "requires_review": true,
+        "id": "81b2a94a-2fa0-4e73-8e0e-0ad5803d97cc",
+        "stage": "fillers",
+        "text": "[UM]",
+        "word_ids": [
+          "8c4cc4dc-afbe-4ebe-9ddc-64596a3a7708"
+        ],
+        "review_status": "pending",
+        "conflicts": [],
+        "original_duration": null,
+        "target_duration": null,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {},
+        "dependencies": []
+      },
+      "start": 180000,
+      "end": 188160,
+      "included": false
+    },
+    {
+      "event": {
+        "source_id": "dccc4add77e105f066188e5af8bc1e4bfaaf850f268ab61af608676a7ef79a27",
+        "category": "Vocal fillers",
+        "start": 8.36,
+        "end": 8.42,
+        "score": 0.8025790452957153,
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "model_version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "method": "verbatim-token-sequence",
+        "action": "Remove",
+        "gain_db": -12.0,
+        "enabled": false,
+        "manually_modified": false,
+        "speech_overlap": false,
+        "requires_review": true,
+        "id": "4f2d17ce-d3f1-4d63-be7d-440f34587cde",
+        "stage": "fillers",
+        "text": "[UM]",
+        "word_ids": [
+          "404d13fa-c91b-4a30-bf2b-3b18b47fc544"
+        ],
+        "review_status": "pending",
+        "conflicts": [],
+        "original_duration": null,
+        "target_duration": null,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {},
+        "dependencies": []
+      },
+      "start": 200640,
+      "end": 202080,
+      "included": false
+    },
+    {
+      "event": {
+        "source_id": "dccc4add77e105f066188e5af8bc1e4bfaaf850f268ab61af608676a7ef79a27",
+        "category": "Vocal fillers",
+        "start": 8.620000000000001,
+        "end": 8.82,
+        "score": 0.8101722598075867,
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "model_version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "method": "verbatim-token-sequence",
+        "action": "Remove",
+        "gain_db": -12.0,
+        "enabled": false,
+        "manually_modified": false,
+        "speech_overlap": false,
+        "requires_review": true,
+        "id": "65cd5438-1ce0-4cb7-8a83-bb10263b85f4",
+        "stage": "fillers",
+        "text": "[UM]",
+        "word_ids": [
+          "286fbda7-5bbb-4438-9d66-bbe0bd3b7860"
+        ],
+        "review_status": "pending",
+        "conflicts": [],
+        "original_duration": null,
+        "target_duration": null,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {},
+        "dependencies": []
+      },
+      "start": 206880,
+      "end": 211680,
+      "included": false
+    },
+    {
+      "event": {
+        "source_id": "dccc4add77e105f066188e5af8bc1e4bfaaf850f268ab61af608676a7ef79a27",
+        "category": "Vocal fillers",
+        "start": 9.24,
+        "end": 9.3,
+        "score": 0.6990451812744141,
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "model_version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "method": "verbatim-token-sequence",
+        "action": "Remove",
+        "gain_db": -12.0,
+        "enabled": false,
+        "manually_modified": false,
+        "speech_overlap": true,
+        "requires_review": true,
+        "id": "ae946dab-c42f-4f9f-be0f-09c386bd521e",
+        "stage": "fillers",
+        "text": "[UM]",
+        "word_ids": [
+          "9b697089-7e8a-4197-a97d-f82eb74ca515"
+        ],
+        "review_status": "pending",
+        "conflicts": [],
+        "original_duration": null,
+        "target_duration": null,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {},
+        "dependencies": []
+      },
+      "start": 221760,
+      "end": 223200,
+      "included": false
+    },
+    {
+      "event": {
+        "source_id": "dccc4add77e105f066188e5af8bc1e4bfaaf850f268ab61af608676a7ef79a27",
+        "category": "Vocal fillers",
+        "start": 9.56,
+        "end": 9.620000000000001,
+        "score": 0.5425831079483032,
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "model_version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "method": "verbatim-token-sequence",
+        "action": "Remove",
+        "gain_db": -12.0,
+        "enabled": false,
+        "manually_modified": false,
+        "speech_overlap": true,
+        "requires_review": true,
+        "id": "7fb5bc66-3cdf-444e-b933-c3be5043bfab",
+        "stage": "fillers",
+        "text": "[UM]",
+        "word_ids": [
+          "360503fd-c439-41aa-bb58-5080f25333e6"
+        ],
+        "review_status": "pending",
+        "conflicts": [],
+        "original_duration": null,
+        "target_duration": null,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {},
+        "dependencies": []
+      },
+      "start": 229440,
+      "end": 230880,
+      "included": false
+    },
+    {
+      "event": {
+        "source_id": "dccc4add77e105f066188e5af8bc1e4bfaaf850f268ab61af608676a7ef79a27",
+        "category": "Snorting",
+        "start": 12.440000000000001,
+        "end": 13.44,
+        "score": 0.3973696231842041,
+        "model": "YAMNet",
+        "model_version": "audioset-tflite-1",
+        "method": "overlapping-classification+energy",
+        "action": "Keep",
+        "gain_db": -12.0,
+        "enabled": false,
+        "manually_modified": false,
+        "speech_overlap": true,
+        "requires_review": true,
+        "id": "fdf1cba2-c03e-4848-b40b-c882887f16f0",
+        "stage": "unwanted",
+        "text": "",
+        "word_ids": [],
+        "review_status": "pending",
+        "conflicts": [],
+        "original_duration": null,
+        "target_duration": null,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {},
+        "dependencies": []
+      },
+      "start": 298560,
+      "end": 322560,
+      "included": false
+    }
+  ],
+  "operations": [],
+  "conflicts": [],
+  "removed": [],
+  "protected": [
+    [
+      0,
+      17616
+    ],
+    [
+      37200,
+      81360
+    ],
+    [
+      98160,
+      166608
+    ],
+    [
+      179280,
+      218832
+    ],
+    [
+      221040,
+      233424
+    ],
+    [
+      242736,
+      319920
+    ],
+    [
+      328080,
+      360000
+    ]
+  ],
+  "boundary_fades": [],
+  "segments": [
+    {
+      "source_start": 0,
+      "source_end": 360000,
+      "output_start": 0,
+      "output_end": 360000,
+      "crossfade": 0
+    }
+  ],
+  "source_samples": 360000,
+  "output_samples": 360000,
+  "valid": true,
+  "hash": "89ff820f797c118ebbb9bfb2a66df761fa6667e40c37e03d3f0e8e9341622980"
+}

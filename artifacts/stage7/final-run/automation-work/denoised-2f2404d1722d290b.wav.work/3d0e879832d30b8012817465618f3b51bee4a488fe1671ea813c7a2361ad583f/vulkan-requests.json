@@ -1,0 +1,12 @@
+[
+  {
+    "id": "000000",
+    "text": "Remove background noise",
+    "audio": "/home/cport/Git/Talk_Talk/artifacts/stage7/final-run/automation-work/denoised-2f2404d1722d290b.wav.work/3d0e879832d30b8012817465618f3b51bee4a488fe1671ea813c7a2361ad583f/vulkan-input/000000.wav",
+    "options": {
+      "seed": "42",
+      "reference_latents_f32": "/home/cport/Git/Talk_Talk/artifacts/stage7/final-run/automation-work/denoised-2f2404d1722d290b.wav.work/3d0e879832d30b8012817465618f3b51bee4a488fe1671ea813c7a2361ad583f/vulkan-input/000000.f32",
+      "target_noise_f32": "/home/cport/Git/Talk_Talk/artifacts/stage7/final-run/automation-work/denoised-2f2404d1722d290b.wav.work/3d0e879832d30b8012817465618f3b51bee4a488fe1671ea813c7a2361ad583f/vulkan-input/000000-target-noise.f32"
+    }
+  }
+]

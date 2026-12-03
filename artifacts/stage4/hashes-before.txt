@@ -1,0 +1,3 @@
+884f98d26e830f3bd6f68d0bfd62808397a10e9df8d025db4773592191cdfa98  artifacts/reference/input-15s.wav
+d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28  artifacts/stage3/auk-regression.wav
+6a6bab90881672de20b78cbf7c77fc04bd26ebc4bdf477e72b0747a7aa7ef017  artifacts/stage3/long-repeated-fixture.wav

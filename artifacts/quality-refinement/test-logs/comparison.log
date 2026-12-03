@@ -1,0 +1,21 @@
+short-regression Existing Dynamic Normalization
+short-regression Phrase-Aware Leveling
+short-regression Loudness Only
+short-regression No Leveling
+short-regression Phrase-Aware Natural Narration
+short-regression Phrase-Aware Balanced Narration
+short-regression Phrase-Aware Strong Leveling
+controlled-real-speech Existing Dynamic Normalization
+controlled-real-speech Phrase-Aware Leveling
+controlled-real-speech Loudness Only
+controlled-real-speech No Leveling
+controlled-real-speech Phrase-Aware Natural Narration
+controlled-real-speech Phrase-Aware Balanced Narration
+controlled-real-speech Phrase-Aware Strong Leveling
+natural-15s Existing Dynamic Normalization
+natural-15s Phrase-Aware Leveling
+natural-15s Loudness Only
+natural-15s No Leveling
+natural-15s Phrase-Aware Natural Narration
+natural-15s Phrase-Aware Balanced Narration
+natural-15s Phrase-Aware Strong Leveling

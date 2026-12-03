@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "source_id": "34e6ada13f5f78409cb852a092dc863ed705412922bebaa459b60a9024e21366",
+  "sample_rate": 24000,
+  "source_samples": 192000,
+  "output_samples": 192000,
+  "removed": [],
+  "segments": [
+    {
+      "source_start": 0,
+      "source_end": 192000,
+      "output_start": 0,
+      "output_end": 192000,
+      "crossfade": 0
+    }
+  ],
+  "junctions": [],
+  "events": [
+    {
+      "id": "0f54e43e-7066-4f1c-b0e4-831f4b0a0246",
+      "stage": "unwanted",
+      "source_start": 124800,
+      "source_end": 136800,
+      "output_intervals": [
+        [
+          124800,
+          136800
+        ]
+      ]
+    }
+  ]
+}

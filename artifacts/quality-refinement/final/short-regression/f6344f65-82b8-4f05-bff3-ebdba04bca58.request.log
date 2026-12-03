@@ -1,0 +1,7 @@
+{"progress": 0.02, "message": "Measuring edited input", "elapsed": 0.26250302200060105}
+{"progress": 0.15, "message": "Dynamic normalization and compression", "elapsed": 0.4383019420019991}
+{"progress": 0.35, "message": "Measuring post-compression loudness (pass 1)", "elapsed": 0.5996362590012723}
+{"progress": 0.5, "message": "Loudness pass 2", "elapsed": 0.8417869950026216}
+{"progress": 0.68, "message": "Applying bounded speech protection", "elapsed": 1.0032555730031163}
+{"progress": 0.8, "message": "Independent final measurements", "elapsed": 1.0434330240022973}
+{"progress": 1, "message": "Verified output ready", "elapsed": 1.357931352002197}

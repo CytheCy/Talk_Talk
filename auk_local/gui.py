@@ -128,7 +128,7 @@ class Window(FramelessWindow):
         self.input_metadata.setWordWrap(True)
         layout.addWidget(self.input_metadata)
 
-        editing = QGroupBox('Editing')
+        editing = QGroupBox('AuK AI')
         form = QFormLayout(editing)
         self.preset = QComboBox()
         self.preset.addItems(PRESETS)

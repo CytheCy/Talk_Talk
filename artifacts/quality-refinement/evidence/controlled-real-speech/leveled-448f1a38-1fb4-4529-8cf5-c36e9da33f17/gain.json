@@ -1,0 +1,14 @@
+{
+  "times": [
+    0.0,
+    47.52
+  ],
+  "gain_db": [
+    0,
+    0
+  ],
+  "protected": [],
+  "uniform_gain_headroom_db": 0,
+  "label": "Uniform loudness gain; speech protection and true peak take priority",
+  "final_correction_db": 0
+}

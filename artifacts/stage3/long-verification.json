@@ -1,0 +1,16 @@
+{
+  "metrics": {
+    "audio_seconds": 125.0,
+    "processing_seconds": 18.733751024999947,
+    "backend": "ct2",
+    "device": "cpu",
+    "quantization": "int8",
+    "peak_rss_mib": 948.71484375,
+    "real_time_factor": 0.14987000819999957
+  },
+  "words": 299,
+  "blocks": 2,
+  "valid_times": true,
+  "unique_ids": true,
+  "input_unchanged": true
+}

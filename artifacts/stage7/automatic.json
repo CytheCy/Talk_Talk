@@ -1,0 +1,55 @@
+{
+  "mode": "automatic",
+  "review_stops": [],
+  "uncertain": "preserve",
+  "approve_vocal_fillers": true,
+  "approve_sounds": false,
+  "approve_pauses": true,
+  "confirm_quality": true,
+  "output_dir": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/exports",
+  "filename": "real-speech",
+  "export_settings": [
+    {
+      "format": "wav",
+      "codec": "pcm_s24le",
+      "sample_rate": 0,
+      "channels": 0,
+      "bit_depth": 24,
+      "bitrate": 192,
+      "mode": "cbr",
+      "quality": 3,
+      "compression": 5,
+      "true_peak": -1.5,
+      "corrective_peak": false,
+      "metadata": null,
+      "artwork": ""
+    },
+    {
+      "format": "mp3",
+      "codec": "libmp3lame",
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 24,
+      "bitrate": 128,
+      "mode": "cbr",
+      "quality": 3,
+      "compression": 5,
+      "true_peak": -1.5,
+      "corrective_peak": false,
+      "metadata": null,
+      "artwork": ""
+    }
+  ],
+  "companions": [
+    "txt",
+    "srt",
+    "vtt",
+    "words.json",
+    "original.json",
+    "timeline.json",
+    "edits.json",
+    "measurements.json",
+    "report.md"
+  ],
+  "collision": "rename"
+}

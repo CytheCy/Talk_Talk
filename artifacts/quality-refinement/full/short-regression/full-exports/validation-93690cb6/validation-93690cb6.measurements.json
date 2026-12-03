@@ -1,0 +1,1492 @@
+{
+  "version": 1,
+  "settings": {
+    "preset": "Balanced Narration",
+    "method": "Existing Dynamic Normalization",
+    "target_speech_db": -20,
+    "phrase_amplification_db": 9,
+    "phrase_attenuation_db": 12,
+    "minimum_phrase_seconds": 0.4,
+    "transition_seconds": 0.2,
+    "natural_emphasis": 0.35,
+    "authorized_methods": [],
+    "dynamic": true,
+    "leveling_strength": 0.7,
+    "frame_ms": 250,
+    "smoothing": 15,
+    "max_gain_db": 12,
+    "rms_db": -16.5,
+    "threshold_db": -40,
+    "headroom_db": -1,
+    "coupling": true,
+    "compression": true,
+    "compressor_db": -18,
+    "ratio": 3,
+    "attack_ms": 15,
+    "release_ms": 200,
+    "knee_db": 9,
+    "makeup_db": 0,
+    "detection": "rms",
+    "loudness": true,
+    "target_lufs": -19,
+    "true_peak": -1.5,
+    "lra": 11,
+    "policy": "linear",
+    "protect_non_speech": true,
+    "protect_reduced": true,
+    "speech_gain_db": 12,
+    "noise_gain_db": 0,
+    "activity_threshold": 0.5,
+    "boundary_ms": 150,
+    "pcm": "FLOAT",
+    "fallback": "retain-edited"
+  },
+  "before": {
+    "duration": 4.642,
+    "sample_count": 111408,
+    "sample_rate": 24000,
+    "channels": 1,
+    "integrated_lufs": -27.7,
+    "true_peak_db": -9.8,
+    "lra": 2.1,
+    "sample_peak_db": -9.841479936403111,
+    "rms_db": -28.49424052705148,
+    "clipped_samples": 0,
+    "speech_p10_db": -32.33288116360106,
+    "speech_p90_db": -26.849093624547816,
+    "speech_variation_db": 5.4837875390532425,
+    "speech_windows": [
+      [
+        0.0,
+        0.4,
+        -69.46219349991246,
+        false
+      ],
+      [
+        0.4,
+        0.8,
+        -23.338299216969407,
+        false
+      ],
+      [
+        0.8,
+        1.2,
+        -29.551048063424762,
+        true
+      ],
+      [
+        1.2,
+        1.6,
+        -27.8371944616555,
+        true
+      ],
+      [
+        1.6,
+        2.0,
+        -24.54352500462989,
+        true
+      ],
+      [
+        2.0,
+        2.4,
+        -28.521778998303237,
+        true
+      ],
+      [
+        2.4,
+        2.8,
+        -28.668964736179937,
+        true
+      ],
+      [
+        2.8,
+        3.2,
+        -33.01993133843347,
+        true
+      ],
+      [
+        3.2,
+        3.6,
+        -32.03843108867288,
+        true
+      ],
+      [
+        3.6,
+        4.0,
+        -27.89923077102438,
+        true
+      ],
+      [
+        4.0,
+        4.4,
+        -66.97338135440712,
+        false
+      ],
+      [
+        4.4,
+        4.642,
+        -69.85814771812355,
+        false
+      ]
+    ],
+    "loudness_timeline": [
+      [
+        0.0999583,
+        null,
+        null
+      ],
+      [
+        0.199958,
+        null,
+        null
+      ],
+      [
+        0.299958,
+        null,
+        null
+      ],
+      [
+        0.399958,
+        null,
+        null
+      ],
+      [
+        0.499958,
+        null,
+        null
+      ],
+      [
+        0.599958,
+        null,
+        null
+      ],
+      [
+        0.699958,
+        -29.7,
+        null
+      ],
+      [
+        0.799958,
+        -23.3,
+        null
+      ],
+      [
+        0.899958,
+        -23.2,
+        null
+      ],
+      [
+        0.999958,
+        -22.9,
+        null
+      ],
+      [
+        1.099958,
+        -23.6,
+        null
+      ],
+      [
+        1.199958,
+        -29.7,
+        null
+      ],
+      [
+        1.299958,
+        -28.8,
+        null
+      ],
+      [
+        1.399958,
+        -29.6,
+        null
+      ],
+      [
+        1.499958,
+        -28.3,
+        null
+      ],
+      [
+        1.599958,
+        -28.3,
+        null
+      ],
+      [
+        1.699958,
+        -27.9,
+        null
+      ],
+      [
+        1.799958,
+        -27.1,
+        null
+      ],
+      [
+        1.899958,
+        -25.8,
+        null
+      ],
+      [
+        1.999958,
+        -24.9,
+        null
+      ],
+      [
+        2.099958,
+        -25.3,
+        null
+      ],
+      [
+        2.199958,
+        -24.8,
+        null
+      ],
+      [
+        2.299958,
+        -26.6,
+        null
+      ],
+      [
+        2.399958,
+        -29.0,
+        null
+      ],
+      [
+        2.499958,
+        -28.8,
+        null
+      ],
+      [
+        2.599958,
+        -32.1,
+        null
+      ],
+      [
+        2.699958,
+        -30.9,
+        null
+      ],
+      [
+        2.799958,
+        -29.1,
+        null
+      ],
+      [
+        2.899958,
+        -30.5,
+        null
+      ],
+      [
+        2.999958,
+        -30.7,
+        null
+      ],
+      [
+        3.099958,
+        -31.4,
+        -27.6
+      ],
+      [
+        3.199958,
+        -33.6,
+        -27.5
+      ],
+      [
+        3.299958,
+        -32.3,
+        -27.4
+      ],
+      [
+        3.399958,
+        -32.9,
+        -27.4
+      ],
+      [
+        3.499958,
+        -33.0,
+        -27.4
+      ],
+      [
+        3.599958,
+        -32.7,
+        -27.3
+      ],
+      [
+        3.699958,
+        -34.2,
+        -27.7
+      ],
+      [
+        3.799958,
+        -28.7,
+        -28.7
+      ],
+      [
+        3.899958,
+        -28.0,
+        -28.6
+      ],
+      [
+        3.999958,
+        -28.5,
+        -28.7
+      ],
+      [
+        4.099958,
+        -28.5,
+        -28.8
+      ],
+      [
+        4.199958,
+        -33.8,
+        -28.9
+      ],
+      [
+        4.299958,
+        -47.9,
+        -29.1
+      ],
+      [
+        4.399958,
+        null,
+        -29.2
+      ],
+      [
+        4.499958,
+        null,
+        -29.5
+      ],
+      [
+        4.599958,
+        null,
+        -29.7
+      ]
+    ],
+    "speech_window_seconds": 0.4,
+    "speech_loudness_p10_lufs": -32.98,
+    "speech_loudness_p90_lufs": -24.98,
+    "speech_loudness_variation_lu": 7.9999999999999964,
+    "speech_window_variation_db": 5.4837875390532425,
+    "speech_phrases": [
+      [
+        0.704,
+        4.02,
+        -27.833858252105074
+      ]
+    ],
+    "phrase_momentary_loudness": [
+      {
+        "start": 0.704,
+        "end": 4.02,
+        "median_momentary_lufs": -29.0,
+        "method": "Median EBU R128 momentary LUFS; requires complete 400 ms speech windows"
+      }
+    ],
+    "speech_phrase_p10_db": -27.833858252105074,
+    "speech_phrase_p90_db": -27.833858252105074,
+    "speech_variation_method": "400 ms speech-active RMS windows"
+  },
+  "after": {
+    "duration": 4.642,
+    "sample_count": 111408,
+    "sample_rate": 24000,
+    "channels": 1,
+    "integrated_lufs": -27.7,
+    "true_peak_db": -9.8,
+    "lra": 2.1,
+    "sample_peak_db": -9.841479936403111,
+    "rms_db": -28.49424052705148,
+    "clipped_samples": 0,
+    "speech_p10_db": -32.33288116360106,
+    "speech_p90_db": -26.849093624547816,
+    "speech_variation_db": 5.4837875390532425,
+    "speech_windows": [
+      [
+        0.0,
+        0.4,
+        -69.46219349991246,
+        false
+      ],
+      [
+        0.4,
+        0.8,
+        -23.338299216969407,
+        false
+      ],
+      [
+        0.8,
+        1.2,
+        -29.551048063424762,
+        true
+      ],
+      [
+        1.2,
+        1.6,
+        -27.8371944616555,
+        true
+      ],
+      [
+        1.6,
+        2.0,
+        -24.54352500462989,
+        true
+      ],
+      [
+        2.0,
+        2.4,
+        -28.521778998303237,
+        true
+      ],
+      [
+        2.4,
+        2.8,
+        -28.668964736179937,
+        true
+      ],
+      [
+        2.8,
+        3.2,
+        -33.01993133843347,
+        true
+      ],
+      [
+        3.2,
+        3.6,
+        -32.03843108867288,
+        true
+      ],
+      [
+        3.6,
+        4.0,
+        -27.89923077102438,
+        true
+      ],
+      [
+        4.0,
+        4.4,
+        -66.97338135440712,
+        false
+      ],
+      [
+        4.4,
+        4.642,
+        -69.85814771812355,
+        false
+      ]
+    ],
+    "loudness_timeline": [
+      [
+        0.0999583,
+        null,
+        null
+      ],
+      [
+        0.199958,
+        null,
+        null
+      ],
+      [
+        0.299958,
+        null,
+        null
+      ],
+      [
+        0.399958,
+        null,
+        null
+      ],
+      [
+        0.499958,
+        null,
+        null
+      ],
+      [
+        0.599958,
+        null,
+        null
+      ],
+      [
+        0.699958,
+        -29.7,
+        null
+      ],
+      [
+        0.799958,
+        -23.3,
+        null
+      ],
+      [
+        0.899958,
+        -23.2,
+        null
+      ],
+      [
+        0.999958,
+        -22.9,
+        null
+      ],
+      [
+        1.099958,
+        -23.6,
+        null
+      ],
+      [
+        1.199958,
+        -29.7,
+        null
+      ],
+      [
+        1.299958,
+        -28.8,
+        null
+      ],
+      [
+        1.399958,
+        -29.6,
+        null
+      ],
+      [
+        1.499958,
+        -28.3,
+        null
+      ],
+      [
+        1.599958,
+        -28.3,
+        null
+      ],
+      [
+        1.699958,
+        -27.9,
+        null
+      ],
+      [
+        1.799958,
+        -27.1,
+        null
+      ],
+      [
+        1.899958,
+        -25.8,
+        null
+      ],
+      [
+        1.999958,
+        -24.9,
+        null
+      ],
+      [
+        2.099958,
+        -25.3,
+        null
+      ],
+      [
+        2.199958,
+        -24.8,
+        null
+      ],
+      [
+        2.299958,
+        -26.6,
+        null
+      ],
+      [
+        2.399958,
+        -29.0,
+        null
+      ],
+      [
+        2.499958,
+        -28.8,
+        null
+      ],
+      [
+        2.599958,
+        -32.1,
+        null
+      ],
+      [
+        2.699958,
+        -30.9,
+        null
+      ],
+      [
+        2.799958,
+        -29.1,
+        null
+      ],
+      [
+        2.899958,
+        -30.5,
+        null
+      ],
+      [
+        2.999958,
+        -30.7,
+        null
+      ],
+      [
+        3.099958,
+        -31.4,
+        -27.6
+      ],
+      [
+        3.199958,
+        -33.6,
+        -27.5
+      ],
+      [
+        3.299958,
+        -32.3,
+        -27.4
+      ],
+      [
+        3.399958,
+        -32.9,
+        -27.4
+      ],
+      [
+        3.499958,
+        -33.0,
+        -27.4
+      ],
+      [
+        3.599958,
+        -32.7,
+        -27.3
+      ],
+      [
+        3.699958,
+        -34.2,
+        -27.7
+      ],
+      [
+        3.799958,
+        -28.7,
+        -28.7
+      ],
+      [
+        3.899958,
+        -28.0,
+        -28.6
+      ],
+      [
+        3.999958,
+        -28.5,
+        -28.7
+      ],
+      [
+        4.099958,
+        -28.5,
+        -28.8
+      ],
+      [
+        4.199958,
+        -33.8,
+        -28.9
+      ],
+      [
+        4.299958,
+        -47.9,
+        -29.1
+      ],
+      [
+        4.399958,
+        null,
+        -29.2
+      ],
+      [
+        4.499958,
+        null,
+        -29.5
+      ],
+      [
+        4.599958,
+        null,
+        -29.7
+      ]
+    ],
+    "speech_window_seconds": 0.4,
+    "speech_loudness_p10_lufs": -32.98,
+    "speech_loudness_p90_lufs": -24.98,
+    "speech_loudness_variation_lu": 7.9999999999999964,
+    "speech_window_variation_db": 5.4837875390532425,
+    "speech_phrases": [
+      [
+        0.704,
+        4.02,
+        -27.833858252105074
+      ]
+    ],
+    "phrase_momentary_loudness": [
+      {
+        "start": 0.704,
+        "end": 4.02,
+        "median_momentary_lufs": -29.0,
+        "method": "Median EBU R128 momentary LUFS; requires complete 400 ms speech windows"
+      }
+    ],
+    "speech_phrase_p10_db": -27.833858252105074,
+    "speech_phrase_p90_db": -27.833858252105074,
+    "speech_variation_method": "400 ms speech-active RMS windows"
+  },
+  "encoded": [
+    {
+      "path": "validation-93690cb6.wav",
+      "settings": {
+        "format": "wav",
+        "codec": "pcm_s24le",
+        "sample_rate": 0,
+        "channels": 0,
+        "bit_depth": 24,
+        "bitrate": 192,
+        "mode": "cbr",
+        "quality": 3,
+        "compression": 5,
+        "true_peak": -1.5,
+        "corrective_peak": false,
+        "metadata": null,
+        "artwork": ""
+      },
+      "validation": {
+        "version": 1,
+        "status": "Passed",
+        "failures": [],
+        "warnings": [],
+        "measurements": {
+          "duration": 4.642,
+          "sample_count": 111408,
+          "sample_rate": 24000,
+          "channels": 1,
+          "integrated_lufs": -27.7,
+          "true_peak_db": -9.8,
+          "lra": 2.1,
+          "sample_peak_db": -9.841479936403111,
+          "rms_db": -28.494240484708428,
+          "clipped_samples": 0,
+          "speech_p10_db": -32.332880835674594,
+          "speech_p90_db": -26.849093560901498,
+          "speech_variation_db": 5.483787274773096,
+          "speech_windows": [
+            [
+              0.0,
+              0.4,
+              -69.46235536050185,
+              false
+            ],
+            [
+              0.4,
+              0.8,
+              -23.338299245099336,
+              false
+            ],
+            [
+              0.8,
+              1.2,
+              -29.55104777321068,
+              true
+            ],
+            [
+              1.2,
+              1.6,
+              -27.837194371230186,
+              true
+            ],
+            [
+              1.6,
+              2.0,
+              -24.543525003467884,
+              true
+            ],
+            [
+              2.0,
+              2.4,
+              -28.521779062444736,
+              true
+            ],
+            [
+              2.4,
+              2.8,
+              -28.66896478771482,
+              true
+            ],
+            [
+              2.8,
+              3.2,
+              -33.019930390544474,
+              true
+            ],
+            [
+              3.2,
+              3.6,
+              -32.03843102644465,
+              true
+            ],
+            [
+              3.6,
+              4.0,
+              -27.899230740226734,
+              true
+            ],
+            [
+              4.0,
+              4.4,
+              -66.97347581396046,
+              false
+            ],
+            [
+              4.4,
+              4.642,
+              -69.85836471046079,
+              false
+            ]
+          ],
+          "loudness_timeline": [
+            [
+              0.0999583,
+              null,
+              null
+            ],
+            [
+              0.199958,
+              null,
+              null
+            ],
+            [
+              0.299958,
+              null,
+              null
+            ],
+            [
+              0.399958,
+              null,
+              null
+            ],
+            [
+              0.499958,
+              null,
+              null
+            ],
+            [
+              0.599958,
+              null,
+              null
+            ],
+            [
+              0.699958,
+              -29.7,
+              null
+            ],
+            [
+              0.799958,
+              -23.3,
+              null
+            ],
+            [
+              0.899958,
+              -23.2,
+              null
+            ],
+            [
+              0.999958,
+              -22.9,
+              null
+            ],
+            [
+              1.099958,
+              -23.6,
+              null
+            ],
+            [
+              1.199958,
+              -29.7,
+              null
+            ],
+            [
+              1.299958,
+              -28.8,
+              null
+            ],
+            [
+              1.399958,
+              -29.6,
+              null
+            ],
+            [
+              1.499958,
+              -28.3,
+              null
+            ],
+            [
+              1.599958,
+              -28.3,
+              null
+            ],
+            [
+              1.699958,
+              -27.9,
+              null
+            ],
+            [
+              1.799958,
+              -27.1,
+              null
+            ],
+            [
+              1.899958,
+              -25.8,
+              null
+            ],
+            [
+              1.999958,
+              -24.9,
+              null
+            ],
+            [
+              2.099958,
+              -25.3,
+              null
+            ],
+            [
+              2.199958,
+              -24.8,
+              null
+            ],
+            [
+              2.299958,
+              -26.6,
+              null
+            ],
+            [
+              2.399958,
+              -29.0,
+              null
+            ],
+            [
+              2.499958,
+              -28.8,
+              null
+            ],
+            [
+              2.599958,
+              -32.1,
+              null
+            ],
+            [
+              2.699958,
+              -30.9,
+              null
+            ],
+            [
+              2.799958,
+              -29.1,
+              null
+            ],
+            [
+              2.899958,
+              -30.5,
+              null
+            ],
+            [
+              2.999958,
+              -30.7,
+              null
+            ],
+            [
+              3.099958,
+              -31.4,
+              -27.6
+            ],
+            [
+              3.199958,
+              -33.6,
+              -27.5
+            ],
+            [
+              3.299958,
+              -32.3,
+              -27.4
+            ],
+            [
+              3.399958,
+              -32.9,
+              -27.4
+            ],
+            [
+              3.499958,
+              -33.0,
+              -27.4
+            ],
+            [
+              3.599958,
+              -32.7,
+              -27.3
+            ],
+            [
+              3.699958,
+              -34.2,
+              -27.7
+            ],
+            [
+              3.799958,
+              -28.7,
+              -28.7
+            ],
+            [
+              3.899958,
+              -28.0,
+              -28.6
+            ],
+            [
+              3.999958,
+              -28.5,
+              -28.7
+            ],
+            [
+              4.099958,
+              -28.5,
+              -28.8
+            ],
+            [
+              4.199958,
+              -33.8,
+              -28.9
+            ],
+            [
+              4.299958,
+              -47.9,
+              -29.1
+            ],
+            [
+              4.399958,
+              null,
+              -29.2
+            ],
+            [
+              4.499958,
+              null,
+              -29.5
+            ],
+            [
+              4.599958,
+              null,
+              -29.7
+            ]
+          ],
+          "speech_window_seconds": 0.4,
+          "speech_loudness_p10_lufs": -32.98,
+          "speech_loudness_p90_lufs": -24.98,
+          "speech_loudness_variation_lu": 7.9999999999999964,
+          "speech_window_variation_db": 5.483787274773096,
+          "speech_phrases": [
+            [
+              0.704,
+              4.032,
+              -27.84984991021406
+            ]
+          ],
+          "phrase_momentary_loudness": [
+            {
+              "start": 0.704,
+              "end": 4.032,
+              "median_momentary_lufs": -29.0,
+              "method": "Median EBU R128 momentary LUFS; requires complete 400 ms speech windows"
+            }
+          ],
+          "speech_phrase_p10_db": -27.84984991021406,
+          "speech_phrase_p90_db": -27.84984991021406,
+          "speech_variation_method": "400 ms speech-active RMS windows"
+        },
+        "codec": "pcm_s24le",
+        "bytes": 334362,
+        "sha256": "86fcc5bb9ce0f60d5c1c28e47a2e1064788908ab1425d51c56390b7337a36ce7",
+        "duration_delta_seconds": 0.0,
+        "timing_tolerance_seconds": 4.1666666666666665e-05,
+        "metadata": {
+          "encoder": "Lavf62.12.103"
+        },
+        "container_duration": "4.642000",
+        "timing_reference": "decoded playback; WAV authoritative"
+      }
+    },
+    {
+      "path": "validation-93690cb6.mp3",
+      "settings": {
+        "format": "mp3",
+        "codec": "libmp3lame",
+        "sample_rate": 48000,
+        "channels": 1,
+        "bit_depth": 24,
+        "bitrate": 128,
+        "mode": "cbr",
+        "quality": 3,
+        "compression": 5,
+        "true_peak": -1.5,
+        "corrective_peak": false,
+        "metadata": null,
+        "artwork": ""
+      },
+      "validation": {
+        "version": 1,
+        "status": "Passed with warnings",
+        "failures": [],
+        "warnings": [
+          "Lossy timing depends on player support for encoder delay/padding; lossless WAV is authoritative"
+        ],
+        "measurements": {
+          "duration": 4.642,
+          "sample_count": 222816,
+          "sample_rate": 48000,
+          "channels": 1,
+          "integrated_lufs": -28.2,
+          "true_peak_db": -10.3,
+          "lra": 2.1,
+          "sample_peak_db": -10.286774652294513,
+          "rms_db": -28.939842499215377,
+          "clipped_samples": 0,
+          "speech_p10_db": -32.77890235730425,
+          "speech_p90_db": -27.294802223653065,
+          "speech_variation_db": 5.484100133651182,
+          "speech_windows": [
+            [
+              0.0,
+              0.4,
+              -69.90519833546,
+              false
+            ],
+            [
+              0.4,
+              0.8,
+              -23.783178898969602,
+              false
+            ],
+            [
+              0.8,
+              1.2,
+              -29.9987774601588,
+              true
+            ],
+            [
+              1.2,
+              1.6,
+              -28.282836563739806,
+              true
+            ],
+            [
+              1.6,
+              2.0,
+              -24.989388763450663,
+              true
+            ],
+            [
+              2.0,
+              2.4,
+              -28.966992222334916,
+              true
+            ],
+            [
+              2.4,
+              2.8,
+              -29.115147943508475,
+              true
+            ],
+            [
+              2.8,
+              3.2,
+              -33.4654463149801,
+              true
+            ],
+            [
+              3.2,
+              3.6,
+              -32.48466923258603,
+              true
+            ],
+            [
+              3.6,
+              4.0,
+              -28.34446740639826,
+              true
+            ],
+            [
+              4.0,
+              4.4,
+              -67.4188042561176,
+              false
+            ],
+            [
+              4.4,
+              4.642,
+              -70.30676924291386,
+              false
+            ]
+          ],
+          "loudness_timeline": [
+            [
+              0.0999792,
+              null,
+              null
+            ],
+            [
+              0.199979,
+              null,
+              null
+            ],
+            [
+              0.299979,
+              null,
+              null
+            ],
+            [
+              0.399979,
+              null,
+              null
+            ],
+            [
+              0.499979,
+              null,
+              null
+            ],
+            [
+              0.599979,
+              null,
+              null
+            ],
+            [
+              0.699979,
+              -30.2,
+              null
+            ],
+            [
+              0.799979,
+              -23.8,
+              null
+            ],
+            [
+              0.899979,
+              -23.7,
+              null
+            ],
+            [
+              0.999979,
+              -23.3,
+              null
+            ],
+            [
+              1.099979,
+              -24.1,
+              null
+            ],
+            [
+              1.199979,
+              -30.2,
+              null
+            ],
+            [
+              1.299979,
+              -29.3,
+              null
+            ],
+            [
+              1.399979,
+              -30.1,
+              null
+            ],
+            [
+              1.499979,
+              -28.8,
+              null
+            ],
+            [
+              1.599979,
+              -28.8,
+              null
+            ],
+            [
+              1.699979,
+              -28.4,
+              null
+            ],
+            [
+              1.799979,
+              -27.6,
+              null
+            ],
+            [
+              1.899979,
+              -26.3,
+              null
+            ],
+            [
+              1.999979,
+              -25.4,
+              null
+            ],
+            [
+              2.099979,
+              -25.8,
+              null
+            ],
+            [
+              2.199979,
+              -25.3,
+              null
+            ],
+            [
+              2.299979,
+              -27.1,
+              null
+            ],
+            [
+              2.399979,
+              -29.5,
+              null
+            ],
+            [
+              2.499979,
+              -29.3,
+              null
+            ],
+            [
+              2.599979,
+              -32.6,
+              null
+            ],
+            [
+              2.699979,
+              -31.4,
+              null
+            ],
+            [
+              2.799979,
+              -29.6,
+              null
+            ],
+            [
+              2.899979,
+              -31.0,
+              null
+            ],
+            [
+              2.999979,
+              -31.2,
+              null
+            ],
+            [
+              3.099979,
+              -31.9,
+              -28.0
+            ],
+            [
+              3.199979,
+              -34.0,
+              -28.0
+            ],
+            [
+              3.299979,
+              -32.8,
+              -27.9
+            ],
+            [
+              3.399979,
+              -33.4,
+              -27.9
+            ],
+            [
+              3.499979,
+              -33.5,
+              -27.9
+            ],
+            [
+              3.599979,
+              -33.2,
+              -27.8
+            ],
+            [
+              3.699979,
+              -34.7,
+              -28.2
+            ],
+            [
+              3.799979,
+              -29.2,
+              -29.1
+            ],
+            [
+              3.899979,
+              -28.5,
+              -29.0
+            ],
+            [
+              3.999979,
+              -29.0,
+              -29.2
+            ],
+            [
+              4.099979,
+              -29.0,
+              -29.3
+            ],
+            [
+              4.199979,
+              -34.3,
+              -29.4
+            ],
+            [
+              4.299979,
+              -48.4,
+              -29.6
+            ],
+            [
+              4.399979,
+              null,
+              -29.7
+            ],
+            [
+              4.499979,
+              null,
+              -30.0
+            ],
+            [
+              4.599979,
+              null,
+              -30.2
+            ]
+          ],
+          "speech_window_seconds": 0.4,
+          "speech_loudness_p10_lufs": -33.48,
+          "speech_loudness_p90_lufs": -25.48,
+          "speech_loudness_variation_lu": 7.9999999999999964,
+          "speech_window_variation_db": 5.484100133651182,
+          "speech_phrases": [
+            [
+              0.704,
+              4.032,
+              -28.295701275672652
+            ]
+          ],
+          "phrase_momentary_loudness": [
+            {
+              "start": 0.704,
+              "end": 4.032,
+              "median_momentary_lufs": -29.5,
+              "method": "Median EBU R128 momentary LUFS; requires complete 400 ms speech windows"
+            }
+          ],
+          "speech_phrase_p10_db": -28.295701275672652,
+          "speech_phrase_p90_db": -28.295701275672652,
+          "speech_variation_method": "400 ms speech-active RMS windows"
+        },
+        "codec": "mp3",
+        "bytes": 75309,
+        "sha256": "69b087db25e13562a48fbd64ad7070364e0077ddfd50bedfab022fe6ede75ce2",
+        "duration_delta_seconds": 0.0,
+        "timing_tolerance_seconds": 0.12,
+        "metadata": {
+          "encoder": "Lavf62.12.103"
+        },
+        "container_duration": "4.642000",
+        "timing_reference": "decoded playback; WAV authoritative"
+      }
+    }
+  ]
+}

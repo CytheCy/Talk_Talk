@@ -1,0 +1,42 @@
+[
+  {
+    "id": "000000",
+    "text": "Remove background noise",
+    "audio": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-input/000000.wav",
+    "options": {
+      "seed": "42",
+      "reference_latents_f32": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-input/000000.f32",
+      "target_noise_f32": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-input/000000-target-noise.f32"
+    }
+  },
+  {
+    "id": "000001",
+    "text": "Remove background noise",
+    "audio": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-input/000001.wav",
+    "options": {
+      "seed": "43",
+      "reference_latents_f32": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-input/000001.f32",
+      "target_noise_f32": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-input/000001-target-noise.f32"
+    }
+  },
+  {
+    "id": "000002",
+    "text": "Remove background noise",
+    "audio": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-input/000002.wav",
+    "options": {
+      "seed": "44",
+      "reference_latents_f32": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-input/000002.f32",
+      "target_noise_f32": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-input/000002-target-noise.f32"
+    }
+  },
+  {
+    "id": "000003",
+    "text": "Remove background noise",
+    "audio": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-input/000003.wav",
+    "options": {
+      "seed": "45",
+      "reference_latents_f32": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-input/000003.f32",
+      "target_noise_f32": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-input/000003-target-noise.f32"
+    }
+  }
+]

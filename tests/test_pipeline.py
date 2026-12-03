@@ -30,7 +30,24 @@ class PipelineTests(unittest.TestCase):
         self.assertIsNone(self.pipeline.active)
         self.assertEqual(self.pipeline.data['events'],[])
         self.assertEqual(len(self.pipeline.data['originals']),2)
-        self.assertTrue(self.pipeline.data['history'])
+        self.assertNotIn('history', self.pipeline.data)
+
+    def test_processed_audio_keeps_only_current_input(self):
+        current = {**self.source, 'id': 'new-clean', 'path': '/new-clean.wav'}
+        self.pipeline.denoised(current)
+        restored = Pipeline(self.pipeline.path)
+        self.assertEqual(restored.active, current)
+        self.assertNotIn('history', restored.data)
+
+    def test_legacy_history_is_discarded_without_losing_current_input(self):
+        data = json.loads(self.pipeline.path.read_text())
+        data['history'] = [{**self.source, 'path': '/old-clean.wav'}]
+        self.pipeline.path.write_text(json.dumps(data))
+        restored = Pipeline(self.pipeline.path)
+        self.assertEqual(restored.active, self.pipeline.active)
+        self.assertNotIn('history', restored.data)
+        restored.save()
+        self.assertNotIn('history', json.loads(restored.path.read_text()))
 
     def test_stale_results_rejected(self):
         with self.assertRaises(ValueError):

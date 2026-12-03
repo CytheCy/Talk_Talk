@@ -15,7 +15,7 @@ class PauseTab(UnwantedTab):
 
     def __init__(self,pipeline,parent=None):
         super().__init__(pipeline,parent)
-        self.detection_group.hide();self.history.hide()
+        self.detection_group.hide()
         for b in self.findChildren(QPushButton):
             if b.text()=='Reopen Processed Audio…':b.hide()
             if b.text()=='Add Manual Detection':b.setText('Add Manual Pause')

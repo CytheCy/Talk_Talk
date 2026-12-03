@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "engine_version": "1.0",
+  "source": {
+    "id": "34e6ada13f5f78409cb852a092dc863ed705412922bebaa459b60a9024e21366",
+    "path": "/home/cport/Git/Talk_Talk/artifacts/stage5/synthetic-actions-source.wav",
+    "duration": 8.0,
+    "sample_rate": 24000,
+    "channels": 1,
+    "stat": [
+      768080,
+      1796256104351338860,
+      73612393
+    ]
+  },
+  "settings": {
+    "crossfade_ms": 10,
+    "fade_in_ms": 3,
+    "fade_out_ms": 3,
+    "gain_transition_ms": 5,
+    "speech_margin_ms": 30,
+    "zero_crossing": false,
+    "curve": "linear",
+    "preset": "Standard"
+  },
+  "rows": [
+    {
+      "event": {
+        "source_id": "34e6ada13f5f78409cb852a092dc863ed705412922bebaa459b60a9024e21366",
+        "category": "synthetic cough",
+        "start": 2,
+        "end": 2.2,
+        "score": null,
+        "model": "YAMNet",
+        "model_version": "audioset-tflite-1",
+        "method": "overlapping-classification+energy",
+        "action": "Remove",
+        "gain_db": -12.0,
+        "enabled": true,
+        "manually_modified": false,
+        "speech_overlap": false,
+        "requires_review": false,
+        "id": "9bdee668-73e1-4962-a4b8-0bdaac6a7428",
+        "stage": "unwanted",
+        "text": "",
+        "word_ids": [],
+        "review_status": "approved",
+        "conflicts": [],
+        "original_duration": null,
+        "target_duration": null,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {},
+        "dependencies": []
+      },
+      "start": 48000,
+      "end": 52800,
+      "included": true
+    }
+  ],
+  "operations": [
+    {
+      "action": "Remove",
+      "start": 48000,
+      "end": 52800,
+      "event_ids": [
+        "9bdee668-73e1-4962-a4b8-0bdaac6a7428"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "removed": [
+    [
+      48000,
+      52800
+    ]
+  ],
+  "protected": [],
+  "boundary_fades": [],
+  "segments": [
+    {
+      "source_start": 0,
+      "source_end": 48000,
+      "output_start": 0,
+      "output_end": 48000,
+      "crossfade": 0
+    },
+    {
+      "source_start": 52800,
+      "source_end": 192000,
+      "output_start": 47760,
+      "output_end": 186960,
+      "crossfade": 240
+    }
+  ],
+  "source_samples": 192000,
+  "output_samples": 186960,
+  "valid": true,
+  "hash": "61736b2a0731e2336018415d8abc305bccf45ac73a33e37063dda6e90de510d5"
+}

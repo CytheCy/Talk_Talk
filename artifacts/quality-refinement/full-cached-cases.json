@@ -1,0 +1,18 @@
+[
+  {
+    "name": "short-regression",
+    "description": "Fresh pipeline output; see full/comparison.json for inference timings.",
+    "original": "/home/cport/Git/Talk_Talk/artifacts/reference/input-5s.wav",
+    "denoised": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/short-regression/full-7b3a80f3-ff79-4cf2-8a55-9d0dad859939/automation-work/denoised-2f2404d1722d290b.wav",
+    "stage5_manifest": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/short-regression/full-7b3a80f3-ff79-4cf2-8a55-9d0dad859939/automation-work/edited/edited-11fe69e5-7e22-4060-875c-6de703d6a559/manifest.json",
+    "vad": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/short-regression/full-7b3a80f3-ff79-4cf2-8a55-9d0dad859939/cached-vad.json"
+  },
+  {
+    "name": "natural-15s",
+    "description": "Fresh pipeline output; see full/comparison.json for inference timings.",
+    "original": "/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav",
+    "denoised": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav",
+    "stage5_manifest": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/edited/edited-fa167264-1996-4060-9c7c-4933d29826cc/manifest.json",
+    "vad": "/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/cached-vad.json"
+  }
+]

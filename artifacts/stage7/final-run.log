@@ -1,0 +1,51 @@
+{"stage": "noise", "status": "Running", "signature": "81f026b093b5c70b2fdeda28dab1dd9b396ad1ce698623c6419c4442c3d8c0c9"}
+{"stage": "noise", "status": "Completed", "signature": "81f026b093b5c70b2fdeda28dab1dd9b396ad1ce698623c6419c4442c3d8c0c9", "seconds": 28.322676260999287}
+{"stage": "unwanted", "status": "Running", "signature": "e3002bd7c39fe5e0af1500f08f7e776a92c9011dbe15455d78b2436764b62ae1"}
+{"stage": "unwanted", "status": "Completed", "signature": "e3002bd7c39fe5e0af1500f08f7e776a92c9011dbe15455d78b2436764b62ae1", "seconds": 0.8532909649984504}
+{"stage": "fillers", "status": "Running", "signature": "dfce15d0035984856f1ee8c1efaf5189687a18af305f3c77a157df750638cde3"}
+{"stage": "fillers", "status": "Completed", "signature": "dfce15d0035984856f1ee8c1efaf5189687a18af305f3c77a157df750638cde3", "seconds": 7.599063728001056}
+{"stage": "pauses", "status": "Running", "signature": "3f633baa7db552639da349c2127a560ef387149e4a0d351c2e757e089ff13937"}
+{"stage": "pauses", "status": "Completed", "signature": "3f633baa7db552639da349c2127a560ef387149e4a0d351c2e757e089ff13937", "seconds": 0.8750074130002758}
+{"stage": "editing", "status": "Running", "signature": "ea3b64a73f7bb909b441c0355892623a7cfbefbaf127e671b3a66dd3977af9d0"}
+{"progress": 0.5882521901479247, "elapsed": 0.183949971000402}
+{"progress": 0.9461439034898751, "elapsed": 0.18448193599760998}
+{"progress": 1.0, "elapsed": 0.18538675099989632}
+{"stage": "editing", "status": "Completed", "signature": "ea3b64a73f7bb909b441c0355892623a7cfbefbaf127e671b3a66dd3977af9d0", "seconds": 0.5501271689972782}
+{"stage": "leveling", "status": "Running", "signature": "f62a5da1d3032057f6d96c965eb180827ef1992e13363041fc85c233c3320e62"}
+{"progress": 0.02, "message": "Measuring edited input", "elapsed": 0.2943652750000183}
+{"progress": 0.15, "message": "Dynamic normalization and compression", "elapsed": 0.5098893969989149}
+{"progress": 0.35, "message": "Measuring post-compression loudness (pass 1)", "elapsed": 0.7115292259986745}
+{"progress": 0.5, "message": "Loudness pass 2", "elapsed": 1.0362721049968968}
+{"progress": 0.68, "message": "Applying bounded speech protection", "elapsed": 1.1985125510000216}
+{"progress": 0.8, "message": "Independent final measurements", "elapsed": 1.2283005969984515}
+{"progress": 1, "message": "Verified output ready", "elapsed": 1.8031700100000307}
+{"stage": "leveling", "status": "Completed", "signature": "f62a5da1d3032057f6d96c965eb180827ef1992e13363041fc85c233c3320e62", "seconds": 1.8192213250003988}
+{"stage": "export", "status": "Running", "signature": "d55c728c62040f35864e964dec57ddf0fecd8ddc10b7c1137f683db2cb577a73"}
+{"progress": 0.0, "message": "Encoding real-speech.wav"}
+{"progress": 0.5, "message": "Encoding real-speech.mp3"}
+{"progress": 1, "message": "Validated bundle: /home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/exports/real-speech-2"}
+{"stage": "export", "status": "Completed", "signature": "d55c728c62040f35864e964dec57ddf0fecd8ddc10b7c1137f683db2cb577a73", "seconds": 2.270771766998223}
+{"status": "Completed"}
+	Command being timed: "./audio-cleanup run --project artifacts/stage7/final-run/project.json --config artifacts/stage7/automatic.json --output artifacts/stage7/final-run/result.json"
+	User time (seconds): 36.25
+	System time (seconds): 9.24
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:42.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 891724
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 913
+	Minor (reclaiming a frame) page faults: 1617209
+	Voluntary context switches: 34633
+	Involuntary context switches: 5003
+	Swaps: 0
+	File system inputs: 4139520
+	File system outputs: 18016
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

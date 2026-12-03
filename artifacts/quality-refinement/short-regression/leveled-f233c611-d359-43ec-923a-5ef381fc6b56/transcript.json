@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+  "plan_hash": "82a3e3a791ef44696375de07812f67238deff4aaf0b1ee681eea28377417755e",
+  "words": [
+    {
+      "text": "The",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.09559047967195511,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "8b2ba6df-23f1-4ddf-8e20-8802b992694d",
+      "normalized": "the",
+      "uncertain": false,
+      "start": 0.41,
+      "end": 0.43,
+      "source_start": 0.62,
+      "source_end": 0.64,
+      "output_intervals": [
+        [
+          0.41,
+          0.43
+        ]
+      ],
+      "output_start": 0.41,
+      "output_end": 0.43,
+      "requires_edit_review": false
+    },
+    {
+      "text": "university",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.2159028947353363,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "42c80f74-a503-427d-b9e9-d1d2b343b55c",
+      "normalized": "university",
+      "uncertain": false,
+      "start": 0.43,
+      "end": 0.85,
+      "source_start": 0.64,
+      "source_end": 1.06,
+      "output_intervals": [
+        [
+          0.43,
+          0.85
+        ]
+      ],
+      "output_start": 0.43,
+      "output_end": 0.85,
+      "requires_edit_review": false
+    },
+    {
+      "text": "uses",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.20995992422103882,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "a773c365-7c4e-4a9a-af52-70bf15dc3f04",
+      "normalized": "uses",
+      "uncertain": false,
+      "start": 0.85,
+      "end": 1.19,
+      "source_start": 1.06,
+      "source_end": 1.4,
+      "output_intervals": [
+        [
+          0.85,
+          1.19
+        ]
+      ],
+      "output_start": 0.85,
+      "output_end": 1.19,
+      "requires_edit_review": false
+    },
+    {
+      "text": "the",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.11276692897081375,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "ed52731f-32ea-4138-9b8e-38cf9c109926",
+      "normalized": "the",
+      "uncertain": false,
+      "start": 1.19,
+      "end": 1.59,
+      "source_start": 1.4,
+      "source_end": 1.8,
+      "output_intervals": [
+        [
+          1.19,
+          1.59
+        ]
+      ],
+      "output_start": 1.19,
+      "output_end": 1.59,
+      "requires_edit_review": false
+    },
+    {
+      "text": "loan",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.016896795481443405,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "eb8bd801-0ebe-4bbb-9ad2-4a4be6088b2e",
+      "normalized": "loan",
+      "uncertain": false,
+      "start": 1.59,
+      "end": 1.91,
+      "source_start": 1.8,
+      "source_end": 2.12,
+      "output_intervals": [
+        [
+          1.59,
+          1.91
+        ]
+      ],
+      "output_start": 1.59,
+      "output_end": 1.91,
+      "requires_edit_review": false
+    },
+    {
+      "text": "to",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.626127302646637,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "b6536231-ca79-4665-995d-839bc19be932",
+      "normalized": "to",
+      "uncertain": false,
+      "start": 1.91,
+      "end": 2.03,
+      "source_start": 2.12,
+      "source_end": 2.24,
+      "output_intervals": [
+        [
+          1.91,
+          2.03
+        ]
+      ],
+      "output_start": 1.91,
+      "output_end": 2.03,
+      "requires_edit_review": false
+    },
+    {
+      "text": "free",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.3824946880340576,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "bd975c38-eaf9-458e-88a0-49a3fd81585f",
+      "normalized": "free",
+      "uncertain": false,
+      "start": 2.03,
+      "end": 2.33,
+      "source_start": 2.24,
+      "source_end": 2.54,
+      "output_intervals": [
+        [
+          2.03,
+          2.33
+        ]
+      ],
+      "output_start": 2.03,
+      "output_end": 2.33,
+      "requires_edit_review": false
+    },
+    {
+      "text": "Chikun's",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.39536209404468536,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "a0456c5e-93d0-4454-a016-bb005f694db9",
+      "normalized": "chikun's",
+      "uncertain": false,
+      "start": 2.33,
+      "end": 3.03,
+      "source_start": 2.54,
+      "source_end": 3.24,
+      "output_intervals": [
+        [
+          2.33,
+          3.03
+        ]
+      ],
+      "output_start": 2.33,
+      "output_end": 3.03,
+      "requires_edit_review": false
+    },
+    {
+      "text": "goods.",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.4885330870747566,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "ff287508-79cc-4338-a27d-28da01d15c20",
+      "normalized": "goods",
+      "uncertain": false,
+      "start": 3.03,
+      "end": 3.81,
+      "source_start": 3.24,
+      "source_end": 4.0200000000000005,
+      "output_intervals": [
+        [
+          3.03,
+          3.81
+        ]
+      ],
+      "output_start": 3.03,
+      "output_end": 3.81,
+      "requires_edit_review": false
+    }
+  ],
+  "removed_word_ids": []
+}

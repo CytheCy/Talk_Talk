@@ -1,0 +1,5416 @@
+{
+  "version": 2,
+  "original": {
+    "id": "2f2404d1722d290bd67ccb8126ffdc596f41627d5b0323c76e9852b317bb6730",
+    "path": "/home/cport/Git/Talk_Talk/artifacts/reference/input-5s.wav",
+    "duration": 5.0,
+    "sample_rate": 24000,
+    "channels": 1,
+    "stat": [
+      480080,
+      1796147793444373343,
+      73496718
+    ]
+  },
+  "stages": {
+    "noise": {
+      "audio": {
+        "id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "path": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/automation-work/denoised-2f2404d1722d290b.wav",
+        "duration": 5.0,
+        "sample_rate": 24000,
+        "channels": 1,
+        "stat": [
+          240044,
+          1796258978412036211,
+          73615252
+        ]
+      },
+      "status": "complete"
+    },
+    "unwanted": {
+      "status": "review",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28"
+    },
+    "pauses": {
+      "status": "review",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28"
+    },
+    "fillers": {
+      "status": "review",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28"
+    },
+    "editing": {
+      "status": "complete",
+      "output": {
+        "version": 1,
+        "id": "edited-254ec357-af54-4379-bc7f-7e8279940b69",
+        "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "source_hash": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "output_hash": "66ffbbeb5f3d95b94037c04ccc82e63b53b83b1d7774310488272f6b89b01e88",
+        "plan_hash": "5c4ba2e06d32b050bb4e71d00663653d7f2a4c5e8874cabfd7f5c3a567dbad78",
+        "settings": {
+          "crossfade_ms": 10,
+          "fade_in_ms": 3,
+          "fade_out_ms": 3,
+          "gain_transition_ms": 5,
+          "speech_margin_ms": 30,
+          "zero_crossing": false,
+          "curve": "linear",
+          "preset": "Standard"
+        },
+        "created_at": "2026-12-03T00:49:50.226317+00:00",
+        "duration": 4.642,
+        "sample_rate": 24000,
+        "channels": 1,
+        "sample_count": 111408,
+        "pcm_format": "IEEE_FLOAT_32",
+        "ffmpeg_version": "ffmpeg version 8.1.3 Copyright (c) 2000-2026 the FFmpeg developers",
+        "engine_version": "1.0",
+        "path": "artifacts/stage7/end-to-end/automation-work/edited/edited-254ec357-af54-4379-bc7f-7e8279940b69/edited.wav",
+        "timeline_path": "artifacts/stage7/end-to-end/automation-work/edited/edited-254ec357-af54-4379-bc7f-7e8279940b69/timeline.json",
+        "transcript_path": "artifacts/stage7/end-to-end/automation-work/edited/edited-254ec357-af54-4379-bc7f-7e8279940b69/transcript.json",
+        "dependencies": {
+          "numpy": "2.4.6",
+          "soundfile": "0.14.0"
+        },
+        "cache_key": "3678c68a9fd207b11459e10d75e23c60389f35c872b721da95cdb99c1ff848e3",
+        "temporary_preview": false,
+        "render_seconds": 0.3328298519991222
+      }
+    },
+    "leveling": {
+      "status": "complete",
+      "output": {
+        "quality_comparison": {
+          "version": 1,
+          "status": "worsened",
+          "delta_db": 2.9274277172186167,
+          "threshold_db": 1.0,
+          "method": "400 ms speech-active RMS windows",
+          "audible_quality_established": false
+        },
+        "fallback": null,
+        "version": 1,
+        "id": "leveled-56501295-98ab-4ccc-9c9c-3e8ac2b422ed",
+        "source_id": "edited-254ec357-af54-4379-bc7f-7e8279940b69",
+        "source_hash": "66ffbbeb5f3d95b94037c04ccc82e63b53b83b1d7774310488272f6b89b01e88",
+        "output_hash": "2ded35cb4cf845c73f9cf5d4826b7477a90b25fc0de86b514f4fb87ce39b5a32",
+        "path": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/automation-work/leveled/leveled-56501295-98ab-4ccc-9c9c-3e8ac2b422ed/leveled.wav",
+        "settings": {
+          "preset": "Balanced Narration",
+          "dynamic": true,
+          "leveling_strength": 0.7,
+          "frame_ms": 250,
+          "smoothing": 15,
+          "max_gain_db": 12,
+          "rms_db": -16.5,
+          "threshold_db": -40,
+          "headroom_db": -1,
+          "coupling": true,
+          "compression": true,
+          "compressor_db": -18,
+          "ratio": 3,
+          "attack_ms": 15,
+          "release_ms": 200,
+          "knee_db": 9,
+          "makeup_db": 0,
+          "detection": "rms",
+          "loudness": true,
+          "target_lufs": -19,
+          "true_peak": -1.5,
+          "lra": 11,
+          "policy": "linear",
+          "protect_non_speech": true,
+          "protect_reduced": true,
+          "speech_gain_db": 12,
+          "noise_gain_db": 0,
+          "activity_threshold": 0.5,
+          "boundary_ms": 150,
+          "pcm": "FLOAT",
+          "fallback": "none"
+        },
+        "preset": "Balanced Narration",
+        "engine_version": "stage6-1.8",
+        "ffmpeg_version": "ffmpeg version 8.1.3 Copyright (c) 2000-2026 the FFmpeg developers",
+        "created_at": "2026-12-03T00:49:51.833224+00:00",
+        "render_seconds": 1.5812192689991207,
+        "duration": 4.642,
+        "sample_count": 111408,
+        "sample_rate": 24000,
+        "channels": 1,
+        "pcm_format": "FLOAT",
+        "input_measurements": {
+          "duration": 4.642,
+          "sample_count": 111408,
+          "sample_rate": 24000,
+          "channels": 1,
+          "integrated_lufs": -27.7,
+          "true_peak_db": -9.8,
+          "lra": 2.1,
+          "sample_peak_db": -9.841479936403111,
+          "rms_db": -28.49424052705148,
+          "clipped_samples": 0,
+          "speech_p10_db": -32.33288116360106,
+          "speech_p90_db": -26.849093624547816,
+          "speech_variation_db": 5.4837875390532425,
+          "speech_windows": [
+            [
+              0.0,
+              0.4,
+              -69.46219349991246,
+              false
+            ],
+            [
+              0.4,
+              0.8,
+              -23.338299216969407,
+              false
+            ],
+            [
+              0.8,
+              1.2,
+              -29.551048063424762,
+              true
+            ],
+            [
+              1.2,
+              1.6,
+              -27.8371944616555,
+              true
+            ],
+            [
+              1.6,
+              2.0,
+              -24.54352500462989,
+              true
+            ],
+            [
+              2.0,
+              2.4,
+              -28.521778998303237,
+              true
+            ],
+            [
+              2.4,
+              2.8,
+              -28.668964736179937,
+              true
+            ],
+            [
+              2.8,
+              3.2,
+              -33.01993133843347,
+              true
+            ],
+            [
+              3.2,
+              3.6,
+              -32.03843108867288,
+              true
+            ],
+            [
+              3.6,
+              4.0,
+              -27.89923077102438,
+              true
+            ],
+            [
+              4.0,
+              4.4,
+              -66.97338135440712,
+              false
+            ],
+            [
+              4.4,
+              4.642,
+              -69.85814771812355,
+              false
+            ]
+          ],
+          "loudness_timeline": [
+            [
+              0.0999583,
+              null,
+              null
+            ],
+            [
+              0.199958,
+              null,
+              null
+            ],
+            [
+              0.299958,
+              null,
+              null
+            ],
+            [
+              0.399958,
+              null,
+              null
+            ],
+            [
+              0.499958,
+              null,
+              null
+            ],
+            [
+              0.599958,
+              null,
+              null
+            ],
+            [
+              0.699958,
+              -29.7,
+              null
+            ],
+            [
+              0.799958,
+              -23.3,
+              null
+            ],
+            [
+              0.899958,
+              -23.2,
+              null
+            ],
+            [
+              0.999958,
+              -22.9,
+              null
+            ],
+            [
+              1.099958,
+              -23.6,
+              null
+            ],
+            [
+              1.199958,
+              -29.7,
+              null
+            ],
+            [
+              1.299958,
+              -28.8,
+              null
+            ],
+            [
+              1.399958,
+              -29.6,
+              null
+            ],
+            [
+              1.499958,
+              -28.3,
+              null
+            ],
+            [
+              1.599958,
+              -28.3,
+              null
+            ],
+            [
+              1.699958,
+              -27.9,
+              null
+            ],
+            [
+              1.799958,
+              -27.1,
+              null
+            ],
+            [
+              1.899958,
+              -25.8,
+              null
+            ],
+            [
+              1.999958,
+              -24.9,
+              null
+            ],
+            [
+              2.099958,
+              -25.3,
+              null
+            ],
+            [
+              2.199958,
+              -24.8,
+              null
+            ],
+            [
+              2.299958,
+              -26.6,
+              null
+            ],
+            [
+              2.399958,
+              -29.0,
+              null
+            ],
+            [
+              2.499958,
+              -28.8,
+              null
+            ],
+            [
+              2.599958,
+              -32.1,
+              null
+            ],
+            [
+              2.699958,
+              -30.9,
+              null
+            ],
+            [
+              2.799958,
+              -29.1,
+              null
+            ],
+            [
+              2.899958,
+              -30.5,
+              null
+            ],
+            [
+              2.999958,
+              -30.7,
+              null
+            ],
+            [
+              3.099958,
+              -31.4,
+              -27.6
+            ],
+            [
+              3.199958,
+              -33.6,
+              -27.5
+            ],
+            [
+              3.299958,
+              -32.3,
+              -27.4
+            ],
+            [
+              3.399958,
+              -32.9,
+              -27.4
+            ],
+            [
+              3.499958,
+              -33.0,
+              -27.4
+            ],
+            [
+              3.599958,
+              -32.7,
+              -27.3
+            ],
+            [
+              3.699958,
+              -34.2,
+              -27.7
+            ],
+            [
+              3.799958,
+              -28.7,
+              -28.7
+            ],
+            [
+              3.899958,
+              -28.0,
+              -28.6
+            ],
+            [
+              3.999958,
+              -28.5,
+              -28.7
+            ],
+            [
+              4.099958,
+              -28.5,
+              -28.8
+            ],
+            [
+              4.199958,
+              -33.8,
+              -28.9
+            ],
+            [
+              4.299958,
+              -47.9,
+              -29.1
+            ],
+            [
+              4.399958,
+              null,
+              -29.2
+            ],
+            [
+              4.499958,
+              null,
+              -29.5
+            ],
+            [
+              4.599958,
+              null,
+              -29.7
+            ]
+          ],
+          "speech_window_seconds": 0.4,
+          "speech_loudness_p10_lufs": -32.98,
+          "speech_loudness_p90_lufs": -24.98,
+          "speech_loudness_variation_lu": 7.9999999999999964,
+          "speech_window_variation_db": 5.4837875390532425,
+          "speech_phrases": [
+            [
+              0.704,
+              4.032,
+              -27.3805827418671
+            ]
+          ],
+          "speech_phrase_p10_db": -27.3805827418671,
+          "speech_phrase_p90_db": -27.3805827418671,
+          "speech_variation_method": "400 ms speech-active RMS windows"
+        },
+        "output_measurements": {
+          "duration": 4.642,
+          "sample_count": 111408,
+          "sample_rate": 24000,
+          "channels": 1,
+          "integrated_lufs": -19.7,
+          "true_peak_db": -2.2,
+          "lra": 1.0,
+          "sample_peak_db": -2.182585714421546,
+          "rms_db": -20.340014146162225,
+          "clipped_samples": 0,
+          "speech_p10_db": -24.43378861511067,
+          "speech_p90_db": -16.022573358838812,
+          "speech_variation_db": 8.41121525627186,
+          "speech_windows": [
+            [
+              0.0,
+              0.4,
+              -69.46219349991246,
+              false
+            ],
+            [
+              0.4,
+              0.8,
+              -23.338299216969407,
+              false
+            ],
+            [
+              0.8,
+              1.2,
+              -22.66982535196825,
+              true
+            ],
+            [
+              1.2,
+              1.6,
+              -16.79815663640926,
+              true
+            ],
+            [
+              1.6,
+              2.0,
+              -14.212879044507769,
+              true
+            ],
+            [
+              2.0,
+              2.4,
+              -18.420731852223543,
+              true
+            ],
+            [
+              2.4,
+              2.8,
+              -20.379203293078323,
+              true
+            ],
+            [
+              2.8,
+              3.2,
+              -25.66416127331526,
+              true
+            ],
+            [
+              3.2,
+              3.6,
+              -23.906486047308704,
+              true
+            ],
+            [
+              3.6,
+              4.0,
+              -20.900563057769954,
+              true
+            ],
+            [
+              4.0,
+              4.4,
+              -66.97338135440712,
+              false
+            ],
+            [
+              4.4,
+              4.642,
+              -69.85814771812355,
+              false
+            ]
+          ],
+          "loudness_timeline": [
+            [
+              0.0999583,
+              null,
+              null
+            ],
+            [
+              0.199958,
+              null,
+              null
+            ],
+            [
+              0.299958,
+              null,
+              null
+            ],
+            [
+              0.399958,
+              null,
+              null
+            ],
+            [
+              0.499958,
+              null,
+              null
+            ],
+            [
+              0.599958,
+              null,
+              null
+            ],
+            [
+              0.699958,
+              -29.7,
+              null
+            ],
+            [
+              0.799958,
+              -23.3,
+              null
+            ],
+            [
+              0.899958,
+              -23.2,
+              null
+            ],
+            [
+              0.999958,
+              -22.8,
+              null
+            ],
+            [
+              1.099958,
+              -22.7,
+              null
+            ],
+            [
+              1.199958,
+              -22.8,
+              null
+            ],
+            [
+              1.299958,
+              -20.0,
+              null
+            ],
+            [
+              1.399958,
+              -19.5,
+              null
+            ],
+            [
+              1.499958,
+              -17.4,
+              null
+            ],
+            [
+              1.599958,
+              -17.3,
+              null
+            ],
+            [
+              1.699958,
+              -16.9,
+              null
+            ],
+            [
+              1.799958,
+              -16.2,
+              null
+            ],
+            [
+              1.899958,
+              -15.4,
+              null
+            ],
+            [
+              1.999958,
+              -14.6,
+              null
+            ],
+            [
+              2.099958,
+              -15.1,
+              null
+            ],
+            [
+              2.199958,
+              -14.7,
+              null
+            ],
+            [
+              2.299958,
+              -16.5,
+              null
+            ],
+            [
+              2.399958,
+              -18.9,
+              null
+            ],
+            [
+              2.499958,
+              -19.0,
+              null
+            ],
+            [
+              2.599958,
+              -23.0,
+              null
+            ],
+            [
+              2.699958,
+              -22.4,
+              null
+            ],
+            [
+              2.799958,
+              -20.8,
+              null
+            ],
+            [
+              2.899958,
+              -22.6,
+              null
+            ],
+            [
+              2.999958,
+              -22.9,
+              null
+            ],
+            [
+              3.099958,
+              -23.8,
+              -19.4
+            ],
+            [
+              3.199958,
+              -26.2,
+              -19.4
+            ],
+            [
+              3.299958,
+              -24.9,
+              -19.3
+            ],
+            [
+              3.399958,
+              -25.4,
+              -19.3
+            ],
+            [
+              3.499958,
+              -25.3,
+              -19.3
+            ],
+            [
+              3.599958,
+              -24.6,
+              -19.2
+            ],
+            [
+              3.699958,
+              -25.9,
+              -19.2
+            ],
+            [
+              3.799958,
+              -20.9,
+              -19.1
+            ],
+            [
+              3.899958,
+              -20.8,
+              -19.1
+            ],
+            [
+              3.999958,
+              -21.5,
+              -19.1
+            ],
+            [
+              4.099958,
+              -21.6,
+              -19.2
+            ],
+            [
+              4.199958,
+              -28.7,
+              -19.3
+            ],
+            [
+              4.299958,
+              -47.9,
+              -19.6
+            ],
+            [
+              4.399958,
+              null,
+              -19.7
+            ],
+            [
+              4.499958,
+              null,
+              -20.1
+            ],
+            [
+              4.599958,
+              null,
+              -20.4
+            ]
+          ],
+          "speech_window_seconds": 0.4,
+          "speech_loudness_p10_lufs": -25.38,
+          "speech_loudness_p90_lufs": -15.559999999999999,
+          "speech_loudness_variation_lu": 9.82,
+          "speech_window_variation_db": 8.41121525627186,
+          "speech_phrases": [
+            [
+              0.704,
+              4.032,
+              -18.943900356542507
+            ]
+          ],
+          "speech_phrase_p10_db": -18.943900356542507,
+          "speech_phrase_p90_db": -18.943900356542507,
+          "speech_variation_method": "400 ms speech-active RMS windows"
+        },
+        "normalization_mode": "linear",
+        "first_pass": {
+          "input_i": -29.52,
+          "input_tp": -12.83,
+          "input_lra": 2.6,
+          "input_thresh": -39.66,
+          "output_i": -19.28,
+          "output_tp": -3.18,
+          "output_lra": 0.7,
+          "output_thresh": -30.05,
+          "normalization_type": "dynamic",
+          "target_offset": 0.28
+        },
+        "second_pass_filter": "loudnorm=I=-19:TP=-1.5:LRA=11:measured_I=-29.52:measured_TP=-12.83:measured_LRA=2.6:measured_thresh=-39.66:offset=0.28:linear=true:print_format=json",
+        "filter_chain": "dynaudnorm=f=250:g=15:m=3.9810717055349722:r=0.14962356560944334:t=0.01:p=0.8912509381337456:n=1,acompressor=threshold=0.12589254117941673:ratio=3:attack=15:release=200:knee=2.8183829312644537:makeup=1.0:detection=rms",
+        "speech_evidence": "mapped cached VAD",
+        "protected_regions": [],
+        "speech_regions": [
+          [
+            0.0,
+            0.032,
+            0.007402509450912476
+          ],
+          [
+            0.032,
+            0.064,
+            0.012269347906112671
+          ],
+          [
+            0.064,
+            0.096,
+            0.00758969783782959
+          ],
+          [
+            0.096,
+            0.128,
+            0.006629288196563721
+          ],
+          [
+            0.128,
+            0.16,
+            0.00557708740234375
+          ],
+          [
+            0.16,
+            0.192,
+            0.005270421504974365
+          ],
+          [
+            0.192,
+            0.224,
+            0.00555381178855896
+          ],
+          [
+            0.224,
+            0.256,
+            0.006181210279464722
+          ],
+          [
+            0.256,
+            0.288,
+            0.0060167014598846436
+          ],
+          [
+            0.288,
+            0.32,
+            0.005676060914993286
+          ],
+          [
+            0.32,
+            0.352,
+            0.005237758159637451
+          ],
+          [
+            0.352,
+            0.384,
+            0.007434219121932983
+          ],
+          [
+            0.384,
+            0.416,
+            0.006782263517379761
+          ],
+          [
+            0.416,
+            0.448,
+            0.006154298782348633
+          ],
+          [
+            0.448,
+            0.48,
+            0.005369096994400024
+          ],
+          [
+            0.48,
+            0.512,
+            0.005356729030609131
+          ],
+          [
+            0.512,
+            0.544,
+            0.006610780954360962
+          ],
+          [
+            0.544,
+            0.576,
+            0.0061359405517578125
+          ],
+          [
+            0.576,
+            0.608,
+            0.005178868770599365
+          ],
+          [
+            0.608,
+            0.64,
+            0.00478699803352356
+          ],
+          [
+            0.64,
+            0.672,
+            0.06871291995048523
+          ],
+          [
+            0.672,
+            0.704,
+            0.2535887360572815
+          ],
+          [
+            0.704,
+            0.736,
+            0.6120295524597168
+          ],
+          [
+            0.736,
+            0.768,
+            0.35517358779907227
+          ],
+          [
+            0.768,
+            0.8,
+            0.47544336318969727
+          ],
+          [
+            0.8,
+            0.832,
+            0.706110954284668
+          ],
+          [
+            0.832,
+            0.864,
+            0.829642653465271
+          ],
+          [
+            0.864,
+            0.896,
+            0.9082680940628052
+          ],
+          [
+            0.896,
+            0.928,
+            0.9916648864746094
+          ],
+          [
+            0.928,
+            0.96,
+            0.9962646961212158
+          ],
+          [
+            0.96,
+            0.992,
+            0.9919987916946411
+          ],
+          [
+            0.992,
+            1.024,
+            0.9905104637145996
+          ],
+          [
+            1.024,
+            1.056,
+            0.9977112412452698
+          ],
+          [
+            1.056,
+            1.088,
+            0.9992079138755798
+          ],
+          [
+            1.088,
+            1.12,
+            0.9992340803146362
+          ],
+          [
+            1.12,
+            1.152,
+            0.9974732398986816
+          ],
+          [
+            1.152,
+            1.184,
+            0.9997772574424744
+          ],
+          [
+            1.184,
+            1.216,
+            0.9996665716171265
+          ],
+          [
+            1.216,
+            1.248,
+            0.9990313053131104
+          ],
+          [
+            1.248,
+            1.28,
+            0.9991443157196045
+          ],
+          [
+            1.28,
+            1.312,
+            0.9987524747848511
+          ],
+          [
+            1.312,
+            1.344,
+            0.9966011047363281
+          ],
+          [
+            1.344,
+            1.376,
+            0.9940468072891235
+          ],
+          [
+            1.376,
+            1.408,
+            0.9968597888946533
+          ],
+          [
+            1.408,
+            1.44,
+            0.997529149055481
+          ],
+          [
+            1.44,
+            1.472,
+            0.9967658519744873
+          ],
+          [
+            1.472,
+            1.504,
+            0.9974231719970703
+          ],
+          [
+            1.504,
+            1.536,
+            0.995262086391449
+          ],
+          [
+            1.536,
+            1.568,
+            0.994800329208374
+          ],
+          [
+            1.568,
+            1.6,
+            0.997876763343811
+          ],
+          [
+            1.6,
+            1.632,
+            0.9989355206489563
+          ],
+          [
+            1.632,
+            1.664,
+            0.998506486415863
+          ],
+          [
+            1.664,
+            1.696,
+            0.9986619353294373
+          ],
+          [
+            1.696,
+            1.728,
+            0.999366283416748
+          ],
+          [
+            1.728,
+            1.76,
+            0.9991388916969299
+          ],
+          [
+            1.76,
+            1.792,
+            0.9991676807403564
+          ],
+          [
+            1.792,
+            1.824,
+            0.9992218613624573
+          ],
+          [
+            1.824,
+            1.856,
+            0.9997355937957764
+          ],
+          [
+            1.856,
+            1.888,
+            0.9998478889465332
+          ],
+          [
+            1.888,
+            1.92,
+            0.999527633190155
+          ],
+          [
+            1.92,
+            1.952,
+            0.9993357062339783
+          ],
+          [
+            1.952,
+            1.984,
+            0.9995360970497131
+          ],
+          [
+            1.984,
+            2.016,
+            0.9995296001434326
+          ],
+          [
+            2.016,
+            2.048,
+            0.9972877502441406
+          ],
+          [
+            2.048,
+            2.08,
+            0.9992113709449768
+          ],
+          [
+            2.08,
+            2.112,
+            0.9999049305915833
+          ],
+          [
+            2.112,
+            2.144,
+            0.9994248747825623
+          ],
+          [
+            2.144,
+            2.176,
+            0.9996069669723511
+          ],
+          [
+            2.176,
+            2.208,
+            0.999756932258606
+          ],
+          [
+            2.208,
+            2.24,
+            0.9996729493141174
+          ],
+          [
+            2.24,
+            2.272,
+            0.9990143179893494
+          ],
+          [
+            2.272,
+            2.304,
+            0.9975639581680298
+          ],
+          [
+            2.304,
+            2.336,
+            0.9966483116149902
+          ],
+          [
+            2.336,
+            2.368,
+            0.966475248336792
+          ],
+          [
+            2.368,
+            2.4,
+            0.9370183944702148
+          ],
+          [
+            2.4,
+            2.432,
+            0.9988920092582703
+          ],
+          [
+            2.432,
+            2.464,
+            0.9995442628860474
+          ],
+          [
+            2.464,
+            2.496,
+            0.9996452331542969
+          ],
+          [
+            2.496,
+            2.528,
+            0.999626636505127
+          ],
+          [
+            2.528,
+            2.56,
+            0.9991406202316284
+          ],
+          [
+            2.56,
+            2.592,
+            0.9991179704666138
+          ],
+          [
+            2.592,
+            2.624,
+            0.9977399110794067
+          ],
+          [
+            2.624,
+            2.656,
+            0.9977399110794067
+          ],
+          [
+            2.656,
+            2.688,
+            0.9995373487472534
+          ],
+          [
+            2.688,
+            2.72,
+            0.9987331032752991
+          ],
+          [
+            2.72,
+            2.752,
+            0.9996049404144287
+          ],
+          [
+            2.752,
+            2.784,
+            0.9998297691345215
+          ],
+          [
+            2.784,
+            2.816,
+            0.999466061592102
+          ],
+          [
+            2.816,
+            2.848,
+            0.9997106790542603
+          ],
+          [
+            2.848,
+            2.88,
+            0.999526858329773
+          ],
+          [
+            2.88,
+            2.912,
+            0.9984562397003174
+          ],
+          [
+            2.912,
+            2.944,
+            0.9999481439590454
+          ],
+          [
+            2.944,
+            2.976,
+            0.9997817873954773
+          ],
+          [
+            2.976,
+            3.008,
+            0.9972513914108276
+          ],
+          [
+            3.008,
+            3.04,
+            0.9974313974380493
+          ],
+          [
+            3.04,
+            3.072,
+            0.9999083280563354
+          ],
+          [
+            3.072,
+            3.104,
+            0.9999340772628784
+          ],
+          [
+            3.104,
+            3.136,
+            0.9996933937072754
+          ],
+          [
+            3.136,
+            3.168,
+            0.9999353885650635
+          ],
+          [
+            3.168,
+            3.2,
+            0.9999765157699585
+          ],
+          [
+            3.2,
+            3.232,
+            0.9999648332595825
+          ],
+          [
+            3.232,
+            3.264,
+            0.99991774559021
+          ],
+          [
+            3.264,
+            3.296,
+            0.9998689889907837
+          ],
+          [
+            3.296,
+            3.328,
+            0.9997860193252563
+          ],
+          [
+            3.328,
+            3.36,
+            0.9990962147712708
+          ],
+          [
+            3.36,
+            3.392,
+            0.9930465221405029
+          ],
+          [
+            3.392,
+            3.424,
+            0.9928870797157288
+          ],
+          [
+            3.424,
+            3.456,
+            0.9997901916503906
+          ],
+          [
+            3.456,
+            3.488,
+            0.9998334646224976
+          ],
+          [
+            3.488,
+            3.52,
+            0.9998727440834045
+          ],
+          [
+            3.52,
+            3.552,
+            0.999739408493042
+          ],
+          [
+            3.552,
+            3.584,
+            0.9998117089271545
+          ],
+          [
+            3.584,
+            3.616,
+            0.9997882843017578
+          ],
+          [
+            3.616,
+            3.648,
+            0.9991986155509949
+          ],
+          [
+            3.648,
+            3.68,
+            0.9964286088943481
+          ],
+          [
+            3.68,
+            3.712,
+            0.9774834513664246
+          ],
+          [
+            3.712,
+            3.744,
+            0.9979373216629028
+          ],
+          [
+            3.744,
+            3.776,
+            0.9993332624435425
+          ],
+          [
+            3.776,
+            3.808,
+            0.9998352527618408
+          ],
+          [
+            3.808,
+            3.84,
+            0.9998443126678467
+          ],
+          [
+            3.84,
+            3.872,
+            0.9997448921203613
+          ],
+          [
+            3.872,
+            3.904,
+            0.9999043941497803
+          ],
+          [
+            3.904,
+            3.936,
+            0.999613344669342
+          ],
+          [
+            3.936,
+            3.968,
+            0.9970545768737793
+          ],
+          [
+            3.968,
+            4.0,
+            0.9744539856910706
+          ],
+          [
+            4.0,
+            4.032,
+            0.7137620449066162
+          ],
+          [
+            4.032,
+            4.064,
+            0.205118328332901
+          ],
+          [
+            4.064,
+            4.096,
+            0.04292905330657959
+          ],
+          [
+            4.096,
+            4.128,
+            0.018147796392440796
+          ],
+          [
+            4.128,
+            4.16,
+            0.011343687772750854
+          ],
+          [
+            4.16,
+            4.192,
+            0.009237676858901978
+          ],
+          [
+            4.192,
+            4.224,
+            0.006498843431472778
+          ],
+          [
+            4.224,
+            4.256,
+            0.00649791955947876
+          ],
+          [
+            4.256,
+            4.288,
+            0.005495280027389526
+          ],
+          [
+            4.288,
+            4.32,
+            0.004992306232452393
+          ],
+          [
+            4.32,
+            4.352,
+            0.004537343978881836
+          ],
+          [
+            4.352,
+            4.384,
+            0.00452655553817749
+          ],
+          [
+            4.384,
+            4.402,
+            0.003721952438354492
+          ],
+          [
+            4.392,
+            4.41,
+            0.0016057491302490234
+          ],
+          [
+            4.41,
+            4.442,
+            0.0018551051616668701
+          ],
+          [
+            4.442,
+            4.474,
+            0.0013974010944366455
+          ],
+          [
+            4.474,
+            4.506,
+            0.00148734450340271
+          ],
+          [
+            4.506,
+            4.538,
+            0.0012267529964447021
+          ],
+          [
+            4.538,
+            4.57,
+            0.0010940730571746826
+          ],
+          [
+            4.57,
+            4.602,
+            0.0010336637496948242
+          ],
+          [
+            4.602,
+            4.634,
+            0.0009819865226745605
+          ],
+          [
+            4.634,
+            4.642,
+            0.0004011988639831543
+          ]
+        ],
+        "warnings": [
+          "Materially worsened speech-level consistency; measured change 2.93 dB. Audible quality requires listening.",
+          "Requested integrated loudness not reached within 0.5 LU; speech protection/gain/peak limits or short/silent content take priority."
+        ],
+        "timeline_path": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/automation-work/leveled/leveled-56501295-98ab-4ccc-9c9c-3e8ac2b422ed/timeline.json",
+        "transcript_path": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/automation-work/leveled/leveled-56501295-98ab-4ccc-9c9c-3e8ac2b422ed/transcript.json",
+        "gain_path": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/automation-work/leveled/leveled-56501295-98ab-4ccc-9c9c-3e8ac2b422ed/gain.json",
+        "cache_key": "67f01f85a4d07dd0d29f400393bade517c79efd90dd0aa4e8f007df0fe3efd17",
+        "temporary_preview": false
+      }
+    },
+    "export": {
+      "status": "complete",
+      "source_id": "leveled-56501295-98ab-4ccc-9c9c-3e8ac2b422ed",
+      "path": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/exports/real-speech"
+    }
+  },
+  "settings": {},
+  "events": [],
+  "history": [
+    {
+      "id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "path": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/automation-work/denoised-2f2404d1722d290b.wav",
+      "duration": 5.0,
+      "sample_rate": 24000,
+      "channels": 1,
+      "stat": [
+        240044,
+        1796258978412036211,
+        73615252
+      ]
+    }
+  ],
+  "originals": [
+    {
+      "id": "2f2404d1722d290bd67ccb8126ffdc596f41627d5b0323c76e9852b317bb6730",
+      "path": "/home/cport/Git/Talk_Talk/artifacts/reference/input-5s.wav",
+      "duration": 5.0,
+      "sample_rate": 24000,
+      "channels": 1,
+      "stat": [
+        480080,
+        1796147793444373343,
+        73496718
+      ]
+    }
+  ],
+  "filler_events": [],
+  "pause_events": [
+    {
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "category": "Beginning of recording",
+      "start": 0,
+      "end": 0.5,
+      "score": null,
+      "model": "Silero VAD",
+      "model_version": "6.2",
+      "method": "vad+transcript+energy+upstream",
+      "action": "Shorten Pause",
+      "gain_db": -12.0,
+      "enabled": false,
+      "manually_modified": false,
+      "speech_overlap": false,
+      "requires_review": true,
+      "id": "4153e1c9fdd577f48ad98eb6ded0c0cd",
+      "stage": "pauses",
+      "text": "",
+      "word_ids": [],
+      "review_status": "pending",
+      "conflicts": [],
+      "original_duration": 0.5,
+      "target_duration": 0.3,
+      "removal_intervals": [
+        [
+          0.15,
+          0.35
+        ]
+      ],
+      "estimated_savings": 0.19999999999999998,
+      "boundary_info": {
+        "status": "Review",
+        "transcript": true,
+        "energy_or_sound": false,
+        "dependency_signature": "9e4bef0b8783214477e92f5ed0378db716ecdb077375537f6e249f9efc9da213",
+        "effective_duration": 0.5
+      },
+      "dependencies": []
+    },
+    {
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "category": "End of recording",
+      "start": 4.152,
+      "end": 5.0,
+      "score": null,
+      "model": "Silero VAD",
+      "model_version": "6.2",
+      "method": "vad+transcript+energy+upstream",
+      "action": "Shorten Pause",
+      "gain_db": -12.0,
+      "enabled": true,
+      "manually_modified": false,
+      "speech_overlap": false,
+      "requires_review": false,
+      "id": "e52b54f47be745fe2f76c6f68f399b55",
+      "stage": "pauses",
+      "text": "",
+      "word_ids": [],
+      "review_status": "approved",
+      "conflicts": [],
+      "original_duration": 0.8479999999999999,
+      "target_duration": 0.5,
+      "removal_intervals": [
+        [
+          4.402000000000001,
+          4.75
+        ]
+      ],
+      "estimated_savings": 0.347999999999999,
+      "boundary_info": {
+        "status": "Protected",
+        "transcript": true,
+        "energy_or_sound": false,
+        "dependency_signature": "9e4bef0b8783214477e92f5ed0378db716ecdb077375537f6e249f9efc9da213",
+        "effective_duration": 0.8479999999999999
+      },
+      "dependencies": []
+    }
+  ],
+  "automation_config": {
+    "mode": "automatic",
+    "enabled": [
+      "noise",
+      "unwanted",
+      "fillers",
+      "pauses",
+      "editing",
+      "leveling",
+      "export"
+    ],
+    "review_stops": [],
+    "uncertain": "preserve",
+    "approve_vocal_fillers": true,
+    "approve_sounds": false,
+    "sound_score": 0.9,
+    "approve_pauses": true,
+    "confirm_quality": true,
+    "output_dir": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/exports",
+    "filename": "real-speech",
+    "export_settings": [
+      {
+        "format": "wav",
+        "codec": "pcm_s24le",
+        "sample_rate": 0,
+        "channels": 0,
+        "bit_depth": 24,
+        "bitrate": 192,
+        "mode": "cbr",
+        "quality": 3,
+        "compression": 5,
+        "true_peak": -1.5,
+        "corrective_peak": false,
+        "metadata": null,
+        "artwork": ""
+      },
+      {
+        "format": "mp3",
+        "codec": "libmp3lame",
+        "sample_rate": 48000,
+        "channels": 1,
+        "bit_depth": 24,
+        "bitrate": 128,
+        "mode": "cbr",
+        "quality": 3,
+        "compression": 5,
+        "true_peak": -1.5,
+        "corrective_peak": false,
+        "metadata": null,
+        "artwork": ""
+      }
+    ],
+    "companions": [
+      "txt",
+      "srt",
+      "vtt",
+      "words.json",
+      "original.json",
+      "timeline.json",
+      "edits.json",
+      "measurements.json",
+      "report.md"
+    ],
+    "collision": "rename"
+  },
+  "automation": {
+    "history": [
+      {
+        "stage": "noise",
+        "seconds": 28.835962671000743,
+        "settings": {
+          "mode": "automatic",
+          "enabled": [
+            "noise",
+            "unwanted",
+            "fillers",
+            "pauses",
+            "editing",
+            "leveling",
+            "export"
+          ],
+          "review_stops": [],
+          "uncertain": "preserve",
+          "approve_vocal_fillers": true,
+          "approve_sounds": false,
+          "sound_score": 0.9,
+          "approve_pauses": true,
+          "confirm_quality": true,
+          "output_dir": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/exports",
+          "filename": "real-speech",
+          "export_settings": [
+            {
+              "format": "wav",
+              "codec": "pcm_s24le",
+              "sample_rate": 0,
+              "channels": 0,
+              "bit_depth": 24,
+              "bitrate": 192,
+              "mode": "cbr",
+              "quality": 3,
+              "compression": 5,
+              "true_peak": -1.5,
+              "corrective_peak": false,
+              "metadata": null,
+              "artwork": ""
+            },
+            {
+              "format": "mp3",
+              "codec": "libmp3lame",
+              "sample_rate": 48000,
+              "channels": 1,
+              "bit_depth": 24,
+              "bitrate": 128,
+              "mode": "cbr",
+              "quality": 3,
+              "compression": 5,
+              "true_peak": -1.5,
+              "corrective_peak": false,
+              "metadata": null,
+              "artwork": ""
+            }
+          ],
+          "companions": [
+            "txt",
+            "srt",
+            "vtt",
+            "words.json",
+            "original.json",
+            "timeline.json",
+            "edits.json",
+            "measurements.json",
+            "report.md"
+          ],
+          "collision": "rename"
+        },
+        "versions": {
+          "audio": {
+            "id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+            "path": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/automation-work/denoised-2f2404d1722d290b.wav",
+            "duration": 5.0,
+            "sample_rate": 24000,
+            "channels": 1,
+            "stat": [
+              240044,
+              1796258978412036211,
+              73615252
+            ]
+          },
+          "status": "complete"
+        }
+      },
+      {
+        "stage": "unwanted",
+        "seconds": 0.9462072480018833,
+        "settings": {
+          "mode": "automatic",
+          "enabled": [
+            "noise",
+            "unwanted",
+            "fillers",
+            "pauses",
+            "editing",
+            "leveling",
+            "export"
+          ],
+          "review_stops": [],
+          "uncertain": "preserve",
+          "approve_vocal_fillers": true,
+          "approve_sounds": false,
+          "sound_score": 0.9,
+          "approve_pauses": true,
+          "confirm_quality": true,
+          "output_dir": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/exports",
+          "filename": "real-speech",
+          "export_settings": [
+            {
+              "format": "wav",
+              "codec": "pcm_s24le",
+              "sample_rate": 0,
+              "channels": 0,
+              "bit_depth": 24,
+              "bitrate": 192,
+              "mode": "cbr",
+              "quality": 3,
+              "compression": 5,
+              "true_peak": -1.5,
+              "corrective_peak": false,
+              "metadata": null,
+              "artwork": ""
+            },
+            {
+              "format": "mp3",
+              "codec": "libmp3lame",
+              "sample_rate": 48000,
+              "channels": 1,
+              "bit_depth": 24,
+              "bitrate": 128,
+              "mode": "cbr",
+              "quality": 3,
+              "compression": 5,
+              "true_peak": -1.5,
+              "corrective_peak": false,
+              "metadata": null,
+              "artwork": ""
+            }
+          ],
+          "companions": [
+            "txt",
+            "srt",
+            "vtt",
+            "words.json",
+            "original.json",
+            "timeline.json",
+            "edits.json",
+            "measurements.json",
+            "report.md"
+          ],
+          "collision": "rename"
+        },
+        "versions": {
+          "status": "review",
+          "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28"
+        }
+      },
+      {
+        "stage": "fillers",
+        "seconds": 7.599983960997633,
+        "settings": {
+          "mode": "automatic",
+          "enabled": [
+            "noise",
+            "unwanted",
+            "fillers",
+            "pauses",
+            "editing",
+            "leveling",
+            "export"
+          ],
+          "review_stops": [],
+          "uncertain": "preserve",
+          "approve_vocal_fillers": true,
+          "approve_sounds": false,
+          "sound_score": 0.9,
+          "approve_pauses": true,
+          "confirm_quality": true,
+          "output_dir": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/exports",
+          "filename": "real-speech",
+          "export_settings": [
+            {
+              "format": "wav",
+              "codec": "pcm_s24le",
+              "sample_rate": 0,
+              "channels": 0,
+              "bit_depth": 24,
+              "bitrate": 192,
+              "mode": "cbr",
+              "quality": 3,
+              "compression": 5,
+              "true_peak": -1.5,
+              "corrective_peak": false,
+              "metadata": null,
+              "artwork": ""
+            },
+            {
+              "format": "mp3",
+              "codec": "libmp3lame",
+              "sample_rate": 48000,
+              "channels": 1,
+              "bit_depth": 24,
+              "bitrate": 128,
+              "mode": "cbr",
+              "quality": 3,
+              "compression": 5,
+              "true_peak": -1.5,
+              "corrective_peak": false,
+              "metadata": null,
+              "artwork": ""
+            }
+          ],
+          "companions": [
+            "txt",
+            "srt",
+            "vtt",
+            "words.json",
+            "original.json",
+            "timeline.json",
+            "edits.json",
+            "measurements.json",
+            "report.md"
+          ],
+          "collision": "rename"
+        },
+        "versions": {
+          "status": "review",
+          "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28"
+        }
+      },
+      {
+        "stage": "pauses",
+        "seconds": 0.8748619469988625,
+        "settings": {
+          "mode": "automatic",
+          "enabled": [
+            "noise",
+            "unwanted",
+            "fillers",
+            "pauses",
+            "editing",
+            "leveling",
+            "export"
+          ],
+          "review_stops": [],
+          "uncertain": "preserve",
+          "approve_vocal_fillers": true,
+          "approve_sounds": false,
+          "sound_score": 0.9,
+          "approve_pauses": true,
+          "confirm_quality": true,
+          "output_dir": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/exports",
+          "filename": "real-speech",
+          "export_settings": [
+            {
+              "format": "wav",
+              "codec": "pcm_s24le",
+              "sample_rate": 0,
+              "channels": 0,
+              "bit_depth": 24,
+              "bitrate": 192,
+              "mode": "cbr",
+              "quality": 3,
+              "compression": 5,
+              "true_peak": -1.5,
+              "corrective_peak": false,
+              "metadata": null,
+              "artwork": ""
+            },
+            {
+              "format": "mp3",
+              "codec": "libmp3lame",
+              "sample_rate": 48000,
+              "channels": 1,
+              "bit_depth": 24,
+              "bitrate": 128,
+              "mode": "cbr",
+              "quality": 3,
+              "compression": 5,
+              "true_peak": -1.5,
+              "corrective_peak": false,
+              "metadata": null,
+              "artwork": ""
+            }
+          ],
+          "companions": [
+            "txt",
+            "srt",
+            "vtt",
+            "words.json",
+            "original.json",
+            "timeline.json",
+            "edits.json",
+            "measurements.json",
+            "report.md"
+          ],
+          "collision": "rename"
+        },
+        "versions": {
+          "status": "review",
+          "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28"
+        }
+      },
+      {
+        "stage": "editing",
+        "seconds": 0.510301760998118,
+        "settings": {
+          "mode": "automatic",
+          "enabled": [
+            "noise",
+            "unwanted",
+            "fillers",
+            "pauses",
+            "editing",
+            "leveling",
+            "export"
+          ],
+          "review_stops": [],
+          "uncertain": "preserve",
+          "approve_vocal_fillers": true,
+          "approve_sounds": false,
+          "sound_score": 0.9,
+          "approve_pauses": true,
+          "confirm_quality": true,
+          "output_dir": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/exports",
+          "filename": "real-speech",
+          "export_settings": [
+            {
+              "format": "wav",
+              "codec": "pcm_s24le",
+              "sample_rate": 0,
+              "channels": 0,
+              "bit_depth": 24,
+              "bitrate": 192,
+              "mode": "cbr",
+              "quality": 3,
+              "compression": 5,
+              "true_peak": -1.5,
+              "corrective_peak": false,
+              "metadata": null,
+              "artwork": ""
+            },
+            {
+              "format": "mp3",
+              "codec": "libmp3lame",
+              "sample_rate": 48000,
+              "channels": 1,
+              "bit_depth": 24,
+              "bitrate": 128,
+              "mode": "cbr",
+              "quality": 3,
+              "compression": 5,
+              "true_peak": -1.5,
+              "corrective_peak": false,
+              "metadata": null,
+              "artwork": ""
+            }
+          ],
+          "companions": [
+            "txt",
+            "srt",
+            "vtt",
+            "words.json",
+            "original.json",
+            "timeline.json",
+            "edits.json",
+            "measurements.json",
+            "report.md"
+          ],
+          "collision": "rename"
+        },
+        "versions": {
+          "status": "complete",
+          "output": {
+            "version": 1,
+            "id": "edited-254ec357-af54-4379-bc7f-7e8279940b69",
+            "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+            "source_hash": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+            "output_hash": "66ffbbeb5f3d95b94037c04ccc82e63b53b83b1d7774310488272f6b89b01e88",
+            "plan_hash": "5c4ba2e06d32b050bb4e71d00663653d7f2a4c5e8874cabfd7f5c3a567dbad78",
+            "settings": {
+              "crossfade_ms": 10,
+              "fade_in_ms": 3,
+              "fade_out_ms": 3,
+              "gain_transition_ms": 5,
+              "speech_margin_ms": 30,
+              "zero_crossing": false,
+              "curve": "linear",
+              "preset": "Standard"
+            },
+            "created_at": "2026-12-03T00:49:50.226317+00:00",
+            "duration": 4.642,
+            "sample_rate": 24000,
+            "channels": 1,
+            "sample_count": 111408,
+            "pcm_format": "IEEE_FLOAT_32",
+            "ffmpeg_version": "ffmpeg version 8.1.3 Copyright (c) 2000-2026 the FFmpeg developers",
+            "engine_version": "1.0",
+            "path": "artifacts/stage7/end-to-end/automation-work/edited/edited-254ec357-af54-4379-bc7f-7e8279940b69/edited.wav",
+            "timeline_path": "artifacts/stage7/end-to-end/automation-work/edited/edited-254ec357-af54-4379-bc7f-7e8279940b69/timeline.json",
+            "transcript_path": "artifacts/stage7/end-to-end/automation-work/edited/edited-254ec357-af54-4379-bc7f-7e8279940b69/transcript.json",
+            "dependencies": {
+              "numpy": "2.4.6",
+              "soundfile": "0.14.0"
+            },
+            "cache_key": "3678c68a9fd207b11459e10d75e23c60389f35c872b721da95cdb99c1ff848e3",
+            "temporary_preview": false,
+            "render_seconds": 0.3328298519991222
+          }
+        }
+      },
+      {
+        "stage": "leveling",
+        "seconds": 1.6130920329997025,
+        "settings": {
+          "mode": "automatic",
+          "enabled": [
+            "noise",
+            "unwanted",
+            "fillers",
+            "pauses",
+            "editing",
+            "leveling",
+            "export"
+          ],
+          "review_stops": [],
+          "uncertain": "preserve",
+          "approve_vocal_fillers": true,
+          "approve_sounds": false,
+          "sound_score": 0.9,
+          "approve_pauses": true,
+          "confirm_quality": true,
+          "output_dir": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/exports",
+          "filename": "real-speech",
+          "export_settings": [
+            {
+              "format": "wav",
+              "codec": "pcm_s24le",
+              "sample_rate": 0,
+              "channels": 0,
+              "bit_depth": 24,
+              "bitrate": 192,
+              "mode": "cbr",
+              "quality": 3,
+              "compression": 5,
+              "true_peak": -1.5,
+              "corrective_peak": false,
+              "metadata": null,
+              "artwork": ""
+            },
+            {
+              "format": "mp3",
+              "codec": "libmp3lame",
+              "sample_rate": 48000,
+              "channels": 1,
+              "bit_depth": 24,
+              "bitrate": 128,
+              "mode": "cbr",
+              "quality": 3,
+              "compression": 5,
+              "true_peak": -1.5,
+              "corrective_peak": false,
+              "metadata": null,
+              "artwork": ""
+            }
+          ],
+          "companions": [
+            "txt",
+            "srt",
+            "vtt",
+            "words.json",
+            "original.json",
+            "timeline.json",
+            "edits.json",
+            "measurements.json",
+            "report.md"
+          ],
+          "collision": "rename"
+        },
+        "versions": {
+          "status": "complete",
+          "output": {
+            "quality_comparison": {
+              "version": 1,
+              "status": "worsened",
+              "delta_db": 2.9274277172186167,
+              "threshold_db": 1.0,
+              "method": "400 ms speech-active RMS windows",
+              "audible_quality_established": false
+            },
+            "fallback": null,
+            "version": 1,
+            "id": "leveled-56501295-98ab-4ccc-9c9c-3e8ac2b422ed",
+            "source_id": "edited-254ec357-af54-4379-bc7f-7e8279940b69",
+            "source_hash": "66ffbbeb5f3d95b94037c04ccc82e63b53b83b1d7774310488272f6b89b01e88",
+            "output_hash": "2ded35cb4cf845c73f9cf5d4826b7477a90b25fc0de86b514f4fb87ce39b5a32",
+            "path": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/automation-work/leveled/leveled-56501295-98ab-4ccc-9c9c-3e8ac2b422ed/leveled.wav",
+            "settings": {
+              "preset": "Balanced Narration",
+              "dynamic": true,
+              "leveling_strength": 0.7,
+              "frame_ms": 250,
+              "smoothing": 15,
+              "max_gain_db": 12,
+              "rms_db": -16.5,
+              "threshold_db": -40,
+              "headroom_db": -1,
+              "coupling": true,
+              "compression": true,
+              "compressor_db": -18,
+              "ratio": 3,
+              "attack_ms": 15,
+              "release_ms": 200,
+              "knee_db": 9,
+              "makeup_db": 0,
+              "detection": "rms",
+              "loudness": true,
+              "target_lufs": -19,
+              "true_peak": -1.5,
+              "lra": 11,
+              "policy": "linear",
+              "protect_non_speech": true,
+              "protect_reduced": true,
+              "speech_gain_db": 12,
+              "noise_gain_db": 0,
+              "activity_threshold": 0.5,
+              "boundary_ms": 150,
+              "pcm": "FLOAT",
+              "fallback": "none"
+            },
+            "preset": "Balanced Narration",
+            "engine_version": "stage6-1.8",
+            "ffmpeg_version": "ffmpeg version 8.1.3 Copyright (c) 2000-2026 the FFmpeg developers",
+            "created_at": "2026-12-03T00:49:51.833224+00:00",
+            "render_seconds": 1.5812192689991207,
+            "duration": 4.642,
+            "sample_count": 111408,
+            "sample_rate": 24000,
+            "channels": 1,
+            "pcm_format": "FLOAT",
+            "input_measurements": {
+              "duration": 4.642,
+              "sample_count": 111408,
+              "sample_rate": 24000,
+              "channels": 1,
+              "integrated_lufs": -27.7,
+              "true_peak_db": -9.8,
+              "lra": 2.1,
+              "sample_peak_db": -9.841479936403111,
+              "rms_db": -28.49424052705148,
+              "clipped_samples": 0,
+              "speech_p10_db": -32.33288116360106,
+              "speech_p90_db": -26.849093624547816,
+              "speech_variation_db": 5.4837875390532425,
+              "speech_windows": [
+                [
+                  0.0,
+                  0.4,
+                  -69.46219349991246,
+                  false
+                ],
+                [
+                  0.4,
+                  0.8,
+                  -23.338299216969407,
+                  false
+                ],
+                [
+                  0.8,
+                  1.2,
+                  -29.551048063424762,
+                  true
+                ],
+                [
+                  1.2,
+                  1.6,
+                  -27.8371944616555,
+                  true
+                ],
+                [
+                  1.6,
+                  2.0,
+                  -24.54352500462989,
+                  true
+                ],
+                [
+                  2.0,
+                  2.4,
+                  -28.521778998303237,
+                  true
+                ],
+                [
+                  2.4,
+                  2.8,
+                  -28.668964736179937,
+                  true
+                ],
+                [
+                  2.8,
+                  3.2,
+                  -33.01993133843347,
+                  true
+                ],
+                [
+                  3.2,
+                  3.6,
+                  -32.03843108867288,
+                  true
+                ],
+                [
+                  3.6,
+                  4.0,
+                  -27.89923077102438,
+                  true
+                ],
+                [
+                  4.0,
+                  4.4,
+                  -66.97338135440712,
+                  false
+                ],
+                [
+                  4.4,
+                  4.642,
+                  -69.85814771812355,
+                  false
+                ]
+              ],
+              "loudness_timeline": [
+                [
+                  0.0999583,
+                  null,
+                  null
+                ],
+                [
+                  0.199958,
+                  null,
+                  null
+                ],
+                [
+                  0.299958,
+                  null,
+                  null
+                ],
+                [
+                  0.399958,
+                  null,
+                  null
+                ],
+                [
+                  0.499958,
+                  null,
+                  null
+                ],
+                [
+                  0.599958,
+                  null,
+                  null
+                ],
+                [
+                  0.699958,
+                  -29.7,
+                  null
+                ],
+                [
+                  0.799958,
+                  -23.3,
+                  null
+                ],
+                [
+                  0.899958,
+                  -23.2,
+                  null
+                ],
+                [
+                  0.999958,
+                  -22.9,
+                  null
+                ],
+                [
+                  1.099958,
+                  -23.6,
+                  null
+                ],
+                [
+                  1.199958,
+                  -29.7,
+                  null
+                ],
+                [
+                  1.299958,
+                  -28.8,
+                  null
+                ],
+                [
+                  1.399958,
+                  -29.6,
+                  null
+                ],
+                [
+                  1.499958,
+                  -28.3,
+                  null
+                ],
+                [
+                  1.599958,
+                  -28.3,
+                  null
+                ],
+                [
+                  1.699958,
+                  -27.9,
+                  null
+                ],
+                [
+                  1.799958,
+                  -27.1,
+                  null
+                ],
+                [
+                  1.899958,
+                  -25.8,
+                  null
+                ],
+                [
+                  1.999958,
+                  -24.9,
+                  null
+                ],
+                [
+                  2.099958,
+                  -25.3,
+                  null
+                ],
+                [
+                  2.199958,
+                  -24.8,
+                  null
+                ],
+                [
+                  2.299958,
+                  -26.6,
+                  null
+                ],
+                [
+                  2.399958,
+                  -29.0,
+                  null
+                ],
+                [
+                  2.499958,
+                  -28.8,
+                  null
+                ],
+                [
+                  2.599958,
+                  -32.1,
+                  null
+                ],
+                [
+                  2.699958,
+                  -30.9,
+                  null
+                ],
+                [
+                  2.799958,
+                  -29.1,
+                  null
+                ],
+                [
+                  2.899958,
+                  -30.5,
+                  null
+                ],
+                [
+                  2.999958,
+                  -30.7,
+                  null
+                ],
+                [
+                  3.099958,
+                  -31.4,
+                  -27.6
+                ],
+                [
+                  3.199958,
+                  -33.6,
+                  -27.5
+                ],
+                [
+                  3.299958,
+                  -32.3,
+                  -27.4
+                ],
+                [
+                  3.399958,
+                  -32.9,
+                  -27.4
+                ],
+                [
+                  3.499958,
+                  -33.0,
+                  -27.4
+                ],
+                [
+                  3.599958,
+                  -32.7,
+                  -27.3
+                ],
+                [
+                  3.699958,
+                  -34.2,
+                  -27.7
+                ],
+                [
+                  3.799958,
+                  -28.7,
+                  -28.7
+                ],
+                [
+                  3.899958,
+                  -28.0,
+                  -28.6
+                ],
+                [
+                  3.999958,
+                  -28.5,
+                  -28.7
+                ],
+                [
+                  4.099958,
+                  -28.5,
+                  -28.8
+                ],
+                [
+                  4.199958,
+                  -33.8,
+                  -28.9
+                ],
+                [
+                  4.299958,
+                  -47.9,
+                  -29.1
+                ],
+                [
+                  4.399958,
+                  null,
+                  -29.2
+                ],
+                [
+                  4.499958,
+                  null,
+                  -29.5
+                ],
+                [
+                  4.599958,
+                  null,
+                  -29.7
+                ]
+              ],
+              "speech_window_seconds": 0.4,
+              "speech_loudness_p10_lufs": -32.98,
+              "speech_loudness_p90_lufs": -24.98,
+              "speech_loudness_variation_lu": 7.9999999999999964,
+              "speech_window_variation_db": 5.4837875390532425,
+              "speech_phrases": [
+                [
+                  0.704,
+                  4.032,
+                  -27.3805827418671
+                ]
+              ],
+              "speech_phrase_p10_db": -27.3805827418671,
+              "speech_phrase_p90_db": -27.3805827418671,
+              "speech_variation_method": "400 ms speech-active RMS windows"
+            },
+            "output_measurements": {
+              "duration": 4.642,
+              "sample_count": 111408,
+              "sample_rate": 24000,
+              "channels": 1,
+              "integrated_lufs": -19.7,
+              "true_peak_db": -2.2,
+              "lra": 1.0,
+              "sample_peak_db": -2.182585714421546,
+              "rms_db": -20.340014146162225,
+              "clipped_samples": 0,
+              "speech_p10_db": -24.43378861511067,
+              "speech_p90_db": -16.022573358838812,
+              "speech_variation_db": 8.41121525627186,
+              "speech_windows": [
+                [
+                  0.0,
+                  0.4,
+                  -69.46219349991246,
+                  false
+                ],
+                [
+                  0.4,
+                  0.8,
+                  -23.338299216969407,
+                  false
+                ],
+                [
+                  0.8,
+                  1.2,
+                  -22.66982535196825,
+                  true
+                ],
+                [
+                  1.2,
+                  1.6,
+                  -16.79815663640926,
+                  true
+                ],
+                [
+                  1.6,
+                  2.0,
+                  -14.212879044507769,
+                  true
+                ],
+                [
+                  2.0,
+                  2.4,
+                  -18.420731852223543,
+                  true
+                ],
+                [
+                  2.4,
+                  2.8,
+                  -20.379203293078323,
+                  true
+                ],
+                [
+                  2.8,
+                  3.2,
+                  -25.66416127331526,
+                  true
+                ],
+                [
+                  3.2,
+                  3.6,
+                  -23.906486047308704,
+                  true
+                ],
+                [
+                  3.6,
+                  4.0,
+                  -20.900563057769954,
+                  true
+                ],
+                [
+                  4.0,
+                  4.4,
+                  -66.97338135440712,
+                  false
+                ],
+                [
+                  4.4,
+                  4.642,
+                  -69.85814771812355,
+                  false
+                ]
+              ],
+              "loudness_timeline": [
+                [
+                  0.0999583,
+                  null,
+                  null
+                ],
+                [
+                  0.199958,
+                  null,
+                  null
+                ],
+                [
+                  0.299958,
+                  null,
+                  null
+                ],
+                [
+                  0.399958,
+                  null,
+                  null
+                ],
+                [
+                  0.499958,
+                  null,
+                  null
+                ],
+                [
+                  0.599958,
+                  null,
+                  null
+                ],
+                [
+                  0.699958,
+                  -29.7,
+                  null
+                ],
+                [
+                  0.799958,
+                  -23.3,
+                  null
+                ],
+                [
+                  0.899958,
+                  -23.2,
+                  null
+                ],
+                [
+                  0.999958,
+                  -22.8,
+                  null
+                ],
+                [
+                  1.099958,
+                  -22.7,
+                  null
+                ],
+                [
+                  1.199958,
+                  -22.8,
+                  null
+                ],
+                [
+                  1.299958,
+                  -20.0,
+                  null
+                ],
+                [
+                  1.399958,
+                  -19.5,
+                  null
+                ],
+                [
+                  1.499958,
+                  -17.4,
+                  null
+                ],
+                [
+                  1.599958,
+                  -17.3,
+                  null
+                ],
+                [
+                  1.699958,
+                  -16.9,
+                  null
+                ],
+                [
+                  1.799958,
+                  -16.2,
+                  null
+                ],
+                [
+                  1.899958,
+                  -15.4,
+                  null
+                ],
+                [
+                  1.999958,
+                  -14.6,
+                  null
+                ],
+                [
+                  2.099958,
+                  -15.1,
+                  null
+                ],
+                [
+                  2.199958,
+                  -14.7,
+                  null
+                ],
+                [
+                  2.299958,
+                  -16.5,
+                  null
+                ],
+                [
+                  2.399958,
+                  -18.9,
+                  null
+                ],
+                [
+                  2.499958,
+                  -19.0,
+                  null
+                ],
+                [
+                  2.599958,
+                  -23.0,
+                  null
+                ],
+                [
+                  2.699958,
+                  -22.4,
+                  null
+                ],
+                [
+                  2.799958,
+                  -20.8,
+                  null
+                ],
+                [
+                  2.899958,
+                  -22.6,
+                  null
+                ],
+                [
+                  2.999958,
+                  -22.9,
+                  null
+                ],
+                [
+                  3.099958,
+                  -23.8,
+                  -19.4
+                ],
+                [
+                  3.199958,
+                  -26.2,
+                  -19.4
+                ],
+                [
+                  3.299958,
+                  -24.9,
+                  -19.3
+                ],
+                [
+                  3.399958,
+                  -25.4,
+                  -19.3
+                ],
+                [
+                  3.499958,
+                  -25.3,
+                  -19.3
+                ],
+                [
+                  3.599958,
+                  -24.6,
+                  -19.2
+                ],
+                [
+                  3.699958,
+                  -25.9,
+                  -19.2
+                ],
+                [
+                  3.799958,
+                  -20.9,
+                  -19.1
+                ],
+                [
+                  3.899958,
+                  -20.8,
+                  -19.1
+                ],
+                [
+                  3.999958,
+                  -21.5,
+                  -19.1
+                ],
+                [
+                  4.099958,
+                  -21.6,
+                  -19.2
+                ],
+                [
+                  4.199958,
+                  -28.7,
+                  -19.3
+                ],
+                [
+                  4.299958,
+                  -47.9,
+                  -19.6
+                ],
+                [
+                  4.399958,
+                  null,
+                  -19.7
+                ],
+                [
+                  4.499958,
+                  null,
+                  -20.1
+                ],
+                [
+                  4.599958,
+                  null,
+                  -20.4
+                ]
+              ],
+              "speech_window_seconds": 0.4,
+              "speech_loudness_p10_lufs": -25.38,
+              "speech_loudness_p90_lufs": -15.559999999999999,
+              "speech_loudness_variation_lu": 9.82,
+              "speech_window_variation_db": 8.41121525627186,
+              "speech_phrases": [
+                [
+                  0.704,
+                  4.032,
+                  -18.943900356542507
+                ]
+              ],
+              "speech_phrase_p10_db": -18.943900356542507,
+              "speech_phrase_p90_db": -18.943900356542507,
+              "speech_variation_method": "400 ms speech-active RMS windows"
+            },
+            "normalization_mode": "linear",
+            "first_pass": {
+              "input_i": -29.52,
+              "input_tp": -12.83,
+              "input_lra": 2.6,
+              "input_thresh": -39.66,
+              "output_i": -19.28,
+              "output_tp": -3.18,
+              "output_lra": 0.7,
+              "output_thresh": -30.05,
+              "normalization_type": "dynamic",
+              "target_offset": 0.28
+            },
+            "second_pass_filter": "loudnorm=I=-19:TP=-1.5:LRA=11:measured_I=-29.52:measured_TP=-12.83:measured_LRA=2.6:measured_thresh=-39.66:offset=0.28:linear=true:print_format=json",
+            "filter_chain": "dynaudnorm=f=250:g=15:m=3.9810717055349722:r=0.14962356560944334:t=0.01:p=0.8912509381337456:n=1,acompressor=threshold=0.12589254117941673:ratio=3:attack=15:release=200:knee=2.8183829312644537:makeup=1.0:detection=rms",
+            "speech_evidence": "mapped cached VAD",
+            "protected_regions": [],
+            "speech_regions": [
+              [
+                0.0,
+                0.032,
+                0.007402509450912476
+              ],
+              [
+                0.032,
+                0.064,
+                0.012269347906112671
+              ],
+              [
+                0.064,
+                0.096,
+                0.00758969783782959
+              ],
+              [
+                0.096,
+                0.128,
+                0.006629288196563721
+              ],
+              [
+                0.128,
+                0.16,
+                0.00557708740234375
+              ],
+              [
+                0.16,
+                0.192,
+                0.005270421504974365
+              ],
+              [
+                0.192,
+                0.224,
+                0.00555381178855896
+              ],
+              [
+                0.224,
+                0.256,
+                0.006181210279464722
+              ],
+              [
+                0.256,
+                0.288,
+                0.0060167014598846436
+              ],
+              [
+                0.288,
+                0.32,
+                0.005676060914993286
+              ],
+              [
+                0.32,
+                0.352,
+                0.005237758159637451
+              ],
+              [
+                0.352,
+                0.384,
+                0.007434219121932983
+              ],
+              [
+                0.384,
+                0.416,
+                0.006782263517379761
+              ],
+              [
+                0.416,
+                0.448,
+                0.006154298782348633
+              ],
+              [
+                0.448,
+                0.48,
+                0.005369096994400024
+              ],
+              [
+                0.48,
+                0.512,
+                0.005356729030609131
+              ],
+              [
+                0.512,
+                0.544,
+                0.006610780954360962
+              ],
+              [
+                0.544,
+                0.576,
+                0.0061359405517578125
+              ],
+              [
+                0.576,
+                0.608,
+                0.005178868770599365
+              ],
+              [
+                0.608,
+                0.64,
+                0.00478699803352356
+              ],
+              [
+                0.64,
+                0.672,
+                0.06871291995048523
+              ],
+              [
+                0.672,
+                0.704,
+                0.2535887360572815
+              ],
+              [
+                0.704,
+                0.736,
+                0.6120295524597168
+              ],
+              [
+                0.736,
+                0.768,
+                0.35517358779907227
+              ],
+              [
+                0.768,
+                0.8,
+                0.47544336318969727
+              ],
+              [
+                0.8,
+                0.832,
+                0.706110954284668
+              ],
+              [
+                0.832,
+                0.864,
+                0.829642653465271
+              ],
+              [
+                0.864,
+                0.896,
+                0.9082680940628052
+              ],
+              [
+                0.896,
+                0.928,
+                0.9916648864746094
+              ],
+              [
+                0.928,
+                0.96,
+                0.9962646961212158
+              ],
+              [
+                0.96,
+                0.992,
+                0.9919987916946411
+              ],
+              [
+                0.992,
+                1.024,
+                0.9905104637145996
+              ],
+              [
+                1.024,
+                1.056,
+                0.9977112412452698
+              ],
+              [
+                1.056,
+                1.088,
+                0.9992079138755798
+              ],
+              [
+                1.088,
+                1.12,
+                0.9992340803146362
+              ],
+              [
+                1.12,
+                1.152,
+                0.9974732398986816
+              ],
+              [
+                1.152,
+                1.184,
+                0.9997772574424744
+              ],
+              [
+                1.184,
+                1.216,
+                0.9996665716171265
+              ],
+              [
+                1.216,
+                1.248,
+                0.9990313053131104
+              ],
+              [
+                1.248,
+                1.28,
+                0.9991443157196045
+              ],
+              [
+                1.28,
+                1.312,
+                0.9987524747848511
+              ],
+              [
+                1.312,
+                1.344,
+                0.9966011047363281
+              ],
+              [
+                1.344,
+                1.376,
+                0.9940468072891235
+              ],
+              [
+                1.376,
+                1.408,
+                0.9968597888946533
+              ],
+              [
+                1.408,
+                1.44,
+                0.997529149055481
+              ],
+              [
+                1.44,
+                1.472,
+                0.9967658519744873
+              ],
+              [
+                1.472,
+                1.504,
+                0.9974231719970703
+              ],
+              [
+                1.504,
+                1.536,
+                0.995262086391449
+              ],
+              [
+                1.536,
+                1.568,
+                0.994800329208374
+              ],
+              [
+                1.568,
+                1.6,
+                0.997876763343811
+              ],
+              [
+                1.6,
+                1.632,
+                0.9989355206489563
+              ],
+              [
+                1.632,
+                1.664,
+                0.998506486415863
+              ],
+              [
+                1.664,
+                1.696,
+                0.9986619353294373
+              ],
+              [
+                1.696,
+                1.728,
+                0.999366283416748
+              ],
+              [
+                1.728,
+                1.76,
+                0.9991388916969299
+              ],
+              [
+                1.76,
+                1.792,
+                0.9991676807403564
+              ],
+              [
+                1.792,
+                1.824,
+                0.9992218613624573
+              ],
+              [
+                1.824,
+                1.856,
+                0.9997355937957764
+              ],
+              [
+                1.856,
+                1.888,
+                0.9998478889465332
+              ],
+              [
+                1.888,
+                1.92,
+                0.999527633190155
+              ],
+              [
+                1.92,
+                1.952,
+                0.9993357062339783
+              ],
+              [
+                1.952,
+                1.984,
+                0.9995360970497131
+              ],
+              [
+                1.984,
+                2.016,
+                0.9995296001434326
+              ],
+              [
+                2.016,
+                2.048,
+                0.9972877502441406
+              ],
+              [
+                2.048,
+                2.08,
+                0.9992113709449768
+              ],
+              [
+                2.08,
+                2.112,
+                0.9999049305915833
+              ],
+              [
+                2.112,
+                2.144,
+                0.9994248747825623
+              ],
+              [
+                2.144,
+                2.176,
+                0.9996069669723511
+              ],
+              [
+                2.176,
+                2.208,
+                0.999756932258606
+              ],
+              [
+                2.208,
+                2.24,
+                0.9996729493141174
+              ],
+              [
+                2.24,
+                2.272,
+                0.9990143179893494
+              ],
+              [
+                2.272,
+                2.304,
+                0.9975639581680298
+              ],
+              [
+                2.304,
+                2.336,
+                0.9966483116149902
+              ],
+              [
+                2.336,
+                2.368,
+                0.966475248336792
+              ],
+              [
+                2.368,
+                2.4,
+                0.9370183944702148
+              ],
+              [
+                2.4,
+                2.432,
+                0.9988920092582703
+              ],
+              [
+                2.432,
+                2.464,
+                0.9995442628860474
+              ],
+              [
+                2.464,
+                2.496,
+                0.9996452331542969
+              ],
+              [
+                2.496,
+                2.528,
+                0.999626636505127
+              ],
+              [
+                2.528,
+                2.56,
+                0.9991406202316284
+              ],
+              [
+                2.56,
+                2.592,
+                0.9991179704666138
+              ],
+              [
+                2.592,
+                2.624,
+                0.9977399110794067
+              ],
+              [
+                2.624,
+                2.656,
+                0.9977399110794067
+              ],
+              [
+                2.656,
+                2.688,
+                0.9995373487472534
+              ],
+              [
+                2.688,
+                2.72,
+                0.9987331032752991
+              ],
+              [
+                2.72,
+                2.752,
+                0.9996049404144287
+              ],
+              [
+                2.752,
+                2.784,
+                0.9998297691345215
+              ],
+              [
+                2.784,
+                2.816,
+                0.999466061592102
+              ],
+              [
+                2.816,
+                2.848,
+                0.9997106790542603
+              ],
+              [
+                2.848,
+                2.88,
+                0.999526858329773
+              ],
+              [
+                2.88,
+                2.912,
+                0.9984562397003174
+              ],
+              [
+                2.912,
+                2.944,
+                0.9999481439590454
+              ],
+              [
+                2.944,
+                2.976,
+                0.9997817873954773
+              ],
+              [
+                2.976,
+                3.008,
+                0.9972513914108276
+              ],
+              [
+                3.008,
+                3.04,
+                0.9974313974380493
+              ],
+              [
+                3.04,
+                3.072,
+                0.9999083280563354
+              ],
+              [
+                3.072,
+                3.104,
+                0.9999340772628784
+              ],
+              [
+                3.104,
+                3.136,
+                0.9996933937072754
+              ],
+              [
+                3.136,
+                3.168,
+                0.9999353885650635
+              ],
+              [
+                3.168,
+                3.2,
+                0.9999765157699585
+              ],
+              [
+                3.2,
+                3.232,
+                0.9999648332595825
+              ],
+              [
+                3.232,
+                3.264,
+                0.99991774559021
+              ],
+              [
+                3.264,
+                3.296,
+                0.9998689889907837
+              ],
+              [
+                3.296,
+                3.328,
+                0.9997860193252563
+              ],
+              [
+                3.328,
+                3.36,
+                0.9990962147712708
+              ],
+              [
+                3.36,
+                3.392,
+                0.9930465221405029
+              ],
+              [
+                3.392,
+                3.424,
+                0.9928870797157288
+              ],
+              [
+                3.424,
+                3.456,
+                0.9997901916503906
+              ],
+              [
+                3.456,
+                3.488,
+                0.9998334646224976
+              ],
+              [
+                3.488,
+                3.52,
+                0.9998727440834045
+              ],
+              [
+                3.52,
+                3.552,
+                0.999739408493042
+              ],
+              [
+                3.552,
+                3.584,
+                0.9998117089271545
+              ],
+              [
+                3.584,
+                3.616,
+                0.9997882843017578
+              ],
+              [
+                3.616,
+                3.648,
+                0.9991986155509949
+              ],
+              [
+                3.648,
+                3.68,
+                0.9964286088943481
+              ],
+              [
+                3.68,
+                3.712,
+                0.9774834513664246
+              ],
+              [
+                3.712,
+                3.744,
+                0.9979373216629028
+              ],
+              [
+                3.744,
+                3.776,
+                0.9993332624435425
+              ],
+              [
+                3.776,
+                3.808,
+                0.9998352527618408
+              ],
+              [
+                3.808,
+                3.84,
+                0.9998443126678467
+              ],
+              [
+                3.84,
+                3.872,
+                0.9997448921203613
+              ],
+              [
+                3.872,
+                3.904,
+                0.9999043941497803
+              ],
+              [
+                3.904,
+                3.936,
+                0.999613344669342
+              ],
+              [
+                3.936,
+                3.968,
+                0.9970545768737793
+              ],
+              [
+                3.968,
+                4.0,
+                0.9744539856910706
+              ],
+              [
+                4.0,
+                4.032,
+                0.7137620449066162
+              ],
+              [
+                4.032,
+                4.064,
+                0.205118328332901
+              ],
+              [
+                4.064,
+                4.096,
+                0.04292905330657959
+              ],
+              [
+                4.096,
+                4.128,
+                0.018147796392440796
+              ],
+              [
+                4.128,
+                4.16,
+                0.011343687772750854
+              ],
+              [
+                4.16,
+                4.192,
+                0.009237676858901978
+              ],
+              [
+                4.192,
+                4.224,
+                0.006498843431472778
+              ],
+              [
+                4.224,
+                4.256,
+                0.00649791955947876
+              ],
+              [
+                4.256,
+                4.288,
+                0.005495280027389526
+              ],
+              [
+                4.288,
+                4.32,
+                0.004992306232452393
+              ],
+              [
+                4.32,
+                4.352,
+                0.004537343978881836
+              ],
+              [
+                4.352,
+                4.384,
+                0.00452655553817749
+              ],
+              [
+                4.384,
+                4.402,
+                0.003721952438354492
+              ],
+              [
+                4.392,
+                4.41,
+                0.0016057491302490234
+              ],
+              [
+                4.41,
+                4.442,
+                0.0018551051616668701
+              ],
+              [
+                4.442,
+                4.474,
+                0.0013974010944366455
+              ],
+              [
+                4.474,
+                4.506,
+                0.00148734450340271
+              ],
+              [
+                4.506,
+                4.538,
+                0.0012267529964447021
+              ],
+              [
+                4.538,
+                4.57,
+                0.0010940730571746826
+              ],
+              [
+                4.57,
+                4.602,
+                0.0010336637496948242
+              ],
+              [
+                4.602,
+                4.634,
+                0.0009819865226745605
+              ],
+              [
+                4.634,
+                4.642,
+                0.0004011988639831543
+              ]
+            ],
+            "warnings": [
+              "Materially worsened speech-level consistency; measured change 2.93 dB. Audible quality requires listening.",
+              "Requested integrated loudness not reached within 0.5 LU; speech protection/gain/peak limits or short/silent content take priority."
+            ],
+            "timeline_path": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/automation-work/leveled/leveled-56501295-98ab-4ccc-9c9c-3e8ac2b422ed/timeline.json",
+            "transcript_path": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/automation-work/leveled/leveled-56501295-98ab-4ccc-9c9c-3e8ac2b422ed/transcript.json",
+            "gain_path": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/automation-work/leveled/leveled-56501295-98ab-4ccc-9c9c-3e8ac2b422ed/gain.json",
+            "cache_key": "67f01f85a4d07dd0d29f400393bade517c79efd90dd0aa4e8f007df0fe3efd17",
+            "temporary_preview": false
+          }
+        }
+      },
+      {
+        "stage": "export",
+        "seconds": 2.2775793110013183,
+        "settings": {
+          "mode": "automatic",
+          "enabled": [
+            "noise",
+            "unwanted",
+            "fillers",
+            "pauses",
+            "editing",
+            "leveling",
+            "export"
+          ],
+          "review_stops": [],
+          "uncertain": "preserve",
+          "approve_vocal_fillers": true,
+          "approve_sounds": false,
+          "sound_score": 0.9,
+          "approve_pauses": true,
+          "confirm_quality": true,
+          "output_dir": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/exports",
+          "filename": "real-speech",
+          "export_settings": [
+            {
+              "format": "wav",
+              "codec": "pcm_s24le",
+              "sample_rate": 0,
+              "channels": 0,
+              "bit_depth": 24,
+              "bitrate": 192,
+              "mode": "cbr",
+              "quality": 3,
+              "compression": 5,
+              "true_peak": -1.5,
+              "corrective_peak": false,
+              "metadata": null,
+              "artwork": ""
+            },
+            {
+              "format": "mp3",
+              "codec": "libmp3lame",
+              "sample_rate": 48000,
+              "channels": 1,
+              "bit_depth": 24,
+              "bitrate": 128,
+              "mode": "cbr",
+              "quality": 3,
+              "compression": 5,
+              "true_peak": -1.5,
+              "corrective_peak": false,
+              "metadata": null,
+              "artwork": ""
+            }
+          ],
+          "companions": [
+            "txt",
+            "srt",
+            "vtt",
+            "words.json",
+            "original.json",
+            "timeline.json",
+            "edits.json",
+            "measurements.json",
+            "report.md"
+          ],
+          "collision": "rename"
+        },
+        "versions": {
+          "status": "complete",
+          "source_id": "leveled-56501295-98ab-4ccc-9c9c-3e8ac2b422ed",
+          "path": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/exports/real-speech"
+        }
+      }
+    ],
+    "stages": {
+      "noise": {
+        "status": "Completed",
+        "signature": "207d55b705a8565c9b1eeb39ca353ebb94c5cd83802149faee4fb14d086d6e97",
+        "seconds": 28.834281363000628
+      },
+      "unwanted": {
+        "status": "Completed",
+        "signature": "c273c74adaa8d5723fcd82a7b6fcc9222847959eded2d85ce50b73a47ea22ee7",
+        "seconds": 0.9431356400018558
+      },
+      "fillers": {
+        "status": "Completed",
+        "signature": "ff7d004763f34c171477b8b97686f3451e51ce801c4daa8c992b60c4291a5cbe",
+        "seconds": 7.595809758997348
+      },
+      "pauses": {
+        "status": "Completed",
+        "signature": "f6212dfc603cbd98af42358a974921f8f1bdef5576aed4956bcdb4c56ad3c72a",
+        "seconds": 0.8679640800000925
+      },
+      "editing": {
+        "status": "Completed",
+        "signature": "676bfc7fef1b447e52805e04ebbe1dbfb8e6a5e65db01442f80cf9837ac64157",
+        "seconds": 0.5027716099975805
+      },
+      "leveling": {
+        "status": "Completed",
+        "signature": "784923be203460d26275f0b2d21d7d4c52c7e548655981388cdb87d4f3e0ed5e",
+        "seconds": 1.6038965429979726
+      },
+      "export": {
+        "status": "Completed",
+        "signature": "bb8b1364873ed05418871638af2f7f9ed265d618f43d4120b1e0f3dff5c016b5",
+        "seconds": 2.2632213040014904
+      }
+    }
+  },
+  "transcript": {
+    "version": 1,
+    "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+    "words": [
+      {
+        "text": "School",
+        "start": 0.62,
+        "end": 0.88,
+        "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "segment_id": "0",
+        "confidence": 0.13007734715938568,
+        "alignment_confidence": null,
+        "classification": null,
+        "id": "836c6ff5-8dd4-466e-b23a-0531ed8c828b",
+        "normalized": "school",
+        "uncertain": false
+      },
+      {
+        "text": "students",
+        "start": 0.88,
+        "end": 1.1600000000000001,
+        "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "segment_id": "0",
+        "confidence": 0.330952912569046,
+        "alignment_confidence": null,
+        "classification": null,
+        "id": "992078a5-3019-4063-9937-0e4f990e5617",
+        "normalized": "students",
+        "uncertain": false
+      },
+      {
+        "text": "use",
+        "start": 1.1600000000000001,
+        "end": 1.52,
+        "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "segment_id": "0",
+        "confidence": 0.4411472678184509,
+        "alignment_confidence": null,
+        "classification": null,
+        "id": "4aee0a03-618d-4399-85e3-d23dc4aa0e1e",
+        "normalized": "use",
+        "uncertain": false
+      },
+      {
+        "text": "the",
+        "start": 1.52,
+        "end": 1.8,
+        "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "segment_id": "0",
+        "confidence": 0.1286744922399521,
+        "alignment_confidence": null,
+        "classification": null,
+        "id": "3be87883-0eb5-4be4-a802-9837292e66e9",
+        "normalized": "the",
+        "uncertain": false
+      },
+      {
+        "text": "load",
+        "start": 1.8,
+        "end": 2.0,
+        "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "segment_id": "0",
+        "confidence": 0.09876792132854462,
+        "alignment_confidence": null,
+        "classification": null,
+        "id": "0ca1b090-76a1-4109-81b3-2a1736acda7b",
+        "normalized": "load",
+        "uncertain": false
+      },
+      {
+        "text": "to",
+        "start": 2.0,
+        "end": 2.2600000000000002,
+        "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "segment_id": "0",
+        "confidence": 0.5879279375076294,
+        "alignment_confidence": null,
+        "classification": null,
+        "id": "7b823ddc-3ffe-4b86-b386-7bb296e9cf4c",
+        "normalized": "to",
+        "uncertain": false
+      },
+      {
+        "text": "free",
+        "start": 2.2600000000000002,
+        "end": 2.56,
+        "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "segment_id": "0",
+        "confidence": 0.21894949674606323,
+        "alignment_confidence": null,
+        "classification": null,
+        "id": "8ee453d0-6dfa-427d-8c10-7c15e2e9a8cf",
+        "normalized": "free",
+        "uncertain": false
+      },
+      {
+        "text": "chicken",
+        "start": 2.56,
+        "end": 2.96,
+        "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "segment_id": "0",
+        "confidence": 0.2165549248456955,
+        "alignment_confidence": null,
+        "classification": null,
+        "id": "15b6ab22-696a-432c-a4ba-a48a211651a6",
+        "normalized": "chicken",
+        "uncertain": false
+      },
+      {
+        "text": "to",
+        "start": 2.96,
+        "end": 3.14,
+        "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "segment_id": "0",
+        "confidence": 0.178915873169899,
+        "alignment_confidence": null,
+        "classification": null,
+        "id": "7cd9d6dc-9b7d-4cf8-929e-c079e4ddab2f",
+        "normalized": "to",
+        "uncertain": false
+      },
+      {
+        "text": "the",
+        "start": 3.14,
+        "end": 3.64,
+        "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "segment_id": "0",
+        "confidence": 0.2259446084499359,
+        "alignment_confidence": null,
+        "classification": null,
+        "id": "34d45d0e-d02e-498e-afc7-99b6aef996c2",
+        "normalized": "the",
+        "uncertain": false
+      },
+      {
+        "text": "food.",
+        "start": 3.64,
+        "end": 3.96,
+        "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+        "model": "nyralabs/CrisperWhisper2.0_small",
+        "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+        "segment_id": "0",
+        "confidence": 0.2955994624644518,
+        "alignment_confidence": null,
+        "classification": null,
+        "id": "05313abe-4f95-4af5-b455-1e150f90ab8c",
+        "normalized": "food",
+        "uncertain": false
+      }
+    ],
+    "text": "School students use the load to free chicken to the food.",
+    "blocks": [
+      {
+        "words": [
+          {
+            "text": "School",
+            "start": 0.62,
+            "end": 0.88,
+            "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+            "model": "nyralabs/CrisperWhisper2.0_small",
+            "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+            "segment_id": "0",
+            "confidence": 0.13007734715938568,
+            "alignment_confidence": null,
+            "classification": null,
+            "id": "836c6ff5-8dd4-466e-b23a-0531ed8c828b",
+            "normalized": "school",
+            "uncertain": false
+          },
+          {
+            "text": "students",
+            "start": 0.88,
+            "end": 1.1600000000000001,
+            "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+            "model": "nyralabs/CrisperWhisper2.0_small",
+            "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+            "segment_id": "0",
+            "confidence": 0.330952912569046,
+            "alignment_confidence": null,
+            "classification": null,
+            "id": "992078a5-3019-4063-9937-0e4f990e5617",
+            "normalized": "students",
+            "uncertain": false
+          },
+          {
+            "text": "use",
+            "start": 1.1600000000000001,
+            "end": 1.52,
+            "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+            "model": "nyralabs/CrisperWhisper2.0_small",
+            "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+            "segment_id": "0",
+            "confidence": 0.4411472678184509,
+            "alignment_confidence": null,
+            "classification": null,
+            "id": "4aee0a03-618d-4399-85e3-d23dc4aa0e1e",
+            "normalized": "use",
+            "uncertain": false
+          },
+          {
+            "text": "the",
+            "start": 1.52,
+            "end": 1.8,
+            "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+            "model": "nyralabs/CrisperWhisper2.0_small",
+            "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+            "segment_id": "0",
+            "confidence": 0.1286744922399521,
+            "alignment_confidence": null,
+            "classification": null,
+            "id": "3be87883-0eb5-4be4-a802-9837292e66e9",
+            "normalized": "the",
+            "uncertain": false
+          },
+          {
+            "text": "load",
+            "start": 1.8,
+            "end": 2.0,
+            "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+            "model": "nyralabs/CrisperWhisper2.0_small",
+            "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+            "segment_id": "0",
+            "confidence": 0.09876792132854462,
+            "alignment_confidence": null,
+            "classification": null,
+            "id": "0ca1b090-76a1-4109-81b3-2a1736acda7b",
+            "normalized": "load",
+            "uncertain": false
+          },
+          {
+            "text": "to",
+            "start": 2.0,
+            "end": 2.2600000000000002,
+            "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+            "model": "nyralabs/CrisperWhisper2.0_small",
+            "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+            "segment_id": "0",
+            "confidence": 0.5879279375076294,
+            "alignment_confidence": null,
+            "classification": null,
+            "id": "7b823ddc-3ffe-4b86-b386-7bb296e9cf4c",
+            "normalized": "to",
+            "uncertain": false
+          },
+          {
+            "text": "free",
+            "start": 2.2600000000000002,
+            "end": 2.56,
+            "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+            "model": "nyralabs/CrisperWhisper2.0_small",
+            "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+            "segment_id": "0",
+            "confidence": 0.21894949674606323,
+            "alignment_confidence": null,
+            "classification": null,
+            "id": "8ee453d0-6dfa-427d-8c10-7c15e2e9a8cf",
+            "normalized": "free",
+            "uncertain": false
+          },
+          {
+            "text": "chicken",
+            "start": 2.56,
+            "end": 2.96,
+            "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+            "model": "nyralabs/CrisperWhisper2.0_small",
+            "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+            "segment_id": "0",
+            "confidence": 0.2165549248456955,
+            "alignment_confidence": null,
+            "classification": null,
+            "id": "15b6ab22-696a-432c-a4ba-a48a211651a6",
+            "normalized": "chicken",
+            "uncertain": false
+          },
+          {
+            "text": "to",
+            "start": 2.96,
+            "end": 3.14,
+            "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+            "model": "nyralabs/CrisperWhisper2.0_small",
+            "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+            "segment_id": "0",
+            "confidence": 0.178915873169899,
+            "alignment_confidence": null,
+            "classification": null,
+            "id": "7cd9d6dc-9b7d-4cf8-929e-c079e4ddab2f",
+            "normalized": "to",
+            "uncertain": false
+          },
+          {
+            "text": "the",
+            "start": 3.14,
+            "end": 3.64,
+            "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+            "model": "nyralabs/CrisperWhisper2.0_small",
+            "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+            "segment_id": "0",
+            "confidence": 0.2259446084499359,
+            "alignment_confidence": null,
+            "classification": null,
+            "id": "34d45d0e-d02e-498e-afc7-99b6aef996c2",
+            "normalized": "the",
+            "uncertain": false
+          },
+          {
+            "text": "food.",
+            "start": 3.64,
+            "end": 3.96,
+            "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+            "model": "nyralabs/CrisperWhisper2.0_small",
+            "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+            "segment_id": "0",
+            "confidence": 0.2955994624644518,
+            "alignment_confidence": null,
+            "classification": null,
+            "id": "05313abe-4f95-4af5-b455-1e150f90ab8c",
+            "normalized": "food",
+            "uncertain": false
+          }
+        ],
+        "verbatim_text": "School students use the load to free chicken to the food."
+      }
+    ],
+    "settings": {
+      "model": "small",
+      "backend": "ct2",
+      "timing": "attention",
+      "language": "en"
+    },
+    "model": {
+      "repo": "nyralabs/CrisperWhisper2.0_small",
+      "revision": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "license": "nyra-health-non-commercial-research",
+      "files": {
+        "LICENSE.md": {
+          "size": 17784,
+          "sha256": null,
+          "git_sha1": "404eb6a5f6c290a8924a9fdaee3b26b77a642a80"
+        },
+        "README.md": {
+          "size": 10974,
+          "sha256": null,
+          "git_sha1": "3f3d5fff478de5798e07b793d4e610ca88a0a883"
+        },
+        "added_tokens.json": {
+          "size": 35275,
+          "sha256": null,
+          "git_sha1": "583f9effeb4545114e8178144214590509cbd667"
+        },
+        "config.json": {
+          "size": 1344,
+          "sha256": null,
+          "git_sha1": "907d1303a860130ba5180427d696a76b04b8c058"
+        },
+        "generation_config.json": {
+          "size": 3834,
+          "sha256": null,
+          "git_sha1": "31eb7dc9a058a12ca98ef018c63c1b177c161b49"
+        },
+        "merges.txt": {
+          "size": 493869,
+          "sha256": null,
+          "git_sha1": "6038932a2a1f09a66991b1c2adae0d14066fa29e"
+        },
+        "model.safetensors": {
+          "size": 483575002,
+          "sha256": "ecfcbd3d5dddebf9c79cd9ae774b6f6a5d68a500cdbe1b196ce5b2085912ebdf",
+          "git_sha1": "7f4db4d3b26284bce59c94db0fc0c4c103dd6c47"
+        },
+        "normalizer.json": {
+          "size": 52666,
+          "sha256": null,
+          "git_sha1": "dd6ae819ad738ac1a546e9f9282ef325c33b9ea0"
+        },
+        "preprocessor_config.json": {
+          "size": 356,
+          "sha256": null,
+          "git_sha1": "d7c5b1dfd466c815664b16139e8f605620d22e4e"
+        },
+        "special_tokens_map.json": {
+          "size": 2194,
+          "sha256": null,
+          "git_sha1": "bf69932dca4b3719b59fdd8f6cc1978109509f6c"
+        },
+        "tokenizer.json": {
+          "size": 3936954,
+          "sha256": null,
+          "git_sha1": "ccac579ee6ab1dc6aa647f8b78d7a34c83752c4e"
+        },
+        "tokenizer_config.json": {
+          "size": 288127,
+          "sha256": null,
+          "git_sha1": "5c55264bef765401a96fbee4b90cb9eddc314dd5"
+        },
+        "vocab.json": {
+          "size": 835550,
+          "sha256": null,
+          "git_sha1": "d7016e21da8776c8a9d577d0f559600f09a240eb"
+        }
+      }
+    },
+    "metrics": {
+      "audio_seconds": 5.0,
+      "processing_seconds": 4.371382749999611,
+      "backend": "ct2",
+      "device": "cpu",
+      "quantization": "int8",
+      "peak_rss_mib": 856.328125,
+      "real_time_factor": 0.8742765499999223
+    }
+  },
+  "vad": {
+    "version": 1,
+    "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+    "model": "Silero VAD",
+    "model_version": "6.2",
+    "model_sha256": "1a153a22f4509e292a94e67d6f9b85e8deb25b4988682b7e174c65279d8788e3",
+    "device": "CPUExecutionProvider",
+    "sample_rate": 16000,
+    "frames": [
+      [
+        0.0,
+        0.032,
+        0.007402509450912476,
+        0.00028788470081053674
+      ],
+      [
+        0.032,
+        0.064,
+        0.012269347906112671,
+        0.00030752309248782694
+      ],
+      [
+        0.064,
+        0.096,
+        0.00758969783782959,
+        0.0003924208285752684
+      ],
+      [
+        0.096,
+        0.128,
+        0.006629288196563721,
+        0.0003118810709565878
+      ],
+      [
+        0.128,
+        0.16,
+        0.00557708740234375,
+        0.0003422037698328495
+      ],
+      [
+        0.16,
+        0.192,
+        0.005270421504974365,
+        0.0002395322226220742
+      ],
+      [
+        0.192,
+        0.224,
+        0.00555381178855896,
+        0.0003686549316626042
+      ],
+      [
+        0.224,
+        0.256,
+        0.006181210279464722,
+        0.00033630061079747975
+      ],
+      [
+        0.256,
+        0.288,
+        0.0060167014598846436,
+        0.00034198357025161386
+      ],
+      [
+        0.288,
+        0.32,
+        0.005676060914993286,
+        0.0003355688531883061
+      ],
+      [
+        0.32,
+        0.352,
+        0.005237758159637451,
+        0.0003203352971468121
+      ],
+      [
+        0.352,
+        0.384,
+        0.007434219121932983,
+        0.0004042907094117254
+      ],
+      [
+        0.384,
+        0.416,
+        0.006782263517379761,
+        0.0003227042034268379
+      ],
+      [
+        0.416,
+        0.448,
+        0.006154298782348633,
+        0.00025604089023545384
+      ],
+      [
+        0.448,
+        0.48,
+        0.005369096994400024,
+        0.00035122744156979024
+      ],
+      [
+        0.48,
+        0.512,
+        0.005356729030609131,
+        0.00038475028122775257
+      ],
+      [
+        0.512,
+        0.544,
+        0.006610780954360962,
+        0.0003722445690073073
+      ],
+      [
+        0.544,
+        0.576,
+        0.0061359405517578125,
+        0.0003142189816571772
+      ],
+      [
+        0.576,
+        0.608,
+        0.005178868770599365,
+        0.0003188287664670497
+      ],
+      [
+        0.608,
+        0.64,
+        0.00478699803352356,
+        0.00031451485119760036
+      ],
+      [
+        0.64,
+        0.672,
+        0.06871291995048523,
+        0.03673502057790756
+      ],
+      [
+        0.672,
+        0.704,
+        0.2535887360572815,
+        0.11716156452894211
+      ],
+      [
+        0.704,
+        0.736,
+        0.6120295524597168,
+        0.14186571538448334
+      ],
+      [
+        0.736,
+        0.768,
+        0.35517358779907227,
+        0.12427318096160889
+      ],
+      [
+        0.768,
+        0.8,
+        0.47544336318969727,
+        0.08543818444013596
+      ],
+      [
+        0.8,
+        0.832,
+        0.706110954284668,
+        0.037446968257427216
+      ],
+      [
+        0.832,
+        0.864,
+        0.829642653465271,
+        0.02312169224023819
+      ],
+      [
+        0.864,
+        0.896,
+        0.9082680940628052,
+        0.01405420247465372
+      ],
+      [
+        0.896,
+        0.928,
+        0.9916648864746094,
+        0.029539866372942924
+      ],
+      [
+        0.928,
+        0.96,
+        0.9962646961212158,
+        0.040347449481487274
+      ],
+      [
+        0.96,
+        0.992,
+        0.9919987916946411,
+        0.042019885033369064
+      ],
+      [
+        0.992,
+        1.024,
+        0.9905104637145996,
+        0.04214264079928398
+      ],
+      [
+        1.024,
+        1.056,
+        0.9977112412452698,
+        0.035492461174726486
+      ],
+      [
+        1.056,
+        1.088,
+        0.9992079138755798,
+        0.022177603095769882
+      ],
+      [
+        1.088,
+        1.12,
+        0.9992340803146362,
+        0.011036599054932594
+      ],
+      [
+        1.12,
+        1.152,
+        0.9974732398986816,
+        0.005319159012287855
+      ],
+      [
+        1.152,
+        1.184,
+        0.9997772574424744,
+        0.0443771556019783
+      ],
+      [
+        1.184,
+        1.216,
+        0.9996665716171265,
+        0.05755465105175972
+      ],
+      [
+        1.216,
+        1.248,
+        0.9990313053131104,
+        0.04133831709623337
+      ],
+      [
+        1.248,
+        1.28,
+        0.9991443157196045,
+        0.03480791300535202
+      ],
+      [
+        1.28,
+        1.312,
+        0.9987524747848511,
+        0.031080136075615883
+      ],
+      [
+        1.312,
+        1.344,
+        0.9966011047363281,
+        0.02404223009943962
+      ],
+      [
+        1.344,
+        1.376,
+        0.9940468072891235,
+        0.0225592702627182
+      ],
+      [
+        1.376,
+        1.408,
+        0.9968597888946533,
+        0.03160017728805542
+      ],
+      [
+        1.408,
+        1.44,
+        0.997529149055481,
+        0.05881831794977188
+      ],
+      [
+        1.44,
+        1.472,
+        0.9967658519744873,
+        0.055736422538757324
+      ],
+      [
+        1.472,
+        1.504,
+        0.9974231719970703,
+        0.04564971849322319
+      ],
+      [
+        1.504,
+        1.536,
+        0.995262086391449,
+        0.04164230078458786
+      ],
+      [
+        1.536,
+        1.568,
+        0.994800329208374,
+        0.034680649638175964
+      ],
+      [
+        1.568,
+        1.6,
+        0.997876763343811,
+        0.038963522762060165
+      ],
+      [
+        1.6,
+        1.632,
+        0.9989355206489563,
+        0.04951494187116623
+      ],
+      [
+        1.632,
+        1.664,
+        0.998506486415863,
+        0.0510946661233902
+      ],
+      [
+        1.664,
+        1.696,
+        0.9986619353294373,
+        0.04505057632923126
+      ],
+      [
+        1.696,
+        1.728,
+        0.999366283416748,
+        0.05443328246474266
+      ],
+      [
+        1.728,
+        1.76,
+        0.9991388916969299,
+        0.048122379928827286
+      ],
+      [
+        1.76,
+        1.792,
+        0.9991676807403564,
+        0.04272187128663063
+      ],
+      [
+        1.792,
+        1.824,
+        0.9992218613624573,
+        0.03214114159345627
+      ],
+      [
+        1.824,
+        1.856,
+        0.9997355937957764,
+        0.06436266750097275
+      ],
+      [
+        1.856,
+        1.888,
+        0.9998478889465332,
+        0.09488286823034286
+      ],
+      [
+        1.888,
+        1.92,
+        0.999527633190155,
+        0.07559184730052948
+      ],
+      [
+        1.92,
+        1.952,
+        0.9993357062339783,
+        0.07306522876024246
+      ],
+      [
+        1.952,
+        1.984,
+        0.9995360970497131,
+        0.06045868247747421
+      ],
+      [
+        1.984,
+        2.016,
+        0.9995296001434326,
+        0.03385819494724274
+      ],
+      [
+        2.016,
+        2.048,
+        0.9972877502441406,
+        0.011017887853085995
+      ],
+      [
+        2.048,
+        2.08,
+        0.9992113709449768,
+        0.022422626614570618
+      ],
+      [
+        2.08,
+        2.112,
+        0.9999049305915833,
+        0.07432418316602707
+      ],
+      [
+        2.112,
+        2.144,
+        0.9994248747825623,
+        0.06568101793527603
+      ],
+      [
+        2.144,
+        2.176,
+        0.9996069669723511,
+        0.05756504461169243
+      ],
+      [
+        2.176,
+        2.208,
+        0.999756932258606,
+        0.045408882200717926
+      ],
+      [
+        2.208,
+        2.24,
+        0.9996729493141174,
+        0.02875518426299095
+      ],
+      [
+        2.24,
+        2.272,
+        0.9990143179893494,
+        0.019184311851859093
+      ],
+      [
+        2.272,
+        2.304,
+        0.9975639581680298,
+        0.012221608310937881
+      ],
+      [
+        2.304,
+        2.336,
+        0.9966483116149902,
+        0.005219802726060152
+      ],
+      [
+        2.336,
+        2.368,
+        0.966475248336792,
+        0.002422584919258952
+      ],
+      [
+        2.368,
+        2.4,
+        0.9370183944702148,
+        0.005982119124382734
+      ],
+      [
+        2.4,
+        2.432,
+        0.9988920092582703,
+        0.028759120032191277
+      ],
+      [
+        2.432,
+        2.464,
+        0.9995442628860474,
+        0.04988415166735649
+      ],
+      [
+        2.464,
+        2.496,
+        0.9996452331542969,
+        0.04360901191830635
+      ],
+      [
+        2.496,
+        2.528,
+        0.999626636505127,
+        0.023461218923330307
+      ],
+      [
+        2.528,
+        2.56,
+        0.9991406202316284,
+        0.024050243198871613
+      ],
+      [
+        2.56,
+        2.592,
+        0.9991179704666138,
+        0.023634925484657288
+      ],
+      [
+        2.592,
+        2.624,
+        0.9977399110794067,
+        0.010758690536022186
+      ],
+      [
+        2.624,
+        2.656,
+        0.9977399110794067,
+        0.015364613384008408
+      ],
+      [
+        2.656,
+        2.688,
+        0.9995373487472534,
+        0.05473051220178604
+      ],
+      [
+        2.688,
+        2.72,
+        0.9987331032752991,
+        0.050372686237096786
+      ],
+      [
+        2.72,
+        2.752,
+        0.9996049404144287,
+        0.05664417892694473
+      ],
+      [
+        2.752,
+        2.784,
+        0.9998297691345215,
+        0.028752736747264862
+      ],
+      [
+        2.784,
+        2.816,
+        0.999466061592102,
+        0.014388179406523705
+      ],
+      [
+        2.816,
+        2.848,
+        0.9997106790542603,
+        0.009037328884005547
+      ],
+      [
+        2.848,
+        2.88,
+        0.999526858329773,
+        0.007843239232897758
+      ],
+      [
+        2.88,
+        2.912,
+        0.9984562397003174,
+        0.003995537757873535
+      ],
+      [
+        2.912,
+        2.944,
+        0.9999481439590454,
+        0.027959071099758148
+      ],
+      [
+        2.944,
+        2.976,
+        0.9997817873954773,
+        0.016259396448731422
+      ],
+      [
+        2.976,
+        3.008,
+        0.9972513914108276,
+        0.007769306655973196
+      ],
+      [
+        3.008,
+        3.04,
+        0.9974313974380493,
+        0.004359772428870201
+      ],
+      [
+        3.04,
+        3.072,
+        0.9999083280563354,
+        0.03485162556171417
+      ],
+      [
+        3.072,
+        3.104,
+        0.9999340772628784,
+        0.0405568927526474
+      ],
+      [
+        3.104,
+        3.136,
+        0.9996933937072754,
+        0.027452973648905754
+      ],
+      [
+        3.136,
+        3.168,
+        0.9999353885650635,
+        0.019666675478219986
+      ],
+      [
+        3.168,
+        3.2,
+        0.9999765157699585,
+        0.03003895841538906
+      ],
+      [
+        3.2,
+        3.232,
+        0.9999648332595825,
+        0.03428283706307411
+      ],
+      [
+        3.232,
+        3.264,
+        0.99991774559021,
+        0.0250269565731287
+      ],
+      [
+        3.264,
+        3.296,
+        0.9998689889907837,
+        0.023026445880532265
+      ],
+      [
+        3.296,
+        3.328,
+        0.9997860193252563,
+        0.012890767306089401
+      ],
+      [
+        3.328,
+        3.36,
+        0.9990962147712708,
+        0.004248360637575388
+      ],
+      [
+        3.36,
+        3.392,
+        0.9930465221405029,
+        0.0014996194513514638
+      ],
+      [
+        3.392,
+        3.424,
+        0.9928870797157288,
+        0.010142744518816471
+      ],
+      [
+        3.424,
+        3.456,
+        0.9997901916503906,
+        0.02708761766552925
+      ],
+      [
+        3.456,
+        3.488,
+        0.9998334646224976,
+        0.03610849007964134
+      ],
+      [
+        3.488,
+        3.52,
+        0.9998727440834045,
+        0.028321750462055206
+      ],
+      [
+        3.52,
+        3.552,
+        0.999739408493042,
+        0.033378854393959045
+      ],
+      [
+        3.552,
+        3.584,
+        0.9998117089271545,
+        0.03185221925377846
+      ],
+      [
+        3.584,
+        3.616,
+        0.9997882843017578,
+        0.01765574887394905
+      ],
+      [
+        3.616,
+        3.648,
+        0.9991986155509949,
+        0.007168692536652088
+      ],
+      [
+        3.648,
+        3.68,
+        0.9964286088943481,
+        0.0033656498417258263
+      ],
+      [
+        3.68,
+        3.712,
+        0.9774834513664246,
+        0.001680866931565106
+      ],
+      [
+        3.712,
+        3.744,
+        0.9979373216629028,
+        0.06558973342180252
+      ],
+      [
+        3.744,
+        3.776,
+        0.9993332624435425,
+        0.06766160577535629
+      ],
+      [
+        3.776,
+        3.808,
+        0.9998352527618408,
+        0.08397933840751648
+      ],
+      [
+        3.808,
+        3.84,
+        0.9998443126678467,
+        0.05209079384803772
+      ],
+      [
+        3.84,
+        3.872,
+        0.9997448921203613,
+        0.027173252776265144
+      ],
+      [
+        3.872,
+        3.904,
+        0.9999043941497803,
+        0.02378266304731369
+      ],
+      [
+        3.904,
+        3.936,
+        0.999613344669342,
+        0.011857711710035801
+      ],
+      [
+        3.936,
+        3.968,
+        0.9970545768737793,
+        0.005955049302428961
+      ],
+      [
+        3.968,
+        4.0,
+        0.9744539856910706,
+        0.0016306801699101925
+      ],
+      [
+        4.0,
+        4.032,
+        0.7137620449066162,
+        0.0004711320507340133
+      ],
+      [
+        4.032,
+        4.064,
+        0.205118328332901,
+        0.0008340797503478825
+      ],
+      [
+        4.064,
+        4.096,
+        0.04292905330657959,
+        0.0003041986783500761
+      ],
+      [
+        4.096,
+        4.128,
+        0.018147796392440796,
+        0.0004993590409867465
+      ],
+      [
+        4.128,
+        4.16,
+        0.011343687772750854,
+        0.0003724507405422628
+      ],
+      [
+        4.16,
+        4.192,
+        0.009237676858901978,
+        0.0005561654688790441
+      ],
+      [
+        4.192,
+        4.224,
+        0.006498843431472778,
+        0.0004034653538838029
+      ],
+      [
+        4.224,
+        4.256,
+        0.00649791955947876,
+        0.0003385805175639689
+      ],
+      [
+        4.256,
+        4.288,
+        0.005495280027389526,
+        0.0002731382555793971
+      ],
+      [
+        4.288,
+        4.32,
+        0.004992306232452393,
+        0.00035211481736041605
+      ],
+      [
+        4.32,
+        4.352,
+        0.004537343978881836,
+        0.00039945580647327006
+      ],
+      [
+        4.352,
+        4.384,
+        0.00452655553817749,
+        0.0003109741664957255
+      ],
+      [
+        4.384,
+        4.416,
+        0.003721952438354492,
+        0.00036135432310402393
+      ],
+      [
+        4.416,
+        4.448,
+        0.004670143127441406,
+        0.0004750568186864257
+      ],
+      [
+        4.448,
+        4.48,
+        0.00368538498878479,
+        0.0003914058324880898
+      ],
+      [
+        4.48,
+        4.512,
+        0.0031606853008270264,
+        0.00025839018053375185
+      ],
+      [
+        4.512,
+        4.544,
+        0.003369241952896118,
+        0.0002450577449053526
+      ],
+      [
+        4.544,
+        4.576,
+        0.0030858218669891357,
+        0.0002943584113381803
+      ],
+      [
+        4.576,
+        4.608,
+        0.002579241991043091,
+        0.00028280532569624484
+      ],
+      [
+        4.608,
+        4.64,
+        0.0024451911449432373,
+        0.00028221082175150514
+      ],
+      [
+        4.64,
+        4.672,
+        0.0019885599613189697,
+        0.00036042992724105716
+      ],
+      [
+        4.672,
+        4.704,
+        0.002201974391937256,
+        0.0003240960941184312
+      ],
+      [
+        4.704,
+        4.736,
+        0.001823723316192627,
+        0.0005277601885609329
+      ],
+      [
+        4.736,
+        4.768,
+        0.0016057491302490234,
+        0.00048512849025428295
+      ],
+      [
+        4.768,
+        4.8,
+        0.0018551051616668701,
+        0.00048556108959019184
+      ],
+      [
+        4.8,
+        4.832,
+        0.0013974010944366455,
+        0.0003113103157375008
+      ],
+      [
+        4.832,
+        4.864,
+        0.00148734450340271,
+        0.00036864858702756464
+      ],
+      [
+        4.864,
+        4.896,
+        0.0012267529964447021,
+        0.0003008629137184471
+      ],
+      [
+        4.896,
+        4.928,
+        0.0010940730571746826,
+        0.00031413178658112884
+      ],
+      [
+        4.928,
+        4.96,
+        0.0010336637496948242,
+        0.00025703440769575536
+      ],
+      [
+        4.96,
+        4.992,
+        0.0009819865226745605,
+        0.00013554992619901896
+      ],
+      [
+        4.992,
+        5.0,
+        0.0004011988639831543,
+        2.9998767786310054e-05
+      ]
+    ],
+    "processing_seconds": 0.23107829900254728,
+    "speech_intervals": [
+      [
+        0.704,
+        4.032
+      ]
+    ],
+    "peak_rss_mib": 79.328125,
+    "runtime_version": "1.24.4"
+  },
+  "editing_plan": {
+    "version": 1,
+    "engine_version": "1.0",
+    "source": {
+      "id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "path": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/automation-work/denoised-2f2404d1722d290b.wav",
+      "duration": 5.0,
+      "sample_rate": 24000,
+      "channels": 1,
+      "stat": [
+        240044,
+        1796258978412036211,
+        73615252
+      ]
+    },
+    "settings": {
+      "crossfade_ms": 10,
+      "fade_in_ms": 3,
+      "fade_out_ms": 3,
+      "gain_transition_ms": 5,
+      "speech_margin_ms": 30,
+      "zero_crossing": false,
+      "curve": "linear",
+      "preset": "Standard"
+    },
+    "rows": [
+      {
+        "event": {
+          "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+          "category": "Beginning of recording",
+          "start": 0,
+          "end": 0.5,
+          "score": null,
+          "model": "Silero VAD",
+          "model_version": "6.2",
+          "method": "vad+transcript+energy+upstream",
+          "action": "Shorten Pause",
+          "gain_db": -12.0,
+          "enabled": false,
+          "manually_modified": false,
+          "speech_overlap": false,
+          "requires_review": true,
+          "id": "4153e1c9fdd577f48ad98eb6ded0c0cd",
+          "stage": "pauses",
+          "text": "",
+          "word_ids": [],
+          "review_status": "pending",
+          "conflicts": [],
+          "original_duration": 0.5,
+          "target_duration": 0.3,
+          "removal_intervals": [
+            [
+              0.15,
+              0.35
+            ]
+          ],
+          "estimated_savings": 0.19999999999999998,
+          "boundary_info": {
+            "status": "Review",
+            "transcript": true,
+            "energy_or_sound": false,
+            "dependency_signature": "9e4bef0b8783214477e92f5ed0378db716ecdb077375537f6e249f9efc9da213",
+            "effective_duration": 0.5
+          },
+          "dependencies": []
+        },
+        "start": 0,
+        "end": 12000,
+        "included": false
+      },
+      {
+        "event": {
+          "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+          "category": "End of recording",
+          "start": 4.152,
+          "end": 5.0,
+          "score": null,
+          "model": "Silero VAD",
+          "model_version": "6.2",
+          "method": "vad+transcript+energy+upstream",
+          "action": "Shorten Pause",
+          "gain_db": -12.0,
+          "enabled": true,
+          "manually_modified": false,
+          "speech_overlap": false,
+          "requires_review": false,
+          "id": "e52b54f47be745fe2f76c6f68f399b55",
+          "stage": "pauses",
+          "text": "",
+          "word_ids": [],
+          "review_status": "approved",
+          "conflicts": [],
+          "original_duration": 0.8479999999999999,
+          "target_duration": 0.5,
+          "removal_intervals": [
+            [
+              4.402000000000001,
+              4.75
+            ]
+          ],
+          "estimated_savings": 0.347999999999999,
+          "boundary_info": {
+            "status": "Protected",
+            "transcript": true,
+            "energy_or_sound": false,
+            "dependency_signature": "9e4bef0b8783214477e92f5ed0378db716ecdb077375537f6e249f9efc9da213",
+            "effective_duration": 0.8479999999999999
+          },
+          "dependencies": []
+        },
+        "start": 99648,
+        "end": 120000,
+        "included": true
+      }
+    ],
+    "operations": [
+      {
+        "action": "Remove",
+        "start": 105648,
+        "end": 114000,
+        "event_ids": [
+          "e52b54f47be745fe2f76c6f68f399b55"
+        ]
+      }
+    ],
+    "conflicts": [],
+    "removed": [
+      [
+        105648,
+        114000
+      ]
+    ],
+    "protected": [
+      [
+        14160,
+        97488
+      ]
+    ],
+    "boundary_fades": [],
+    "segments": [
+      {
+        "source_start": 0,
+        "source_end": 105648,
+        "output_start": 0,
+        "output_end": 105648,
+        "crossfade": 0
+      },
+      {
+        "source_start": 114000,
+        "source_end": 120000,
+        "output_start": 105408,
+        "output_end": 111408,
+        "crossfade": 240
+      }
+    ],
+    "source_samples": 120000,
+    "output_samples": 111408,
+    "valid": true,
+    "hash": "5c4ba2e06d32b050bb4e71d00663653d7f2a4c5e8874cabfd7f5c3a567dbad78"
+  },
+  "exports": [
+    {
+      "path": "/home/cport/Git/Talk_Talk/artifacts/stage7/end-to-end/exports/real-speech",
+      "manifest": "real-speech.manifest.json",
+      "source_id": "leveled-56501295-98ab-4ccc-9c9c-3e8ac2b422ed",
+      "elapsed_seconds": 1.922042711001268
+    }
+  ]
+}

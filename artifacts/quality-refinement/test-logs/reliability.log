@@ -1,0 +1,40 @@
+{
+  "short-regression": {
+    "engine_refresh": {
+      "status": "Completed"
+    },
+    "restarted_consecutive_runs": [
+      {
+        "status": "Completed"
+      },
+      {
+        "status": "Completed"
+      }
+    ],
+    "cache_signatures_unchanged": true
+  },
+  "natural-15s": {
+    "engine_refresh": {
+      "status": "Completed"
+    },
+    "restarted_consecutive_runs": [
+      {
+        "status": "Completed"
+      },
+      {
+        "status": "Completed"
+      }
+    ],
+    "cache_signatures_unchanged": true
+  },
+  "corrupt_input": {
+    "exit_code": 1,
+    "result": "{\"status\": \"Failed\", \"error\": \"Command '['ffprobe', '-v', 'error', '-select_streams', 'a:0', '-show_entries', 'stream=sample_rate,channels,duration:format=duration', '-of', 'json', '/tmp/tmpo3a8qe_a/corrupt.wav']' returned non-zero exit status 1.\"}\n"
+  },
+  "missing_model": {
+    "exit_code": 1,
+    "result": "{\"error\": \"Missing transcription model; Install / Verify Model first.\"}\n",
+    "existing_models_untouched": true
+  },
+  "upstream_unchanged": true
+}

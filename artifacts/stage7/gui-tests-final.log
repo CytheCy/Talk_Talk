@@ -1,0 +1,378 @@
+Failed to open VDPAU backend libvdpau_nvidia.so: cannot open shared object file: No such file or directory
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+Input #0, wav, from '/tmp/tmppmme1z1w/source.wav':
+  Duration: 00:00:02.00, bitrate: 1411 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 44100 Hz, 2 channels, s16, 1411 kb/s
+.Input #0, wav, from '/tmp/tmpb80jph93/source.wav':
+  Duration: 00:00:02.00, bitrate: 0 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 44100 Hz, 2 channels, s16, 1411 kb/s
+.Input #0, wav, from '/tmp/tmpioh12gax/clean.wav':
+  Duration: 00:00:02.00, bitrate: 1411 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 44100 Hz, 2 channels, s16, 1411 kb/s
+.Input #0, wav, from '/tmp/tmp70vg5sxw/source.wav':
+  Duration: 00:00:02.00, bitrate: 1411 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 44100 Hz, 2 channels, s16, 1411 kb/s
+.
+----------------------------------------------------------------------
+Ran 4 tests in 4.223s
+
+OK
+Failed to open VDPAU backend libvdpau_nvidia.so: cannot open shared object file: No such file or directory
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+Input #0, wav, from '/tmp/tmpw19y01r1/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpw19y01r1/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpw19y01r1/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/tmp/tmpjskfwars/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpjskfwars/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpjskfwars/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/tmp/tmpel1shqxw/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpel1shqxw/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpel1shqxw/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpel1shqxw/state/auk-local/filler-preview.wav':
+  Duration: 00:00:01.80, bitrate: 768 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 2 channels, s16, 768 kb/s
+.
+----------------------------------------------------------------------
+Ran 3 tests in 13.112s
+
+OK
+Failed to open VDPAU backend libvdpau_nvidia.so: cannot open shared object file: No such file or directory
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmp_y8x9a3p/auk-local/pause-preview.wav':
+  Duration: 00:00:02.98, bitrate: 768 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 2 channels, s16, 768 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.
+----------------------------------------------------------------------
+Ran 8 tests in 15.093s
+
+OK
+Failed to open VDPAU backend libvdpau_nvidia.so: cannot open shared object file: No such file or directory
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpi4mwvfw2/auk-local/editing/edited-33914a0c-d1a3-4769-a09b-cabc551eb415/edited.wav':
+  Duration: 00:00:13.99, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmplqbx3_ky/auk-local/editing/preview-75fe555f-ee90-4411-99e3-375f759016a8/edited.wav':
+  Duration: 00:00:13.99, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmplqbx3_ky/auk-local/editing/edited-50f9c188-4ab4-4626-9fd8-992827572673/edited.wav':
+  Duration: 00:00:13.99, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.
+----------------------------------------------------------------------
+Ran 5 tests in 14.639s
+
+OK
+Failed to open VDPAU backend libvdpau_nvidia.so: cannot open shared object file: No such file or directory
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmphvm792ea/auk-local/editing/edited-40865656-9534-485d-b26d-56b9fa2c9265/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmphvm792ea/auk-local/editing/edited-40865656-9534-485d-b26d-56b9fa2c9265/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmphvm792ea/auk-local/leveling/leveled-dbce1166-e04e-44cc-9b48-9fe025e490cd/leveled.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, stereo, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmphudkx6_g/auk-local/editing/edited-1d0b3798-7736-4765-a7e6-0af3d481ef5a/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpqnl_ctab/auk-local/editing/edited-8b9059d4-8a6e-47ab-b709-a130e7752e2c/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpqnl_ctab/auk-local/editing/edited-8b9059d4-8a6e-47ab-b709-a130e7752e2c/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpcc27ukh9/auk-local/editing/edited-163ea0ba-42f2-48bc-9a0a-b03a902f3667/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpcc27ukh9/auk-local/editing/edited-163ea0ba-42f2-48bc-9a0a-b03a902f3667/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpgb9oug0v/auk-local/editing/edited-403f640f-c21b-4596-95b5-9424442ba8d9/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpgb9oug0v/auk-local/editing/edited-403f640f-c21b-4596-95b5-9424442ba8d9/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpgb9oug0v/auk-local/editing/edited-403f640f-c21b-4596-95b5-9424442ba8d9/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.
+----------------------------------------------------------------------
+Ran 5 tests in 32.551s
+
+OK
+Failed to open VDPAU backend libvdpau_nvidia.so: cannot open shared object file: No such file or directory
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+...
+----------------------------------------------------------------------
+Ran 3 tests in 4.154s
+
+OK

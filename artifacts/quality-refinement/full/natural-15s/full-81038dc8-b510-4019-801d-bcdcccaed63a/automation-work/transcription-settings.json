@@ -1,0 +1,6 @@
+{
+  "model": "small",
+  "backend": "ct2",
+  "timing": "attention",
+  "language": "en"
+}

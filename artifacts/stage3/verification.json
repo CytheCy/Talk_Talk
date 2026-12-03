@@ -1,0 +1,308 @@
+{
+  "small-ct2": {
+    "text": "Sorry, I know it's really late right now. I walked past that shop tonight and they were playing our song. [UM] [UM] [UM] [UM] [UM] I found out today the project was canceled. [sniff] Nobody even told me.",
+    "metrics": {
+      "audio_seconds": 15.0,
+      "processing_seconds": 3.030393203996937,
+      "backend": "ct2",
+      "device": "cpu",
+      "quantization": "int8",
+      "peak_rss_mib": 863.68359375,
+      "real_time_factor": 0.20202621359979578
+    },
+    "words": 38,
+    "detections": [
+      {
+        "text": "really",
+        "category": "Context-dependent words",
+        "start": 2.2,
+        "end": 2.48,
+        "score": 0.997915506362915
+      },
+      {
+        "text": "right",
+        "category": "Context-dependent words",
+        "start": 2.74,
+        "end": 2.96,
+        "score": 0.9993937015533447
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 7.5,
+        "end": 7.8,
+        "score": 0.5748972296714783
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 8.36,
+        "end": 8.44,
+        "score": 0.7844390869140625
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 8.620000000000001,
+        "end": 8.73,
+        "score": 0.8772240281105042
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 8.73,
+        "end": 8.8,
+        "score": 0.7448142170906067
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 9.52,
+        "end": 9.6,
+        "score": 0.6323326230049133
+      }
+    ],
+    "invalid_timestamps": 0
+  },
+  "medium-ct2": {
+    "text": "Sorry, I know it's really late right now. I walked past that shop tonight and they were playing our song. [UM] [UM] [UM] I found out today the project was canceled. [breath] Nobody even told me.",
+    "metrics": {
+      "audio_seconds": 15.0,
+      "processing_seconds": 7.287671935002436,
+      "backend": "ct2",
+      "device": "cpu",
+      "quantization": "int8",
+      "peak_rss_mib": 1449.15625,
+      "real_time_factor": 0.4858447956668291
+    },
+    "words": 36,
+    "detections": [
+      {
+        "text": "really",
+        "category": "Context-dependent words",
+        "start": 2.16,
+        "end": 2.48,
+        "score": 0.9996529221534729
+      },
+      {
+        "text": "right",
+        "category": "Context-dependent words",
+        "start": 2.72,
+        "end": 2.94,
+        "score": 0.9995957612991333
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 7.5,
+        "end": 7.8,
+        "score": 0.24392129480838776
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 8.16,
+        "end": 8.22,
+        "score": 0.8035271167755127
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 9.22,
+        "end": 9.36,
+        "score": 0.8855065703392029
+      }
+    ],
+    "invalid_timestamps": 0
+  },
+  "turbo-ct2": {
+    "text": "Sorry, I know it's really late right now. I walked past that shop tonight and they were playing our song. [UM] [UM] [UM] [UM] I found out today the project was canceled. [breath] Nobody even told me.",
+    "metrics": {
+      "audio_seconds": 15.0,
+      "processing_seconds": 10.509255308999855,
+      "backend": "ct2",
+      "device": "cpu",
+      "quantization": "int8",
+      "peak_rss_mib": 1587.0703125,
+      "real_time_factor": 0.7006170205999903
+    },
+    "words": 37,
+    "detections": [
+      {
+        "text": "really",
+        "category": "Context-dependent words",
+        "start": 2.2,
+        "end": 2.48,
+        "score": 0.9998035430908203
+      },
+      {
+        "text": "right",
+        "category": "Context-dependent words",
+        "start": 2.74,
+        "end": 2.94,
+        "score": 0.9949582815170288
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 7.5200000000000005,
+        "end": 7.7,
+        "score": 0.8112748265266418
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 8.18,
+        "end": 8.22,
+        "score": 0.5415171980857849
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 8.48,
+        "end": 8.52,
+        "score": 0.803885817527771
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 8.96,
+        "end": 9.0,
+        "score": 0.924049973487854
+      }
+    ],
+    "invalid_timestamps": 0
+  },
+  "small-torch": {
+    "text": "Sorry, I know it's really late right now. I walked past that shop tonight and they were playing our song. [UM] [UM] [UM] [UM] [UM] I found out today the project was canceled. [sniff] Nobody even told me.",
+    "metrics": {
+      "audio_seconds": 15.0,
+      "processing_seconds": 10.49820340199949,
+      "backend": "transformers",
+      "device": "cpu",
+      "quantization": "float32",
+      "peak_rss_mib": 4269.9609375,
+      "real_time_factor": 0.699880226799966
+    },
+    "words": 38,
+    "detections": [
+      {
+        "text": "really",
+        "category": "Context-dependent words",
+        "start": 2.2,
+        "end": 2.48,
+        "score": 0.9977558255195618
+      },
+      {
+        "text": "right",
+        "category": "Context-dependent words",
+        "start": 2.74,
+        "end": 2.96,
+        "score": 0.9993654489517212
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 7.5,
+        "end": 7.8,
+        "score": 0.7090042233467102
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 8.36,
+        "end": 8.44,
+        "score": 0.8473256230354309
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 8.620000000000001,
+        "end": 8.68,
+        "score": 0.8605918884277344
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 9.46,
+        "end": 9.5,
+        "score": 0.7664093375205994
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 9.5,
+        "end": 9.6,
+        "score": 0.6956698894500732
+      }
+    ],
+    "invalid_timestamps": 0
+  },
+  "small-aligned": {
+    "text": "Sorry, I know it's really late right now. I walked past that shop tonight and they were playing our song. [UM] [UM] [UM] [UM] [UM] I found out today the project was canceled. [sniff] Nobody even told me.",
+    "metrics": {
+      "audio_seconds": 15.0,
+      "processing_seconds": 8.836767523000162,
+      "backend": "ct2",
+      "device": "cpu",
+      "quantization": "int8",
+      "peak_rss_mib": 2300.9765625,
+      "real_time_factor": 0.5891178348666775
+    },
+    "words": 38,
+    "detections": [
+      {
+        "text": "really",
+        "category": "Context-dependent words",
+        "start": 2.2,
+        "end": 2.48,
+        "score": 0.997915506362915
+      },
+      {
+        "text": "right",
+        "category": "Context-dependent words",
+        "start": 2.75,
+        "end": 2.96,
+        "score": 0.9993937015533447
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 7.48,
+        "end": 7.51,
+        "score": 0.5748972296714783
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 7.51,
+        "end": 7.54,
+        "score": 0.7844390869140625
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 7.57,
+        "end": 8.96,
+        "score": 0.8772240281105042
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 9.17,
+        "end": 9.6,
+        "score": 0.7448142170906067
+      },
+      {
+        "text": "[UM]",
+        "category": "Vocal fillers",
+        "start": 10.11,
+        "end": 10.14,
+        "score": 0.6323326230049133
+      }
+    ],
+    "invalid_timestamps": 0
+  },
+  "input_sha256_after": "884f98d26e830f3bd6f68d0bfd62808397a10e9df8d025db4773592191cdfa98",
+  "input_sha256_before": "884f98d26e830f3bd6f68d0bfd62808397a10e9df8d025db4773592191cdfa98"
+}

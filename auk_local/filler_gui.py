@@ -90,7 +90,6 @@ class FillerTab(UnwantedTab):
         button(previews,'Reject Detection',lambda:self.review(False))
         layout.addLayout(previews)
         # Shared input is selected in the Unwanted Sounds tab.
-        self.history.hide()
         for w in self.findChildren(QPushButton):
             if w.text()=='Reopen Processed Audio…':
                 w.hide()

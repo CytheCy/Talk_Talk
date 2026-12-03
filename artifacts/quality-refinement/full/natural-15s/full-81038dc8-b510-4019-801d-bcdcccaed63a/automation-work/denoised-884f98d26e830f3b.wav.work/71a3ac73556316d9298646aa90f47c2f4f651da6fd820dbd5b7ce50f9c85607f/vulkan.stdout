@@ -1,0 +1,20 @@
+family=auk
+task=gen
+mode=offline
+request_index=0
+request_id=000000
+[TIMING] request.000000.wall_ms 18488.1
+audio_out=/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-output/000000.wav
+request_index=1
+request_id=000001
+[TIMING] request.000001.wall_ms 12869.2
+audio_out=/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-output/000001.wav
+request_index=2
+request_id=000002
+[TIMING] request.000002.wall_ms 13141.7
+audio_out=/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-output/000002.wav
+request_index=3
+request_id=000003
+[TIMING] request.000003.wall_ms 12963.5
+audio_out=/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-output/000003.wav
+batch_manifest_out=/home/cport/Git/Talk_Talk/artifacts/quality-refinement/full/natural-15s/full-81038dc8-b510-4019-801d-bcdcccaed63a/automation-work/denoised-884f98d26e830f3b.wav.work/71a3ac73556316d9298646aa90f47c2f4f651da6fd820dbd5b7ce50f9c85607f/vulkan-manifest.json

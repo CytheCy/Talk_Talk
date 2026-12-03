@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "edited-0ee890a0-de90-42a6-b042-86315514f9f5",
+  "source_id": "6fc680378943d55c4ac77859655255cf5ae021a3ef278810903be95636ec4086",
+  "source_hash": "6fc680378943d55c4ac77859655255cf5ae021a3ef278810903be95636ec4086",
+  "output_hash": "f2fb40005afb20c5a8d4324dd83c7e7927c2d6ebe4ade5bc49b8a2731c996aec",
+  "plan_hash": "4c3272d9a9c6086c7489333f9f11dfff34db52b49e584debeec51ad89b248e37",
+  "settings": {
+    "crossfade_ms": 10,
+    "fade_in_ms": 3,
+    "fade_out_ms": 3,
+    "gain_transition_ms": 5,
+    "speech_margin_ms": 30,
+    "zero_crossing": false,
+    "curve": "linear",
+    "preset": "Standard"
+  },
+  "created_at": "2026-12-02T23:57:09.399202+00:00",
+  "duration": 7.79,
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_count": 186960,
+  "pcm_format": "IEEE_FLOAT_32",
+  "ffmpeg_version": "ffmpeg version 8.1.3 Copyright (c) 2000-2026 the FFmpeg developers",
+  "engine_version": "1.0",
+  "path": "/home/cport/Git/Talk_Talk/artifacts/stage5/listening-samples/edited-0ee890a0-de90-42a6-b042-86315514f9f5/edited.wav",
+  "timeline_path": "/home/cport/Git/Talk_Talk/artifacts/stage5/listening-samples/edited-0ee890a0-de90-42a6-b042-86315514f9f5/timeline.json",
+  "transcript_path": "/home/cport/Git/Talk_Talk/artifacts/stage5/listening-samples/edited-0ee890a0-de90-42a6-b042-86315514f9f5/transcript.json",
+  "cache_key": "c589174da2870eca9e7f1e6eaf93054584daa139ba5ae99519a76ed0aa79a488",
+  "temporary_preview": false,
+  "render_seconds": 0.37994520400025067
+}

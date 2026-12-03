@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+  "sample_rate": 24000,
+  "source_samples": 120000,
+  "output_samples": 106368,
+  "removed": [
+    [
+      3600,
+      8400
+    ],
+    [
+      105648,
+      114000
+    ]
+  ],
+  "segments": [
+    {
+      "source_start": 0,
+      "source_end": 3600,
+      "output_start": 0,
+      "output_end": 3600,
+      "crossfade": 0
+    },
+    {
+      "source_start": 8400,
+      "source_end": 105648,
+      "output_start": 3360,
+      "output_end": 100608,
+      "crossfade": 240
+    },
+    {
+      "source_start": 114000,
+      "source_end": 120000,
+      "output_start": 100368,
+      "output_end": 106368,
+      "crossfade": 240
+    }
+  ],
+  "junctions": [
+    {
+      "output_start": 3360,
+      "crossfade": 240
+    },
+    {
+      "output_start": 100368,
+      "crossfade": 240
+    }
+  ],
+  "events": [
+    {
+      "id": "4153e1c9fdd577f48ad98eb6ded0c0cd",
+      "stage": "pauses",
+      "source_start": 0,
+      "source_end": 12000,
+      "output_intervals": [
+        [
+          0,
+          3600
+        ],
+        [
+          3360,
+          6960
+        ]
+      ]
+    },
+    {
+      "id": "e52b54f47be745fe2f76c6f68f399b55",
+      "stage": "pauses",
+      "source_start": 99648,
+      "source_end": 120000,
+      "output_intervals": [
+        [
+          94608,
+          100608
+        ],
+        [
+          100368,
+          106368
+        ]
+      ]
+    }
+  ]
+}

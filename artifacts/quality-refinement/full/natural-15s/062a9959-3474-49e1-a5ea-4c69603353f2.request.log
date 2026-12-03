@@ -1,0 +1,4 @@
+{"progress": 0.02, "message": "Measuring edited input", "elapsed": 0.306247855998663}
+{"progress": 0.2, "message": "Measuring and leveling spoken phrases", "elapsed": 0.533256340000662}
+{"progress": 0.8, "message": "Independent final measurements", "elapsed": 0.6170627489991602}
+{"progress": 1, "message": "Verified output ready", "elapsed": 1.0852585479988193}

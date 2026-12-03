@@ -1,0 +1,102 @@
+{
+  "output": "artifacts/stage3/auk-regression.wav",
+  "sample_rate": 24000,
+  "samples": 120000,
+  "profile": "hybrid",
+  "gpu_backend": "vulkan",
+  "quality": "compact",
+  "seed": 42,
+  "chunks": [
+    {
+      "seed": 42,
+      "devices": {
+        "qwen_audio_tower": "Vulkan0",
+        "qwen_language_and_fusion": "Vulkan0",
+        "generator": "Vulkan0",
+        "vae_decoder": "Vulkan0",
+        "vae_encoder": [
+          {
+            "stage": 0,
+            "device": "GPU"
+          },
+          {
+            "stage": 2,
+            "device": "GPU"
+          },
+          {
+            "stage": 3,
+            "device": "GPU"
+          },
+          {
+            "stage": 5,
+            "device": "GPU"
+          },
+          {
+            "stage": 6,
+            "device": "GPU"
+          },
+          {
+            "stage": 8,
+            "device": "GPU"
+          },
+          {
+            "stage": 9,
+            "device": "GPU"
+          },
+          {
+            "stage": 11,
+            "device": "GPU"
+          },
+          {
+            "stage": 12,
+            "device": "GPU"
+          },
+          {
+            "stage": 14,
+            "device": "GPU"
+          },
+          {
+            "stage": 15,
+            "device": "GPU"
+          },
+          {
+            "stage": 17,
+            "device": "NPU"
+          },
+          {
+            "stage": 18,
+            "device": "NPU"
+          },
+          {
+            "stage": 20,
+            "device": "NPU"
+          }
+        ]
+      },
+      "inference_seconds": 18.446826063998742,
+      "encoder_seconds": 0.3236803250001685,
+      "backend": "vulkan",
+      "weight_format": "generator_Q8_0_qwen_Q8_0",
+      "rng": "torch_cpu",
+      "audio_sha256": "016d13254301fd71bef21a8770399cc19e3dcf2ae946bc0870079b7d69dc8788",
+      "component_seconds": {
+        "audio_preprocess_cpu": 0.006918146,
+        "qwen_audio_tower": 0.800591979,
+        "reference_resample_cpu": 5.9569e-05,
+        "qwen_language_and_fusion": 2.261287079,
+        "generator": 7.483815352,
+        "vae_decoder": 3.274467184,
+        "vae_encoder_external": 0.3236803250001685
+      }
+    }
+  ],
+  "total_seconds": 19.934320218999346,
+  "quality_validated": false,
+  "reused_chunks": 0,
+  "performed_inference_chunks": 1,
+  "postprocess": {
+    "method": "none",
+    "strength": null,
+    "complementary": false
+  }
+}

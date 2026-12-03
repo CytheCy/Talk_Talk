@@ -1,0 +1,35 @@
+{
+  "categories": [
+    "Coughing",
+    "Sniffing",
+    "Sneezing",
+    "Throat clearing",
+    "Gasping",
+    "Panting",
+    "Wheezing",
+    "Snorting",
+    "Burping",
+    "Grunting",
+    "Groaning"
+  ],
+  "sensitivity": 1.0,
+  "thresholds": {
+    "Coughing": 0.35,
+    "Sniffing": 0.35,
+    "Sneezing": 0.35,
+    "Throat clearing": 0.35,
+    "Breathing": 0.35,
+    "Gasping": 0.35,
+    "Panting": 0.35,
+    "Wheezing": 0.35,
+    "Snorting": 0.35,
+    "Burping": 0.35,
+    "Grunting": 0.35,
+    "Groaning": 0.35
+  },
+  "minimum_duration": 0.06,
+  "padding": 0.04,
+  "merge_interval": 0.08,
+  "auto_select": false,
+  "protect_speech": true
+}

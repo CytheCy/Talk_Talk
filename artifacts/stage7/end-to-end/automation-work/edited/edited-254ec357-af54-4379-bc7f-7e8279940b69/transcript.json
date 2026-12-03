@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+  "plan_hash": "5c4ba2e06d32b050bb4e71d00663653d7f2a4c5e8874cabfd7f5c3a567dbad78",
+  "words": [
+    {
+      "text": "School",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.13007734715938568,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "836c6ff5-8dd4-466e-b23a-0531ed8c828b",
+      "normalized": "school",
+      "uncertain": false,
+      "start": 0.62,
+      "end": 0.88,
+      "source_start": 0.62,
+      "source_end": 0.88,
+      "output_intervals": [
+        [
+          0.62,
+          0.88
+        ]
+      ],
+      "output_start": 0.62,
+      "output_end": 0.88,
+      "requires_edit_review": false
+    },
+    {
+      "text": "students",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.330952912569046,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "992078a5-3019-4063-9937-0e4f990e5617",
+      "normalized": "students",
+      "uncertain": false,
+      "start": 0.88,
+      "end": 1.16,
+      "source_start": 0.88,
+      "source_end": 1.1600000000000001,
+      "output_intervals": [
+        [
+          0.88,
+          1.16
+        ]
+      ],
+      "output_start": 0.88,
+      "output_end": 1.16,
+      "requires_edit_review": false
+    },
+    {
+      "text": "use",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.4411472678184509,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "4aee0a03-618d-4399-85e3-d23dc4aa0e1e",
+      "normalized": "use",
+      "uncertain": false,
+      "start": 1.16,
+      "end": 1.52,
+      "source_start": 1.1600000000000001,
+      "source_end": 1.52,
+      "output_intervals": [
+        [
+          1.16,
+          1.52
+        ]
+      ],
+      "output_start": 1.16,
+      "output_end": 1.52,
+      "requires_edit_review": false
+    },
+    {
+      "text": "the",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.1286744922399521,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "3be87883-0eb5-4be4-a802-9837292e66e9",
+      "normalized": "the",
+      "uncertain": false,
+      "start": 1.52,
+      "end": 1.8,
+      "source_start": 1.52,
+      "source_end": 1.8,
+      "output_intervals": [
+        [
+          1.52,
+          1.8
+        ]
+      ],
+      "output_start": 1.52,
+      "output_end": 1.8,
+      "requires_edit_review": false
+    },
+    {
+      "text": "load",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.09876792132854462,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "0ca1b090-76a1-4109-81b3-2a1736acda7b",
+      "normalized": "load",
+      "uncertain": false,
+      "start": 1.8,
+      "end": 2.0,
+      "source_start": 1.8,
+      "source_end": 2.0,
+      "output_intervals": [
+        [
+          1.8,
+          2.0
+        ]
+      ],
+      "output_start": 1.8,
+      "output_end": 2.0,
+      "requires_edit_review": false
+    },
+    {
+      "text": "to",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.5879279375076294,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "7b823ddc-3ffe-4b86-b386-7bb296e9cf4c",
+      "normalized": "to",
+      "uncertain": false,
+      "start": 2.0,
+      "end": 2.26,
+      "source_start": 2.0,
+      "source_end": 2.2600000000000002,
+      "output_intervals": [
+        [
+          2.0,
+          2.26
+        ]
+      ],
+      "output_start": 2.0,
+      "output_end": 2.26,
+      "requires_edit_review": false
+    },
+    {
+      "text": "free",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.21894949674606323,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "8ee453d0-6dfa-427d-8c10-7c15e2e9a8cf",
+      "normalized": "free",
+      "uncertain": false,
+      "start": 2.26,
+      "end": 2.56,
+      "source_start": 2.2600000000000002,
+      "source_end": 2.56,
+      "output_intervals": [
+        [
+          2.26,
+          2.56
+        ]
+      ],
+      "output_start": 2.26,
+      "output_end": 2.56,
+      "requires_edit_review": false
+    },
+    {
+      "text": "chicken",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.2165549248456955,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "15b6ab22-696a-432c-a4ba-a48a211651a6",
+      "normalized": "chicken",
+      "uncertain": false,
+      "start": 2.56,
+      "end": 2.96,
+      "source_start": 2.56,
+      "source_end": 2.96,
+      "output_intervals": [
+        [
+          2.56,
+          2.96
+        ]
+      ],
+      "output_start": 2.56,
+      "output_end": 2.96,
+      "requires_edit_review": false
+    },
+    {
+      "text": "to",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.178915873169899,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "7cd9d6dc-9b7d-4cf8-929e-c079e4ddab2f",
+      "normalized": "to",
+      "uncertain": false,
+      "start": 2.96,
+      "end": 3.14,
+      "source_start": 2.96,
+      "source_end": 3.14,
+      "output_intervals": [
+        [
+          2.96,
+          3.14
+        ]
+      ],
+      "output_start": 2.96,
+      "output_end": 3.14,
+      "requires_edit_review": false
+    },
+    {
+      "text": "the",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.2259446084499359,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "34d45d0e-d02e-498e-afc7-99b6aef996c2",
+      "normalized": "the",
+      "uncertain": false,
+      "start": 3.14,
+      "end": 3.64,
+      "source_start": 3.14,
+      "source_end": 3.64,
+      "output_intervals": [
+        [
+          3.14,
+          3.64
+        ]
+      ],
+      "output_start": 3.14,
+      "output_end": 3.64,
+      "requires_edit_review": false
+    },
+    {
+      "text": "food.",
+      "source_id": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+      "model": "nyralabs/CrisperWhisper2.0_small",
+      "version": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+      "segment_id": "0",
+      "confidence": 0.2955994624644518,
+      "alignment_confidence": null,
+      "classification": null,
+      "id": "05313abe-4f95-4af5-b455-1e150f90ab8c",
+      "normalized": "food",
+      "uncertain": false,
+      "start": 3.64,
+      "end": 3.96,
+      "source_start": 3.64,
+      "source_end": 3.96,
+      "output_intervals": [
+        [
+          3.64,
+          3.96
+        ]
+      ],
+      "output_start": 3.64,
+      "output_end": 3.96,
+      "requires_edit_review": false
+    }
+  ],
+  "removed_word_ids": []
+}

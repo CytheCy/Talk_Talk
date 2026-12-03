@@ -1,0 +1,47 @@
+{
+  "cached_run": {
+    "status": "Completed"
+  },
+  "cached_seconds": 0.4532273510012601,
+  "cache_signatures_unchanged": true,
+  "manual": {
+    "noise": {
+      "status": "Completed"
+    },
+    "unwanted": {
+      "status": "Completed"
+    },
+    "fillers": {
+      "status": "Completed"
+    },
+    "pauses": {
+      "status": "Completed"
+    },
+    "editing": {
+      "status": "Completed"
+    },
+    "leveling": {
+      "status": "Completed"
+    },
+    "export": {
+      "status": "Completed"
+    }
+  },
+  "assisted_stop": {
+    "status": "Awaiting review",
+    "stage": "export"
+  },
+  "assisted_resume_after_restart": {
+    "status": "Completed"
+  },
+  "cancelled_exit": 130,
+  "cancelled_status": "{\"status\": \"Cancelled\", \"error\": \"Audio editing was cancelled; completed chunks are recoverable\"}\n",
+  "cancelled_private_directories": [],
+  "successful_exports_intact": true,
+  "integrity": {
+    "/home/cport/Git/Talk_Talk/artifacts/reference/input-5s.wav": "2f2404d1722d290bd67ccb8126ffdc596f41627d5b0323c76e9852b317bb6730",
+    "/home/cport/Git/Talk_Talk/artifacts/stage7/final-run/automation-work/denoised-2f2404d1722d290b.wav": "d620ee7bddb73cc3abeba3ebc7841efff344a517155cfb987da2da6b5357cb28",
+    "artifacts/stage7/final-run/automation-work/edited/edited-fe61c36b-0953-4b54-85a0-16ecc2b336f7/edited.wav": "6e68899a59402a376480f589a32ce08b5996ee59967b77d10bea6a1a77a00d89",
+    "/home/cport/Git/Talk_Talk/artifacts/stage7/final-run/automation-work/leveled/leveled-ef07ab89-2fbc-4d2a-951c-7248b56dc741/leveled.wav": "6e68899a59402a376480f589a32ce08b5996ee59967b77d10bea6a1a77a00d89"
+  }
+}

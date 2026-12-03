@@ -1,0 +1,969 @@
+{
+  "seconds": 7.504369644997496,
+  "peak_rss_mib": 1914.76953125,
+  "words": [
+    {
+      "word": "Sorry,",
+      "start": 0.0,
+      "end": 0.66,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.7240187844564143,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "S",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "phone": "AA",
+          "start": 0.2,
+          "end": 0.36
+        },
+        {
+          "phone": "IY",
+          "start": 0.36,
+          "end": 0.66
+        }
+      ]
+    },
+    {
+      "word": "I",
+      "start": 1.58,
+      "end": 1.74,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9039854914821391,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "AY",
+          "start": 1.58,
+          "end": 1.74
+        }
+      ]
+    },
+    {
+      "word": "know",
+      "start": 1.74,
+      "end": 2.0100000000000002,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9648028413100703,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "N",
+          "start": 1.74,
+          "end": 1.82
+        },
+        {
+          "phone": "OW",
+          "start": 1.82,
+          "end": 2.0100000000000002
+        }
+      ]
+    },
+    {
+      "word": "it's",
+      "start": 2.0100000000000002,
+      "end": 2.2,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.8864228732550368,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "IH",
+          "start": 2.0100000000000002,
+          "end": 2.06
+        },
+        {
+          "phone": "T",
+          "start": 2.06,
+          "end": 2.11
+        },
+        {
+          "phone": "S",
+          "start": 2.11,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "word": "really",
+      "start": 2.2,
+      "end": 2.48,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9633085773712015,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "R",
+          "start": 2.2,
+          "end": 2.27
+        },
+        {
+          "phone": "IY",
+          "start": 2.27,
+          "end": 2.34
+        },
+        {
+          "phone": "L",
+          "start": 2.34,
+          "end": 2.4
+        },
+        {
+          "phone": "IY",
+          "start": 2.4,
+          "end": 2.48
+        }
+      ]
+    },
+    {
+      "word": "late",
+      "start": 2.48,
+      "end": 2.75,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9673533377957491,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "L",
+          "start": 2.48,
+          "end": 2.57
+        },
+        {
+          "phone": "EY",
+          "start": 2.57,
+          "end": 2.71
+        },
+        {
+          "phone": "T",
+          "start": 2.71,
+          "end": 2.75
+        }
+      ]
+    },
+    {
+      "word": "right",
+      "start": 2.75,
+      "end": 2.96,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.8936647587374797,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "R",
+          "start": 2.75,
+          "end": 2.8000000000000003
+        },
+        {
+          "phone": "AY",
+          "start": 2.8000000000000003,
+          "end": 2.92
+        },
+        {
+          "phone": "T",
+          "start": 2.92,
+          "end": 2.96
+        }
+      ]
+    },
+    {
+      "word": "now.",
+      "start": 2.96,
+      "end": 3.31,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9732281183161814,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "N",
+          "start": 2.96,
+          "end": 3.02
+        },
+        {
+          "phone": "AW",
+          "start": 3.02,
+          "end": 3.31
+        }
+      ]
+    },
+    {
+      "word": "I",
+      "start": 4.1,
+      "end": 4.22,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9996834938116569,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "AY",
+          "start": 4.1,
+          "end": 4.22
+        }
+      ]
+    },
+    {
+      "word": "walked",
+      "start": 4.22,
+      "end": 4.5,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9045697582110366,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "W",
+          "start": 4.22,
+          "end": 4.3
+        },
+        {
+          "phone": "AO",
+          "start": 4.3,
+          "end": 4.41
+        },
+        {
+          "phone": "K",
+          "start": 4.41,
+          "end": 4.47
+        },
+        {
+          "phone": "T",
+          "start": 4.47,
+          "end": 4.5
+        }
+      ]
+    },
+    {
+      "word": "past",
+      "start": 4.5,
+      "end": 4.7700000000000005,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.8746680093801086,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "P",
+          "start": 4.5,
+          "end": 4.57
+        },
+        {
+          "phone": "AE",
+          "start": 4.57,
+          "end": 4.67
+        },
+        {
+          "phone": "S",
+          "start": 4.67,
+          "end": 4.74
+        },
+        {
+          "phone": "T",
+          "start": 4.74,
+          "end": 4.7700000000000005
+        }
+      ]
+    },
+    {
+      "word": "that",
+      "start": 4.7700000000000005,
+      "end": 4.92,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9026389993242585,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "DH",
+          "start": 4.7700000000000005,
+          "end": 4.8
+        },
+        {
+          "phone": "AE",
+          "start": 4.8,
+          "end": 4.89
+        },
+        {
+          "phone": "T",
+          "start": 4.89,
+          "end": 4.92
+        }
+      ]
+    },
+    {
+      "word": "shop",
+      "start": 4.92,
+      "end": 5.24,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9921228917227396,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "SH",
+          "start": 4.92,
+          "end": 5.0600000000000005
+        },
+        {
+          "phone": "AA",
+          "start": 5.0600000000000005,
+          "end": 5.19
+        },
+        {
+          "phone": "P",
+          "start": 5.19,
+          "end": 5.24
+        }
+      ]
+    },
+    {
+      "word": "tonight",
+      "start": 5.24,
+      "end": 5.6000000000000005,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.8295899786653328,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "T",
+          "start": 5.24,
+          "end": 5.34
+        },
+        {
+          "phone": "AX",
+          "start": 5.34,
+          "end": 5.38
+        },
+        {
+          "phone": "N",
+          "start": 5.38,
+          "end": 5.41
+        },
+        {
+          "phone": "AY",
+          "start": 5.41,
+          "end": 5.57
+        },
+        {
+          "phone": "T",
+          "start": 5.57,
+          "end": 5.6000000000000005
+        }
+      ]
+    },
+    {
+      "word": "and",
+      "start": 5.6000000000000005,
+      "end": 5.7,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.7953142392366317,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "AE",
+          "start": 5.6000000000000005,
+          "end": 5.64
+        },
+        {
+          "phone": "N",
+          "start": 5.64,
+          "end": 5.67
+        },
+        {
+          "phone": "D",
+          "start": 5.67,
+          "end": 5.7
+        }
+      ]
+    },
+    {
+      "word": "they",
+      "start": 5.7,
+      "end": 5.8,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 1.0,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "DH",
+          "start": 5.7,
+          "end": 5.73
+        },
+        {
+          "phone": "EY",
+          "start": 5.73,
+          "end": 5.8
+        }
+      ]
+    },
+    {
+      "word": "were",
+      "start": 5.8,
+      "end": 5.9,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9798796255173471,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "W",
+          "start": 5.8,
+          "end": 5.84
+        },
+        {
+          "phone": "AX",
+          "start": 5.84,
+          "end": 5.9
+        }
+      ]
+    },
+    {
+      "word": "playing",
+      "start": 5.9,
+      "end": 6.26,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9564016754135293,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "P",
+          "start": 5.9,
+          "end": 5.99
+        },
+        {
+          "phone": "L",
+          "start": 5.99,
+          "end": 6.08
+        },
+        {
+          "phone": "EY",
+          "start": 6.08,
+          "end": 6.15
+        },
+        {
+          "phone": "IH",
+          "start": 6.15,
+          "end": 6.18
+        },
+        {
+          "phone": "NG",
+          "start": 6.18,
+          "end": 6.26
+        }
+      ]
+    },
+    {
+      "word": "our",
+      "start": 6.26,
+      "end": 6.37,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9024198064446461,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "AW",
+          "start": 6.26,
+          "end": 6.34
+        },
+        {
+          "phone": "AX",
+          "start": 6.34,
+          "end": 6.37
+        }
+      ]
+    },
+    {
+      "word": "song.",
+      "start": 6.37,
+      "end": 6.88,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9490738204003297,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "S",
+          "start": 6.37,
+          "end": 6.53
+        },
+        {
+          "phone": "AO",
+          "start": 6.53,
+          "end": 6.73
+        },
+        {
+          "phone": "NG",
+          "start": 6.73,
+          "end": 6.88
+        }
+      ]
+    },
+    {
+      "word": "[UM]",
+      "start": 7.48,
+      "end": 7.51,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.2573883986981194,
+      "kind": "filler",
+      "phones": [
+        {
+          "phone": "FUM",
+          "start": 7.48,
+          "end": 7.51
+        }
+      ]
+    },
+    {
+      "word": "[UM]",
+      "start": 7.51,
+      "end": 7.54,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.3711791453808538,
+      "kind": "filler",
+      "phones": [
+        {
+          "phone": "FUM",
+          "start": 7.51,
+          "end": 7.54
+        }
+      ]
+    },
+    {
+      "word": "[UM]",
+      "start": 7.57,
+      "end": 8.96,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.8437714967629705,
+      "kind": "filler",
+      "phones": [
+        {
+          "phone": "FUM",
+          "start": 7.57,
+          "end": 8.96
+        }
+      ]
+    },
+    {
+      "word": "[UM]",
+      "start": 9.18,
+      "end": 9.6,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.8808584656759556,
+      "kind": "filler",
+      "phones": [
+        {
+          "phone": "FUM",
+          "start": 9.18,
+          "end": 9.6
+        }
+      ]
+    },
+    {
+      "word": "[UM]",
+      "start": 10.11,
+      "end": 10.14,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.10536149740895279,
+      "kind": "filler",
+      "phones": [
+        {
+          "phone": "FUM",
+          "start": 10.11,
+          "end": 10.14
+        }
+      ]
+    },
+    {
+      "word": "I",
+      "start": 10.14,
+      "end": 10.24,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.6766680795731101,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "AY",
+          "start": 10.14,
+          "end": 10.24
+        }
+      ]
+    },
+    {
+      "word": "found",
+      "start": 10.24,
+      "end": 10.58,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.969559405527297,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "F",
+          "start": 10.24,
+          "end": 10.36
+        },
+        {
+          "phone": "AW",
+          "start": 10.36,
+          "end": 10.49
+        },
+        {
+          "phone": "N",
+          "start": 10.49,
+          "end": 10.53
+        },
+        {
+          "phone": "D",
+          "start": 10.53,
+          "end": 10.58
+        }
+      ]
+    },
+    {
+      "word": "out",
+      "start": 10.58,
+      "end": 10.74,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9767914278631669,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "AW",
+          "start": 10.58,
+          "end": 10.68
+        },
+        {
+          "phone": "T",
+          "start": 10.68,
+          "end": 10.74
+        }
+      ]
+    },
+    {
+      "word": "today",
+      "start": 10.74,
+      "end": 10.99,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.8894020517700446,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "T",
+          "start": 10.74,
+          "end": 10.8
+        },
+        {
+          "phone": "AX",
+          "start": 10.8,
+          "end": 10.84
+        },
+        {
+          "phone": "D",
+          "start": 10.84,
+          "end": 10.89
+        },
+        {
+          "phone": "EY",
+          "start": 10.89,
+          "end": 10.99
+        }
+      ]
+    },
+    {
+      "word": "the",
+      "start": 10.99,
+      "end": 11.08,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9551220809103635,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "DH",
+          "start": 10.99,
+          "end": 11.040000000000001
+        },
+        {
+          "phone": "AX",
+          "start": 11.040000000000001,
+          "end": 11.08
+        }
+      ]
+    },
+    {
+      "word": "project",
+      "start": 11.08,
+      "end": 11.55,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.7963493526112022,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "P",
+          "start": 11.08,
+          "end": 11.16
+        },
+        {
+          "phone": "R",
+          "start": 11.16,
+          "end": 11.22
+        },
+        {
+          "phone": "AA",
+          "start": 11.22,
+          "end": 11.34
+        },
+        {
+          "phone": "JH",
+          "start": 11.34,
+          "end": 11.42
+        },
+        {
+          "phone": "EH",
+          "start": 11.42,
+          "end": 11.47
+        },
+        {
+          "phone": "K",
+          "start": 11.47,
+          "end": 11.52
+        },
+        {
+          "phone": "T",
+          "start": 11.52,
+          "end": 11.55
+        }
+      ]
+    },
+    {
+      "word": "was",
+      "start": 11.55,
+      "end": 11.69,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.8839191031217817,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "W",
+          "start": 11.55,
+          "end": 11.58
+        },
+        {
+          "phone": "AH",
+          "start": 11.58,
+          "end": 11.620000000000001
+        },
+        {
+          "phone": "Z",
+          "start": 11.620000000000001,
+          "end": 11.69
+        }
+      ]
+    },
+    {
+      "word": "canceled.",
+      "start": 11.69,
+      "end": 12.35,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.7967478829131319,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "K",
+          "start": 11.69,
+          "end": 11.790000000000001
+        },
+        {
+          "phone": "AE",
+          "start": 11.790000000000001,
+          "end": 11.92
+        },
+        {
+          "phone": "N",
+          "start": 11.92,
+          "end": 11.99
+        },
+        {
+          "phone": "S",
+          "start": 11.99,
+          "end": 12.09
+        },
+        {
+          "phone": "AX",
+          "start": 12.09,
+          "end": 12.23
+        },
+        {
+          "phone": "D",
+          "start": 12.23,
+          "end": 12.35
+        }
+      ]
+    },
+    {
+      "word": "[sniff]",
+      "start": 12.44,
+      "end": 13.370000000000001,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.855483501189047,
+      "kind": "sound",
+      "phones": [
+        {
+          "phone": "SNF",
+          "start": 12.44,
+          "end": 13.370000000000001
+        }
+      ]
+    },
+    {
+      "word": "Nobody",
+      "start": 13.66,
+      "end": 14.06,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9025995099040364,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "N",
+          "start": 13.66,
+          "end": 13.77
+        },
+        {
+          "phone": "OW",
+          "start": 13.77,
+          "end": 13.870000000000001
+        },
+        {
+          "phone": "B",
+          "start": 13.870000000000001,
+          "end": 13.93
+        },
+        {
+          "phone": "AA",
+          "start": 13.93,
+          "end": 13.98
+        },
+        {
+          "phone": "D",
+          "start": 13.98,
+          "end": 14.01
+        },
+        {
+          "phone": "IY",
+          "start": 14.01,
+          "end": 14.06
+        }
+      ]
+    },
+    {
+      "word": "even",
+      "start": 14.06,
+      "end": 14.3,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9122392400127288,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "IY",
+          "start": 14.06,
+          "end": 14.16
+        },
+        {
+          "phone": "V",
+          "start": 14.16,
+          "end": 14.21
+        },
+        {
+          "phone": "AX",
+          "start": 14.21,
+          "end": 14.26
+        },
+        {
+          "phone": "N",
+          "start": 14.26,
+          "end": 14.3
+        }
+      ]
+    },
+    {
+      "word": "told",
+      "start": 14.3,
+      "end": 14.66,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.8623681959944314,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "T",
+          "start": 14.3,
+          "end": 14.41
+        },
+        {
+          "phone": "OW",
+          "start": 14.41,
+          "end": 14.56
+        },
+        {
+          "phone": "L",
+          "start": 14.56,
+          "end": 14.61
+        },
+        {
+          "phone": "D",
+          "start": 14.61,
+          "end": 14.66
+        }
+      ]
+    },
+    {
+      "word": "me.",
+      "start": 14.66,
+      "end": 14.93,
+      "probability": null,
+      "tokens": null,
+      "timing_confidence": 0.9866367850059229,
+      "kind": "word",
+      "phones": [
+        {
+          "phone": "M",
+          "start": 14.66,
+          "end": 14.72
+        },
+        {
+          "phone": "IY",
+          "start": 14.72,
+          "end": 14.93
+        }
+      ]
+    }
+  ]
+}

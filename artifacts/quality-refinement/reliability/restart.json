@@ -1,0 +1,30 @@
+{
+  "short-regression": {
+    "engine_cache_refresh": {
+      "status": "Completed"
+    },
+    "consecutive_restart_runs": [
+      {
+        "status": "Completed"
+      },
+      {
+        "status": "Completed"
+      }
+    ],
+    "cache_signatures_unchanged": true
+  },
+  "natural-15s": {
+    "engine_cache_refresh": {
+      "status": "Completed"
+    },
+    "consecutive_restart_runs": [
+      {
+        "status": "Completed"
+      },
+      {
+        "status": "Completed"
+      }
+    ],
+    "cache_signatures_unchanged": true
+  }
+}

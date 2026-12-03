@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "source_id": "dccc4add77e105f066188e5af8bc1e4bfaaf850f268ab61af608676a7ef79a27",
+  "sample_rate": 24000,
+  "source_samples": 360000,
+  "output_samples": 360000,
+  "removed": [],
+  "segments": [
+    {
+      "source_start": 0,
+      "source_end": 360000,
+      "output_start": 0,
+      "output_end": 360000,
+      "crossfade": 0
+    }
+  ],
+  "junctions": [],
+  "events": [
+    {
+      "id": "57ffa0fcfb8e85fa8d853a3aa87da3b4",
+      "stage": "pauses",
+      "source_start": 19776,
+      "source_end": 35040,
+      "output_intervals": [
+        [
+          19776,
+          35040
+        ]
+      ]
+    },
+    {
+      "id": "7c62bd12-70e1-4960-92eb-b12aefc2f37b",
+      "stage": "fillers",
+      "source_start": 52800,
+      "source_end": 59520,
+      "output_intervals": [
+        [
+          52800,
+          59520
+        ]
+      ]
+    },
+    {
+      "id": "ea367d3f-e3be-4f2f-8cf6-a9b1d95340b5",
+      "stage": "fillers",
+      "source_start": 65760,
+      "source_end": 71040,
+      "output_intervals": [
+        [
+          65760,
+          71040
+        ]
+      ]
+    },
+    {
+      "id": "f4d2a72d42f37e009156247493b06e63",
+      "stage": "pauses",
+      "source_start": 83520,
+      "source_end": 96000,
+      "output_intervals": [
+        [
+          83520,
+          96000
+        ]
+      ]
+    },
+    {
+      "id": "7ab4b519546ceb771ccfaa97edc1f01b",
+      "stage": "pauses",
+      "source_start": 168768,
+      "source_end": 177120,
+      "output_intervals": [
+        [
+          168768,
+          177120
+        ]
+      ]
+    },
+    {
+      "id": "81b2a94a-2fa0-4e73-8e0e-0ad5803d97cc",
+      "stage": "fillers",
+      "source_start": 180000,
+      "source_end": 188160,
+      "output_intervals": [
+        [
+          180000,
+          188160
+        ]
+      ]
+    },
+    {
+      "id": "4f2d17ce-d3f1-4d63-be7d-440f34587cde",
+      "stage": "fillers",
+      "source_start": 200640,
+      "source_end": 202080,
+      "output_intervals": [
+        [
+          200640,
+          202080
+        ]
+      ]
+    },
+    {
+      "id": "65cd5438-1ce0-4cb7-8a83-bb10263b85f4",
+      "stage": "fillers",
+      "source_start": 206880,
+      "source_end": 211680,
+      "output_intervals": [
+        [
+          206880,
+          211680
+        ]
+      ]
+    },
+    {
+      "id": "ae946dab-c42f-4f9f-be0f-09c386bd521e",
+      "stage": "fillers",
+      "source_start": 221760,
+      "source_end": 223200,
+      "output_intervals": [
+        [
+          221760,
+          223200
+        ]
+      ]
+    },
+    {
+      "id": "7fb5bc66-3cdf-444e-b933-c3be5043bfab",
+      "stage": "fillers",
+      "source_start": 229440,
+      "source_end": 230880,
+      "output_intervals": [
+        [
+          229440,
+          230880
+        ]
+      ]
+    },
+    {
+      "id": "fdf1cba2-c03e-4848-b40b-c882887f16f0",
+      "stage": "unwanted",
+      "source_start": 298560,
+      "source_end": 322560,
+      "output_intervals": [
+        [
+          298560,
+          322560
+        ]
+      ]
+    }
+  ]
+}

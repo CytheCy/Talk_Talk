@@ -1,0 +1,303 @@
+Failed to open VDPAU backend libvdpau_nvidia.so: cannot open shared object file: No such file or directory
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+libva info: VA-API version 1.23.0
+libva info: Trying to open /usr/lib64/dri-nonfree/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri-freeworld/iHD_drv_video.so
+libva info: Trying to open /usr/lib64/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_23
+libva info: va_openDriver() returns 0
+Input #0, wav, from '/tmp/tmphllf4y5c/source.wav':
+  Duration: 00:00:02.00, bitrate: 1411 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 44100 Hz, 2 channels, s16, 1411 kb/s
+..Input #0, wav, from '/tmp/tmpjfm6l01h/source.wav':
+  Duration: 00:00:02.00, bitrate: 0 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 44100 Hz, 2 channels, s16, 1411 kb/s
+.Input #0, wav, from '/tmp/tmpom54619t/clean.wav':
+  Duration: 00:00:02.00, bitrate: 1411 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 44100 Hz, 2 channels, s16, 1411 kb/s
+Input #0, wav, from '/tmp/tmpoo_0z5ko/source.wav':
+  Duration: 00:00:02.00, bitrate: 1411 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 44100 Hz, 2 channels, s16, 1411 kb/s
+.Input #0, wav, from '/tmp/tmpn9tnwv1t/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpn9tnwv1t/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpn9tnwv1t/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/tmp/tmpv1xt32l4/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpv1xt32l4/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpv1xt32l4/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/tmp/tmpdhwe4cck/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpdhwe4cck/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpdhwe4cck/input.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpdhwe4cck/state/auk-local/filler-preview.wav':
+  Duration: 00:00:01.80, bitrate: 768 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 2 channels, s16, 768 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmph0fud5sd/auk-local/pause-preview.wav':
+  Duration: 00:00:02.98, bitrate: 768 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, 2 channels, s16, 768 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpf7q58hkr/auk-local/editing/edited-e362576c-532d-41bc-8866-b3af4392c341/edited.wav':
+  Duration: 00:00:13.99, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpnexft7r5/auk-local/editing/preview-5483d4f9-64e0-407d-bb52-ba5ef54caec5/edited.wav':
+  Duration: 00:00:13.99, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpnexft7r5/auk-local/editing/edited-696d8cb4-c22a-4c53-973d-7ce86315cd2d/edited.wav':
+  Duration: 00:00:13.99, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpzd_3v4aa/auk-local/editing/edited-5dddb775-af84-4634-b369-aae270b9a5d4/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpzd_3v4aa/auk-local/editing/edited-5dddb775-af84-4634-b369-aae270b9a5d4/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpzd_3v4aa/auk-local/leveling/leveled-382fed88-f9f9-4810-b308-a5eac475f0c4/leveled.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, stereo, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmp14oly18k/auk-local/editing/edited-35752916-01b4-4210-a318-ada838224fac/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmps5w_uzv5/auk-local/editing/edited-e01d28b1-9b24-49bf-8d9a-ef4d6c9c551a/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmps5w_uzv5/auk-local/editing/edited-e01d28b1-9b24-49bf-8d9a-ef4d6c9c551a/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmp8exhd0su/auk-local/editing/edited-aed4bcf0-62e5-46e2-a1fa-ed1a1d40c0d4/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmp8exhd0su/auk-local/editing/edited-aed4bcf0-62e5-46e2-a1fa-ed1a1d40c0d4/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpq4rhlggn/auk-local/editing/edited-cee988f9-028a-419d-9154-ab24e23aedfa/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmpq4rhlggn/auk-local/editing/edited-cee988f9-028a-419d-9154-ab24e23aedfa/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+.Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmp4jo97qao/auk-local/editing/edited-893c473c-1da4-47bc-b7c3-d8de1931eafe/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmp4jo97qao/auk-local/editing/edited-893c473c-1da4-47bc-b7c3-d8de1931eafe/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/tmp/tmp4jo97qao/auk-local/editing/edited-893c473c-1da4-47bc-b7c3-d8de1931eafe/edited.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+Input #0, wav, from '/home/cport/Git/Talk_Talk/artifacts/reference/input-15s.wav':
+  Duration: 00:00:15.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 24000 Hz, 2 channels, flt, 1536 kb/s
+....
+----------------------------------------------------------------------
+Ran 29 tests in 92.098s
+
+OK

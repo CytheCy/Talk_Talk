@@ -35,10 +35,6 @@ class ExportTab(QWidget):
         self.destination=QLineEdit(pipeline.data.get('export_destination',str(Path.home()/'Music')));form.addRow('Output folder',self.destination);button('Choose output folder',self.choose_folder,row)
         self.filename=QLineEdit(pipeline.data.get('export_filename','recording'));form.addRow('Bundle / filename',self.filename)
         self.estimate=QLabel('Estimated size: unavailable');form.addRow(self.estimate)
-        self.metadata={}
-        metadata=QGroupBox('Optional metadata (saved with project)');mf=QFormLayout(metadata);layout.addWidget(metadata)
-        for key in ('title','artist','album','track','date','genre','description','copyright'):
-            w=QLineEdit(pipeline.data.get('export_metadata',{}).get(key,''));self.metadata[key]=w;mf.addRow(key,w)
         self.subtitle_words=QLineEdit(str(pipeline.data.get('subtitle_settings',{}).get('max_words',10)));form.addRow('Subtitle maximum words',self.subtitle_words)
         self.subtitle_seconds=QLineEdit(str(pipeline.data.get('subtitle_settings',{}).get('max_seconds',5)));form.addRow('Subtitle maximum seconds',self.subtitle_seconds)
         self.companions={};group=QGroupBox('Portable bundle companions');r=QHBoxLayout(group);layout.addWidget(group)
@@ -59,7 +55,6 @@ class ExportTab(QWidget):
         self.timer=QTimer(self);self.timer.timeout.connect(self.refresh);self.timer.start(1000);self.refresh()
         # Preserve editable fields immediately, including partially typed numeric values.
         self.project_fields = {**{'option.'+k: w for k, w in self.options.items()},
-                               **{'metadata.'+k: w for k, w in self.metadata.items()},
                                **{'companion.'+k: w for k, w in self.companions.items()},
                                **{'format.'+k: w for k, w in self.formats.items()},
                                'destination': self.destination, 'filename': self.filename,
@@ -91,7 +86,7 @@ class ExportTab(QWidget):
         for k,w in self.options.items():
             value=w.currentText() if isinstance(w,QComboBox) else w.text()
             typ=type(getattr(defaults,k));result[k]=value=='True' if typ is bool else typ(value)
-        result['metadata']={k:w.text() for k,w in self.metadata.items() if w.text()};return result
+        return result
     def options_changed(self,*_):
         fmt=self.options['format'].currentText()
         codec=self.options['codec']
@@ -173,7 +168,7 @@ class ExportTab(QWidget):
             subtitle_settings=dict(max_words=int(self.subtitle_words.text()),max_seconds=float(self.subtitle_seconds.text()))
             if not 1<=subtitle_settings['max_words']<=100 or not .1<=subtitle_settings['max_seconds']<=30:raise ValueError('Invalid subtitle segmentation')
             self.pipeline.data['subtitle_settings']=subtitle_settings
-            self.pipeline.data.update(export_settings=self.values(),export_metadata=self.values()['metadata'],export_source=self.source_kind.currentText(),export_destination=self.destination.text(),export_filename=self.filename.text());self.pipeline.save()
+            self.pipeline.data.update(export_settings=self.values(),export_source=self.source_kind.currentText(),export_destination=self.destination.text(),export_filename=self.filename.text());self.pipeline.save()
             work=self.pipeline.path.parent/'export-jobs';work.mkdir(exist_ok=True);ident=str(uuid.uuid4());request=work/(ident+'.request.json');self.result=work/(ident+'.result.json')
             atomic_json(request,dict(destination=self.destination.text(),name=self.filename.text(),source=self.source_kind.currentText(),standalone=self.standalone.isChecked(),settings=settings_list,companions=[k for k,w in self.companions.items() if w.isChecked()],confirm=confirm,collision=collision))
             self.start_worker('export',['export','--request',str(request)])

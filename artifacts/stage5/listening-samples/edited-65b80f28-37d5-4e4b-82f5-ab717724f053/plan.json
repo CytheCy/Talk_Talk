@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "engine_version": "1.0",
+  "source": {
+    "id": "6fc680378943d55c4ac77859655255cf5ae021a3ef278810903be95636ec4086",
+    "path": "/home/cport/Git/Talk_Talk/artifacts/stage5/synthetic-actions-source.wav",
+    "duration": 8.0,
+    "sample_rate": 24000,
+    "channels": 1,
+    "stat": [
+      768080,
+      1796255828670233812,
+      73612393
+    ]
+  },
+  "settings": {
+    "crossfade_ms": 10,
+    "fade_in_ms": 3,
+    "fade_out_ms": 3,
+    "gain_transition_ms": 5,
+    "speech_margin_ms": 30,
+    "zero_crossing": false,
+    "curve": "linear",
+    "preset": "Standard"
+  },
+  "rows": [
+    {
+      "event": {
+        "source_id": "6fc680378943d55c4ac77859655255cf5ae021a3ef278810903be95636ec4086",
+        "category": "synthetic",
+        "start": 3,
+        "end": 5,
+        "score": null,
+        "model": "YAMNet",
+        "model_version": "audioset-tflite-1",
+        "method": "overlapping-classification+energy",
+        "action": "Shorten Pause",
+        "gain_db": -12.0,
+        "enabled": true,
+        "manually_modified": false,
+        "speech_overlap": false,
+        "requires_review": false,
+        "id": "3e88a387-8b80-436c-848a-f57a8bbeae95",
+        "stage": "pauses",
+        "text": "",
+        "word_ids": [],
+        "review_status": "approved",
+        "conflicts": [],
+        "original_duration": null,
+        "target_duration": 0.5,
+        "removal_intervals": [],
+        "estimated_savings": 0.0,
+        "boundary_info": {},
+        "dependencies": []
+      },
+      "start": 72000,
+      "end": 120000,
+      "included": true
+    }
+  ],
+  "operations": [
+    {
+      "action": "Remove",
+      "start": 78000,
+      "end": 114000,
+      "event_ids": [
+        "3e88a387-8b80-436c-848a-f57a8bbeae95"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "removed": [
+    [
+      78000,
+      114000
+    ]
+  ],
+  "protected": [],
+  "segments": [
+    {
+      "source_start": 0,
+      "source_end": 78000,
+      "output_start": 0,
+      "output_end": 78000,
+      "crossfade": 0
+    },
+    {
+      "source_start": 114000,
+      "source_end": 192000,
+      "output_start": 78000,
+      "output_end": 156000,
+      "crossfade": 0
+    }
+  ],
+  "source_samples": 192000,
+  "output_samples": 156000,
+  "valid": true,
+  "hash": "f4c6c32042c4bff9c10a70345eb5defbc0c31eac8bfb12e5a9d3f75bcc5b0ca9"
+}

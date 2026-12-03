@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "source_id": "34e6ada13f5f78409cb852a092dc863ed705412922bebaa459b60a9024e21366",
+  "sample_rate": 24000,
+  "source_samples": 192000,
+  "output_samples": 186960,
+  "removed": [
+    [
+      24000,
+      28800
+    ]
+  ],
+  "segments": [
+    {
+      "source_start": 0,
+      "source_end": 24000,
+      "output_start": 0,
+      "output_end": 24000,
+      "crossfade": 0
+    },
+    {
+      "source_start": 28800,
+      "source_end": 192000,
+      "output_start": 23760,
+      "output_end": 186960,
+      "crossfade": 240
+    }
+  ],
+  "junctions": [
+    {
+      "output_start": 23760,
+      "crossfade": 240
+    }
+  ],
+  "events": [
+    {
+      "id": "67576c87-b085-4a47-8912-97bcf00e06f7",
+      "stage": "unwanted",
+      "source_start": 24000,
+      "source_end": 28800,
+      "output_intervals": []
+    },
+    {
+      "id": "cf942165-5fb6-42c4-b273-aa7235b273c3",
+      "stage": "unwanted",
+      "source_start": 31200,
+      "source_end": 36000,
+      "output_intervals": [
+        [
+          26160,
+          30960
+        ]
+      ]
+    },
+    {
+      "id": "98479cf6-c787-4855-86bc-8b1a32089bff",
+      "stage": "unwanted",
+      "source_start": 38400,
+      "source_end": 45600,
+      "output_intervals": [
+        [
+          33360,
+          40560
+        ]
+      ]
+    }
+  ]
+}

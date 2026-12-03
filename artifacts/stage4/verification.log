@@ -1,0 +1,52 @@
+{
+  "vad": {
+    "version": 1,
+    "source_id": "da7e0fe80f3a930bba5cdfe0b4debc9a85ddf2ff4b370aafe98c8f506fde80a8",
+    "model": "Silero VAD",
+    "model_version": "6.2",
+    "model_sha256": "1a153a22f4509e292a94e67d6f9b85e8deb25b4988682b7e174c65279d8788e3",
+    "device": "CPUExecutionProvider",
+    "sample_rate": 16000,
+    "processing_seconds": 10.17751333599881,
+    "peak_rss_mib": 91.3828125,
+    "runtime_version": "1.24.4"
+  },
+  "audio_seconds": 1800.0,
+  "vad_rtf": 0.0056541740755548945,
+  "transcription_metrics": {
+    "audio_seconds": 1800.0,
+    "processing_seconds": 621.8439869050017,
+    "backend": "ct2",
+    "device": "cpu",
+    "quantization": "int8",
+    "peak_rss_mib": 1059.48828125,
+    "real_time_factor": 0.34546888161388983
+  },
+  "transcription_words": 3959,
+  "transcription_blocks": 15,
+  "pause_rules_seconds": 0.36429706100170733,
+  "pause_summary": {
+    "original_duration": 1800.0,
+    "detected": 445,
+    "selected": 0,
+    "detected_duration": 218.95200000003106,
+    "retained_duration": 218.95200000003106,
+    "pause_savings": 0,
+    "combined_savings": 0,
+    "estimated_duration": 1800.0,
+    "combined_estimated_duration": 1800.0,
+    "average": 0.49202696629220466,
+    "longest": 0.6560000000004038,
+    "ambiguous": 445,
+    "overlapping": 0
+  },
+  "preview": {
+    "duration": 48.212,
+    "removed_duration": 0.43600000000000705,
+    "fade_overlap": 0
+  },
+  "stage3_preview_expected_seconds": 2.995,
+  "stage3_preview_actual_seconds": 2.995,
+  "source_hash": "da7e0fe80f3a930bba5cdfe0b4debc9a85ddf2ff4b370aafe98c8f506fde80a8",
+  "audible_quality_verified": false
+}

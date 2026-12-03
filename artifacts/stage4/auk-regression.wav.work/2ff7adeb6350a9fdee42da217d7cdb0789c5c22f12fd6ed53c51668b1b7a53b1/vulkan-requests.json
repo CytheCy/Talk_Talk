@@ -1,0 +1,12 @@
+[
+  {
+    "id": "000000",
+    "text": "Remove background noise.",
+    "audio": "/home/cport/Git/Talk_Talk/artifacts/stage4/auk-regression.wav.work/2ff7adeb6350a9fdee42da217d7cdb0789c5c22f12fd6ed53c51668b1b7a53b1/vulkan-input/000000.wav",
+    "options": {
+      "seed": "42",
+      "reference_latents_f32": "/home/cport/Git/Talk_Talk/artifacts/stage4/auk-regression.wav.work/2ff7adeb6350a9fdee42da217d7cdb0789c5c22f12fd6ed53c51668b1b7a53b1/vulkan-input/000000.f32",
+      "target_noise_f32": "/home/cport/Git/Talk_Talk/artifacts/stage4/auk-regression.wav.work/2ff7adeb6350a9fdee42da217d7cdb0789c5c22f12fd6ed53c51668b1b7a53b1/vulkan-input/000000-target-noise.f32"
+    }
+  }
+]

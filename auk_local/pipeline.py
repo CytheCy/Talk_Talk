@@ -112,12 +112,13 @@ class Event:
 class Pipeline:
     def __init__(self, path):
         self.path = Path(path).resolve()
-        self.data = {'version': 1, 'original': None, 'stages': {}, 'settings': {}, 'events': [], 'history': [], 'originals': []}
+        self.data = {'version': 1, 'original': None, 'stages': {}, 'settings': {}, 'events': [], 'originals': []}
         if self.path.exists():
             data = json.loads(self.path.read_text())
             if data.get('version') not in (1, 2):
                 raise ValueError('Unsupported pipeline version.')
             self.data.update(data)
+            self.data.pop('history', None)  # Discard legacy processed-file history.
             for stage in self.data['stages'].values():
                 if stage.get('status') in ('processing', 'analyzing'):
                     stage['status'] = 'interrupted'
@@ -168,8 +169,6 @@ class Pipeline:
     def denoised(self, audio):
         self.invalidate('noise')
         self.data['stages']['noise'] = {'audio': audio, 'status': 'complete'}
-        if audio not in self.data['history']:
-            self.data['history'].append(audio)
         self.save()
 
     def event_key(self, stage):
@@ -207,7 +206,7 @@ class Pipeline:
     def export_events(self, path, stage='unwanted'):
         self.event_key(stage)
         target = Path(path)
-        protected = self.data['originals'] + self.data['history']
+        protected = self.data['originals']
         if self.active:
             protected = protected + [self.active]
         for audio in protected:
