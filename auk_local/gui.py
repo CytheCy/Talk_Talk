@@ -24,6 +24,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from auk_local.editing_gui import EditingTab
 from auk_local.leveling_gui import LevelingTab
+from auk_local.stills_gui import StillsTab
 from auk_local.export_gui import ExportTab, PipelineControls
 from auk_local.pipeline import Pipeline
 from auk_local.unwanted_gui import UnwantedTab
@@ -216,6 +217,14 @@ class Window(FramelessWindow):
         leveling_scroll.setWidgetResizable(True)
         leveling_scroll.setWidget(self.leveling)
         self.tabs.addTab(leveling_scroll, 'Voice Leveling')
+        self.stills = StillsTab(self.pipeline)
+        stills_settings_action = settings_menu.addAction('&Stills…')
+        stills_settings_action.triggered.connect(self.stills.show_settings)
+        stills_scroll = QScrollArea()
+        stills_scroll.setWidgetResizable(True)
+        stills_scroll.setWidget(self.stills)
+        self.tabs.addTab(stills_scroll, 'Stills')
+        self.tabs.currentChanged.connect(lambda _: self.stills.refresh())
         self.export = ExportTab(self.pipeline, self)
         self.export_dialog = QDialog(self)
         self.export_dialog.setWindowTitle('Export Audio')
@@ -280,7 +289,7 @@ class Window(FramelessWindow):
     def project_busy(self):
         return (self.process.state() != QProcess.ProcessState.NotRunning
                 or any(tab.busy() for tab in (self.unwanted, self.fillers, self.pauses))
-                or bool(self.editing.job or self.leveling.job or self.export.job or self.pipeline_controls.job))
+                or bool(self.editing.job or self.leveling.job or self.stills.job or self.export.job or self.pipeline_controls.job))
 
     def show_project(self):
         if not self.project_busy():
@@ -590,6 +599,11 @@ class Window(FramelessWindow):
         QDesktopServices.openUrl(QUrl.fromLocalFile(str(self.output_path)))
 
     def closeEvent(self, event):
+        if self.stills.job:
+            self.stills.cancel_job()
+            self.stills.status.setText('Stopping generation. Close again after the active request finishes and saves its result.')
+            event.ignore()
+            return
         if self.pipeline_controls.job:
             self.pipeline_controls.process.terminate();self.pipeline_controls.process.waitForFinished(10000)
         if self.export.job:

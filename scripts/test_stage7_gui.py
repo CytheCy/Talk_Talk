@@ -21,7 +21,7 @@ class ExportGUI(unittest.TestCase):
         while self.tab.job and monotonic()<end:app.processEvents();QTest.qWait(20)
         self.assertIsNone(self.tab.job,self.tab.status.text())
     def test_export_dialog_and_explicit_stale(self):
-        self.assertEqual(self.w.tabs.count(),6)
+        self.assertEqual(self.w.tabs.count(),7)
         self.assertNotIn('Export',[self.w.tabs.tabText(i) for i in range(self.w.tabs.count())])
         action=next(a for a in self.w.menu_bar.actions()[0].menu().actions() if a.text()=='&Export Audio…')
         observed=[]

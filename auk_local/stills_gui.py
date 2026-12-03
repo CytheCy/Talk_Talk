@@ -1,0 +1,381 @@
+"""Sentence prompt review and asynchronous still generation."""
+import json
+from pathlib import Path
+from threading import Event
+
+from PySide6.QtCore import Qt, QThread, Signal, QSize, QUrl, QItemSelectionModel
+from PySide6.QtGui import QIcon, QPixmap, QDesktopServices
+from PySide6.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QFormLayout, QDialog, QDialogButtonBox, QFileDialog, QMessageBox,
+    QLabel, QLineEdit, QComboBox, QPlainTextEdit, QPushButton, QListWidget,
+    QListWidgetItem, QAbstractItemView, QProgressBar)
+
+from .stills import (transcript_text, source_key, prompt_key, image_prompt,
+                     image_exists, generate_image, read_api_key)
+from .storyboard.direction import DEFAULT_STYLE
+from .storyboard.provider import Connection
+from .storyboard.storyboard import generate, Options
+from .storyboard.text import parse_document
+
+
+class StillsWorker(QThread):
+    progress = Signal(str, int, int)
+    prompts = Signal(dict)
+    image = Signal(dict)
+    failed = Signal(str)
+
+    def __init__(self, task, parent):
+        super().__init__(parent)
+        self.task = task
+        self.cancelled = Event()
+
+    def run(self):
+        task = self.task
+        try:
+            if task['command'] == 'prompts':
+                output = task['output']
+                def progress(message, done, total):
+                    checkpoint = output.with_suffix('.checkpoint.json')
+                    if checkpoint.exists():
+                        self.prompts.emit(json.loads(checkpoint.read_text()))
+                    self.progress.emit(message, done, total)
+                state = generate(task['text'], output, task['connection'],
+                                 Options(style=task['style']), progress, self.cancelled)
+                self.prompts.emit(state)
+            else:
+                total = len(task['shots'])
+                for index, shot in enumerate(task['shots']):
+                    if self.cancelled.is_set():
+                        break
+                    self.progress.emit(f"Generating still {shot['sentence_id']}…", index, total)
+                    image = generate_image(shot, task['source'], task['directory'], **task['connection'])
+                    self.image.emit(image)
+                    self.progress.emit('Still saved.', index + 1, total)
+        except Exception as exc:
+            self.failed.emit(str(exc))
+
+
+DEFAULT_SETTINGS = dict(provider='openai', model='gpt-5.1',
+    endpoint='https://api.openai.com/v1', style=DEFAULT_STYLE,
+    image_model='gpt-image-1.5', image_endpoint='https://api.openai.com/v1',
+    api_key_file='', size='1536x1024', quality='medium')
+
+
+class StillsSettingsDialog(QDialog):
+    def __init__(self, settings, parent=None):
+        super().__init__(parent)
+        self.setWindowTitle('Stills Settings')
+        self.resize(640, 470)
+        self.original = settings
+        layout = QVBoxLayout(self)
+        form = QFormLayout()
+        self.provider = QComboBox()
+        self.provider.addItem('OpenAI', 'openai')
+        self.model = QLineEdit(settings['model'])
+        self.image_model = QLineEdit(settings['image_model'])
+        self.api_key_file = QLineEdit(settings['api_key_file'])
+        self.api_key_file.setPlaceholderText('Full path to a text file containing your API key')
+        file_row = QHBoxLayout()
+        file_row.addWidget(self.api_key_file)
+        self.browse = QPushButton('Browse…')
+        self.browse.clicked.connect(self.choose_key_file)
+        file_row.addWidget(self.browse)
+        self.style = QPlainTextEdit(settings['style'])
+        self.style.setMaximumHeight(100)
+        self.size = QComboBox()
+        self.size.addItems(['1536x1024', '1024x1024', '1024x1536', 'auto'])
+        self.size.setCurrentText(settings['size'])
+        self.quality = QComboBox()
+        self.quality.addItems(['low', 'medium', 'high', 'auto'])
+        self.quality.setCurrentText(settings['quality'])
+        form.addRow('AI provider', self.provider)
+        form.addRow('Prompt model', self.model)
+        form.addRow('Image model', self.image_model)
+        form.addRow('API key file', file_row)
+        form.addRow('Art direction', self.style)
+        form.addRow('Image size', self.size)
+        form.addRow('Image quality', self.quality)
+        layout.addLayout(form)
+        note = QLabel('Choose the folder and file containing your OpenAI API key. '
+                      'The file must contain only the key. Only its location is saved. '
+                      'Leave blank to use OPENAI_API_KEY.')
+        note.setWordWrap(True)
+        layout.addWidget(note)
+        self.buttons = QDialogButtonBox(QDialogButtonBox.StandardButton.Save | QDialogButtonBox.StandardButton.Cancel)
+        self.buttons.accepted.connect(self.accept)
+        self.buttons.rejected.connect(self.reject)
+        layout.addWidget(self.buttons)
+
+    def choose_key_file(self):
+        current = self.api_key_file.text().strip()
+        initial = str(Path(current).expanduser()) if current else str(Path.home())
+        name, _ = QFileDialog.getOpenFileName(self, 'Choose OpenAI API key file', initial,
+                                             'All files (*);;Text files (*.txt)')
+        if name:
+            self.api_key_file.setText(name)
+
+    def values(self):
+        return dict(self.original, provider=self.provider.currentData(), model=self.model.text().strip(),
+                    image_model=self.image_model.text().strip(), api_key_file=self.api_key_file.text().strip(),
+                    style=self.style.toPlainText(), size=self.size.currentText(), quality=self.quality.currentText())
+
+    def accept(self):
+        values = self.values()
+        if not values['model'] or not values['image_model'] or not values['style'].strip():
+            QMessageBox.warning(self, 'Stills Settings', 'Enter both models and an art direction.')
+            return
+        if values['api_key_file']:
+            try:
+                read_api_key(values['api_key_file'])
+            except ValueError as exc:
+                QMessageBox.warning(self, 'Stills Settings', str(exc))
+                return
+        super().accept()
+
+
+class StillsTab(QWidget):
+    def __init__(self, pipeline):
+        super().__init__()
+        self.pipeline = pipeline
+        self.job = None
+        self.worker = None
+        self.current_source = None
+        self.sentences = []
+        self.shots = {}
+        self.state = pipeline.data.setdefault('stills', {'boards': {}, 'images': []})
+        self.config = dict(DEFAULT_SETTINGS, **self.state.get('settings', {}))
+        if self.config['provider'] != 'openai':
+            self.config.update(provider='openai', model=DEFAULT_SETTINGS['model'],
+                               endpoint=DEFAULT_SETTINGS['endpoint'])
+        layout = QVBoxLayout(self)
+        self.info = QLabel()
+        self.info.setWordWrap(True)
+        layout.addWidget(self.info)
+        note = QLabel('Configure the AI provider, models and API key file in Settings → Stills. '
+                      'API usage may be billed.')
+        note.setWordWrap(True)
+        layout.addWidget(note)
+        self.generate_prompts = QPushButton('Generate Prompts')
+        self.generate_prompts.clicked.connect(self.start_prompts)
+        layout.addWidget(self.generate_prompts)
+        row = QHBoxLayout()
+        row.addWidget(QLabel('Stills'))
+        row.addStretch()
+        self.selected = QPushButton('Generate Selected')
+        self.all = QPushButton('Generate All')
+        self.regenerate = QPushButton('Regenerate')
+        self.selected.clicked.connect(lambda: self.start_images('selected'))
+        self.all.clicked.connect(lambda: self.start_images('all'))
+        self.regenerate.clicked.connect(lambda: self.start_images('regenerate'))
+        self.selected.setToolTip('Generate selected stills that do not yet have an image for this prompt.')
+        self.all.setToolTip('Generate every pending still; keep completed images.')
+        self.regenerate.setToolTip('Generate a new version of each selected still; keep earlier versions.')
+        for widget in (self.selected, self.all, self.regenerate):
+            row.addWidget(widget)
+        layout.addLayout(row)
+        self.list = QListWidget()
+        self.list.setSelectionMode(QAbstractItemView.SelectionMode.ExtendedSelection)
+        self.list.setMinimumHeight(155)
+        self.list.currentRowChanged.connect(self.show_prompt)
+        self.list.itemSelectionChanged.connect(self.update_buttons)
+        layout.addWidget(self.list)
+        layout.addWidget(QLabel('Selected prompt'))
+        self.prompt = QPlainTextEdit()
+        self.prompt.setReadOnly(True)
+        self.prompt.setMinimumHeight(140)
+        layout.addWidget(self.prompt)
+        layout.addWidget(QLabel('Generated stills · double-click to open · earlier versions are retained'))
+        self.gallery = QListWidget()
+        self.gallery.setViewMode(QListWidget.ViewMode.IconMode)
+        self.gallery.setIconSize(QSize(224, 150))
+        self.gallery.setResizeMode(QListWidget.ResizeMode.Adjust)
+        self.gallery.setMinimumHeight(205)
+        self.gallery.itemDoubleClicked.connect(self.open_image)
+        layout.addWidget(self.gallery)
+        self.status = QLabel()
+        self.status.setWordWrap(True)
+        layout.addWidget(self.status)
+        self.bar = QProgressBar()
+        layout.addWidget(self.bar)
+        self.cancel = QPushButton('Cancel')
+        self.cancel.clicked.connect(self.cancel_job)
+        layout.addWidget(self.cancel)
+        self.refresh()
+
+    def prompt_settings(self):
+        return {key: self.config[key] for key in ('provider', 'model', 'endpoint', 'style')}
+
+    def save_settings(self):
+        self.state['settings'] = dict(self.config)
+        self.pipeline.save()
+        self.refresh()
+
+    def show_settings(self):
+        if self.job:
+            self.status.setText('Wait for generation to finish before changing Stills settings.')
+            return
+        dialog = StillsSettingsDialog(self.config, self)
+        if dialog.exec() == QDialog.DialogCode.Accepted:
+            self.config = dialog.values()
+            self.save_settings()
+        dialog.deleteLater()
+
+    def refresh(self, *_):
+        if self.job:
+            return
+        transcript = self.pipeline.data.get('transcript')
+        self.current_source = source_key(transcript)
+        self.sentences = parse_document(transcript_text(transcript))
+        self.board_key = prompt_key(self.current_source, self.prompt_settings())
+        board = self.state['boards'].get(self.board_key, {})
+        self.shots = {s['sentence_id']: s for s in board.get('shots', [])}
+        self.info.setText(f'{len(self.sentences)} sentences · one still per sentence.' if self.sentences else
+                          'No transcript. Generate a transcript in Filler Words first.')
+        self.render_list()
+        self.render_gallery()
+
+    def render_list(self):
+        current = self.list.currentRow()
+        selected = {self.list.row(item) for item in self.list.selectedItems()}
+        self.list.blockSignals(True)
+        self.list.clear()
+        for sentence in self.sentences:
+            shot = self.shots.get(sentence.id)
+            status = 'Prompt pending' if not shot else ('Generated' if image_exists(self.state['images'], self.current_source, shot) else 'Ready')
+            item = QListWidgetItem(f'{sentence.id:03d} · {status} · {sentence.text}')
+            item.setToolTip(sentence.text)
+            self.list.addItem(item)
+        if self.sentences:
+            self.list.setCurrentRow(max(0, min(current, len(self.sentences) - 1)),
+                                   QItemSelectionModel.SelectionFlag.NoUpdate)
+            if current < 0:
+                selected = {0}
+            for index in selected:
+                if index < self.list.count():
+                    self.list.item(index).setSelected(True)
+        self.list.blockSignals(False)
+        self.show_prompt(self.list.currentRow())
+        self.update_buttons()
+
+    def show_prompt(self, row):
+        shot = self.shots.get(row + 1)
+        self.prompt.setPlainText(image_prompt(shot) if shot else 'Generate prompts to see the illustration prompt for this sentence.')
+
+    def render_gallery(self):
+        self.gallery.clear()
+        for image in self.state['images']:
+            pixmap = QPixmap(image['path'])
+            label = f"Still {image['sentence_id']:03d} · {image['created'][:19]}"
+            if image['source'] != self.current_source:
+                label += ' · earlier transcript'
+            if pixmap.isNull():
+                label += ' · file missing'
+            icon = QIcon(pixmap.scaled(224, 150, Qt.AspectRatioMode.KeepAspectRatio,
+                                      Qt.TransformationMode.SmoothTransformation))
+            item = QListWidgetItem(icon, label)
+            item.setData(Qt.ItemDataRole.UserRole, image['path'])
+            item.setToolTip(image['prompt'])
+            self.gallery.addItem(item)
+
+    def open_image(self, item):
+        QDesktopServices.openUrl(QUrl.fromLocalFile(item.data(Qt.ItemDataRole.UserRole)))
+
+    def update_buttons(self):
+        idle = not self.job
+        self.generate_prompts.setEnabled(idle and bool(self.sentences))
+        ids = [self.list.row(item) + 1 for item in self.list.selectedItems()]
+        self.selected.setEnabled(idle and any(i in self.shots for i in ids))
+        self.regenerate.setEnabled(idle and any(i in self.shots for i in ids))
+        self.all.setEnabled(idle and bool(self.shots) and len(self.shots) == len(self.sentences))
+        self.cancel.setEnabled(not idle)
+
+    def start_prompts(self):
+        if self.job:
+            return
+        self.save_settings()
+        if not self.sentences:
+            return
+        try:
+            connection = Connection(provider=self.config['provider'], model=self.config['model'],
+                                    endpoint=self.config['endpoint'], api_key=read_api_key(self.config['api_key_file']))
+            connection.validate()
+            if not self.config['style'].strip():
+                raise ValueError('Enter an art direction in Settings → Stills.')
+        except Exception as exc:
+            self.status.setText(str(exc)); return
+        directory = self.pipeline.path.parent / 'stills' / 'prompts'
+        self.start_task(dict(command='prompts', text=transcript_text(self.pipeline.data.get('transcript')),
+            output=directory / f'{self.board_key}.md', connection=connection, style=self.config['style']))
+
+    def start_images(self, mode):
+        if self.job:
+            return
+        self.save_settings()
+        if mode == 'all':
+            ids = sorted(self.shots)
+        else:
+            ids = sorted(self.list.row(item) + 1 for item in self.list.selectedItems())
+        shots = [self.shots[i] for i in ids if i in self.shots]
+        if mode != 'regenerate':
+            shots = [s for s in shots if not image_exists(self.state['images'], self.current_source, s)]
+        if not shots:
+            self.status.setText('No pending stills in this selection. Use Regenerate for a new version.'); return
+        try:
+            connection = dict(api_key=read_api_key(self.config['api_key_file']), model=self.config['image_model'],
+                              endpoint=self.config['image_endpoint'], size=self.config['size'], quality=self.config['quality'])
+            Connection(api_key=connection['api_key'], model=connection['model'], endpoint=connection['endpoint']).validate()
+        except Exception as exc:
+            self.status.setText(str(exc)); return
+        self.start_task(dict(command='images', shots=shots, source=self.current_source,
+                            directory=self.pipeline.path.parent / 'stills' / 'images', connection=connection))
+
+    def start_task(self, task):
+        self.job = task['command']
+        self.error = None
+        self.worker = StillsWorker(task, self)
+        self.worker.progress.connect(self.progress)
+        self.worker.prompts.connect(self.accept_prompts)
+        self.worker.image.connect(self.accept_image)
+        self.worker.failed.connect(self.failed)
+        self.worker.finished.connect(self.finished)
+        self.bar.setRange(0, 0)
+        self.status.setText('Starting generation…')
+        self.update_buttons()
+        self.worker.start()
+
+    def progress(self, message, done, total):
+        self.status.setText(message)
+        self.bar.setRange(0, total)
+        self.bar.setValue(done)
+
+    def accept_prompts(self, board):
+        self.state['boards'][self.board_key] = board
+        self.shots = {s['sentence_id']: s for s in board['shots']}
+        self.pipeline.save()
+        self.render_list()
+
+    def accept_image(self, image):
+        self.state['images'].append(image)
+        self.pipeline.save()
+        self.render_list()
+        self.render_gallery()
+
+    def failed(self, message):
+        self.error = message
+        self.status.setText(message)
+
+    def finished(self):
+        cancelled = self.worker.cancelled.is_set()
+        self.job = None
+        self.bar.setRange(0, 1)
+        self.bar.setValue(1)
+        if not self.error:
+            self.status.setText('Stopped. Completed work is saved.' if cancelled else 'Generation complete. Saved to the project.')
+        self.worker.deleteLater()
+        self.worker = None
+        self.refresh()
+
+    def cancel_job(self):
+        if self.worker:
+            self.worker.cancelled.set()
+            self.status.setText('Stopping after the active request finishes; completed work will be saved.')
+            self.cancel.setEnabled(False)

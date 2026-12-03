@@ -69,6 +69,33 @@ For optional CPU noise suppression with RNNoise, install its pinned local librar
 
 Run `./auk-gui` to open the Qt editor. It uses Fedora's system Python with PySide6 and runs inference in the existing project environment. The window provides file pickers, WAV and FLAC output, editable instruction presets, device and precision selection, progress, cancellation, and chunk recovery. Run `scripts/install_desktop.sh` to add **Talk Talk** to your desktop and personal application menu.
 
+The **Stills** tab follows Voice Leveling. First transcribe audio in Filler Words,
+then open **Settings → Stills** to select the AI provider (currently OpenAI), enter
+the prompt and image model names, and browse to your API key file.
+**Generate Prompts** uses Dream_TTV's sentence splitter, full-document
+planning, visual continuity, and validated batches to create one standalone prompt
+per transcript sentence. Click a sentence to inspect its prompt; Ctrl/Shift-click
+to select multiple stills. **Generate Selected** and **Generate All** generate
+pending images. **Regenerate** creates another version of the selected images and
+keeps earlier versions. Double-click a gallery image to open it.
+
+Prompt generation uses OpenAI structured output. Images use OpenAI's Images API
+(default `gpt-image-1.5`). The API key file must contain only the key; its full
+folder and file path is saved with the project. The key is read from that file
+when generation starts and stays in memory. Leave the file field blank to use
+`OPENAI_API_KEY`. Prompt
+requests send the full transcript, while image requests send the illustration
+prompt. These services may charge for API usage. See the
+[Images API reference](https://developers.openai.com/api/reference/resources/images/methods/generate).
+
+Project settings, prompts, and image history save automatically. Files live in
+the project's `stills/` folder, including resumable prompt checkpoints and review
+Markdown. Generate Prompts resumes matching saved progress; changing the
+transcript, prompt model, endpoint, or art direction starts a new storyboard.
+Earlier images remain in the gallery. Cancel stops after the current request
+returns (up to 180 seconds for prompts or 300 seconds for an image), preserving
+completed work. Audio rendering and export remain separate from still generation.
+
 ### Unwanted Sounds pipeline stage
 
 The Qt app now has Noise Removal and Unwanted Sounds tabs. Install the isolated,

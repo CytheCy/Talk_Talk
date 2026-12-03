@@ -106,7 +106,7 @@ class ReviewTests(unittest.TestCase):
         while window.unwanted.busy() and monotonic()<deadline:
             app.processEvents();QTest.qWait(10)
         self.assertEqual(window.pipeline.active['path'],str(clean))
-        self.assertEqual(window.tabs.count(),6)
+        self.assertEqual(window.tabs.count(),7)
         self.assertFalse(hasattr(window,'destination'))
         self.assertFalse(hasattr(window,'format'))
         managed = window.intermediate_output(self.source,'Remove noise')

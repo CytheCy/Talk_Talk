@@ -25,7 +25,7 @@ class LevelingGUI(unittest.TestCase):
             if not self.tab.job and not self.w.editing.job and not any(t.busy() for t in (self.w.unwanted,self.w.fillers,self.w.pauses)):return
         self.fail(self.tab.status.text())
     def test_handoff_render_playback_invalidation(self):
-        self.assertEqual(self.w.tabs.count(),6);self.assertEqual(self.w.tabs.tabText(5),'Voice Leveling');self.assertTrue(self.tab.analysis,self.tab.status.text())
+        self.assertEqual(self.w.tabs.count(),7);self.assertEqual(self.w.tabs.tabText(5),'Voice Leveling');self.assertTrue(self.tab.analysis,self.tab.status.text())
         self.tab.launch('render');self.wait();self.assertIsNotNone(self.w.pipeline.export_input,self.tab.status.text());self.assertTrue(self.tab.output_wave.peaks)
         self.tab.seek(1);self.tab.side.setCurrentText('output')
         end=monotonic()+3
