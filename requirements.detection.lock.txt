@@ -1,0 +1,10 @@
+ai-edge-litert==2.1.0
+backports.strenum==1.2.8
+cffi==2.1.1
+flatbuffers==25.12.19
+numpy==2.4.6
+protobuf==7.36.2
+pycparser==3.12
+soundfile==0.14.0
+tqdm==4.70.1
+typing_extensions==4.16.0

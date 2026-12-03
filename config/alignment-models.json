@@ -1,0 +1,62 @@
+{
+  "aligner": {
+    "repo": "nyralabs/nyra_forced_aligner_en",
+    "revision": "81b8439acf51471c5b084f1fb22c3ff418ff130d",
+    "license": "nyra-health-non-commercial-research",
+    "files": {
+      "README.md": {
+        "size": 13367,
+        "sha256": null,
+        "git_sha1": "d32e8319b1352023bec8ef070c5aa242988fda9a"
+      },
+      "config.json": {
+        "size": 466,
+        "sha256": null,
+        "git_sha1": "ecf0636fb6c0ca218905ee4581abc48a4e285e17"
+      },
+      "lexicon.txt": {
+        "size": 975355,
+        "sha256": null,
+        "git_sha1": "ab376489d94632a0ed999ca4b65c0a7600126b8d"
+      },
+      "meta.json": {
+        "size": 3071,
+        "sha256": null,
+        "git_sha1": "a744c90ef8bdbc53761257fceebe0036cf980403"
+      },
+      "model.npz": {
+        "size": 2184447,
+        "sha256": "bc11d176f18c0a8d919c2228286a0ede8d3d1081883a06ca6a06ae267a632dc3",
+        "git_sha1": "f9438e398bb04f7f729661dfb2d94f68047d5b77"
+      },
+      "phone_map.json": {
+        "size": 6226,
+        "sha256": null,
+        "git_sha1": "b6aa3d0b0371b10dd3dc6ab8909a15bc48e96b65"
+      }
+    }
+  },
+  "wavlm": {
+    "repo": "microsoft/wavlm-large",
+    "revision": "c1423ed94bb01d80a3f5ce5bc39f6026a0f4828c",
+    "license": "MIT",
+    "files": {
+      "README.md": {
+        "size": 3891,
+        "sha256": null,
+        "git_sha1": "02b19adcbff4fe72cccfefb2f23345f4e8c3372e"
+      },
+      "config.json": {
+        "size": 2222,
+        "sha256": null,
+        "git_sha1": "b1d1becf90dd05db908a9114148c204484ebec69"
+      },
+      "pytorch_model.bin": {
+        "size": 1261990257,
+        "sha256": "fdee460e529396ddb2f8c8e8ce0ad74cfb747b726bc6f612e666c7c1e1963c9d",
+        "git_sha1": "97c2577130aca4685ba9e59b952a2004c92d44f8"
+      }
+    },
+    "license_url": "https://github.com/microsoft/UniSpeech/blob/main/LICENSE"
+  }
+}

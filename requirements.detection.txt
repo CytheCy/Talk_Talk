@@ -1,0 +1,4 @@
+# Deliberately separate from AuK's environment. Python 3.12, CPU only.
+ai-edge-litert==2.1.0
+numpy==2.4.6
+soundfile==0.14.0

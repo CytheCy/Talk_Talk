@@ -9,7 +9,7 @@ trap 'rm -f -- "$launcher"' EXIT
 cat > "$launcher" <<ENTRY
 [Desktop Entry]
 Type=Application
-Name=AuK Audio Editor
+Name=Talk Talk
 Comment=Edit speech and audio locally with AuK
 Exec="$root/auk-gui"
 Icon=audio-x-generic

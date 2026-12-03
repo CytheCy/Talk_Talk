@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cleanup_root=$(dirname -- "$(realpath -- "${BASH_SOURCE[0]}")")
+export PYTHONPATH="$cleanup_root${PYTHONPATH:+:$PYTHONPATH}"
+exec "$cleanup_root/.venv/bin/python" -m auk_local.cleanup_cli "$@"

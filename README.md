@@ -1,4 +1,9 @@
-# Local AuK on Intel hardware
+# Talk Talk — local seven-stage audio cleanup
+
+The desktop application has seven tabs: Noise Removal, Unwanted Sounds, Filler
+Words, Pauses, Audio Editing, Voice Leveling, and Export. Processing is local;
+reviewed decisions, source/output timelines and verified audio artifacts persist
+in project state. `./audio-cleanup` runs the same services without the GUI.
 
 AuK-Flash edits audio locally on this Intel Meteor Lake laptop, with a trained VAE encoder split across the integrated GPU and NPU and Qwen, the four-step generator, and decoder on Vulkan. The default uses validated Q8 GGUF weights. The original PyTorch CPU reference and OpenVINO FP32 generator remain available. System libraries are unchanged.
 
@@ -25,7 +30,7 @@ A repaired Vulkan graph rewrite restores the correct four-step timestep schedule
 
 `compact` uses Q8 generator/Qwen weights; Vulkan `balanced` uses an F16 generator with Q8 Qwen. On a matched 15-second fixture, compact took 60 seconds versus 75 for F16 and reduced measured system memory pressure by about 2 GiB. Linux file cache, shared GPU allocations, process RSS, and swap are distinct; retain whole-system telemetry when benchmarking. Accelerator jobs are serialized to control shared-memory pressure. `benchmark` measures synthetic operator capabilities, while `benchmark-audio` executes trained AuK. Quality evaluation is separate from timing.
 
-Optional `--postprocess original-phase --suppression-strength 0.8` applies a classical spectral suppression mask derived from AuK output to the original audio phase. It is complementary processing, with separate metadata. On one difficult fixture it improved speaker similarity while reducing noise, but did not fix the recognized-word errors. It is opt-in. Filler-word removal, pause shortening, generic studio quality, and artifact-free podcast editing are not accepted capabilities.
+Optional `--postprocess original-phase --suppression-strength 0.8` applies a classical spectral suppression mask derived from AuK output to the original audio phase. It is complementary processing, with separate metadata. On one difficult fixture it improved speaker similarity while reducing noise, but did not fix the recognized-word errors. It is opt-in. AuK inference alone does not perform filler-word removal or pause shortening; later reviewed stages handle those edits. Generic studio quality and artifact-free podcast editing are not established guarantees.
 
 The reusable Python API exposes progress dictionaries and cooperative cancellation:
 
@@ -56,4 +61,95 @@ For optional CPU noise suppression with RNNoise, install its pinned local librar
 
 ### Fedora KDE desktop app
 
-Run `./auk-gui` to open the Qt editor. It uses Fedora's system Python with PySide6 and runs inference in the existing project environment. The window provides file pickers, WAV and FLAC output, editable instruction presets, device and precision selection, progress, cancellation, and chunk recovery. Run `scripts/install_desktop.sh` to add **AuK Audio Editor** to your desktop and personal application menu.
+Run `./auk-gui` to open the Qt editor. It uses Fedora's system Python with PySide6 and runs inference in the existing project environment. The window provides file pickers, WAV and FLAC output, editable instruction presets, device and precision selection, progress, cancellation, and chunk recovery. Run `scripts/install_desktop.sh` to add **Talk Talk** to your desktop and personal application menu.
+
+### Unwanted Sounds pipeline stage
+
+The Qt app now has Noise Removal and Unwanted Sounds tabs. Install the isolated,
+CPU-only YAMNet detector with `scripts/setup_detection.sh`, then run `./auk-gui`.
+AuK output automatically becomes the next tab's input. Review approximate sound
+events on the waveform and table, adjust decisions, and export/import JSON.
+This stage never edits audio. See [Stage 2 setup, behavior and verification](docs/stage-2-unwanted-sounds.md).
+
+### Filler Words pipeline stage
+
+The third tab provides local CrisperWhisper 2.0 verbatim transcription, timed
+filler candidates, a persistent custom dictionary, interactive transcript review,
+and temporary audio edit previews. Install its separate CPU environment with
+`scripts/setup_transcription.sh`, then launch `./auk-gui`. Small with the specialized
+CTranslate2 INT8 backend is the measured default; Medium, Turbo, PyTorch CPU and
+optional English forced alignment are selectable. Standard model weights use a
+non-commercial research license. Both detector tabs use the unchanged denoised
+recording. See [Stage 3 implementation and verification](docs/stage-3-filler-words.md)
+for setup, measurements, tests, manual review instructions and remaining limits.
+
+
+### Stage 4 Pauses
+
+The fourth tab detects speech locally with pinned Silero VAD 6.2 ONNX CPU inference, combines cached scores with existing word timestamps and upstream decisions, and proposes configurable pause reductions without editing input audio. Install its isolated runtime with `scripts/setup_pauses.sh`, then launch `./auk-gui`. Analyze Speech Activity once, Detect Pauses, adjust presets/limits, review boundaries and targets, and audition original or shortened context. [Implementation and validation report](docs/stage-4-pauses.md).
+
+### Stage 5 Audio Editing
+
+The fifth tab compiles reviewed unwanted-sound, filler and pause decisions into a
+source-sample edit plan, resolves overlapping edits, and renders a separate local
+lossless WAV. It provides conflict review, temporary full previews, mapped A/B
+waveforms/playback, configurable transitions, timeline JSON and a derived
+transcript. The rendered artifact is registered for future Voice Leveling;
+Stage 6 consumes that artifact in the Voice Leveling tab. See [Stage 5 implementation, measurements and listening instructions](docs/stage-5-audio-editing.md).
+
+
+### Stage 6 Voice Leveling
+
+The sixth tab provides local FFmpeg dynamic leveling, independent compression,
+two-pass loudness normalization, mapped speech/reduced-sound protection, persistent
+presets, full-context previews, synchronized A/B waveforms and loudness/gain graphs.
+It writes a separate verified lossless WAV with exact timing, registers it for the
+future Export stage and reports peak/protection constraints that prevent target
+loudness. Run `./auk-gui`. See [implementation, settings, measured evidence and
+listening instructions](docs/stage-6-voice-leveling.md). Stage 7 provides Export and pipeline automation.
+
+
+### Stage 7 Export and complete pipeline automation
+
+The seventh tab exports verified lossless pipeline artifacts to WAV, FLAC, MP3,
+AAC/M4A, Ogg Vorbis and Opus when the local FFmpeg encoder is available. Editable
+persistent presets, metadata, independently measured output validation, cleaned
+transcripts/subtitles, timeline mappings, edit decisions and hashed portable
+bundles support downstream video workflows. The default source is current Stage 6;
+stale output never selects an earlier source silently. Global pipeline controls
+provide manual, assisted and automatic service execution with persistent review
+stops, conservative decisions, cancellation and resume.
+
+```bash
+./auk-gui
+./audio-cleanup capabilities
+./audio-cleanup create --project episode.json --input recording.wav
+./audio-cleanup run --project episode.json --mode assisted
+./audio-cleanup export --project episode.json --export-preset 'Video Narration' --output-dir output
+```
+
+The Stage 6 short-recording regression is measured and flagged. Its optional
+`retain-edited` quality fallback explicitly records retention of Stage 5 audio;
+no preset is silently changed. See the [Stage 7 implementation report](docs/stage-7-export-automation.md)
+for settings, CLI/JSON configuration, measurements, bundles, listening locations,
+manual testing and remaining acceptance gaps. Numerical validation does not
+establish audible quality.
+
+### Installation and isolated environments
+
+Run existing setup scripts from this repository, without modifying host drivers:
+
+```bash
+scripts/setup_all.sh             # AuK, project-local Intel runtimes and models
+scripts/setup_detection.sh       # .venv-detection: YAMNet CPU
+scripts/setup_transcription.sh   # .venv-transcription: CrisperWhisper CPU
+scripts/setup_pauses.sh          # .venv-pauses: Silero ONNX CPU
+```
+
+AuK/DSP use `.venv`; the Qt desktop uses Fedora's Python/PySide6. Preserve all four
+environments and model caches for offline operation. FFmpeg and FFprobe must be
+installed on the host; Export introduces no new AI models or Python dependencies.
+`./audio-cleanup capabilities` inspects encoders and environment paths without
+running model inference. Earlier stage reports document pinned model hashes,
+licenses and detailed installation. Setup can require network access; normal
+processing and export are entirely local once installed.

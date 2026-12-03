@@ -1,0 +1,218 @@
+{
+  "small": {
+    "repo": "nyralabs/CrisperWhisper2.0_small",
+    "revision": "bcaecf0a584a1f600d8897fe6032b9e2e56429a7",
+    "license": "nyra-health-non-commercial-research",
+    "files": {
+      "LICENSE.md": {
+        "size": 17784,
+        "sha256": null,
+        "git_sha1": "404eb6a5f6c290a8924a9fdaee3b26b77a642a80"
+      },
+      "README.md": {
+        "size": 10974,
+        "sha256": null,
+        "git_sha1": "3f3d5fff478de5798e07b793d4e610ca88a0a883"
+      },
+      "added_tokens.json": {
+        "size": 35275,
+        "sha256": null,
+        "git_sha1": "583f9effeb4545114e8178144214590509cbd667"
+      },
+      "config.json": {
+        "size": 1344,
+        "sha256": null,
+        "git_sha1": "907d1303a860130ba5180427d696a76b04b8c058"
+      },
+      "generation_config.json": {
+        "size": 3834,
+        "sha256": null,
+        "git_sha1": "31eb7dc9a058a12ca98ef018c63c1b177c161b49"
+      },
+      "merges.txt": {
+        "size": 493869,
+        "sha256": null,
+        "git_sha1": "6038932a2a1f09a66991b1c2adae0d14066fa29e"
+      },
+      "model.safetensors": {
+        "size": 483575002,
+        "sha256": "ecfcbd3d5dddebf9c79cd9ae774b6f6a5d68a500cdbe1b196ce5b2085912ebdf",
+        "git_sha1": "7f4db4d3b26284bce59c94db0fc0c4c103dd6c47"
+      },
+      "normalizer.json": {
+        "size": 52666,
+        "sha256": null,
+        "git_sha1": "dd6ae819ad738ac1a546e9f9282ef325c33b9ea0"
+      },
+      "preprocessor_config.json": {
+        "size": 356,
+        "sha256": null,
+        "git_sha1": "d7c5b1dfd466c815664b16139e8f605620d22e4e"
+      },
+      "special_tokens_map.json": {
+        "size": 2194,
+        "sha256": null,
+        "git_sha1": "bf69932dca4b3719b59fdd8f6cc1978109509f6c"
+      },
+      "tokenizer.json": {
+        "size": 3936954,
+        "sha256": null,
+        "git_sha1": "ccac579ee6ab1dc6aa647f8b78d7a34c83752c4e"
+      },
+      "tokenizer_config.json": {
+        "size": 288127,
+        "sha256": null,
+        "git_sha1": "5c55264bef765401a96fbee4b90cb9eddc314dd5"
+      },
+      "vocab.json": {
+        "size": 835550,
+        "sha256": null,
+        "git_sha1": "d7016e21da8776c8a9d577d0f559600f09a240eb"
+      }
+    }
+  },
+  "medium": {
+    "repo": "nyralabs/CrisperWhisper2.0_medium",
+    "revision": "f011e4a7869860de1ce596391d53c18bf8853e77",
+    "license": "nyra-health-non-commercial-research",
+    "files": {
+      "LICENSE.md": {
+        "size": 17784,
+        "sha256": null,
+        "git_sha1": "404eb6a5f6c290a8924a9fdaee3b26b77a642a80"
+      },
+      "README.md": {
+        "size": 10974,
+        "sha256": null,
+        "git_sha1": "3f3d5fff478de5798e07b793d4e610ca88a0a883"
+      },
+      "added_tokens.json": {
+        "size": 35275,
+        "sha256": null,
+        "git_sha1": "583f9effeb4545114e8178144214590509cbd667"
+      },
+      "config.json": {
+        "size": 1345,
+        "sha256": null,
+        "git_sha1": "68c9b58bd630eebcd24306263678abfbab5bee4a"
+      },
+      "generation_config.json": {
+        "size": 3858,
+        "sha256": null,
+        "git_sha1": "4f160b1448f4c8a82f514ddc6ef6e5dbb8399bac"
+      },
+      "merges.txt": {
+        "size": 493869,
+        "sha256": null,
+        "git_sha1": "6038932a2a1f09a66991b1c2adae0d14066fa29e"
+      },
+      "model.safetensors": {
+        "size": 1527894410,
+        "sha256": "7ebf982e0bd8e3d79425ae3ffc08635e8a018473c4d941bb1ff10e9886825d65",
+        "git_sha1": "c11298e38a66abc2950ac571317895d766fcbd14"
+      },
+      "normalizer.json": {
+        "size": 52666,
+        "sha256": null,
+        "git_sha1": "dd6ae819ad738ac1a546e9f9282ef325c33b9ea0"
+      },
+      "preprocessor_config.json": {
+        "size": 356,
+        "sha256": null,
+        "git_sha1": "d7c5b1dfd466c815664b16139e8f605620d22e4e"
+      },
+      "special_tokens_map.json": {
+        "size": 2194,
+        "sha256": null,
+        "git_sha1": "bf69932dca4b3719b59fdd8f6cc1978109509f6c"
+      },
+      "tokenizer.json": {
+        "size": 3936954,
+        "sha256": null,
+        "git_sha1": "ccac579ee6ab1dc6aa647f8b78d7a34c83752c4e"
+      },
+      "tokenizer_config.json": {
+        "size": 288127,
+        "sha256": null,
+        "git_sha1": "5c55264bef765401a96fbee4b90cb9eddc314dd5"
+      },
+      "vocab.json": {
+        "size": 835550,
+        "sha256": null,
+        "git_sha1": "d7016e21da8776c8a9d577d0f559600f09a240eb"
+      }
+    }
+  },
+  "turbo": {
+    "repo": "nyralabs/CrisperWhisper2.0_turbo",
+    "revision": "de0369c8a68025b7f6e86387b6eb5a3b369787c8",
+    "license": "nyra-health-non-commercial-research",
+    "files": {
+      "LICENSE.md": {
+        "size": 17784,
+        "sha256": null,
+        "git_sha1": "404eb6a5f6c290a8924a9fdaee3b26b77a642a80"
+      },
+      "README.md": {
+        "size": 10974,
+        "sha256": null,
+        "git_sha1": "3f3d5fff478de5798e07b793d4e610ca88a0a883"
+      },
+      "added_tokens.json": {
+        "size": 35319,
+        "sha256": null,
+        "git_sha1": "69f421c125be5887efbea4b84e5411e489eff2e1"
+      },
+      "config.json": {
+        "size": 1211,
+        "sha256": null,
+        "git_sha1": "caccf157ebae8ff4be847ec7e7ac11c85821ec06"
+      },
+      "generation_config.json": {
+        "size": 3880,
+        "sha256": null,
+        "git_sha1": "d5af5a0dc4368e32ee818097231b7c5f2f809bdd"
+      },
+      "merges.txt": {
+        "size": 493869,
+        "sha256": null,
+        "git_sha1": "6038932a2a1f09a66991b1c2adae0d14066fa29e"
+      },
+      "model.safetensors": {
+        "size": 1617907538,
+        "sha256": "0121a185b87ada7497f22dfbcd6c86b5f599b69dfcc8676e37f36447caf0b630",
+        "git_sha1": "f32d7f07f8a079faf8c8bcd197832137da676d65"
+      },
+      "normalizer.json": {
+        "size": 52666,
+        "sha256": null,
+        "git_sha1": "dd6ae819ad738ac1a546e9f9282ef325c33b9ea0"
+      },
+      "preprocessor_config.json": {
+        "size": 357,
+        "sha256": null,
+        "git_sha1": "3f567c1115178e9fd2e1ef818dca934e22ca0c85"
+      },
+      "special_tokens_map.json": {
+        "size": 2186,
+        "sha256": null,
+        "git_sha1": "312bc106291bb51bf2cc1648df070bef963a0639"
+      },
+      "tokenizer.json": {
+        "size": 3937105,
+        "sha256": null,
+        "git_sha1": "3a2c136e647c94670bfb2d13a071b7aae5c4799d"
+      },
+      "tokenizer_config.json": {
+        "size": 288287,
+        "sha256": null,
+        "git_sha1": "6e645177f5e97af800a1b3e4f64b7d9f183f75ab"
+      },
+      "vocab.json": {
+        "size": 835528,
+        "sha256": null,
+        "git_sha1": "b45bc0e97a5511c917c112c42231cdbf455e200d"
+      }
+    }
+  }
+}

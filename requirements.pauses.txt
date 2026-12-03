@@ -1,0 +1,4 @@
+# Isolated Python 3.12 CPU runtime, no torch or acceleration packages.
+onnxruntime==1.24.4
+numpy==2.4.6
+soundfile==0.14.0

@@ -1,0 +1,388 @@
+"""Filler review reuses the Stage 2 waveform, transport, worker and decision controls."""
+from dataclasses import asdict
+import html
+import json
+import os
+from pathlib import Path
+from time import monotonic
+
+from PySide6.QtCore import Qt, QUrl
+from PySide6.QtGui import QTextCursor
+from PySide6.QtWidgets import (QHBoxLayout, QFormLayout, QDialog, QDialogButtonBox,
+    QComboBox, QCheckBox, QLabel, QLineEdit, QPushButton, QTextBrowser,
+    QTableWidget, QTableWidgetItem, QFileDialog, QInputDialog)
+from .unwanted_gui import UnwantedTab, ROOT, button, spin
+from .pipeline import Event, atomic_json
+from .fillers import (CATEGORIES, default_dictionary, validate_dictionary, import_dictionary,
+    export_dictionary, FillerSettings, detect, conflicts, cleaned_text)
+
+
+class FillerTab(UnwantedTab):
+    stage='fillers'
+    events_key='filler_events'
+    settings_key='filler_settings'
+    categories=CATEGORIES
+    runtime='.venv-transcription'
+    worker_module='auk_local.transcription_worker'
+    setup_script='scripts/setup_transcription.sh'
+
+    def __init__(self,pipeline,parent=None):
+        super().__init__(pipeline,parent)
+        self.detection_group.hide()
+        self.detect_button.setText('Detect Filler Words')
+        self.cancel_button.setText('Cancel Transcription')
+        self.clear_button.setText('Clear Detections')
+        self.table.setColumnCount(9)
+        self.table.setHorizontalHeaderLabels(['Include','Word or Phrase','Category','Start','End','Duration','Confidence','Review Status','Action'])
+        self.filter_text.setPlaceholderText('Filter phrase, category, review status…')
+        layout=self.layout()
+        controls=QHBoxLayout()
+        self.transcribe_button=button(controls,'Transcribe Audio',self.transcribe)
+        button(controls,'Clear Transcript',self.clear_transcript)
+        button(controls,'Model Settings',self.model_settings)
+        button(controls,'Edit Filler Dictionary',self.dictionary_editor)
+        self.model_label=QLabel()
+        controls.addWidget(self.model_label)
+        layout.insertLayout(4,controls)
+        options=QHBoxLayout()
+        self.kind_checks={}
+        stored=pipeline.data.get(self.settings_key,{})
+        for category in CATEGORIES:
+            check=QCheckBox(category)
+            check.setChecked(category in stored.get('categories',CATEGORIES))
+            check.toggled.connect(self.save_settings)
+            self.kind_checks[category]=check
+            options.addWidget(check)
+        layout.insertLayout(5,options)
+        limits=QHBoxLayout()
+        self.min_conf=spin(stored.get('minimum_confidence',0))
+        self.min_conf.setToolTip('Model scores are not calibrated probabilities. Missing confidence always requires review.')
+        self.filler_padding=spin(stored.get('padding',0),0,.2)
+        self.auto_vocal=QCheckBox('Auto-select unambiguous vocal fillers')
+        self.auto_vocal.setChecked(stored.get('auto_select',False))
+        self.protect_adjacent=QCheckBox('Protect adjacent words')
+        self.protect_adjacent.setChecked(stored.get('protect_adjacent',True))
+        for label,w in [('Minimum confidence',self.min_conf),('Padding (s)',self.filler_padding)]:
+            limits.addWidget(QLabel(label));limits.addWidget(w)
+            w.valueChanged.connect(self.save_settings)
+        for w in (self.auto_vocal,self.protect_adjacent):
+            limits.addWidget(w);w.toggled.connect(self.save_settings)
+        limits.addWidget(QLabel('Ambiguous detections always require review'))
+        layout.insertLayout(6,limits)
+        search=QHBoxLayout()
+        self.transcript_search=QLineEdit(placeholderText='Search the verbatim transcript…')
+        search.addWidget(self.transcript_search)
+        button(search,'Find Next',self.find_word)
+        layout.insertLayout(7,search)
+        self.transcript_view=QTextBrowser()
+        self.transcript_view.setOpenLinks(False)
+        self.transcript_view.setMinimumHeight(140)
+        self.transcript_view.anchorClicked.connect(self.word_clicked)
+        layout.insertWidget(8,self.transcript_view)
+        self.cleaned=QLabel()
+        self.cleaned.setWordWrap(True)
+        self.cleaned.setTextInteractionFlags(Qt.TextInteractionFlag.TextSelectableByMouse)
+        layout.insertWidget(9,self.cleaned)
+        previews=QHBoxLayout()
+        for action in ('Keep','Remove','Silence','Reduce Volume'):
+            button(previews,'Preview '+('Original' if action=='Keep' else action),lambda checked=False,a=action:self.preview(a))
+        button(previews,'Approve Detection',lambda:self.review(True))
+        button(previews,'Reject Detection',lambda:self.review(False))
+        layout.addLayout(previews)
+        # Shared input is selected in the Unwanted Sounds tab.
+        self.history.hide()
+        for w in self.findChildren(QPushButton):
+            if w.text()=='Reopen Processed Audio…':
+                w.hide()
+        self.update_model_label()
+        self.refresh()
+
+    def settings_data(self):
+        if not hasattr(self,'kind_checks'):
+            return self.pipeline.data.get(self.settings_key,{})
+        return dict(categories=[c for c,w in self.kind_checks.items() if w.isChecked()],
+            minimum_confidence=self.min_conf.value(),padding=self.filler_padding.value(),
+            auto_select=self.auto_vocal.isChecked(),protect_adjacent=self.protect_adjacent.isChecked())
+
+    def save_settings(self,*_):
+        if hasattr(self,'protect_adjacent'):
+            self.pipeline.data[self.settings_key]=self.settings_data()
+            self.pipeline.save()
+
+    def transcription_settings(self):
+        return self.pipeline.data.get('transcription_settings',dict(model='small',backend='ct2',language='en'))
+
+    def update_model_label(self):
+        s=self.transcription_settings()
+        self.model_label.setText(f"{s['model']} · {s['backend']} · CPU · {s['language']}")
+
+    def model_settings(self):
+        dialog=QDialog(self);dialog.setWindowTitle('Local transcription model')
+        form=QFormLayout(dialog)
+        model=QComboBox();model.addItems(['small','medium','turbo'])
+        backend=QComboBox();backend.addItems(['ct2','transformers'])
+        timing=QComboBox();timing.addItems(['attention','forced_aligner'])
+        timing.setCurrentText(self.transcription_settings().get('timing','attention'))
+        language=QLineEdit(self.transcription_settings().get('language','en'))
+        model.setCurrentText(self.transcription_settings()['model'])
+        backend.setCurrentText(self.transcription_settings()['backend'])
+        form.addRow('Word alignment',timing)
+        form.addRow('CrisperWhisper 2.0',model);form.addRow('Backend (INT8 / FP32)',backend);form.addRow('Language',language)
+        form.addRow(QLabel('CPU execution. Install the selected model before offline use.\nStandard weights: non-commercial research license.\nAttention or optional English forced alignment; review uncertain boundaries.'))
+        buttons=QDialogButtonBox(QDialogButtonBox.StandardButton.Ok|QDialogButtonBox.StandardButton.Cancel)
+        buttons.accepted.connect(dialog.accept);buttons.rejected.connect(dialog.reject);form.addRow(buttons)
+        if dialog.exec()==QDialog.DialogCode.Accepted:
+            self.pipeline.data['transcription_settings']=dict(model=model.currentText(),backend=backend.currentText(),language=language.text().strip() or 'en',timing=timing.currentText())
+            self.pipeline.save();self.update_model_label()
+
+    def dictionary(self):
+        return self.pipeline.data.get('filler_dictionary',default_dictionary())
+
+    def dictionary_editor(self):
+        dialog=QDialog(self);dialog.setWindowTitle('Filler dictionary');dialog.resize(850,550)
+        from PySide6.QtWidgets import QVBoxLayout
+        layout=QVBoxLayout(dialog);table=QTableWidget(0,5)
+        table.setHorizontalHeaderLabels(['Word or phrase','Category','Enabled','Requires review','Proposed action'])
+        layout.addWidget(table)
+        status=QLabel();layout.addWidget(status)
+        def populate(entries):
+            table.setRowCount(0)
+            for entry in entries:
+                row=table.rowCount();table.insertRow(row)
+                table.setItem(row,0,QTableWidgetItem(entry['text']))
+                for col,choices,value in [(1,CATEGORIES,entry['category']),(4,('Remove','Silence','Reduce Volume','Keep'),entry['action'])]:
+                    w=QComboBox();w.addItems(choices);w.setCurrentText(value);table.setCellWidget(row,col,w)
+                for col,key in [(2,'enabled'),(3,'requires_review')]:
+                    w=QCheckBox();w.setChecked(entry[key]);table.setCellWidget(row,col,w)
+        def collect():
+            return validate_dictionary([dict(text=table.item(r,0).text(),category=table.cellWidget(r,1).currentText(),
+                enabled=table.cellWidget(r,2).isChecked(),requires_review=table.cellWidget(r,3).isChecked(),
+                action=table.cellWidget(r,4).currentText()) for r in range(table.rowCount())])
+        populate(self.dictionary())
+        actions=QHBoxLayout();layout.addLayout(actions)
+        def add_entry():
+            entries=[dict(text=table.item(r,0).text(),category=table.cellWidget(r,1).currentText(),enabled=table.cellWidget(r,2).isChecked(),requires_review=table.cellWidget(r,3).isChecked(),action=table.cellWidget(r,4).currentText()) for r in range(table.rowCount())]
+            populate(entries+[dict(text='new phrase',category='Filler phrases',enabled=True,requires_review=True,action='Remove')])
+        button(actions,'Add',add_entry)
+        button(actions,'Delete',lambda:table.removeRow(table.currentRow()))
+        button(actions,'Restore Defaults',lambda:populate(default_dictionary()))
+        def transfer(export):
+            path,_=(QFileDialog.getSaveFileName if export else QFileDialog.getOpenFileName)(dialog,'Dictionary JSON','','JSON (*.json)')
+            if path:
+                try:
+                    if export: export_dictionary(path,collect())
+                    else: populate(import_dictionary(path))
+                except (ValueError,OSError,KeyError,TypeError) as exc: status.setText(str(exc))
+        button(actions,'Import JSON',lambda:transfer(False));button(actions,'Export JSON',lambda:transfer(True))
+        buttons=QDialogButtonBox(QDialogButtonBox.StandardButton.Save|QDialogButtonBox.StandardButton.Cancel)
+        def save():
+            try:
+                self.pipeline.data['filler_dictionary']=collect();self.pipeline.save();dialog.accept()
+            except (ValueError,KeyError,TypeError) as exc: status.setText(str(exc))
+        buttons.accepted.connect(save);buttons.rejected.connect(dialog.reject);layout.addWidget(buttons)
+        dialog.exec()
+
+    def load(self,path,kind='restore'):
+        # Stage 2 alone owns input changes; both reviews inspect the exact same file.
+        if not self.pipeline.active or str(Path(path).resolve())!=self.pipeline.active['path']:
+            return
+        self.audio=self.pipeline.active
+        self.events=[Event(**e) for e in self.pipeline.data.get(self.events_key,[])]
+        super().load(path,'restore')
+
+    def invalidate(self):
+        if self.busy():
+            self.cancel();self.worker.waitForFinished(3000)
+        self.stop();self.audio=None;self.events=[]
+        self.wave.peaks=[];self.wave.duration=0
+        self.refresh()
+        self.info.setText('Use the unchanged denoised input from Unwanted Sounds.')
+
+    def start_worker(self,command,arguments):
+        if self.busy():
+            self.status.setText('Wait for the active worker or cancel it.');return
+        interpreter=ROOT/self.runtime/'bin/python'
+        if not interpreter.exists() and command!='install':
+            self.status.setText('Run scripts/setup_transcription.sh first.');return
+        self.job=(command,self.audio['id'] if self.audio else None,None)
+        self.job_revision=self.revision;self.cancelled=False;self.error='';self.pending=b'';self.started=monotonic()
+        self.worker.setWorkingDirectory(str(ROOT))
+        self.detect_button.setEnabled(False);self.transcribe_button.setEnabled(False);self.install_button.setEnabled(False)
+        self.cancel_button.setEnabled(True);self.progress.setValue(0)
+        invocation=[str(interpreter),'-m',self.worker_module,command,*map(str,arguments)]
+        if not interpreter.exists():
+            invocation=['/bin/bash',str(ROOT/self.setup_script),*map(str,arguments)]
+        self.worker.start('/usr/bin/setsid',invocation)
+
+    def install(self):
+        self.start_worker('install',[self.transcription_settings()['model'],self.transcription_settings().get('timing','attention')])
+
+    def transcribe(self):
+        if not self.audio or not self.source_unchanged(): return
+        existing=self.pipeline.data.get('transcript')
+        if existing and existing['source_id']==self.audio['id'] and existing['settings']==self.transcription_settings():
+            self.status.setText('Using saved transcript for this audio and model settings.');self.refresh();return
+        atomic_json(self.settings_path,self.transcription_settings())
+        self.start_worker('transcribe',[self.audio['path'],self.result_path,self.settings_path])
+        self.pipeline.data['stages'].setdefault('fillers',{}).update(status='analyzing')
+        self.pipeline.save()
+
+    def worker_done(self,code,status):
+        if hasattr(self,'transcribe_button'): self.transcribe_button.setEnabled(True)
+        if not self.job or self.job[0] not in ('transcribe','preview'):
+            # start_worker install uses no result file, as does the shared worker.
+            super().worker_done(code,status);return
+        self.read_worker();self.started=None
+        self.detect_button.setEnabled(True);self.install_button.setEnabled(True);self.cancel_button.setEnabled(False)
+        if code or self.cancelled:
+            self.pipeline.data['stages'].setdefault('fillers',{}).update(status='cancelled' if self.cancelled else 'failed')
+            self.pipeline.save()
+            if not self.cancelled:
+                detail=self.error or bytes(self.worker.readAllStandardError()).decode(errors='replace')[-1800:]
+                self.status.setText('Failed: '+detail)
+            return
+        if not self.audio or self.audio['id']!=self.job[1] or not self.source_unchanged(): return
+        try:
+            if self.job[0]=='transcribe':
+                if self.job_revision!=self.revision:
+                    raise ValueError('Decisions changed during transcription; saved results retained for retry.')
+                self.pipeline.set_transcript(json.loads(self.result_path.read_text()))
+                self.events=[];self.status.setText('Transcript saved. Detect Filler Words to analyze it.');self.progress.setValue(100)
+                self.refresh()
+            else:
+                self.player.setSource(QUrl.fromLocalFile(str(self.preview_path)));self.player.play()
+        except (ValueError,OSError,KeyError,TypeError) as exc: self.status.setText(str(exc))
+
+    def detect(self):
+        if not self.audio or not self.source_unchanged(): return
+        transcript=self.pipeline.data.get('transcript')
+        if not transcript:
+            self.status.setText('Transcribe Audio first.');return
+        try:
+            events=detect(transcript,self.audio,self.dictionary(),FillerSettings(**self.settings_data()))
+            self.events=conflicts(events,self.pipeline.data['events']);self.persist()
+            self.status.setText(f'{len(events)} candidates. Ambiguous words require manual approval.')
+        except (ValueError,KeyError,TypeError) as exc: self.status.setText(str(exc))
+
+    def clear_transcript(self):
+        if self.busy(): self.cancel();self.worker.waitForFinished(3000)
+        self.pipeline.clear_transcript();self.events=[]
+        Path(str(self.result_path)+'.checkpoint.json').unlink(missing_ok=True)
+        self.revision+=1;self.refresh()
+
+    def refresh(self):
+        if not hasattr(self,'transcript_view'):
+            super().refresh();return
+        selected=self.selected_event();identifier=selected.id if selected else None
+        conflicts(self.events,self.pipeline.data['events'])
+        self.table.blockSignals(True);self.table.setSortingEnabled(False);self.table.setRowCount(len(self.events))
+        for row,e in enumerate(self.events):
+            values=['',e.text or e.category,e.category,e.start,e.end,e.end-e.start,e.score if e.score is not None else 'Unavailable',e.review_status+(' · Conflict' if e.conflicts else '')+(' · Manual' if e.manually_modified else ''),e.action]
+            for col,value in enumerate(values):
+                item=QTableWidgetItem();item.setData(Qt.ItemDataRole.DisplayRole,round(value,3) if isinstance(value,float) else value)
+                item.setData(Qt.ItemDataRole.UserRole,e.id);item.setFlags(item.flags() & ~Qt.ItemFlag.ItemIsEditable)
+                if col==0:
+                    item.setFlags(item.flags()|Qt.ItemFlag.ItemIsUserCheckable);item.setCheckState(Qt.CheckState.Checked if e.enabled else Qt.CheckState.Unchecked)
+                self.table.setItem(row,col,item)
+        self.table.setSortingEnabled(True);self.table.blockSignals(False)
+        self.wave.events=self.events;self.wave.update();self.count.setText(f'{len(self.events)} candidates · {sum(e.enabled for e in self.events)} included')
+        self.filter_rows()
+        transcript=self.pipeline.data.get('transcript')
+        if transcript and self.audio and transcript['source_id']==self.audio['id']:
+            mapping={wid:e for e in self.events for wid in e.word_ids}
+            pieces=[]
+            for w in transcript['words']:
+                e=mapping.get(w['id']);color='#dcecf2'
+                if e:
+                    color='#bfdfc4' if e.review_status=='approved' and e.enabled else '#eed6d6' if e.review_status=='rejected' or not e.enabled and e.review_status!='pending' else '#ffe4a1'
+                    if e.manually_modified and e.method=='manual': color='#d9c8f0'
+                pieces.append(f'<a href="word:{w["id"]}" style="color:#222;background-color:{color};text-decoration:none" title="{w["start"]:.3f}–{w["end"]:.3f} s">{html.escape(w["text"])}</a>')
+            self.transcript_view.setHtml(' '.join(pieces))
+            self.cleaned.setText('Cleaned text preview: '+cleaned_text(transcript,self.events))
+        else:
+            self.transcript_view.setPlainText('No saved transcript. Transcribe the unchanged denoised audio.');self.cleaned.clear()
+        if identifier: self.select_id(identifier)
+
+    def filter_rows(self,*_):
+        if not hasattr(self,'transcript_view'):
+            return
+        for row in range(self.table.rowCount()):
+            category=self.table.item(row,2).text();text=' '.join(self.table.item(row,c).text() for c in range(1,9)).casefold()
+            col=[3,5,6][self.range_field.currentIndex()];value=self.table.item(row,col).data(Qt.ItemDataRole.DisplayRole)
+            outside=isinstance(value,(int,float)) and not self.range_min.value()<=value<=self.range_max.value()
+            self.table.setRowHidden(row,outside or self.filter_category.currentIndex()>0 and category!=self.filter_category.currentText() or self.filter_text.text().casefold() not in text)
+
+    def word_clicked(self,url):
+        identifier=url.toString().split(':',1)[-1]
+        for word in self.pipeline.data.get('transcript',{}).get('words',[]):
+            if word['id']==identifier:
+                self.player.setSource(QUrl.fromLocalFile(self.audio['path']));self.seek(word['start'])
+                for event in self.events:
+                    if identifier in event.word_ids: self.select_id(event.id)
+                break
+
+    def table_selected(self):
+        super().table_selected()
+        event=self.selected_event()
+        if event and hasattr(self,'transcript_view') and event.text:
+            self.transcript_view.moveCursor(QTextCursor.MoveOperation.Start)
+            self.transcript_view.find(event.text)
+
+    def find_word(self):
+        if not self.transcript_view.find(self.transcript_search.text()):
+            self.transcript_view.moveCursor(QTextCursor.MoveOperation.Start);self.transcript_view.find(self.transcript_search.text())
+
+    def item_changed(self,item):
+        if item.column()==0:
+            for e in self.events:
+                if e.id==item.data(Qt.ItemDataRole.UserRole):
+                    e.enabled=item.checkState()==Qt.CheckState.Checked
+                    e.review_status='approved' if e.enabled else 'rejected'
+                    e.requires_review=False;e.manually_modified=True
+            self.persist()
+
+    def select_all(self,enabled):
+        for e in self.events:
+            e.enabled=enabled;e.manually_modified=True
+            e.review_status='pending' if enabled else 'rejected'
+            e.requires_review=enabled
+        self.persist()
+
+    def review(self,approve):
+        e=self.selected_event()
+        if e:
+            e.enabled=approve;e.review_status='approved' if approve else 'rejected';e.requires_review=False;e.manually_modified=True;self.persist()
+
+    def add(self):
+        if not self.audio:return
+        text,ok=QInputDialog.getText(self,'Manual filler detection','Word or phrase')
+        if ok and text.strip():
+            start=min(self.player.position()/1000,max(0,self.audio['duration']-.1))
+            e=Event(self.audio['id'],'Vocal fillers',start,min(self.audio['duration'],start+.2),model='manual',model_version='1',method='manual',stage='fillers',text=text.strip(),manually_modified=True)
+            self.edit_event(e,True)
+
+    def edit_event(self,event,new=False):
+        super().edit_event(event,new)
+        event.stage='fillers'
+        if event.manually_modified:
+            event.review_status='pending';event.requires_review=True
+            if event in self.events:self.persist()
+
+    def play(self):
+        if self.audio and self.player.source()!=QUrl.fromLocalFile(self.audio['path']):
+            self.player.setSource(QUrl.fromLocalFile(self.audio['path']))
+        super().play()
+
+    def play_event(self,context):
+        if self.audio and self.player.source()!=QUrl.fromLocalFile(self.audio['path']):
+            self.player.setSource(QUrl.fromLocalFile(self.audio['path']))
+        super().play_event(context)
+
+    def preview(self,action):
+        event=self.selected_event()
+        if not event or not self.audio or not self.source_unchanged():return
+        self.stop()
+        self.preview_path=self.pipeline.path.parent/'filler-preview.wav'
+        request=self.pipeline.path.parent/'filler-preview.json'
+        atomic_json(request,dict(source=self.audio,event={**asdict(event),'action':action}))
+        self.start_worker('preview',[request,self.preview_path])
