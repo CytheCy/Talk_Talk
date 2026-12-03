@@ -7,6 +7,7 @@ from PySide6.QtCore import QProcess,QTimer,QUrl
 from PySide6.QtGui import QDesktopServices
 from PySide6.QtMultimedia import QMediaPlayer,QAudioOutput
 from PySide6.QtWidgets import QWidget,QVBoxLayout,QHBoxLayout,QFormLayout,QLabel,QComboBox,QLineEdit,QPushButton,QCheckBox,QPlainTextEdit,QFileDialog,QInputDialog,QMessageBox,QProgressBar,QGroupBox,QSizePolicy
+from auk_local.notifications import ring_bell
 from .exporting import ExportSettings,Presets,capabilities,BUILTINS,warnings_for,summary,estimate_size
 from .pipeline import atomic_json
 ROOT=Path(__file__).resolve().parents[1]
@@ -190,6 +191,7 @@ class ExportTab(QWidget):
             result=json.loads(self.result.read_text());self.report.setPlainText(json.dumps(result,indent=2));self.last=result.get('directory',result.get('path',self.last));self.status.setText('Completed' if code==0 else result.get('error',result.get('status','Failed')))
             if code==0:
                 self.pipeline.data.update(json.loads(self.pipeline.path.read_text()));self.details.setPlainText(json.dumps(summary(self.pipeline),indent=2))
+                ring_bell()
         else:self.status.setText(bytes(self.worker.readAllStandardOutput()).decode()[-3000:]+bytes(self.worker.readAllStandardError()).decode()[-3000:])
     def cancel(self):
         if self.job:self.worker.terminate()
@@ -241,3 +243,4 @@ class PipelineControls(QWidget):
     def finished(self,code,status):
         self.job=False;self.window.tabs.setEnabled(True);self.settings.setEnabled(True);self.p.data.update(json.loads(self.p.path.read_text()));self.status.setText(json.dumps(self.p.data.get('automation',{}).get('stages',{})))
         self.window.export.refresh()
+        if code==0:ring_bell()

@@ -5,6 +5,7 @@ from pathlib import Path
 from PySide6.QtCore import Qt, QUrl, QTimer
 from PySide6.QtWidgets import (QHBoxLayout,QGridLayout,QGroupBox,QLabel,QCheckBox,QComboBox,
     QTableWidgetItem,QPushButton,QInputDialog,QDialog,QFormLayout,QDialogButtonBox,QTextBrowser)
+from auk_local.notifications import ring_bell
 from .unwanted_gui import UnwantedTab, button, spin
 from .pipeline import Event,atomic_json
 from .pauses import PauseSettings,CATEGORIES,presets,detect,summary,propose,dependencies_signature
@@ -124,6 +125,7 @@ class PauseTab(UnwantedTab):
                     raise ValueError('Evidence or manual decisions changed; stale proposals discarded. Recalculate to retry.')
                 self.events=[Event(**e) for e in data['events']];self.signature=data['signature'];self.persist()
             else:self.player.setSource(QUrl.fromLocalFile(str(self.preview_path)));self.player.play()
+            if self.job[0]=='analyze':ring_bell()
         except (OSError,ValueError,KeyError) as exc:self.status.setText(str(exc))
     def detect(self):
         if not self.audio or not self.source_unchanged():return

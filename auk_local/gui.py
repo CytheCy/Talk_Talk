@@ -22,6 +22,7 @@ from PySide6.QtWidgets import (
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+from auk_local.notifications import ring_bell
 from auk_local.editing_gui import EditingTab
 from auk_local.leveling_gui import LevelingTab
 from auk_local.stills_gui import StillsTab
@@ -587,6 +588,8 @@ class Window(FramelessWindow):
             self.status.setText('Noise removal complete. Loading audio into Unwanted Sounds…')
             self.open_output.setEnabled(True)
             self.unwanted.load(str(self.output_path))
+            if not self.cancelling:
+                ring_bell()
         else:
             self.bar.setValue(0)
             self.status.setText('Processing failed.')

@@ -15,6 +15,7 @@ from PySide6.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QFormLayout, Q
     QLabel, QPushButton, QCheckBox, QDoubleSpinBox, QComboBox, QProgressBar, QSlider,
     QTableWidget, QTableWidgetItem, QHeaderView, QFileDialog, QMessageBox, QDialog,
     QDialogButtonBox, QScrollArea, QGridLayout, QLineEdit)
+from auk_local.notifications import ring_bell
 from auk_local.pipeline import Pipeline, Event, CATEGORIES, ACTIONS, atomic_json
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -446,6 +447,7 @@ class UnwantedTab(QWidget):
         command,path,kind = self.job
         try:
             if command == 'install':
+                ring_bell()
                 return
             data = json.loads(self.result_path.read_text())
             if command == 'inspect':
@@ -479,6 +481,8 @@ class UnwantedTab(QWidget):
                 self.pipeline.data['stages'][self.stage]['evidence'] = str(evidence)
                 self.pipeline.save()
             self.refresh()
+            if command == 'detect':
+                ring_bell()
         except (ValueError,OSError,KeyError,TypeError) as exc:
             if command == 'detect':
                 self.pipeline.data['stages'].setdefault(self.stage,{}).update(status='review' if self.events else 'failed')

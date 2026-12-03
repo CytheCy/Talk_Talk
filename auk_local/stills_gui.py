@@ -9,6 +9,7 @@ from PySide6.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QFormLayout, Q
     QLabel, QLineEdit, QComboBox, QPlainTextEdit, QPushButton, QListWidget,
     QListWidgetItem, QAbstractItemView, QProgressBar)
 
+from auk_local.notifications import ring_bell
 from .stills import (transcript_text, source_key, prompt_key, image_prompt,
                      image_exists, generate_image, read_api_key)
 from .storyboard.direction import DEFAULT_STYLE
@@ -370,6 +371,8 @@ class StillsTab(QWidget):
         self.bar.setValue(1)
         if not self.error:
             self.status.setText('Stopped. Completed work is saved.' if cancelled else 'Generation complete. Saved to the project.')
+        if not self.error and not cancelled:
+            ring_bell()
         self.worker.deleteLater()
         self.worker = None
         self.refresh()

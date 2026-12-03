@@ -69,6 +69,10 @@ For optional CPU noise suppression with RNNoise, install its pinned local librar
 
 Run `./auk-gui` to open the Qt editor. It uses Fedora's system Python with PySide6 and runs inference in the existing project environment. The window provides file pickers, WAV and FLAC output, editable instruction presets, device and precision selection, progress, cancellation, and chunk recovery. Run `scripts/install_desktop.sh` to add **Talk Talk** to your desktop and personal application menu.
 
+A short bell plays when processing, analysis, transcription, rendering, export,
+or still generation completes successfully. Background file loading, automatic
+pause-rule updates, preview playback, failed jobs, and cancelled jobs stay quiet.
+
 The **Stills** tab follows Voice Leveling. First transcribe audio in Filler Words,
 then open **Settings → Stills** to select the AI provider (currently OpenAI), enter
 the prompt and image model names, and browse to your API key file.

@@ -7,6 +7,7 @@ from PySide6.QtCore import Qt,QProcess,QTimer,QUrl,Signal
 from PySide6.QtGui import QColor,QPainter,QDesktopServices
 from PySide6.QtMultimedia import QMediaPlayer,QAudioOutput
 from PySide6.QtWidgets import (QWidget,QVBoxLayout,QHBoxLayout,QLabel,QComboBox,QCheckBox,QGroupBox,QFormLayout,QTableWidget,QTableWidgetItem,QProgressBar,QSlider,QFileDialog,QInputDialog)
+from auk_local.notifications import ring_bell
 from .unwanted_gui import Waveform,button,spin
 from .pipeline import atomic_json
 from .leveling import Settings,PRESETS,METHODS,preset_save,regions
@@ -237,6 +238,7 @@ class LevelingTab(QWidget):
                 else:self.pipeline.data.setdefault('leveling_previews',{})[self.output['cache_key']]=self.output
             self.pipeline.save();self.display();self.progress.setValue(100);self.status.setText('Input analyzed.' if command=='analyze' else ('Verified leveled render. ' if command=='render' else 'Full-recording preview; region audition uses full filter context. ')+ '; '.join(self.output['warnings']))
             if self.output:self.seek(0)
+            if command!='preview':ring_bell()
         except Exception as exc:self.status.setText(str(exc))
         finally:self.request.unlink(missing_ok=True);self.result.unlink(missing_ok=True)
         self.refresh()

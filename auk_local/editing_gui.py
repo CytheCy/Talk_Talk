@@ -8,6 +8,7 @@ from PySide6.QtGui import QDesktopServices
 from PySide6.QtMultimedia import QMediaPlayer,QAudioOutput
 from PySide6.QtWidgets import (QWidget,QVBoxLayout,QHBoxLayout,QLabel,QComboBox,QCheckBox,
     QTableWidget,QTableWidgetItem,QLineEdit,QProgressBar,QSlider,QFileDialog)
+from auk_local.notifications import ring_bell
 from .unwanted_gui import Waveform,button,spin
 from .pipeline import Event,atomic_json
 from .edit_plan import RenderSettings,inputs_signature,Timeline,derive_transcript
@@ -126,6 +127,7 @@ class EditingTab(QWidget):
                     self.pipeline.data['stages']['editing']=dict(status='complete',output=self.output,source_id=self.pipeline.active['id'])
                 self.side.setCurrentText('output');self.seek('output',0)
             self.pipeline.save();self.progress.setValue(100);self.status.setText('Plan ready' if command=='build' else 'Audio verified and ready for playback')
+            if command!='preview':ring_bell()
         except Exception as exc:self.error=str(exc);self.status.setText(self.error)
         finally:
             self.request_path.unlink(missing_ok=True);self.result_path.unlink(missing_ok=True)

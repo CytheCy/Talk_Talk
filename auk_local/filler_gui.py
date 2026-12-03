@@ -11,6 +11,7 @@ from PySide6.QtGui import QTextCursor
 from PySide6.QtWidgets import (QHBoxLayout, QFormLayout, QDialog, QDialogButtonBox,
     QComboBox, QCheckBox, QLabel, QLineEdit, QPushButton, QTextBrowser,
     QTableWidget, QTableWidgetItem, QFileDialog, QInputDialog)
+from auk_local.notifications import ring_bell
 from .unwanted_gui import UnwantedTab, ROOT, button, spin
 from .pipeline import Event, atomic_json
 from .fillers import (CATEGORIES, default_dictionary, validate_dictionary, import_dictionary,
@@ -248,6 +249,7 @@ class FillerTab(UnwantedTab):
                 self.pipeline.set_transcript(json.loads(self.result_path.read_text()))
                 self.events=[];self.status.setText('Transcript saved. Detect Filler Words to analyze it.');self.progress.setValue(100)
                 self.refresh()
+                ring_bell()
             else:
                 self.player.setSource(QUrl.fromLocalFile(str(self.preview_path)));self.player.play()
         except (ValueError,OSError,KeyError,TypeError) as exc: self.status.setText(str(exc))
@@ -261,6 +263,7 @@ class FillerTab(UnwantedTab):
             events=detect(transcript,self.audio,self.dictionary(),FillerSettings(**self.settings_data()))
             self.events=conflicts(events,self.pipeline.data['events']);self.persist()
             self.status.setText(f'{len(events)} candidates. Ambiguous words require manual approval.')
+            ring_bell()
         except (ValueError,KeyError,TypeError) as exc: self.status.setText(str(exc))
 
     def clear_transcript(self):
