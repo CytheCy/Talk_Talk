@@ -1,4 +1,4 @@
-"""Seventh tab and global orchestration controls; CPU work stays in subprocesses."""
+"""Export controls and global orchestration; CPU work stays in subprocesses."""
 import json
 from pathlib import Path
 import sys

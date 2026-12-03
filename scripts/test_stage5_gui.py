@@ -30,7 +30,7 @@ class EditingGUI(unittest.TestCase):
         e=Event(self.w.pipeline.active['id'],'Coughing',2,3,enabled=True,requires_review=False,review_status='approved',action='Remove')
         self.w.pipeline.set_events([e],e.source_id);self.tab.build();self.wait();return e
     def test_tabs_plan_preview_render_playback_and_staleness(self):
-        self.assertEqual(self.w.tabs.count(),7);self.assertEqual(self.w.tabs.tabText(4),'Audio Editing');self.fixture()
+        self.assertEqual(self.w.tabs.count(),6);self.assertEqual(self.w.tabs.tabText(4),'Audio Editing');self.fixture()
         self.assertTrue(self.tab.render_button.isEnabled(),self.tab.status.text())
         self.tab.launch('preview');self.wait();self.assertTrue(self.tab.output['temporary_preview'],self.tab.status.text())
         self.tab.seek('output',1);self.tab.play()

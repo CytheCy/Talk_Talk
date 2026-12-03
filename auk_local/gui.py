@@ -16,7 +16,7 @@ from PySide6.QtWidgets import (
     QApplication, QCheckBox, QComboBox, QFileDialog, QFormLayout, QGroupBox,
     QHBoxLayout, QLabel, QLineEdit, QMessageBox, QPlainTextEdit, QProgressBar,
     QPushButton, QVBoxLayout, QWidget, QTabWidget, QScrollArea, QSplitter,
-    QToolButton, QDialog,
+    QToolButton, QDialog, QDialogButtonBox,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -93,6 +93,9 @@ class Window(FramelessWindow):
         audio_action.triggered.connect(self.choose_input)
         file_menu.aboutToShow.connect(lambda: [action.setEnabled(not self.project_busy())
                                              for action in (project_action, open_action, audio_action)])
+        file_menu.addSeparator()
+        export_action = file_menu.addAction('&Export Audio…')
+        export_action.triggered.connect(self.show_export)
         file_menu.addSeparator()
         exit_action = file_menu.addAction('E&xit')
         exit_action.setShortcut('Ctrl+Q')
@@ -186,6 +189,8 @@ class Window(FramelessWindow):
         layout.addLayout(actions)
         self.forms = (editing,)
         self.unwanted = UnwantedTab(self.pipeline)
+        unwanted_settings_action = settings_menu.addAction('&Unwanted Sounds…')
+        unwanted_settings_action.triggered.connect(self.unwanted.show_settings)
         scroll = QScrollArea()
         scroll.setWidgetResizable(True)
         scroll.setWidget(self.unwanted)
@@ -212,8 +217,17 @@ class Window(FramelessWindow):
         leveling_scroll.setWidget(self.leveling)
         self.tabs.addTab(leveling_scroll, 'Voice Leveling')
         self.export = ExportTab(self.pipeline, self)
-        export_scroll = QScrollArea(); export_scroll.setWidgetResizable(True); export_scroll.setWidget(self.export)
-        self.tabs.addTab(export_scroll, 'Export')
+        self.export_dialog = QDialog(self)
+        self.export_dialog.setWindowTitle('Export Audio')
+        self.export_dialog.resize(1100, 800)
+        export_layout = QVBoxLayout(self.export_dialog)
+        export_scroll = QScrollArea()
+        export_scroll.setWidgetResizable(True)
+        export_scroll.setWidget(self.export)
+        export_layout.addWidget(export_scroll)
+        export_buttons = QDialogButtonBox(QDialogButtonBox.StandardButton.Close)
+        export_buttons.rejected.connect(self.export_dialog.reject)
+        export_layout.addWidget(export_buttons)
         self.pipeline_controls = PipelineControls(self)
         self.pipeline_panel = QScrollArea()
         self.pipeline_panel.setWidgetResizable(True)
@@ -271,6 +285,10 @@ class Window(FramelessWindow):
     def show_project(self):
         if not self.project_busy():
             ProjectDialog(self).exec()
+
+    def show_export(self):
+        self.export.refresh()
+        self.export_dialog.exec()
 
     def open_project(self):
         folder = QFileDialog.getExistingDirectory(self, 'Open Project',

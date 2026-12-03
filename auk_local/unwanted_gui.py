@@ -187,7 +187,10 @@ class UnwantedTab(QWidget):
         outer.addWidget(self.info)
         row = QHBoxLayout()
         button(row, 'Reopen Processed Audio…', self.reopen)
-        self.install_button = button(row, 'Install / Verify Model', self.install)
+        self.install_button = QPushButton('Install / Verify Model')
+        self.install_button.clicked.connect(self.install)
+        if self.stage != 'unwanted':
+            row.addWidget(self.install_button)
         outer.addLayout(row)
         playback = QHBoxLayout()
         button(playback, 'Play', self.play)
@@ -233,7 +236,21 @@ class UnwantedTab(QWidget):
         for w in [*self.thresholds.values(),self.sensitivity,self.minimum,self.padding,self.merge]:
             w.valueChanged.connect(self.save_settings)
         self.detection_group = group
-        outer.addWidget(group)
+        if self.stage == 'unwanted':
+            self.settings_dialog = QDialog(self)
+            self.settings_dialog.setWindowTitle('Unwanted Sounds')
+            self.settings_dialog.resize(1100, 350)
+            settings_layout = QVBoxLayout(self.settings_dialog)
+            settings_layout.addWidget(self.install_button)
+            settings_scroll = QScrollArea()
+            settings_scroll.setWidgetResizable(True)
+            settings_scroll.setWidget(group)
+            settings_layout.addWidget(settings_scroll)
+            buttons = QDialogButtonBox(QDialogButtonBox.StandardButton.Close)
+            buttons.rejected.connect(self.settings_dialog.reject)
+            settings_layout.addWidget(buttons)
+        else:
+            outer.addWidget(group)
         controls = QHBoxLayout()
         self.detect_button = button(controls,'Detect Unwanted Sounds',self.detect)
         self.cancel_button = button(controls,'Cancel Detection',self.cancel)
@@ -301,11 +318,18 @@ class UnwantedTab(QWidget):
         button(transfer,'Export JSON…',self.export_json)
         button(transfer,'Import JSON…',self.import_json)
         self.count = QLabel()
-        transfer.addWidget(self.count)
-        outer.addLayout(transfer)
+        if self.stage == 'unwanted':
+            settings_layout.insertLayout(settings_layout.count() - 1, transfer)
+            outer.addWidget(self.count)
+        else:
+            transfer.addWidget(self.count)
+            outer.addLayout(transfer)
         self.refresh()
         if self.audio:
             QTimer.singleShot(0, lambda:self.load(self.audio['path'], 'restore'))
+
+    def show_settings(self):
+        self.settings_dialog.exec()
 
     def settings_data(self):
         return dict(categories=[c for c,w in self.checks.items() if w.isChecked()],

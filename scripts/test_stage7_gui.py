@@ -5,6 +5,7 @@ from unittest.mock import patch
 from time import monotonic
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from PySide6.QtWidgets import QApplication
+from PySide6.QtCore import QTimer
 from PySide6.QtTest import QTest
 from auk_local.gui import Window
 from auk_local.pipeline import audio_info
@@ -19,8 +20,22 @@ class ExportGUI(unittest.TestCase):
         end=monotonic()+45
         while self.tab.job and monotonic()<end:app.processEvents();QTest.qWait(20)
         self.assertIsNone(self.tab.job,self.tab.status.text())
-    def test_seven_tabs_and_explicit_stale(self):
-        self.assertEqual(self.w.tabs.count(),7);self.assertEqual(self.w.tabs.tabText(6),'Export');self.tab.source_kind.setCurrentText('leveled');self.tab.refresh();self.assertIsNone(self.tab.source);self.tab.launch();self.assertIsNone(self.tab.job)
+    def test_export_dialog_and_explicit_stale(self):
+        self.assertEqual(self.w.tabs.count(),6)
+        self.assertNotIn('Export',[self.w.tabs.tabText(i) for i in range(self.w.tabs.count())])
+        action=next(a for a in self.w.menu_bar.actions()[0].menu().actions() if a.text()=='&Export Audio…')
+        observed=[]
+        def inspect_dialog():
+            observed.append((self.w.export_dialog.isVisible(),self.w.export_dialog.isAncestorOf(self.tab)))
+            self.w.export_dialog.reject()
+        self.tab.filename.setText('remembered export')
+        for _ in range(2):
+            QTimer.singleShot(0,inspect_dialog)
+            action.trigger()
+            self.assertFalse(self.w.export_dialog.isVisible())
+            self.assertEqual(self.tab.filename.text(),'remembered export')
+        self.assertEqual(observed,[(True,True),(True,True)])
+        self.tab.source_kind.setCurrentText('leveled');self.tab.refresh();self.assertIsNone(self.tab.source);self.tab.launch();self.assertIsNone(self.tab.job)
     def test_export_validate_and_presets(self):
         from PySide6.QtWidgets import QMessageBox
         with patch('auk_local.export_gui.QMessageBox.question',return_value=QMessageBox.StandardButton.Yes):self.tab.launch()
