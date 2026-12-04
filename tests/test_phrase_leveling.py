@@ -52,6 +52,36 @@ class PhraseTests(unittest.TestCase):
     def test_analysis_excludes_reductions(self):
         source,vad=self.fixture();speech,protected,_=regions(source,vad);spans=analysis_regions(source,speech,protected)
         self.assertTrue(all(not(a<12.5 and b>12) for a,b,_ in spans))
+    def test_preview_with_untimed_transcript_words(self):
+        source,vad=self.fixture(seconds=3)
+        path=Path(source['transcript_path']);transcript=json.loads(path.read_text())
+        transcript['words'] += [dict(text='untimed',start=None,end=None,uncertain=True),
+                                dict(text='partial',start=1,end=None),
+                                dict(text='missing'),dict(text='empty',start=2,end=2)]
+        path.write_text(json.dumps(transcript))
+        speech,protected,_=regions(source,vad)
+        self.assertEqual(analysis_regions(source,speech,protected),[(0,3,1)])
+        fallback,_,_=regions(source)
+        self.assertEqual(fallback,[(0,3,1)])
+        self.assertEqual(phrase_spans(speech,transcript['words']),[(0,3)])
+        for method in ('Existing Dynamic Normalization','Phrase-Aware Leveling'):
+            with self.subTest(method=method):
+                result=render(source,self.root/'preview',Settings(method=method),vad,preview=True)
+                self.assertTrue(Path(result['path']).exists())
+                self.assertEqual(result['sample_count'],source['sample_count'])
+                self.assertFalse(result['quality_comparison']['critical_failures'])
+        self.assertEqual(json.loads(path.read_text()),transcript)
+    def test_all_untimed_words_use_vad_without_inventing_word_intervals(self):
+        source,vad=self.fixture(seconds=3)
+        path=Path(source['transcript_path']);transcript=json.loads(path.read_text())
+        transcript['words']=[dict(text='untimed',start=None,end=None)]
+        path.write_text(json.dumps(transcript))
+        speech,protected,_=regions(source,vad)
+        self.assertEqual(analysis_regions(source,speech,protected),[(0,3,1)])
+        self.assertEqual(regions(source)[0],[])
+        result=render(source,self.root/'preview',Settings(method='Phrase-Aware Leveling'),vad,preview=True)
+        self.assertEqual(result['sample_count'],source['sample_count'])
+        self.assertFalse(result['quality_comparison']['critical_failures'])
     def test_phrase_cancel_and_disk_failure_cleanup(self):
         from threading import Event
         from auk_local.cancellation import CancelledError

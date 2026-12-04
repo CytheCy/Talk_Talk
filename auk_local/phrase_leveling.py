@@ -14,10 +14,11 @@ from .cancellation import check_cancel
 
 def phrase_spans(speech, words, threshold=.5):
     from .pauses import union
+    from .leveling import timed_words
     spans=union([[a,b] for a,b,p in speech if p>=threshold and b>a])
     # Word ends are acoustic candidates only when followed by an actual gap.
     cuts=[]
-    ordered=sorted(words,key=lambda w:w['start'])
+    ordered=sorted(timed_words(words),key=lambda w:w['start'])
     for left,right in zip(ordered,ordered[1:]):
         gap=right['start']-left['end']
         if gap>=.35 or (gap>=.12 and str(left.get('text','')).rstrip().endswith(('.', '?', '!', ';', ':'))):
@@ -34,10 +35,10 @@ def phrase_spans(speech, words, threshold=.5):
 
 
 def write_phrases(source, path, settings, speech, protected, cancel=None, loudness_timeline=()):
-    from .leveling import SpeechIndex, amp, db
+    from .leveling import SpeechIndex, amp, db, timed_words
     s=settings
     momentary_times=[row[0] for row in loudness_timeline]
-    words=json.loads(Path(source['transcript_path']).read_text()).get('words',[])
+    words=timed_words(json.loads(Path(source['transcript_path']).read_text()).get('words',[]))
     phrases=phrase_spans(speech,words,s.activity_threshold)
     vad=SpeechIndex(speech,s.activity_threshold)
     word_index=SpeechIndex([(w['start'],w['end'],1) for w in words],.5)

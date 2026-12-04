@@ -15,7 +15,7 @@ from .pipeline import atomic_json, fingerprint, audio_info
 from .edit_plan import digest, Timeline
 from .cancellation import check_cancel
 
-ENGINE_VERSION = 'stage6-2.2'
+ENGINE_VERSION = 'stage6-2.3'
 
 @dataclass
 class Settings:
@@ -146,6 +146,13 @@ def filters(s):
     if s.compression:result.append(f'acompressor=threshold={amp(s.compressor_db)}:ratio={s.ratio}:attack={s.attack_ms}:release={s.release_ms}:knee={amp(s.knee_db)}:makeup={amp(s.makeup_db)}:detection={s.detection}')
     return ','.join(result) or 'anull'
 
+def timed_words(words):
+    """Keep usable word intervals; edited transcripts also retain untimed words."""
+    return [w for w in words
+            if all(isinstance(w.get(k),(int,float)) and not isinstance(w[k],bool)
+                   and math.isfinite(w[k]) for k in ('start','end'))
+            and 0<=w['start']<w['end']]
+
 def regions(source,vad=None):
     """Map cached VAD onto retained output, with transcript fallback; never infer."""
     mapping=json.loads(Path(source['timeline_path']).read_text());timeline=Timeline.from_dict(mapping);rate=timeline.rate
@@ -155,7 +162,7 @@ def regions(source,vad=None):
         method='mapped cached VAD'
     else:
         transcript=json.loads(Path(source['transcript_path']).read_text())
-        speech=[(w['start'],w['end'],1) for w in transcript.get('words',[])]
+        speech=[(w['start'],w['end'],1) for w in timed_words(transcript.get('words',[]))]
         # Derived transcript is already in output time.
         method='derived transcript (word boundaries only)' if speech else 'no speech evidence: amplification disabled outside known speech'
         speech=[(a,b,c) for a,b,c in speech]
@@ -504,7 +511,7 @@ def analysis_regions(source,speech,protected,threshold=.5):
     from .pauses import union
     from bisect import bisect_left
     spans=SpeechIndex(speech,threshold).spans
-    words=json.loads(Path(source['transcript_path']).read_text()).get('words',[])
+    words=timed_words(json.loads(Path(source['transcript_path']).read_text()).get('words',[]))
     if words:
         wordspans=union([[w['start'],w['end']] for w in words if w['end']>w['start']]);intersections=[];j=0
         for a,b in spans:

@@ -104,7 +104,7 @@ Manual flow:
 
 1. Launch `./auk-gui`; denoise a recording or reopen an existing processed file in Unwanted Sounds.
 2. Select Filler Words. Confirm the same path, duration, sample rate and channels.
-3. Use Model Settings if desired, then Install / Verify Model. Transcribe Audio runs local verbatim CPU inference.
+3. Open Settings → Filter Words to choose a model and Install / Verify Model. Transcribe Audio on the Filler Words tab runs local verbatim CPU inference.
 4. Detect Filler Words. Click words, table rows and waveform regions; seek, zoom, filter and audition surrounding speech.
 5. Add a dictionary entry, save it, then Detect Filler Words again. The saved transcript is reused.
 6. Adjust boundaries/actions, approve or reject candidates, and compare original/Remove/Silence/Reduce Volume previews. Listen for speech damage before approving anything.

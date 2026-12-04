@@ -222,6 +222,8 @@ class Window(FramelessWindow):
         self.tabs.addTab(scroll, 'Unwanted Sounds')
         self.unwanted.inspected.connect(self.audio_inspected)
         self.fillers = FillerTab(self.pipeline)
+        filler_settings_action = settings_menu.addAction('&Filter Words…')
+        filler_settings_action.triggered.connect(self.fillers.model_settings)
         filler_scroll = QScrollArea()
         filler_scroll.setWidgetResizable(True)
         filler_scroll.setWidget(self.fillers)

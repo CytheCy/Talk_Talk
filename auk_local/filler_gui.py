@@ -7,7 +7,7 @@ from pathlib import Path
 from time import monotonic
 
 from PySide6.QtCore import Qt, QUrl
-from PySide6.QtGui import QTextCursor
+from PySide6.QtGui import QColor, QTextCharFormat, QTextCursor
 from PySide6.QtWidgets import (QHBoxLayout, QFormLayout, QDialog, QDialogButtonBox,
     QComboBox, QCheckBox, QLabel, QLineEdit, QPushButton, QTextBrowser,
     QTableWidget, QTableWidgetItem, QFileDialog, QInputDialog)
@@ -15,7 +15,7 @@ from auk_local.notifications import ring_bell
 from .unwanted_gui import UnwantedTab, ROOT, button, spin
 from .pipeline import Event, atomic_json
 from .fillers import (CATEGORIES, default_dictionary, validate_dictionary, import_dictionary,
-    export_dictionary, FillerSettings, detect, conflicts, cleaned_text)
+    export_dictionary, FillerSettings, detect, conflicts)
 
 
 class FillerTab(UnwantedTab):
@@ -80,10 +80,6 @@ class FillerTab(UnwantedTab):
         self.transcript_view.setMinimumHeight(140)
         self.transcript_view.anchorClicked.connect(self.word_clicked)
         layout.insertWidget(8,self.transcript_view)
-        self.cleaned=QLabel()
-        self.cleaned.setWordWrap(True)
-        self.cleaned.setTextInteractionFlags(Qt.TextInteractionFlag.TextSelectableByMouse)
-        layout.insertWidget(9,self.cleaned)
         previews=QHBoxLayout()
         for action in ('Keep','Remove','Silence','Reduce Volume'):
             button(previews,'Preview '+('Original' if action=='Keep' else action),lambda checked=False,a=action:self.preview(a))
@@ -95,6 +91,7 @@ class FillerTab(UnwantedTab):
             if w.text()=='Reopen Processed Audio…':
                 w.hide()
         self.update_model_label()
+        self.create_model_settings()
         self.refresh()
 
     def settings_data(self):
@@ -116,8 +113,9 @@ class FillerTab(UnwantedTab):
         s=self.transcription_settings()
         self.model_label.setText(f"{s['model']} · {s['backend']} · CPU · {s['language']}")
 
-    def model_settings(self):
-        dialog=QDialog(self);dialog.setWindowTitle('Local transcription model')
+    def create_model_settings(self):
+        dialog=QDialog(self);dialog.setWindowTitle('Filter Words')
+        self.model_settings_dialog=dialog
         form=QFormLayout(dialog)
         model=QComboBox();model.addItems(['small','medium','turbo'])
         backend=QComboBox();backend.addItems(['ct2','transformers'])
@@ -129,11 +127,30 @@ class FillerTab(UnwantedTab):
         form.addRow('Word alignment',timing)
         form.addRow('CrisperWhisper 2.0',model);form.addRow('Backend (INT8 / FP32)',backend);form.addRow('Language',language)
         form.addRow(QLabel('CPU execution. Install the selected model before offline use.\nStandard weights: non-commercial research license.\nAttention or optional English forced alignment; review uncertain boundaries.'))
-        buttons=QDialogButtonBox(QDialogButtonBox.StandardButton.Ok|QDialogButtonBox.StandardButton.Cancel)
-        buttons.accepted.connect(dialog.accept);buttons.rejected.connect(dialog.reject);form.addRow(buttons)
-        if dialog.exec()==QDialog.DialogCode.Accepted:
+        # Reuse the worker's button so its enabled state follows active jobs.
+        form.addRow(self.install_button)
+        self.install_button.clicked.disconnect(self.install)
+        def save():
             self.pipeline.data['transcription_settings']=dict(model=model.currentText(),backend=backend.currentText(),language=language.text().strip() or 'en',timing=timing.currentText())
             self.pipeline.save();self.update_model_label()
+        def install():
+            save()
+            self.install()
+        self.install_button.clicked.connect(install)
+        form.addRow(QLabel('Install / Verify Model saves the selected model settings.'))
+        buttons=QDialogButtonBox(QDialogButtonBox.StandardButton.Ok|QDialogButtonBox.StandardButton.Cancel)
+        buttons.accepted.connect(save)
+        buttons.accepted.connect(dialog.accept);buttons.rejected.connect(dialog.reject);form.addRow(buttons)
+        def reset():
+            settings=self.transcription_settings()
+            model.setCurrentText(settings['model']);backend.setCurrentText(settings['backend'])
+            timing.setCurrentText(settings.get('timing','attention'))
+            language.setText(settings.get('language','en'))
+        self.reset_model_settings=reset
+
+    def model_settings(self):
+        self.reset_model_settings()
+        self.model_settings_dialog.exec()
 
     def dictionary(self):
         return self.pipeline.data.get('filler_dictionary',default_dictionary())
@@ -294,15 +311,21 @@ class FillerTab(UnwantedTab):
             mapping={wid:e for e in self.events for wid in e.word_ids}
             pieces=[]
             for w in transcript['words']:
-                e=mapping.get(w['id']);color='#dcecf2'
+                e=mapping.get(w['id'])
+                style=f'color:{self.transcript_view.palette().text().color().name()};text-decoration:underline'
                 if e:
                     color='#bfdfc4' if e.review_status=='approved' and e.enabled else '#eed6d6' if e.review_status=='rejected' or not e.enabled and e.review_status!='pending' else '#ffe4a1'
                     if e.manually_modified and e.method=='manual': color='#d9c8f0'
-                pieces.append(f'<a href="word:{w["id"]}" style="color:#222;background-color:{color};text-decoration:none" title="{w["start"]:.3f}–{w["end"]:.3f} s">{html.escape(w["text"])}</a>')
+                    style+=f';color:#222;background-color:{color}'
+                pieces.append(f'<a href="word:{w["id"]}" style="{style}" title="{w["start"]:.3f}–{w["end"]:.3f} s">{html.escape(w["text"])}</a>')
             self.transcript_view.setHtml(' '.join(pieces))
-            self.cleaned.setText('Cleaned text preview: '+cleaned_text(transcript,self.events))
+            cursor=QTextCursor(self.transcript_view.document())
+            cursor.select(QTextCursor.SelectionType.Document)
+            underline=QTextCharFormat()
+            underline.setUnderlineColor(QColor('#4da3ff'))
+            cursor.mergeCharFormat(underline)
         else:
-            self.transcript_view.setPlainText('No saved transcript. Transcribe the unchanged denoised audio.');self.cleaned.clear()
+            self.transcript_view.setPlainText('No saved transcript. Transcribe the unchanged denoised audio.')
         if identifier: self.select_id(identifier)
 
     def filter_rows(self,*_):
