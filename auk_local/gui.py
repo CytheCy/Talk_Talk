@@ -119,12 +119,13 @@ class Window(FramelessWindow):
         exit_action.setShortcut('Ctrl+Q')
         exit_action.triggered.connect(self.close)
         settings_menu = self.menu_bar.addMenu('&Settings')
-        self.project_info = QLabel(
-            f'Project: {self.pipeline.path.parent.name}\nFolder: {self.pipeline.path.parent}'
-            if self.is_project else 'No project open. Choose File → New Project or Open Project to begin.')
-        self.project_info.setWordWrap(True)
-        self.project_info.setTextInteractionFlags(Qt.TextInteractionFlag.TextSelectableByMouse)
-        outer.addWidget(self.project_info)
+        if self.is_project:
+            self.menu_bar.title.setToolTip(f'Folder: {self.pipeline.path.parent}')
+        else:
+            welcome = QLabel('No project open. Choose File → New Project or Open Project to begin.')
+            welcome.setWordWrap(True)
+            welcome.setTextInteractionFlags(Qt.TextInteractionFlag.TextSelectableByMouse)
+            outer.addWidget(welcome)
         self.workspace = QSplitter(Qt.Orientation.Horizontal)
         outer.addWidget(self.workspace)
         self.tabs = QTabWidget()
@@ -239,6 +240,8 @@ class Window(FramelessWindow):
         editing_scroll.setWidget(self.editing)
         self.tabs.addTab(editing_scroll, 'Audio Editing')
         self.leveling = LevelingTab(self.pipeline)
+        leveling_settings_action = settings_menu.addAction('&Voice Leveling…')
+        leveling_settings_action.triggered.connect(self.leveling.show_settings)
         leveling_scroll = QScrollArea()
         leveling_scroll.setWidgetResizable(True)
         leveling_scroll.setWidget(self.leveling)

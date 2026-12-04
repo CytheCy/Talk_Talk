@@ -68,7 +68,8 @@ class ProjectGUI(unittest.TestCase):
             self.assertEqual(restored.pipeline.path, root / 'second' / 'pipeline.json')
             self.assertEqual(restored.source.text(), str(root / 'second' / source.name))
             self.assertIn(restored.source.text(), restored.input_metadata.text())
-            self.assertIn('second', restored.project_info.text())
+            self.assertEqual(restored.menu_bar.title.text(), 'Talk Talk · second')
+            self.assertEqual(restored.menu_bar.title.toolTip(), f'Folder: {root / "second"}')
 
     def test_startup_never_restores_legacy_audio_and_reports_missing_project(self):
         with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {'XDG_STATE_HOME': directory, 'XDG_CONFIG_HOME': directory}):

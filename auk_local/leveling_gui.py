@@ -6,7 +6,7 @@ import uuid
 from PySide6.QtCore import Qt,QProcess,QTimer,QUrl,Signal
 from PySide6.QtGui import QColor,QPainter,QDesktopServices
 from PySide6.QtMultimedia import QMediaPlayer,QAudioOutput
-from PySide6.QtWidgets import (QWidget,QVBoxLayout,QHBoxLayout,QLabel,QComboBox,QCheckBox,QGroupBox,QFormLayout,QTableWidget,QTableWidgetItem,QProgressBar,QSlider,QFileDialog,QInputDialog)
+from PySide6.QtWidgets import (QWidget,QVBoxLayout,QHBoxLayout,QLabel,QComboBox,QCheckBox,QGroupBox,QFormLayout,QTableWidget,QTableWidgetItem,QProgressBar,QSlider,QFileDialog,QInputDialog,QDialog,QDialogButtonBox,QScrollArea)
 from auk_local.notifications import ring_bell
 from .unwanted_gui import Waveform,button,spin
 from .pipeline import atomic_json
@@ -59,9 +59,13 @@ class LevelingTab(QWidget):
         self.worker=QProcess(self);self.worker.finished.connect(self.finished);self.worker.readyReadStandardOutput.connect(self.read_progress);self.worker.errorOccurred.connect(self.worker_error)
         self.player=QMediaPlayer(self);self.audio=QAudioOutput(self);self.player.setAudioOutput(self.audio);self.player.positionChanged.connect(self.position);self.player.mediaStatusChanged.connect(self.ready)
         layout=QVBoxLayout(self);self.info=QLabel();self.info.setWordWrap(True);layout.addWidget(self.info)
+        self.settings_dialog=QDialog(self);self.settings_dialog.setWindowTitle('Voice Leveling');self.settings_dialog.resize(1000,800)
+        dialog_layout=QVBoxLayout(self.settings_dialog)
+        settings_scroll=QScrollArea();settings_scroll.setWidgetResizable(True)
+        settings_widget=QWidget();settings_layout=QVBoxLayout(settings_widget);settings_scroll.setWidget(settings_widget);dialog_layout.addWidget(settings_scroll)
         row=QHBoxLayout();self.preset=QComboBox();self.custom=pipeline.data.setdefault('leveling_presets',{});self.preset.addItems([*PRESETS,*self.custom,'Custom']);row.addWidget(self.preset)
         for label,slot in [('Save Preset',self.save_preset),('Rename',self.rename_preset),('Delete',self.delete_preset),('Import',self.import_preset),('Export',self.export_preset)]:button(row,label,slot)
-        layout.addLayout(row);self.options={};saved=Settings(**pipeline.data.get('leveling_settings',{}));self.preset.setCurrentText(saved.preset)
+        settings_layout.addLayout(row);self.options={};saved=Settings(**pipeline.data.get('leveling_settings',{}));self.preset.setCurrentText(saved.preset)
         sections=[('Leveling method',['method'],[]),('Experimental Phrase-Aware Leveling',['target_speech_db','phrase_amplification_db','phrase_attenuation_db','minimum_phrase_seconds','transition_seconds','natural_emphasis'],[]),('Dynamic Voice Normalization',['dynamic','max_gain_db','rms_db'],['leveling_strength','frame_ms','smoothing','threshold_db','headroom_db','coupling']),('Compression',['compression','compressor_db','ratio'],['attack_ms','release_ms','knee_db','makeup_db','detection']),('Loudness Normalization',['loudness','target_lufs','true_peak'],['lra','policy','pcm']),('Speech and non-speech protection',['protect_non_speech','protect_reduced'],['speech_gain_db','noise_gain_db','activity_threshold','boundary_ms','fallback'])]
         descriptions={
             'leveling_strength':('Phrase leveling strength','Zero retains the FFmpeg candidate; one fully attenuates loud phrases toward the attainable quiet-speech reference.'),
@@ -78,7 +82,7 @@ class LevelingTab(QWidget):
         ranges.update(ranges_extra)
         self.method_groups={}
         for title,basic,advanced in sections:
-            group=QGroupBox(title);form=QFormLayout(group);layout.addWidget(group);self.method_groups[title]=group
+            group=QGroupBox(title);form=QFormLayout(group);settings_layout.addWidget(group);self.method_groups[title]=group
             advanced_group=QGroupBox('Advanced settings');advanced_form=QFormLayout(advanced_group);advanced_group.setVisible(False)
             for key in basic+advanced:
                 value=getattr(saved,key);label,tip=descriptions[key]
@@ -92,13 +96,16 @@ class LevelingTab(QWidget):
         self.authorization_group=QGroupBox('Methods authorized for automatic selection');authorization_layout=QVBoxLayout(self.authorization_group);self.authorized={}
         for method in METHODS:
             control=QCheckBox(method);control.setChecked(method in saved.authorized_methods);control.toggled.connect(self.changed);authorization_layout.addWidget(control);self.authorized[method]=control
-        layout.addWidget(self.authorization_group)
+        settings_layout.addWidget(self.authorization_group)
         self.options['method'].currentTextChanged.connect(self.show_method_settings);self.show_method_settings()
         self.preset.currentTextChanged.connect(self.choose_preset)
+        row=QHBoxLayout();button(row,'Reset Settings',lambda:self.apply(PRESETS['Balanced Narration']));settings_layout.addLayout(row);settings_layout.addStretch()
+        dialog_layout.addWidget(QLabel('Changes are saved automatically.'))
+        buttons=QDialogButtonBox(QDialogButtonBox.StandardButton.Close);buttons.rejected.connect(self.settings_dialog.reject);dialog_layout.addWidget(buttons)
         row=QHBoxLayout()
         for label,command in [('Analyze Input Audio','analyze'),('Preview Voice Leveling','preview'),('Render Leveled Audio','render')]:button(row,label,lambda checked=False,c=command:self.launch(c))
         button(row,'Cancel Processing',self.cancel);layout.addLayout(row)
-        row=QHBoxLayout();button(row,'Reset Settings',lambda:self.apply(PRESETS['Balanced Narration']));button(row,'Clear Rendered Output',self.clear_output);button(row,'Open Output Folder',lambda:QDesktopServices.openUrl(QUrl.fromLocalFile(str(pipeline.path.parent/'leveling'))));layout.addLayout(row)
+        row=QHBoxLayout();button(row,'Clear Rendered Output',self.clear_output);button(row,'Open Output Folder',lambda:QDesktopServices.openUrl(QUrl.fromLocalFile(str(pipeline.path.parent/'leveling'))));layout.addLayout(row)
         self.status=QLabel('Waiting for Stage 5 edited audio.');self.status.setWordWrap(True);layout.addWidget(self.status);self.progress=QProgressBar();layout.addWidget(self.progress)
         self.table=QTableWidget(0,5);self.table.setHorizontalHeaderLabels(['Measurement','Before','After','Change','Target']);layout.addWidget(self.table)
         layout.addWidget(QLabel('Edited input · fixed ±1 amplitude'));self.source_wave=RegionWaveform();layout.addWidget(self.source_wave)
@@ -117,6 +124,8 @@ class LevelingTab(QWidget):
         self.source_wave.setToolTip('Click to seek; Shift-drag to select an audition region.')
         self.output_wave.setToolTip('Click to seek; Shift-drag to select an audition region.')
         self.loading=False;self.timer=QTimer(self);self.timer.timeout.connect(self.refresh);self.timer.start(500);self.refresh()
+    def show_settings(self):
+        self.settings_dialog.exec()
     def show_method_settings(self,*_):
         method=self.options['method'].currentText()
         self.method_groups['Experimental Phrase-Aware Leveling'].setVisible(method in ('Phrase-Aware Leveling','Automatic Selection'))

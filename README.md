@@ -181,6 +181,8 @@ Stage 6 consumes that artifact in the Voice Leveling tab. See [Stage 5 implement
 The sixth tab provides local FFmpeg dynamic leveling, independent compression,
 two-pass loudness normalization, mapped speech/reduced-sound protection, persistent
 presets, full-context previews, synchronized A/B waveforms and loudness/gain graphs.
+Open **Settings → Voice Leveling…** to configure presets, the leveling method,
+normalization, compression, and speech protection. Changes save automatically.
 It writes a separate verified lossless WAV with exact timing, registers it for the
 future Export stage and reports peak/protection constraints that prevent target
 loudness. Run `./auk-gui`. See [implementation, settings, measured evidence and
