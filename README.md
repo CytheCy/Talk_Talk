@@ -6,11 +6,14 @@ available from the File menu. Audio processing is local;
 reviewed decisions, source/output timelines and verified audio artifacts persist
 in project state. `./audio-cleanup` runs the same services without the GUI.
 
-Use **File → Project…** to choose a project folder, then **Import Source Audio**
-to copy a recording into it. Settings and edit decisions save automatically to
-that folder's `pipeline.json`; processing artifacts stay alongside it. Use
-**File → Open Project…** (Ctrl+O) and select the folder to continue later.
-**File → Open Audio…** imports another recording into the loaded project.
+Use **File → New Project…** to choose a project folder, optionally select source
+audio, then click **Create Project**. Source audio is copied into that folder;
+the first tab shows the imported copy and its audio details. You can also create
+an empty project and use **File → Import Source Audio…** later. Settings and edit
+decisions save automatically to the folder's `pipeline.json`; processing artifacts
+stay alongside it. The app reopens the last loaded project on startup. Use
+**File → Open Project…** (Ctrl+O) to switch projects. New projects start with no
+source selected.
 
 AuK-Flash edits audio locally on this Intel Meteor Lake laptop, with a trained VAE encoder split across the integrated GPU and NPU and Qwen, the four-step generator, and decoder on Vulkan. The default uses validated Q8 GGUF weights. The original PyTorch CPU reference and OpenVINO FP32 generator remain available. System libraries are unchanged.
 

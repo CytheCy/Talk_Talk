@@ -76,22 +76,36 @@ class Window(FramelessWindow):
         self.timer.timeout.connect(self.update_timing)
 
         state_dir = Path(os.environ.get('XDG_STATE_HOME', str(Path.home()/'.local/state'))) / 'auk-local'
-        self.pipeline = Pipeline(project_path or state_dir/'pipeline.json')
-        self.is_project = project_path is not None
+        # The old global pipeline is deliberately not restored: audio belongs to a project.
+        startup_error = ''
+        remembered = self.settings.value('last_project', '') if project_path is None else ''
+        from auk_local.automation import GUIProjectLease
+        try:
+            selected = Path(project_path or remembered).expanduser().resolve() if project_path or remembered else None
+            if remembered and not selected.is_file():
+                raise ValueError(f'Project file is missing: {selected}')
+            self.pipeline = Pipeline(selected) if selected is not None else Pipeline(state_dir/'welcome.json', load=False)
+            self.project_lease = GUIProjectLease(self.pipeline)
+        except (OSError, ValueError, RuntimeError, KeyError, TypeError) as exc:
+            if project_path is not None:
+                raise
+            startup_error = f'Could not reopen the last project: {exc}. Use File → Open Project or New Project.'
+            selected = None
+            self.pipeline = Pipeline(state_dir/'welcome.json', load=False)
+            self.project_lease = GUIProjectLease(self.pipeline)
+        self.is_project = selected is not None
         if self.is_project:
             self.setWindowTitle(f'Talk Talk · {self.pipeline.path.parent.name}')
-        from auk_local.automation import GUIProjectLease
-        self.project_lease = GUIProjectLease(self.pipeline)
         outer = QVBoxLayout(self)
         self.menu_bar = WindowMenuBar(self)
         outer.setMenuBar(self.menu_bar)
         file_menu = self.menu_bar.addMenu('&File')
-        project_action = file_menu.addAction('&Project…')
+        project_action = file_menu.addAction('&New Project…')
         project_action.triggered.connect(self.show_project)
         open_action = file_menu.addAction('&Open Project…')
         open_action.setShortcut('Ctrl+O')
         open_action.triggered.connect(self.open_project)
-        audio_action = file_menu.addAction('Open &Audio…')
+        audio_action = file_menu.addAction('&Import Source Audio…')
         audio_action.setShortcut('Ctrl+Shift+O')
         audio_action.triggered.connect(self.choose_input)
         file_menu.aboutToShow.connect(lambda: [action.setEnabled(not self.project_busy())
@@ -99,11 +113,18 @@ class Window(FramelessWindow):
         file_menu.addSeparator()
         export_action = file_menu.addAction('&Export Audio…')
         export_action.triggered.connect(self.show_export)
+        export_action.setEnabled(self.is_project)
         file_menu.addSeparator()
         exit_action = file_menu.addAction('E&xit')
         exit_action.setShortcut('Ctrl+Q')
         exit_action.triggered.connect(self.close)
         settings_menu = self.menu_bar.addMenu('&Settings')
+        self.project_info = QLabel(
+            f'Project: {self.pipeline.path.parent.name}\nFolder: {self.pipeline.path.parent}'
+            if self.is_project else 'No project open. Choose File → New Project or Open Project to begin.')
+        self.project_info.setWordWrap(True)
+        self.project_info.setTextInteractionFlags(Qt.TextInteractionFlag.TextSelectableByMouse)
+        outer.addWidget(self.project_info)
         self.workspace = QSplitter(Qt.Orientation.Horizontal)
         outer.addWidget(self.workspace)
         self.tabs = QTabWidget()
@@ -130,7 +151,8 @@ class Window(FramelessWindow):
         layout.setContentsMargins(22, 20, 22, 20)
         self.source = QLineEdit(self)
         self.source.hide()
-        self.input_metadata = QLabel('Choose File → Project to select a project folder and import source audio.')
+        self.input_metadata = QLabel('No source audio in this project. Choose File → Import Source Audio.'
+                                     if self.is_project else 'Create or open a project before importing source audio.')
         self.input_metadata.setWordWrap(True)
         layout.addWidget(self.input_metadata)
 
@@ -264,6 +286,7 @@ class Window(FramelessWindow):
 
         self.unwanted.invalidated.connect(self.fillers.invalidate)
         self.unwanted.inspected.connect(lambda audio, kind: self.fillers.load(audio['path']) if kind != 'original' else None)
+        self.start.setEnabled(False)
         original = self.pipeline.data['original']
         if original:
             self.source.setText(original['path'])
@@ -283,6 +306,14 @@ class Window(FramelessWindow):
                                 (self.profile, 'currentTextChanged'), (self.quality, 'currentIndexChanged'),
                                 (self.resume, 'toggled')):
             getattr(control, signal).connect(self.save_noise_settings)
+        self.tabs.setEnabled(self.is_project)
+        self.panel_toggle.setEnabled(self.is_project)
+        self.pipeline_controls.setEnabled(self.is_project)
+        if startup_error:
+            self.status.setText(startup_error)
+        if self.is_project:
+            self.settings.setValue('last_project', str(self.pipeline.path))
+            self.settings.sync()
 
     def save_noise_settings(self, *_):
         self.pipeline.data['noise_settings'] = dict(
@@ -335,6 +366,8 @@ class Window(FramelessWindow):
 
     def import_project_audio(self, path):
         from auk_local.project import import_source
+        if not self.is_project:
+            raise ValueError('Create or open a project before importing source audio.')
         if self.project_busy():
             raise ValueError('Wait for the active operation before importing audio.')
         audio = import_source(self.pipeline, path)
@@ -354,10 +387,14 @@ class Window(FramelessWindow):
         self.pipeline.data['original'] = None
         self.pipeline.save()
         self.input_metadata.setText('Input changed · awaiting inspection')
+        self.start.setEnabled(False)
 
     def audio_inspected(self, audio, kind):
         if kind == 'original':
-            self.input_metadata.setText(f"{audio['path']} · {audio['duration']:.2f} s · {audio['sample_rate']} Hz · {audio['channels']} channel(s) · Ready")
+            available = Path(audio['path']).is_file()
+            state = 'Ready' if available else 'Missing file · restore the project copy or import source audio again'
+            self.input_metadata.setText(f"Source audio: {audio['path']}\n{audio['duration']:.2f} s · {audio['sample_rate']} Hz · {audio['channels']} channel(s) · {state}")
+            self.start.setEnabled(available)
 
     def file_row(self, field, select):
         row = QWidget()
@@ -376,18 +413,16 @@ class Window(FramelessWindow):
         self.instruction.setPlainText(instruction)
 
     def choose_input(self):
-        name, _ = QFileDialog.getOpenFileName(self, 'Open Audio', self.settings.value('folder', str(Path.home())), AUDIO_FILTER)
+        if not self.is_project:
+            self.show_project()
+            return
+        name, _ = QFileDialog.getOpenFileName(self, 'Import Source Audio', self.settings.value('folder', str(Path.home())), AUDIO_FILTER)
         if name:
             self.settings.setValue('folder', str(Path(name).parent))
-            if self.is_project:
-                try:
-                    self.import_project_audio(name)
-                except (OSError, ValueError, RuntimeError) as exc:
-                    QMessageBox.warning(self, 'Import Source Audio', str(exc))
-            else:
-                dialog = ProjectDialog(self)
-                dialog.source.setText(name)
-                dialog.exec()
+            try:
+                self.import_project_audio(name)
+            except (OSError, ValueError, RuntimeError) as exc:
+                QMessageBox.warning(self, 'Import Source Audio', str(exc))
 
     def inspect_input(self):
         source = Path(self.source.text().strip()).expanduser()
@@ -421,7 +456,7 @@ class Window(FramelessWindow):
         source = Path(self.source.text().strip()).expanduser()
         instruction = self.instruction.toPlainText().strip()
         if not source.is_file() or not instruction:
-            QMessageBox.warning(self, 'Missing information', 'Choose an input file and an editing instruction.')
+            QMessageBox.warning(self, 'Missing information', 'Import source audio into the project and enter an editing instruction.')
             return
         output = self.intermediate_output(source, instruction)
         original = self.pipeline.data.get('original')
@@ -661,26 +696,28 @@ class ProjectDialog(QDialog):
     def __init__(self, window):
         super().__init__(window)
         self.window = window
-        self.setWindowTitle('Project')
+        self.setWindowTitle('New Project')
         self.resize(640, 220)
         layout = QVBoxLayout(self)
         form = QFormLayout()
         layout.addLayout(form)
-        self.folder = QLineEdit(str(window.pipeline.path.parent) if window.is_project else '')
+        self.folder = QLineEdit()
         form.addRow('Project folder', window.file_row(self.folder, self.choose_folder))
-        self.source = QLineEdit(window.source.text())
-        form.addRow('Source audio', window.file_row(self.source, self.choose_source))
-        note = QLabel('Source audio is copied into the project folder. All changes save automatically.')
+        self.source = QLineEdit()
+        self.source.setPlaceholderText('Optional — you can import audio after creating the project')
+        self.source_row = window.file_row(self.source, self.choose_source)
+        self.source_row.setEnabled(False)
+        self.folder.textChanged.connect(lambda text: self.source_row.setEnabled(bool(text.strip())))
+        form.addRow('Source audio', self.source_row)
+        note = QLabel('1. Choose a folder for the new project.\n2. Select source audio (optional).\n3. Create Project. Audio is copied into that folder; all changes save automatically.')
         note.setWordWrap(True)
         layout.addWidget(note)
         row = QHBoxLayout()
         layout.addLayout(row)
-        load = QPushButton('Load Project')
-        load.clicked.connect(lambda: self.apply(False))
-        row.addWidget(load)
-        audio = QPushButton('Import Source Audio')
-        audio.clicked.connect(lambda: self.apply(True))
-        row.addWidget(audio)
+        create = QPushButton('Create Project')
+        create.setDefault(True)
+        create.clicked.connect(lambda: self.apply(bool(self.source.text().strip())))
+        row.addWidget(create)
         close = QPushButton('Close')
         close.clicked.connect(self.reject)
         row.addWidget(close)
@@ -696,21 +733,29 @@ class ProjectDialog(QDialog):
             self.source.setText(source)
 
     def apply(self, with_audio):
-        from auk_local.project import create_project
+        from auk_local.project import create_project, import_source
+        created = None
         try:
             if not self.folder.text().strip():
                 raise ValueError('Choose a project folder first.')
             if with_audio and not Path(self.source.text()).is_file():
                 raise ValueError('Choose a source audio file first.')
-            path = create_project(self.folder.text())
+            folder = Path(self.folder.text().strip()).expanduser().resolve()
+            if (folder / 'pipeline.json').exists():
+                raise ValueError('This folder already contains a project. Use File → Open Project to load it.')
+            path = create_project(folder)
+            created = Pipeline(path)
+            if with_audio:
+                created.original(import_source(created, self.source.text().strip()))
             target = self.window.load_project(path)
             if target is None:
                 return
             self.window = target
-            if with_audio:
-                target.import_project_audio(self.source.text())
             self.accept()
         except (OSError, ValueError, RuntimeError) as exc:
+            # Leave a failed import retryable without switching away from the current project.
+            if created is not None and created.data['original'] is None:
+                created.path.unlink(missing_ok=True)
             QMessageBox.warning(self, 'Project', str(exc))
 
 

@@ -110,10 +110,10 @@ class Event:
 
 
 class Pipeline:
-    def __init__(self, path):
+    def __init__(self, path, *, load=True):
         self.path = Path(path).resolve()
         self.data = {'version': 1, 'original': None, 'stages': {}, 'settings': {}, 'events': [], 'originals': []}
-        if self.path.exists():
+        if load and self.path.exists():
             data = json.loads(self.path.read_text())
             if data.get('version') not in (1, 2):
                 raise ValueError('Unsupported pipeline version.')
