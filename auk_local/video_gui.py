@@ -1,4 +1,5 @@
 """Leveled narration, animated still preview, and portable Kdenlive handoff."""
+import json
 from pathlib import Path
 from threading import Event
 
@@ -13,6 +14,9 @@ from .pipeline import fingerprint
 from .video import (RenderPlan, build_plan, check_current, validate_plan, MOVEMENTS, camera_for)
 from .kdenlive_export import export_kdenlive, camera_rectangle
 from .notifications import ring_bell
+from .stills import image_prompt, prompt_key, read_api_key, transcript_text
+from .storyboard.provider import Connection
+from .storyboard.direction import DEFAULT_STYLE
 
 
 def clock_label(seconds):
@@ -123,15 +127,17 @@ class VideoExportWorker(QThread):
     succeeded = Signal(str)
     failed = Signal(str)
 
-    def __init__(self, plan, directory, parent):
+    def __init__(self, plan, directory, parent, *, connection=None, narration=None):
         super().__init__(parent)
         self.plan, self.directory = plan, directory
+        self.connection, self.narration = connection, narration
         self.cancelled = Event()
 
     def run(self):
         try:
             result = export_kdenlive(self.plan, self.directory, cancel=self.cancelled,
-                                     progress=self.message.emit)
+                                     progress=self.message.emit, connection=self.connection,
+                                     narration=self.narration)
             self.succeeded.emit(str(result))
         except Exception as exc:
             self.failed.emit(str(exc))
@@ -387,6 +393,32 @@ class VideoTab(QWidget):
         try:
             check_current(self.pipeline, self.plan)
             validate_plan(self.plan)
+            stills = self.pipeline.data.get('stills', {})
+            settings = dict(provider='openai', model='gpt-5.1',
+                            endpoint='https://api.openai.com/v1', style=DEFAULT_STYLE)
+            settings.update(stills.get('settings', {}))
+            identity = {k: settings[k] for k in ('provider', 'model', 'endpoint', 'style')}
+            groups = stills.get('groups', {}).get(self.plan.source_key, [])
+            if groups:
+                identity['groups'] = groups
+            board = stills.get('boards', {}).get(prompt_key(self.plan.source_key, identity), {})
+            # Settings may have changed since these images were generated.
+            selected_paths = {s.source_path for s in self.plan.segments}
+            selected_prompts = {image['prompt'] for image in stills.get('images', [])
+                                if image['path'] in selected_paths and image.get('prompt')}
+            for candidate in reversed(list(stills.get('boards', {}).values())):
+                if candidate.get('model') and any(image_prompt(shot) in selected_prompts
+                                                  for shot in candidate.get('shots', [])):
+                    board = candidate
+                    break
+            connection = Connection(
+                provider=board.get('provider', settings['provider']),
+                model=board.get('model', settings['model']),
+                endpoint=board.get('endpoint', settings['endpoint']),
+                api_key=read_api_key(settings.get('api_key_file', '')))
+            connection.validate()
+            narration = transcript_text(json.loads(Path(
+                self.pipeline.export_input['transcript_path']).read_text(encoding='utf-8')))
         except Exception as exc:
             self.status.setText(str(exc))
             return
@@ -403,7 +435,8 @@ class VideoTab(QWidget):
             number += 1
         self.player.stop()
         self.job = 'export'
-        self.worker = VideoExportWorker(RenderPlan.from_dict(self.plan.to_dict()), directory, self)
+        self.worker = VideoExportWorker(RenderPlan.from_dict(self.plan.to_dict()), directory, self,
+                                        connection=connection, narration=narration)
         self.worker.message.connect(self.status.setText)
         self.worker.failed.connect(self.status.setText)
         self.worker.succeeded.connect(self.export_done)
@@ -412,7 +445,7 @@ class VideoTab(QWidget):
         self.worker.start()
 
     def export_done(self, path):
-        self.status.setText(f'Kdenlive project exported: {path}')
+        self.status.setText(f'Kdenlive project and Title_&_About.txt exported: {path}')
         ring_bell()
         QDesktopServices.openUrl(QUrl.fromLocalFile(str(Path(path).parent)))
 

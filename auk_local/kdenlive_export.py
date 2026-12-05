@@ -262,7 +262,8 @@ def project_xml(plan, media, sizes, title, *, cancel=None):
 
 
 def export_kdenlive(plan: RenderPlan, directory: Path, *, cancel: Event | None = None,
-                    progress=lambda message: None) -> Path:
+                    progress=lambda message: None, connection=None, client=None,
+                    narration: str | None = None) -> Path:
     """Write a new self-contained export; never overwrite any existing directory."""
     validate_plan(plan)
     if any(s.asset_kind != 'still' for s in plan.segments):
@@ -270,6 +271,11 @@ def export_kdenlive(plan: RenderPlan, directory: Path, *, cancel: Event | None =
     directory = Path(directory)
     directory.mkdir(parents=True, exist_ok=False)
     try:
+        from .storyboard.publishing import generate_copy
+        posting_copy = generate_copy(
+            narration if narration is not None else ' '.join(s.text for s in plan.segments),
+            connection, client=client, check_cancel=lambda: _check_cancel(cancel), progress=progress)
+        (directory / 'Title_&_About.txt').write_text(posting_copy, encoding='utf-8')
         (directory / 'media').mkdir()
         media, sizes = {}, {}
 

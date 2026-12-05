@@ -142,7 +142,8 @@ def generate(source: str, output: Path, connection: Connection, options: Options
         raise AssertionError("unreachable")
 
     state = {"fingerprint": fingerprint, "created": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-             "provider": connection.provider, "model": connection.model, "style": options.style,
+             "provider": connection.provider, "model": connection.model, "endpoint": connection.endpoint,
+             "style": options.style,
              "analysis": None, "shots": []}
     if resume and checkpoint.exists():
         try:

@@ -140,6 +140,15 @@ package together; media paths are relative. Existing exports are preserved and
 cancelled or failed packages are removed. Open the project in Kdenlive 23.04 or
 newer to continue editing or render a video file.
 
+The package also includes `Title_&_About.txt`: five title options and an
+About paragraph ready to copy into an online video post. Export uses the prompt
+text model from Stills (rather than the image model), with the leveled narration
+as context. This makes an additional AI request using your Stills connection and
+API key settings. Any nonempty About length is accepted. Invalid titles or empty
+About text get one correction
+attempt; if generation fails, the export reports the error and removes the
+incomplete package so you can retry.
+
 The native exporter was adapted from `/home/cport/Git/prose_to_video`. Automated
 checks cover edited-word timing, camera framing, GUI edits/reopening, cancellation,
 and an MLT render after relocating the package and deleting the original media:

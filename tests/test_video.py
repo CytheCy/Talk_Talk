@@ -8,6 +8,7 @@ import subprocess
 import tempfile
 from threading import Event
 import unittest
+from unittest.mock import Mock, patch
 import wave
 import xml.etree.ElementTree as ET
 
@@ -58,6 +59,10 @@ class VideoTests(unittest.TestCase):
             stills=dict(images=[dict(source=source_key(self.transcript), sentence_id=i,
                                     path=str(self.image), created='today') for i in (1, 3)]))
         self.settings = RenderSettings(160, 90, 12)
+        self.copy_client = Mock()
+        self.copy_client.generate.return_value = dict(
+            titles=['First title', 'Second title', 'Third title', 'Fourth title', 'Fifth title'],
+            about=' '.join(['word'] * 112))
 
     def plan(self):
         return build_plan(self.pipeline, self.settings)
@@ -127,7 +132,10 @@ class VideoTests(unittest.TestCase):
     def test_portable_export_editable_effects_nonoverwrite_and_cancel(self):
         plan = self.plan()
         folder = self.root / 'export'
-        path = export_kdenlive(plan, folder)
+        path = export_kdenlive(plan, folder, client=self.copy_client)
+        posting = (folder / 'Title_&_About.txt').read_text(encoding='utf-8')
+        self.assertIn('5. Fifth title', posting)
+        self.assertEqual(len(posting.split('About\n\n')[1].split()), 112)
         tree = ET.parse(path)
         self.assertEqual(len(tree.findall("playlist[@id='video_track_a']/entry")), 2)
         self.assertEqual(len(tree.findall("playlist[@id='audio_track_a']/entry")), 1)
@@ -139,12 +147,26 @@ class VideoTests(unittest.TestCase):
                 self.assertTrue((folder / prop.text).is_file())
                 self.assertFalse(Path(prop.text).is_absolute())
         with self.assertRaises(FileExistsError):
-            export_kdenlive(plan, folder)
+            export_kdenlive(plan, folder, client=self.copy_client)
         cancelled = Event()
         cancelled.set()
         with self.assertRaises(KdenliveExportCanceled):
-            export_kdenlive(plan, self.root / 'cancelled', cancel=cancelled)
+            export_kdenlive(plan, self.root / 'cancelled', cancel=cancelled, client=self.copy_client)
         self.assertFalse((self.root / 'cancelled').exists())
+        self.copy_client.generate.assert_called_once()
+
+    def test_failed_or_cancelled_posting_copy_removes_export(self):
+        from auk_local.storyboard.provider import GenerationError
+        folder = self.root / 'failed'
+        self.copy_client.generate.return_value['about'] = ''
+        with self.assertRaises(GenerationError):
+            export_kdenlive(self.plan(), folder, client=self.copy_client)
+        self.assertFalse(folder.exists())
+        cancelled = Event()
+        self.copy_client.generate.side_effect = lambda *args: cancelled.set()
+        with self.assertRaises(KdenliveExportCanceled):
+            export_kdenlive(self.plan(), folder, client=self.copy_client, cancel=cancelled)
+        self.assertFalse(folder.exists())
 
     def test_gui_edits_preview_and_reopens_saved_timeline(self):
         from PySide6.QtWidgets import QApplication
@@ -180,10 +202,37 @@ class VideoTests(unittest.TestCase):
         restored.player.stop()
         restored.close()
 
+    def test_gui_export_uses_prompt_model_and_retained_narration(self):
+        from PySide6.QtWidgets import QApplication
+        from auk_local.video_gui import VideoTab
+        from auk_local.stills import image_prompt
+        app = QApplication.instance() or QApplication([])
+        stills = self.pipeline.data['stills']
+        stills['settings'] = dict(model='new-model', image_model='image-model')
+        shot = dict(prompt='Original illustration prompt')
+        stills['images'][0]['prompt'] = image_prompt(shot)
+        stills['boards'] = dict(original=dict(provider='compatible', model='original-prompt-model',
+                                            endpoint='https://example.com/v1', shots=[shot]))
+        tab = VideoTab(self.pipeline)
+        tab.build_timeline()
+        with patch('auk_local.video_gui.QFileDialog.getExistingDirectory', return_value=str(self.root)), \
+                patch('auk_local.video_gui.read_api_key', return_value='test-key'), \
+                patch('auk_local.video_gui.VideoExportWorker') as worker:
+            tab.export_project()
+            kwargs = worker.call_args.kwargs
+            self.assertEqual(kwargs['connection'].model, 'original-prompt-model')
+            self.assertEqual(kwargs['connection'].provider, 'compatible')
+            self.assertEqual(kwargs['connection'].endpoint, 'https://example.com/v1')
+            self.assertEqual(kwargs['narration'], 'Hello. Last sentence.')
+            worker.return_value.start.assert_called_once()
+        tab.timer.stop()
+        tab.player.stop()
+        tab.close()
+
     @unittest.skipUnless(shutil.which('melt-7') and shutil.which('ffmpeg'), 'MLT/FFmpeg required')
     def test_mlt_renders_relocated_export_with_motion_and_narration(self):
         plan = self.plan()
-        path = export_kdenlive(plan, self.root / 'export')
+        path = export_kdenlive(plan, self.root / 'export', client=self.copy_client)
         relocated = self.root / 'moved package'
         path.parent.rename(relocated)
         self.image.unlink()
