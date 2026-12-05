@@ -9,7 +9,7 @@ from time import monotonic, sleep
 from threading import Event
 import unittest
 from unittest.mock import patch
-from PySide6.QtCore import QItemSelectionModel
+from PySide6.QtCore import QItemSelectionModel, QSettings
 from PySide6.QtGui import QImage, QColor
 from PySide6.QtWidgets import QApplication, QDialog
 from auk_local.pipeline import Pipeline
@@ -34,6 +34,15 @@ def fake_generate(text, output, connection, options, progress, cancel, **kwargs)
 
 class StillsGUI(unittest.TestCase):
     def setUp(self):
+        settings = QSettings('AuK Local', 'Audio Editor')
+        previous_project = settings.value('last_project')
+        def restore_project():
+            if previous_project is None:
+                settings.remove('last_project')
+            else:
+                settings.setValue('last_project', previous_project)
+            settings.sync()
+        self.addCleanup(restore_project)
         environment = patch.dict(os.environ, {'OPENAI_API_KEY': 'secret-test-key'})
         environment.start()
         self.addCleanup(environment.stop)
@@ -119,6 +128,49 @@ class StillsGUI(unittest.TestCase):
             tab.accept_prompts(dict(shots=[dict(sentence_id=1, prompt='Combined illustration.')]))
             self.assertEqual(tab.shots[1]['sentence_ids'], [1, 2])
             self.assertTrue(tab.all.isEnabled())
+
+    def test_selected_creates_missing_combined_prompt_and_preserves_existing_prompts(self):
+        with tempfile.TemporaryDirectory() as directory:
+            pipeline = Pipeline(Path(directory) / 'pipeline.json')
+            pipeline.data['transcript'] = dict(source_id='audio', words=[dict(text='One. Two. Three.')])
+            tab = StillsTab(pipeline)
+            self.addCleanup(tab.close)
+            tab.list.item(1).setSelected(True)
+            tab.combine.click()
+            tab.accept_prompts(dict(shots=[dict(sentence_id=3, prompt='Existing illustration.')]))
+            self.assertTrue(tab.selected.isEnabled())
+            calls = []
+            def prompts(text, output, connection, options, progress, cancel, **kwargs):
+                self.assertEqual(text, 'One. Two. Three.')
+                self.assertEqual([(s.id, s.text) for s in kwargs['sentences']], [(1, 'One. Two.')])
+                return dict(shots=[dict(sentence_id=1, prompt='Combined illustration.')])
+            def image(shot, source, directory, **connection):
+                calls.append(shot)
+                return dict(source=source, sentence_id=shot['sentence_id'], sentence_ids=shot['sentence_ids'],
+                            prompt=image_prompt(shot), path=str(Path(directory) / 'test.png'), created='2026-12-04')
+            with patch('auk_local.stills_gui.generate', prompts), patch('auk_local.stills_gui.generate_image', image):
+                tab.selected.click()
+                wait(tab)
+            self.assertIsNone(tab.error)
+            self.assertEqual([s['sentence_id'] for s in calls], [1])
+            self.assertEqual(calls[0]['sentence_ids'], [1, 2])
+            reopened = StillsTab(Pipeline(pipeline.path))
+            self.addCleanup(reopened.close)
+            self.assertEqual(set(reopened.shots), {1, 3})
+            self.assertEqual(reopened.shots[3]['prompt'], 'Existing illustration.')
+            self.assertEqual(len(reopened.state['images']), 1)
+
+    def test_selected_without_credentials_explains_settings(self):
+        with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {'OPENAI_API_KEY': ''}):
+            pipeline = Pipeline(Path(directory) / 'pipeline.json')
+            pipeline.data['transcript'] = dict(source_id='audio', words=[dict(text='One.')])
+            tab = StillsTab(pipeline)
+            self.addCleanup(tab.close)
+            self.assertTrue(tab.selected.isEnabled())
+            with patch.object(tab, 'start_task') as task:
+                tab.selected.click()
+            task.assert_not_called()
+            self.assertIn('Settings → Stills', tab.status.text())
 
     def test_settings_menu_file_picker_save_cancel_and_generation(self):
         with tempfile.TemporaryDirectory() as directory:

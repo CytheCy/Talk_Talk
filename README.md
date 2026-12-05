@@ -89,8 +89,10 @@ with the project and can be combined again with adjacent rows. Existing prompts
 are joined into one illustration prompt; click **Generate Selected** to create
 the combined image. You can also combine rows before generating prompts.
 **Generate Selected** and **Generate All** generate
-pending images. **Regenerate** creates another version of the selected images and
-keeps earlier versions. Double-click a gallery image to open it.
+pending images. **Generate Selected** creates missing prompts for the selected
+rows automatically before generating their images. **Regenerate** creates another
+version of the selected images and keeps earlier versions. Double-click a gallery
+image to open it.
 
 Prompt generation uses OpenAI structured output. Images use OpenAI's Images API
 (default `gpt-image-2`; projects using the previous `gpt-image-1.5` default on

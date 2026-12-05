@@ -7,7 +7,7 @@ from PySide6.QtCore import Qt, QThread, Signal, QSize, QUrl, QItemSelectionModel
 from PySide6.QtGui import QIcon, QPixmap, QDesktopServices
 from PySide6.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QFormLayout, QDialog, QDialogButtonBox, QFileDialog, QMessageBox,
     QLabel, QLineEdit, QComboBox, QPlainTextEdit, QPushButton, QListWidget,
-    QListWidgetItem, QAbstractItemView, QProgressBar)
+    QListWidgetItem, QAbstractItemView, QProgressBar, QSplitter, QScrollArea, QFrame)
 
 from auk_local.notifications import ring_bell
 from .stills import (transcript_text, source_key, prompt_key, image_prompt,
@@ -31,20 +31,26 @@ class StillsWorker(QThread):
     def run(self):
         task = self.task
         try:
-            if task['command'] == 'prompts':
+            if task['command'] == 'prompts' or task.get('sentences'):
                 output = task['output']
                 def progress(message, done, total):
                     checkpoint = output.with_suffix('.checkpoint.json')
                     if checkpoint.exists():
                         self.prompts.emit(json.loads(checkpoint.read_text()))
                     self.progress.emit(message, done, total)
-                state = generate(task['text'], output, task['connection'],
+                state = generate(task['text'], output, task.get('prompt_connection', task['connection']),
                                  Options(style=task['style']), progress, self.cancelled,
                                  sentences=task['sentences'])
                 self.prompts.emit(state)
-            else:
-                total = len(task['shots'])
-                for index, shot in enumerate(task['shots']):
+            if task['command'] == 'images':
+                shots = {s['sentence_id']: s for s in task['shots']}
+                if task.get('sentences'):
+                    groups = task['groups']
+                    shots.update({s['sentence_id']: dict(s, sentence_ids=groups.get(s['sentence_id'], [s['sentence_id']]))
+                                  for s in state['shots']})
+                shots = [shots[i] for i in sorted(shots)]
+                total = len(shots)
+                for index, shot in enumerate(shots):
                     if self.cancelled.is_set():
                         break
                     self.progress.emit(f"Generating still {shot['sentence_id']}…", index, total)
@@ -173,7 +179,7 @@ class StillsTab(QWidget):
         self.selected.clicked.connect(lambda: self.start_images('selected'))
         self.all.clicked.connect(lambda: self.start_images('all'))
         self.regenerate.clicked.connect(lambda: self.start_images('regenerate'))
-        self.selected.setToolTip('Generate selected stills that do not yet have an image for this prompt.')
+        self.selected.setToolTip('Generate selected pending stills, creating any missing prompts first.')
         self.all.setToolTip('Generate every pending still; keep completed images.')
         self.regenerate.setToolTip('Generate a new version of each selected still; keep earlier versions.')
         for widget in (self.combine, self.selected, self.all, self.regenerate):
@@ -184,20 +190,38 @@ class StillsTab(QWidget):
         self.list.setMinimumHeight(155)
         self.list.currentRowChanged.connect(self.show_prompt)
         self.list.itemSelectionChanged.connect(self.update_buttons)
-        layout.addWidget(self.list)
-        layout.addWidget(QLabel('Selected prompt'))
+        self.stills_splitter = QSplitter(Qt.Orientation.Vertical)
+        self.stills_splitter.setChildrenCollapsible(False)
+        self.stills_splitter.setHandleWidth(8)
+        self.stills_splitter.addWidget(self.list)
+        details = QWidget()
+        details_layout = QVBoxLayout(details)
+        details_layout.setContentsMargins(0, 0, 0, 0)
+        details_layout.addWidget(QLabel('Selected prompt'))
         self.prompt = QPlainTextEdit()
         self.prompt.setReadOnly(True)
         self.prompt.setMinimumHeight(140)
-        layout.addWidget(self.prompt)
-        layout.addWidget(QLabel('Generated stills · double-click to open · earlier versions are retained'))
+        details_layout.addWidget(self.prompt)
+        details_layout.addWidget(QLabel('Generated stills · double-click to open · earlier versions are retained'))
         self.gallery = QListWidget()
         self.gallery.setViewMode(QListWidget.ViewMode.IconMode)
         self.gallery.setIconSize(QSize(224, 150))
         self.gallery.setResizeMode(QListWidget.ResizeMode.Adjust)
         self.gallery.setMinimumHeight(205)
         self.gallery.itemDoubleClicked.connect(self.open_image)
-        layout.addWidget(self.gallery)
+        details_layout.addWidget(self.gallery)
+        # Keep the prompt and gallery usable without limiting the list's height.
+        details_scroll = QScrollArea()
+        details_scroll.setWidgetResizable(True)
+        details_scroll.setFrameShape(QFrame.Shape.NoFrame)
+        details_scroll.setMinimumHeight(80)
+        details_scroll.setWidget(details)
+        self.stills_splitter.addWidget(details_scroll)
+        self.stills_splitter.setStretchFactor(0, 1)
+        self.stills_splitter.setStretchFactor(1, 2)
+        self.stills_splitter.setSizes([200, 400])
+        self.stills_splitter.handle(1).setToolTip('Drag up or down to resize the Stills list.')
+        layout.addWidget(self.stills_splitter, 1)
         self.status = QLabel()
         self.status.setWordWrap(True)
         layout.addWidget(self.status)
@@ -301,7 +325,7 @@ class StillsTab(QWidget):
         ids = [self.sentences[row].id for row in rows]
         consecutive = len(rows) >= 2 and rows == list(range(rows[0], rows[-1] + 1))
         self.combine.setEnabled(idle and consecutive)
-        self.selected.setEnabled(idle and any(i in self.shots for i in ids))
+        self.selected.setEnabled(idle and bool(ids))
         self.regenerate.setEnabled(idle and any(i in self.shots for i in ids))
         self.all.setEnabled(idle and bool(self.shots) and len(self.shots) == len(self.sentences))
         self.cancel.setEnabled(not idle)
@@ -362,16 +386,32 @@ class StillsTab(QWidget):
         shots = [self.shots[i] for i in ids if i in self.shots]
         if mode != 'regenerate':
             shots = [s for s in shots if not image_exists(self.state['images'], self.current_source, s)]
-        if not shots:
+        missing = [s for s in self.sentences if s.id in ids and s.id not in self.shots]
+        if not shots and not missing:
             self.status.setText('No pending stills in this selection. Use Regenerate for a new version.'); return
         try:
             connection = dict(api_key=read_api_key(self.config['api_key_file']), model=self.config['image_model'],
                               endpoint=self.config['image_endpoint'], size=self.config['size'], quality=self.config['quality'])
+            if not connection['api_key']:
+                raise ValueError('Choose an API key file in Settings → Stills, or set OPENAI_API_KEY before launching.')
             Connection(api_key=connection['api_key'], model=connection['model'], endpoint=connection['endpoint']).validate()
+            prompt_task = {}
+            if missing:
+                prompt_connection = Connection(provider=self.config['provider'], model=self.config['model'],
+                    endpoint=self.config['endpoint'], api_key=connection['api_key'])
+                prompt_connection.validate()
+                if not self.config['style'].strip():
+                    raise ValueError('Enter an art direction in Settings → Stills.')
+                selection_key = prompt_key(self.board_key, [s.id for s in missing])
+                prompt_task = dict(text=transcript_text(self.pipeline.data.get('transcript')),
+                    output=self.pipeline.path.parent / 'stills' / 'prompts' / f'{selection_key}.md',
+                    prompt_connection=prompt_connection, style=self.config['style'], sentences=missing,
+                    groups={g[0]: g for g in self.groups})
         except Exception as exc:
             self.status.setText(str(exc)); return
         self.start_task(dict(command='images', shots=shots, source=self.current_source,
-                            directory=self.pipeline.path.parent / 'stills' / 'images', connection=connection))
+                            directory=self.pipeline.path.parent / 'stills' / 'images', connection=connection,
+                            **prompt_task))
 
     def start_task(self, task):
         self.job = task['command']
@@ -396,6 +436,11 @@ class StillsTab(QWidget):
         groups = {g[0]: g for g in self.groups}
         board = dict(board, shots=[dict(s, sentence_ids=groups.get(s['sentence_id'], [s['sentence_id']]))
                                   for s in board['shots']])
+        if self.job == 'images':
+            shots = dict(self.shots)
+            shots.update({s['sentence_id']: s for s in board['shots']})
+            board = dict(self.state['boards'].get(self.board_key, {}),
+                         shots=[shots[i] for i in sorted(shots)])
         self.state['boards'][self.board_key] = board
         self.shots = {s['sentence_id']: s for s in board['shots']}
         self.pipeline.save()

@@ -316,6 +316,7 @@ class UnwantedTab(QWidget):
             button(actions,'Reject',lambda:self.review_decision(False))
         outer.addLayout(actions)
         transfer = QHBoxLayout()
+        self.transfer_layout = transfer
         button(transfer,'Export JSON…',self.export_json)
         button(transfer,'Import JSON…',self.import_json)
         self.count = QLabel()

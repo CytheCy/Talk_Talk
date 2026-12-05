@@ -8,7 +8,7 @@ from time import monotonic
 
 from PySide6.QtCore import Qt, QUrl
 from PySide6.QtGui import QColor, QTextCharFormat, QTextCursor
-from PySide6.QtWidgets import (QHBoxLayout, QFormLayout, QDialog, QDialogButtonBox,
+from PySide6.QtWidgets import (QHBoxLayout, QVBoxLayout, QGridLayout, QFormLayout, QDialog, QDialogButtonBox,
     QComboBox, QCheckBox, QLabel, QLineEdit, QPushButton, QTextBrowser,
     QTableWidget, QTableWidgetItem, QFileDialog, QInputDialog)
 from auk_local.notifications import ring_bell
@@ -40,46 +40,17 @@ class FillerTab(UnwantedTab):
         controls=QHBoxLayout()
         self.transcribe_button=button(controls,'Transcribe Audio',self.transcribe)
         button(controls,'Clear Transcript',self.clear_transcript)
-        button(controls,'Model Settings',self.model_settings)
-        button(controls,'Edit Filler Dictionary',self.dictionary_editor)
-        self.model_label=QLabel()
-        controls.addWidget(self.model_label)
         layout.insertLayout(4,controls)
-        options=QHBoxLayout()
-        self.kind_checks={}
-        stored=pipeline.data.get(self.settings_key,{})
-        for category in CATEGORIES:
-            check=QCheckBox(category)
-            check.setChecked(category in stored.get('categories',CATEGORIES))
-            check.toggled.connect(self.save_settings)
-            self.kind_checks[category]=check
-            options.addWidget(check)
-        layout.insertLayout(5,options)
-        limits=QHBoxLayout()
-        self.min_conf=spin(stored.get('minimum_confidence',0))
-        self.min_conf.setToolTip('Model scores are not calibrated probabilities. Missing confidence always requires review.')
-        self.filler_padding=spin(stored.get('padding',0),0,.2)
-        self.auto_vocal=QCheckBox('Auto-select unambiguous vocal fillers')
-        self.auto_vocal.setChecked(stored.get('auto_select',False))
-        self.protect_adjacent=QCheckBox('Protect adjacent words')
-        self.protect_adjacent.setChecked(stored.get('protect_adjacent',True))
-        for label,w in [('Minimum confidence',self.min_conf),('Padding (s)',self.filler_padding)]:
-            limits.addWidget(QLabel(label));limits.addWidget(w)
-            w.valueChanged.connect(self.save_settings)
-        for w in (self.auto_vocal,self.protect_adjacent):
-            limits.addWidget(w);w.toggled.connect(self.save_settings)
-        limits.addWidget(QLabel('Ambiguous detections always require review'))
-        layout.insertLayout(6,limits)
         search=QHBoxLayout()
         self.transcript_search=QLineEdit(placeholderText='Search the verbatim transcript…')
         search.addWidget(self.transcript_search)
         button(search,'Find Next',self.find_word)
-        layout.insertLayout(7,search)
+        layout.insertLayout(5,search)
         self.transcript_view=QTextBrowser()
         self.transcript_view.setOpenLinks(False)
         self.transcript_view.setMinimumHeight(140)
         self.transcript_view.anchorClicked.connect(self.word_clicked)
-        layout.insertWidget(8,self.transcript_view)
+        layout.insertWidget(6,self.transcript_view)
         previews=QHBoxLayout()
         for action in ('Keep','Remove','Silence','Reduce Volume'):
             button(previews,'Preview '+('Original' if action=='Keep' else action),lambda checked=False,a=action:self.preview(a))
@@ -90,9 +61,52 @@ class FillerTab(UnwantedTab):
         for w in self.findChildren(QPushButton):
             if w.text()=='Reopen Processed Audio…':
                 w.hide()
+        self.create_settings()
         self.update_model_label()
         self.create_model_settings()
         self.refresh()
+
+    def create_settings(self):
+        self.settings_dialog=QDialog(self)
+        self.settings_dialog.setWindowTitle('Filter Words')
+        layout=QVBoxLayout(self.settings_dialog)
+        controls=QHBoxLayout()
+        button(controls,'Model Settings',self.model_settings)
+        button(controls,'Edit Filler Dictionary',self.dictionary_editor)
+        self.model_label=QLabel()
+        controls.addWidget(self.model_label)
+        layout.addLayout(controls)
+        stored=self.pipeline.data.get(self.settings_key,{})
+        options=QGridLayout()
+        self.kind_checks={}
+        for i,category in enumerate(CATEGORIES):
+            check=QCheckBox(category)
+            check.setChecked(category in stored.get('categories',CATEGORIES))
+            check.toggled.connect(self.save_settings)
+            self.kind_checks[category]=check
+            options.addWidget(check,i//3,i%3)
+        layout.addLayout(options)
+        limits=QFormLayout()
+        self.min_conf=spin(stored.get('minimum_confidence',0))
+        self.min_conf.setToolTip('Model scores are not calibrated probabilities. Missing confidence always requires review.')
+        self.filler_padding=spin(stored.get('padding',0),0,.2)
+        for label,w in [('Minimum confidence',self.min_conf),('Padding (s)',self.filler_padding)]:
+            limits.addRow(label,w)
+            w.valueChanged.connect(self.save_settings)
+        layout.addLayout(limits)
+        self.auto_vocal=QCheckBox('Auto-select unambiguous vocal fillers')
+        self.auto_vocal.setChecked(stored.get('auto_select',False))
+        self.protect_adjacent=QCheckBox('Protect adjacent words')
+        self.protect_adjacent.setChecked(stored.get('protect_adjacent',True))
+        for w in (self.auto_vocal,self.protect_adjacent):
+            layout.addWidget(w)
+            w.toggled.connect(self.save_settings)
+        layout.addWidget(QLabel('Ambiguous detections always require review'))
+        self.layout().removeItem(self.transfer_layout)
+        layout.addLayout(self.transfer_layout)
+        buttons=QDialogButtonBox(QDialogButtonBox.StandardButton.Close)
+        buttons.rejected.connect(self.settings_dialog.reject)
+        layout.addWidget(buttons)
 
     def settings_data(self):
         if not hasattr(self,'kind_checks'):
@@ -114,7 +128,7 @@ class FillerTab(UnwantedTab):
         self.model_label.setText(f"{s['model']} · {s['backend']} · CPU · {s['language']}")
 
     def create_model_settings(self):
-        dialog=QDialog(self);dialog.setWindowTitle('Filter Words')
+        dialog=QDialog(self.settings_dialog);dialog.setWindowTitle('Model Settings')
         self.model_settings_dialog=dialog
         form=QFormLayout(dialog)
         model=QComboBox();model.addItems(['small','medium','turbo'])
@@ -156,8 +170,7 @@ class FillerTab(UnwantedTab):
         return self.pipeline.data.get('filler_dictionary',default_dictionary())
 
     def dictionary_editor(self):
-        dialog=QDialog(self);dialog.setWindowTitle('Filler dictionary');dialog.resize(850,550)
-        from PySide6.QtWidgets import QVBoxLayout
+        dialog=QDialog(self.settings_dialog);dialog.setWindowTitle('Filler dictionary');dialog.resize(850,550)
         layout=QVBoxLayout(dialog);table=QTableWidget(0,5)
         table.setHorizontalHeaderLabels(['Word or phrase','Category','Enabled','Requires review','Proposed action'])
         layout.addWidget(table)
