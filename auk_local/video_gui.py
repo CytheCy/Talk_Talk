@@ -423,7 +423,8 @@ class VideoTab(QWidget):
             self.status.setText(str(exc))
             return
         folder = QFileDialog.getExistingDirectory(self, 'Choose folder for Kdenlive package',
-                                                   self.state.get('export_folder', str(self.pipeline.path.parent)))
+            self.state.get('export_folder', str(self.pipeline.path.parent)),
+            options=QFileDialog.Option.ShowDirsOnly | QFileDialog.Option.DontUseNativeDialog)
         if not folder:
             return
         self.state['export_folder'] = folder

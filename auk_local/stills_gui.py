@@ -171,18 +171,21 @@ class StillsTab(QWidget):
         row.addWidget(QLabel('Stills'))
         row.addStretch()
         self.selected = QPushButton('Generate Selected')
+        self.missing = QPushButton('Generate Missing')
         self.all = QPushButton('Generate All')
         self.regenerate = QPushButton('Regenerate')
         self.combine = QPushButton('Combine')
         self.combine.clicked.connect(self.combine_selected)
         self.combine.setToolTip('Combine two or more consecutive selected stills into one still.')
         self.selected.clicked.connect(lambda: self.start_images('selected'))
+        self.missing.clicked.connect(lambda: self.start_images('missing'))
         self.all.clicked.connect(lambda: self.start_images('all'))
         self.regenerate.clicked.connect(lambda: self.start_images('regenerate'))
         self.selected.setToolTip('Generate selected pending stills, creating any missing prompts first.')
+        self.missing.setToolTip('Generate all missing stills, creating any missing prompts first; keep completed images.')
         self.all.setToolTip('Generate every pending still; keep completed images.')
         self.regenerate.setToolTip('Generate a new version of each selected still; keep earlier versions.')
-        for widget in (self.combine, self.selected, self.all, self.regenerate):
+        for widget in (self.combine, self.selected, self.missing, self.all, self.regenerate):
             row.addWidget(widget)
         layout.addLayout(row)
         self.list = QListWidget()
@@ -326,6 +329,9 @@ class StillsTab(QWidget):
         consecutive = len(rows) >= 2 and rows == list(range(rows[0], rows[-1] + 1))
         self.combine.setEnabled(idle and consecutive)
         self.selected.setEnabled(idle and bool(ids))
+        self.missing.setEnabled(idle and any(
+            s.id not in self.shots or not image_exists(self.state['images'], self.current_source, self.shots[s.id])
+            for s in self.sentences))
         self.regenerate.setEnabled(idle and any(i in self.shots for i in ids))
         self.all.setEnabled(idle and bool(self.shots) and len(self.shots) == len(self.sentences))
         self.cancel.setEnabled(not idle)
@@ -379,7 +385,9 @@ class StillsTab(QWidget):
         if self.job:
             return
         self.save_settings()
-        if mode == 'all':
+        if mode == 'missing':
+            ids = [s.id for s in self.sentences]
+        elif mode == 'all':
             ids = sorted(self.shots)
         else:
             ids = sorted(self.sentences[self.list.row(item)].id for item in self.list.selectedItems())
@@ -388,7 +396,8 @@ class StillsTab(QWidget):
             shots = [s for s in shots if not image_exists(self.state['images'], self.current_source, s)]
         missing = [s for s in self.sentences if s.id in ids and s.id not in self.shots]
         if not shots and not missing:
-            self.status.setText('No pending stills in this selection. Use Regenerate for a new version.'); return
+            scope = 'the transcript' if mode in ('all', 'missing') else 'this selection'
+            self.status.setText(f'No pending stills in {scope}. Use Regenerate for a new version.'); return
         try:
             connection = dict(api_key=read_api_key(self.config['api_key_file']), model=self.config['image_model'],
                               endpoint=self.config['image_endpoint'], size=self.config['size'], quality=self.config['quality'])

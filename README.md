@@ -88,6 +88,8 @@ to select multiple stills. Select two or more consecutive rows and click
 with the project and can be combined again with adjacent rows. Existing prompts
 are joined into one illustration prompt; click **Generate Selected** to create
 the combined image. You can also combine rows before generating prompts.
+**Generate Missing** fills in missing images across the transcript, creating any
+missing prompts first. It skips completed images and replaces missing files.
 **Generate Selected** and **Generate All** generate
 pending images. **Generate Selected** creates missing prompts for the selected
 rows automatically before generating their images. **Regenerate** creates another

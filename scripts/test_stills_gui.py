@@ -172,6 +172,64 @@ class StillsGUI(unittest.TestCase):
             task.assert_not_called()
             self.assertIn('Settings → Stills', tab.status.text())
 
+    def test_missing_generates_across_transcript_and_preserves_completed_images(self):
+        with tempfile.TemporaryDirectory() as directory:
+            pipeline = Pipeline(Path(directory) / 'pipeline.json')
+            tab = StillsTab(pipeline)
+            self.addCleanup(tab.close)
+            self.assertFalse(tab.missing.isEnabled())
+            pipeline.data['transcript'] = dict(source_id='audio', words=[dict(text='One. Two. Three. Four.')])
+            tab.refresh()
+            self.assertTrue(tab.missing.isEnabled())
+            tab.list.setCurrentRow(2, QItemSelectionModel.SelectionFlag.ClearAndSelect)
+            tab.list.item(3).setSelected(True)
+            tab.combine.click()
+            tab.accept_prompts(dict(shots=[dict(sentence_id=i, prompt=f'Existing illustration {i}.') for i in (1, 2)]))
+
+            def saved_image(shot, source, directory, **connection):
+                path = Path(directory) / f"{shot['sentence_id']}.png"
+                path.parent.mkdir(parents=True, exist_ok=True)
+                picture = QImage(8, 8, QImage.Format.Format_RGB32)
+                picture.fill(QColor('teal'))
+                picture.save(str(path))
+                return dict(source=source, sentence_id=shot['sentence_id'],
+                            sentence_ids=shot['sentence_ids'], prompt=image_prompt(shot),
+                            path=str(path), created='2026-12-05')
+
+            images_dir = Path(directory) / 'stills' / 'images'
+            completed = saved_image(tab.shots[1], tab.current_source, images_dir)
+            tab.accept_image(completed)
+            deleted = saved_image(tab.shots[2], tab.current_source, images_dir)
+            tab.accept_image(deleted)
+            Path(deleted['path']).unlink()
+            original = Path(completed['path']).read_bytes()
+            tab.list.clearSelection()
+
+            def prompts(text, output, connection, options, progress, cancel, **kwargs):
+                self.assertEqual([(s.id, s.text) for s in kwargs['sentences']], [(3, 'Three. Four.')])
+                return dict(shots=[dict(sentence_id=3, prompt='Combined illustration.')])
+
+            with patch('auk_local.stills_gui.generate', side_effect=prompts) as generate, \
+                    patch('auk_local.stills_gui.generate_image', side_effect=saved_image) as images:
+                tab.missing.click()
+                self.assertFalse(tab.missing.isEnabled())
+                wait(tab)
+            self.assertIsNone(tab.error)
+            generate.assert_called_once()
+            self.assertEqual([call.args[0]['sentence_id'] for call in images.call_args_list], [2, 3])
+            self.assertEqual(images.call_args_list[1].args[0]['sentence_ids'], [3, 4])
+            self.assertEqual(Path(completed['path']).read_bytes(), original)
+            self.assertEqual(tab.shots[1]['prompt'], 'Existing illustration 1.')
+            self.assertFalse(tab.missing.isEnabled())
+            reopened = StillsTab(Pipeline(pipeline.path))
+            self.addCleanup(reopened.close)
+            self.assertEqual(len(reopened.state['images']), 4)
+            self.assertFalse(reopened.missing.isEnabled())
+            with patch.object(reopened, 'start_task') as task:
+                reopened.start_images('missing')
+            task.assert_not_called()
+            self.assertIn('No pending stills in the transcript', reopened.status.text())
+
     def test_settings_menu_file_picker_save_cancel_and_generation(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory)
