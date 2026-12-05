@@ -9,6 +9,7 @@ from auk_local.storyboard.direction import NO_TEXT, PEOPLE_STYLE, SHOT_SCHEMA
 from auk_local.storyboard.provider import Client, Connection, GenerationError
 from auk_local.storyboard.storyboard import Cancelled, Options, generate, validate_shots
 from auk_local.storyboard.text import parse_document, split_sentences
+from auk_local.stills import still_sentences, source_key
 
 
 BIBLE = {"title": "A visual story", "premise": "A hypothetical device reveals interiors.",
@@ -125,6 +126,23 @@ class PipelineTests(unittest.TestCase):
         client = FakeClient()
         generate(self.source, self.output, self.connection, client=client)
         self.assertEqual(client.calls, [])
+
+    def test_grouped_prompts_keep_original_ids_and_resume(self):
+        transcript = dict(source_id='audio', words=[dict(text='One. Two. Three.')])
+        source = transcript['words'][0]['text']
+        groups = dict(groups={source_key(transcript): [[1, 2]]})
+        sentences = still_sentences(transcript, groups)
+        client = FakeClient()
+        state = generate(source, self.output, self.connection, client=client, sentences=sentences)
+        self.assertEqual([s['sentence_id'] for s in state['shots']], [1, 3])
+        self.assertEqual(client.calls[1][1]['requested_sentences'][0]['text'], 'One. Two.')
+        self.assertIn('## Shot 003', self.output.read_text())
+        self.assertIn('> One. Two.', self.output.read_text())
+        client = FakeClient()
+        generate(source, self.output, self.connection, client=client, sentences=sentences)
+        self.assertEqual(client.calls, [])
+        generate(source, self.output, self.connection, client=client)
+        self.assertEqual(client.calls[0][0], 'production_bible')
 
 
 class HTTPTests(unittest.TestCase):

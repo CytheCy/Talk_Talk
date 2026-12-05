@@ -83,12 +83,19 @@ the prompt and image model names, and browse to your API key file.
 **Generate Prompts** uses Dream_TTV's sentence splitter, full-document
 planning, visual continuity, and validated batches to create one standalone prompt
 per transcript sentence. Click a sentence to inspect its prompt; Ctrl/Shift-click
-to select multiple stills. **Generate Selected** and **Generate All** generate
+to select multiple stills. Select two or more consecutive rows and click
+**Combine** to make one still covering their text in order. Combined stills save
+with the project and can be combined again with adjacent rows. Existing prompts
+are joined into one illustration prompt; click **Generate Selected** to create
+the combined image. You can also combine rows before generating prompts.
+**Generate Selected** and **Generate All** generate
 pending images. **Regenerate** creates another version of the selected images and
 keeps earlier versions. Double-click a gallery image to open it.
 
 Prompt generation uses OpenAI structured output. Images use OpenAI's Images API
-(default `gpt-image-1.5`). The API key file must contain only the key; its full
+(default `gpt-image-2`; projects using the previous `gpt-image-1.5` default on
+OpenAI are upgraded automatically). Image errors show the service's explanation
+along with guidance for the relevant settings. The API key file must contain only the key; its full
 folder and file path is saved with the project. The key is read from that file
 when generation starts and stays in memory. Leave the file field blank to use
 `OPENAI_API_KEY`. Prompt

@@ -84,7 +84,7 @@ def markdown(state: dict, sentences: list[Sentence], complete: bool) -> str:
     lines.extend("- " + value for value in bible["context_notes"])
     lines += ["", "### Constraint for every image", "", PEOPLE_STYLE, "", NO_TEXT, "", "---", ""]
     for shot in state["shots"]:
-        sentence = sentences[shot["sentence_id"] - 1]
+        sentence = next(s for s in sentences if s.id == shot['sentence_id'])
         lines += [f"## Shot {sentence.id:03d} · {sentence.section}", "", "**Source sentence**", "",
                   "> " + sentence.text, "", "**Visual explanation**", "", shot["intent"], "",
                   "**Text-to-image prompt — copy this entire block**", "",
@@ -95,8 +95,9 @@ def markdown(state: dict, sentences: list[Sentence], complete: bool) -> str:
 
 def generate(source: str, output: Path, connection: Connection, options: Options = Options(),
              progress: Callable[[str, int, int], None] = lambda *_: None,
-             cancel: Event | None = None, resume: bool = True, client=None) -> dict:
-    sentences = parse_document(source)
+             cancel: Event | None = None, resume: bool = True, client=None,
+             sentences: list[Sentence] | None = None) -> dict:
+    sentences = parse_document(source) if sentences is None else sentences
     if not sentences:
         raise GenerationError("Enter prose containing at least one sentence.")
     if len(source) > 100_000:
@@ -112,6 +113,8 @@ def generate(source: str, output: Path, connection: Connection, options: Options
     partial = output.with_suffix(".partial.md")
     identity = {"version": FORMAT_VERSION, "source": source, "options": asdict(options),
                 "provider": connection.provider, "model": connection.model, "endpoint": connection.endpoint}
+    if sentences != parse_document(source):
+        identity['sentence_map'] = [s.to_dict() for s in sentences]
     fingerprint = hashlib.sha256(json.dumps(identity, sort_keys=True).encode()).hexdigest()
     cancel = cancel or Event()
 

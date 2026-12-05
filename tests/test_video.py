@@ -92,6 +92,22 @@ class VideoTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'audio changed'):
             validate_plan(plan)
 
+    def test_combined_still_covers_retained_sentences_and_invalidates_old_timeline(self):
+        old = self.plan()
+        stills = self.pipeline.data['stills']
+        key = source_key(self.transcript)
+        stills['groups'] = {key: [[1, 2, 3]]}
+        with self.assertRaisesRegex(ValueError, 'out of date'):
+            check_current(self.pipeline, old)
+        with self.assertRaisesRegex(ValueError, 'sentence 1'):
+            self.plan()
+        stills['images'].append(dict(source=key, sentence_id=1, sentence_ids=[1, 2, 3], path=str(self.image)))
+        plan = self.plan()
+        self.assertEqual(len(plan.segments), 1)
+        self.assertEqual(plan.segments[0].text, 'Hello. Removed. Last sentence.')
+        self.assertEqual((plan.segments[0].start_frame, plan.segments[0].end_frame), (0, 48))
+        check_current(self.pipeline, plan)
+
     def test_all_camera_paths_fill_frame_and_move(self):
         clip = self.plan().segments[0]
         for movement in MOVEMENTS:

@@ -5,8 +5,7 @@ import math
 from pathlib import Path
 
 from .pipeline import fingerprint
-from .stills import source_key, transcript_text
-from .storyboard.text import parse_document
+from .stills import source_key, transcript_text, still_sentences
 
 MOVEMENTS = ('Zoom in', 'Zoom out', 'Pan left', 'Pan right', 'Pan up', 'Pan down',
              'Pan up left', 'Pan down right', 'Static hold')
@@ -112,16 +111,19 @@ def build_plan(pipeline, settings=None):
         words.append((offset, offset + len(token), word['id']))
         offset += len(token) + 1
     key = source_key(transcript)
+    stills = pipeline.data.get('stills', {})
+    groups = {g[0]: g for g in stills.get('groups', {}).get(key, [])}
     images = {}
-    for image in pipeline.data.get('stills', {}).get('images', []):
-        if image['source'] == key and Path(image['path']).is_file():
+    for image in stills.get('images', []):
+        if (image['source'] == key and Path(image['path']).is_file() and
+                image.get('sentence_ids', [image['sentence_id']]) == groups.get(image['sentence_id'], [image['sentence_id']])):
             images[image['sentence_id']] = image
     settings = settings or RenderSettings()
     total = math.ceil(source['duration'] * settings.frame_rate)
     plan = RenderPlan(source['path'], source['output_hash'], source['duration'], key,
                       fingerprint(source['transcript_path']), settings)
     cursor = 0
-    for sentence in parse_document(text):
+    for sentence in still_sentences(transcript, stills):
         start = text.find(sentence.text, cursor)
         if start < 0:
             raise ValueError('Cannot match sentence text to word timing.')
@@ -169,7 +171,10 @@ def validate_plan(plan):
 
 def check_current(pipeline, plan):
     source = pipeline.export_input
+    sentences = {s.id: s.text for s in still_sentences(pipeline.data.get('transcript'),
+                                                     pipeline.data.get('stills', {}))}
     if (not source or source['output_hash'] != plan.audio_fingerprint or
             source['path'] != plan.audio_path or source_key(pipeline.data.get('transcript')) != plan.source_key or
-            fingerprint(source['transcript_path']) != plan.transcript_fingerprint):
+            fingerprint(source['transcript_path']) != plan.transcript_fingerprint or
+            any(sentences.get(s.sentence_id) != s.text for s in plan.segments)):
         raise ValueError('Timeline is out of date. Build it again using current leveled audio.')

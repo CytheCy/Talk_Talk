@@ -28,7 +28,7 @@ def wait(tab):
     assert not tab.job, 'Worker timed out'
 
 
-def fake_generate(text, output, connection, options, progress, cancel):
+def fake_generate(text, output, connection, options, progress, cancel, **kwargs):
     return dict(shots=[dict(sentence_id=i, prompt=f'Image of sentence {i}.') for i in (1, 2)])
 
 
@@ -37,6 +37,88 @@ class StillsGUI(unittest.TestCase):
         environment = patch.dict(os.environ, {'OPENAI_API_KEY': 'secret-test-key'})
         environment.start()
         self.addCleanup(environment.stop)
+
+    def test_previous_openai_image_default_upgrades_on_reopen(self):
+        for model, endpoint, expected in (
+                ('gpt-image-1.5', 'https://api.openai.com/v1', 'gpt-image-2'),
+                ('gpt-image-1.5', 'https://api.openai.com/v1/', 'gpt-image-2'),
+                ('custom-image-model', 'https://api.openai.com/v1', 'custom-image-model'),
+                ('gpt-image-1.5', 'http://localhost:8000/v1', 'gpt-image-1.5')):
+            with self.subTest(model=model, endpoint=endpoint), tempfile.TemporaryDirectory() as directory:
+                pipeline = Pipeline(Path(directory) / 'pipeline.json')
+                pipeline.data['stills'] = dict(boards={}, images=[], settings=dict(
+                    image_model=model, image_endpoint=endpoint))
+                tab = StillsTab(pipeline)
+                self.addCleanup(tab.close)
+                self.assertEqual(tab.config['image_model'], expected)
+                tab.save_settings()
+                self.assertEqual(Pipeline(pipeline.path).data['stills']['settings']['image_model'], expected)
+
+    def test_combine_requires_adjacent_rows_and_preserves_groups_on_reopen(self):
+        with tempfile.TemporaryDirectory() as directory:
+            pipeline = Pipeline(Path(directory) / 'pipeline.json')
+            pipeline.data['transcript'] = dict(source_id='audio', words=[dict(text='One. Two. Three. Four.')])
+            tab = StillsTab(pipeline)
+            self.addCleanup(tab.close)
+            tab.accept_prompts(dict(shots=[dict(sentence_id=i, prompt=f'Illustration {i}.') for i in range(1, 5)]))
+            original_key = tab.board_key
+            tab.list.item(2).setSelected(True)
+            self.assertFalse(tab.combine.isEnabled())
+            tab.combine_selected()
+            self.assertEqual(tab.list.count(), 4)
+            tab.list.item(1).setSelected(True)
+            self.assertTrue(tab.combine.isEnabled())
+            tab.job = 'images'
+            tab.update_buttons()
+            self.assertFalse(tab.combine.isEnabled())
+            tab.combine_selected()
+            self.assertEqual(tab.list.count(), 4)
+            tab.job = None
+            tab.update_buttons()
+            tab.combine.click()
+            self.assertEqual(tab.list.count(), 2)
+            self.assertEqual([s.id for s in tab.sentences], [1, 4])
+            self.assertEqual(tab.sentences[0].text, 'One. Two. Three.')
+            self.assertEqual(tab.shots[1]['sentence_ids'], [1, 2, 3])
+            self.assertIn('Illustration 2.', tab.prompt.toPlainText())
+            self.assertEqual(set(tab.shots), {1, 4})
+            self.assertNotEqual(tab.board_key, original_key)
+            tab.list.setCurrentRow(1, QItemSelectionModel.SelectionFlag.ClearAndSelect)
+            self.assertEqual(tab.prompt.toPlainText(), image_prompt(tab.shots[4]))
+            with patch.object(tab, 'start_task') as task:
+                tab.start_images('selected')
+            self.assertEqual([s['sentence_id'] for s in task.call_args.args[0]['shots']], [4])
+            with patch.object(tab, 'start_task') as task:
+                tab.start_prompts()
+            self.assertEqual([s.id for s in task.call_args.args[0]['sentences']], [1, 4])
+            reopened = StillsTab(Pipeline(pipeline.path))
+            self.addCleanup(reopened.close)
+            self.assertEqual(reopened.list.count(), 2)
+            self.assertEqual(reopened.shots, tab.shots)
+            reopened.list.selectAll()
+            reopened.combine.click()
+            self.assertEqual(reopened.list.count(), 1)
+            self.assertEqual(reopened.shots[1]['sentence_ids'], [1, 2, 3, 4])
+            pipeline.data['transcript']['source_id'] = 'other'
+            tab.refresh()
+            self.assertEqual(tab.list.count(), 4)
+            self.assertFalse(tab.shots)
+
+    def test_combine_before_prompts(self):
+        with tempfile.TemporaryDirectory() as directory:
+            pipeline = Pipeline(Path(directory) / 'pipeline.json')
+            pipeline.data['transcript'] = dict(source_id='audio', words=[dict(text='One. Two.')])
+            tab = StillsTab(pipeline)
+            self.addCleanup(tab.close)
+            tab.list.selectAll()
+            tab.combine.click()
+            self.assertEqual(tab.list.count(), 1)
+            self.assertEqual(tab.sentences[0].text, 'One. Two.')
+            self.assertTrue(tab.generate_prompts.isEnabled())
+            self.assertFalse(tab.all.isEnabled())
+            tab.accept_prompts(dict(shots=[dict(sentence_id=1, prompt='Combined illustration.')]))
+            self.assertEqual(tab.shots[1]['sentence_ids'], [1, 2])
+            self.assertTrue(tab.all.isEnabled())
 
     def test_settings_menu_file_picker_save_cancel_and_generation(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -75,7 +157,7 @@ class StillsGUI(unittest.TestCase):
             window.pipeline.data['transcript'] = dict(source_id='audio', words=[dict(text='One. Two.')])
             tab.refresh()
             connections = []
-            def prompts(text, output, connection, options, progress, cancel):
+            def prompts(text, output, connection, options, progress, cancel, **kwargs):
                 connections.append(connection)
                 return fake_generate(text, output, connection, options, progress, cancel)
             with patch('auk_local.stills_gui.generate', prompts):

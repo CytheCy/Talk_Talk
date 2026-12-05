@@ -308,8 +308,11 @@ class VideoTab(QWidget):
             movement.currentTextChanged.connect(lambda text, r=row: self.change_movement(r, text))
             self.table.setCellWidget(row, 3, movement)
             versions = QComboBox()
+            groups = self.pipeline.data.get('stills', {}).get('groups', {}).get(self.plan.source_key, [])
+            ids = next((g for g in groups if g[0] == clip.sentence_id), [clip.sentence_id])
             for index, image in enumerate(self.pipeline.data.get('stills', {}).get('images', [])):
-                if image['source'] == self.plan.source_key and image['sentence_id'] == clip.sentence_id and Path(image['path']).is_file():
+                if (image['source'] == self.plan.source_key and image['sentence_id'] == clip.sentence_id
+                        and image.get('sentence_ids', [image['sentence_id']]) == ids and Path(image['path']).is_file()):
                     versions.addItem(image.get('created', f'Version {index + 1}'), image['path'])
             if versions.findData(clip.source_path) < 0:
                 versions.addItem('Saved version', clip.source_path)

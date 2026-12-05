@@ -11,11 +11,10 @@ from PySide6.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QFormLayout, Q
 
 from auk_local.notifications import ring_bell
 from .stills import (transcript_text, source_key, prompt_key, image_prompt,
-                     image_exists, generate_image, read_api_key)
+                     image_exists, generate_image, read_api_key, still_sentences, DEFAULT_IMAGE_MODEL)
 from .storyboard.direction import DEFAULT_STYLE
 from .storyboard.provider import Connection
 from .storyboard.storyboard import generate, Options
-from .storyboard.text import parse_document
 
 
 class StillsWorker(QThread):
@@ -40,7 +39,8 @@ class StillsWorker(QThread):
                         self.prompts.emit(json.loads(checkpoint.read_text()))
                     self.progress.emit(message, done, total)
                 state = generate(task['text'], output, task['connection'],
-                                 Options(style=task['style']), progress, self.cancelled)
+                                 Options(style=task['style']), progress, self.cancelled,
+                                 sentences=task['sentences'])
                 self.prompts.emit(state)
             else:
                 total = len(task['shots'])
@@ -57,7 +57,7 @@ class StillsWorker(QThread):
 
 DEFAULT_SETTINGS = dict(provider='openai', model='gpt-5.1',
     endpoint='https://api.openai.com/v1', style=DEFAULT_STYLE,
-    image_model='gpt-image-1.5', image_endpoint='https://api.openai.com/v1',
+    image_model=DEFAULT_IMAGE_MODEL, image_endpoint='https://api.openai.com/v1',
     api_key_file='', size='1536x1024', quality='medium')
 
 
@@ -144,6 +144,9 @@ class StillsTab(QWidget):
         self.shots = {}
         self.state = pipeline.data.setdefault('stills', {'boards': {}, 'images': []})
         self.config = dict(DEFAULT_SETTINGS, **self.state.get('settings', {}))
+        if (self.config['image_model'] == 'gpt-image-1.5'
+                and self.config['image_endpoint'].rstrip('/') == DEFAULT_SETTINGS['image_endpoint']):
+            self.config['image_model'] = DEFAULT_IMAGE_MODEL
         if self.config['provider'] != 'openai':
             self.config.update(provider='openai', model=DEFAULT_SETTINGS['model'],
                                endpoint=DEFAULT_SETTINGS['endpoint'])
@@ -164,13 +167,16 @@ class StillsTab(QWidget):
         self.selected = QPushButton('Generate Selected')
         self.all = QPushButton('Generate All')
         self.regenerate = QPushButton('Regenerate')
+        self.combine = QPushButton('Combine')
+        self.combine.clicked.connect(self.combine_selected)
+        self.combine.setToolTip('Combine two or more consecutive selected stills into one still.')
         self.selected.clicked.connect(lambda: self.start_images('selected'))
         self.all.clicked.connect(lambda: self.start_images('all'))
         self.regenerate.clicked.connect(lambda: self.start_images('regenerate'))
         self.selected.setToolTip('Generate selected stills that do not yet have an image for this prompt.')
         self.all.setToolTip('Generate every pending still; keep completed images.')
         self.regenerate.setToolTip('Generate a new version of each selected still; keep earlier versions.')
-        for widget in (self.selected, self.all, self.regenerate):
+        for widget in (self.combine, self.selected, self.all, self.regenerate):
             row.addWidget(widget)
         layout.addLayout(row)
         self.list = QListWidget()
@@ -225,11 +231,15 @@ class StillsTab(QWidget):
             return
         transcript = self.pipeline.data.get('transcript')
         self.current_source = source_key(transcript)
-        self.sentences = parse_document(transcript_text(transcript))
-        self.board_key = prompt_key(self.current_source, self.prompt_settings())
+        self.sentences = still_sentences(transcript, self.state)
+        settings = self.prompt_settings()
+        self.groups = self.state.get('groups', {}).get(self.current_source, [])
+        if self.groups:
+            settings = dict(settings, groups=self.groups)
+        self.board_key = prompt_key(self.current_source, settings)
         board = self.state['boards'].get(self.board_key, {})
         self.shots = {s['sentence_id']: s for s in board.get('shots', [])}
-        self.info.setText(f'{len(self.sentences)} sentences · one still per sentence.' if self.sentences else
+        self.info.setText(f'{len(self.sentences)} stills · Ctrl/Shift-click consecutive rows, then Combine.' if self.sentences else
                           'No transcript. Generate a transcript in Filler Words first.')
         self.render_list()
         self.render_gallery()
@@ -242,7 +252,9 @@ class StillsTab(QWidget):
         for sentence in self.sentences:
             shot = self.shots.get(sentence.id)
             status = 'Prompt pending' if not shot else ('Generated' if image_exists(self.state['images'], self.current_source, shot) else 'Ready')
-            item = QListWidgetItem(f'{sentence.id:03d} · {status} · {sentence.text}')
+            group = next((g for g in self.groups if g[0] == sentence.id), [sentence.id])
+            label = f'{group[0]:03d}–{group[-1]:03d}' if len(group) > 1 else f'{sentence.id:03d}'
+            item = QListWidgetItem(f'{label} · {status} · {sentence.text}')
             item.setToolTip(sentence.text)
             self.list.addItem(item)
         if self.sentences:
@@ -258,14 +270,16 @@ class StillsTab(QWidget):
         self.update_buttons()
 
     def show_prompt(self, row):
-        shot = self.shots.get(row + 1)
+        shot = self.shots.get(self.sentences[row].id) if 0 <= row < len(self.sentences) else None
         self.prompt.setPlainText(image_prompt(shot) if shot else 'Generate prompts to see the illustration prompt for this sentence.')
 
     def render_gallery(self):
         self.gallery.clear()
         for image in self.state['images']:
             pixmap = QPixmap(image['path'])
-            label = f"Still {image['sentence_id']:03d} · {image['created'][:19]}"
+            ids = image.get('sentence_ids', [image['sentence_id']])
+            number = f'{ids[0]:03d}–{ids[-1]:03d}' if len(ids) > 1 else f'{ids[0]:03d}'
+            label = f"Still {number} · {image['created'][:19]}"
             if image['source'] != self.current_source:
                 label += ' · earlier transcript'
             if pixmap.isNull():
@@ -283,11 +297,40 @@ class StillsTab(QWidget):
     def update_buttons(self):
         idle = not self.job
         self.generate_prompts.setEnabled(idle and bool(self.sentences))
-        ids = [self.list.row(item) + 1 for item in self.list.selectedItems()]
+        rows = sorted(self.list.row(item) for item in self.list.selectedItems())
+        ids = [self.sentences[row].id for row in rows]
+        consecutive = len(rows) >= 2 and rows == list(range(rows[0], rows[-1] + 1))
+        self.combine.setEnabled(idle and consecutive)
         self.selected.setEnabled(idle and any(i in self.shots for i in ids))
         self.regenerate.setEnabled(idle and any(i in self.shots for i in ids))
         self.all.setEnabled(idle and bool(self.shots) and len(self.shots) == len(self.sentences))
         self.cancel.setEnabled(not idle)
+
+    def combine_selected(self):
+        if self.job:
+            return
+        rows = sorted(self.list.row(item) for item in self.list.selectedItems())
+        if len(rows) < 2 or rows != list(range(rows[0], rows[-1] + 1)):
+            self.status.setText('Select two or more consecutive stills to combine.')
+            return
+        old_groups = {group[0]: group for group in self.groups}
+        groups = [old_groups.get(s.id, [s.id]) for s in self.sentences]
+        merged = [i for group in groups[rows[0]:rows[-1] + 1] for i in group]
+        groups[rows[0]:rows[-1] + 1] = [merged]
+        shots = dict(self.shots)
+        members = [shots.pop(self.sentences[row].id, None) for row in rows]
+        if all(members):
+            shots[merged[0]] = dict(sentence_id=merged[0], sentence_ids=merged,
+                prompt='Create one unified illustration for the following consecutive passages. '
+                       'Use a single coherent composition.\n\n' +
+                       '\n\n'.join(shot['prompt'] for shot in members))
+        self.state.setdefault('groups', {})[self.current_source] = [g for g in groups if len(g) > 1]
+        self.refresh()
+        self.state['boards'][self.board_key] = dict(shots=list(shots.values()))
+        self.pipeline.save()
+        self.refresh()
+        self.list.setCurrentRow(rows[0], QItemSelectionModel.SelectionFlag.ClearAndSelect)
+        self.status.setText(f'Combined {len(rows)} stills into one. Generate its image when ready.')
 
     def start_prompts(self):
         if self.job:
@@ -305,7 +348,8 @@ class StillsTab(QWidget):
             self.status.setText(str(exc)); return
         directory = self.pipeline.path.parent / 'stills' / 'prompts'
         self.start_task(dict(command='prompts', text=transcript_text(self.pipeline.data.get('transcript')),
-            output=directory / f'{self.board_key}.md', connection=connection, style=self.config['style']))
+            output=directory / f'{self.board_key}.md', connection=connection, style=self.config['style'],
+            sentences=list(self.sentences)))
 
     def start_images(self, mode):
         if self.job:
@@ -314,7 +358,7 @@ class StillsTab(QWidget):
         if mode == 'all':
             ids = sorted(self.shots)
         else:
-            ids = sorted(self.list.row(item) + 1 for item in self.list.selectedItems())
+            ids = sorted(self.sentences[self.list.row(item)].id for item in self.list.selectedItems())
         shots = [self.shots[i] for i in ids if i in self.shots]
         if mode != 'regenerate':
             shots = [s for s in shots if not image_exists(self.state['images'], self.current_source, s)]
@@ -349,6 +393,9 @@ class StillsTab(QWidget):
         self.bar.setValue(done)
 
     def accept_prompts(self, board):
+        groups = {g[0]: g for g in self.groups}
+        board = dict(board, shots=[dict(s, sentence_ids=groups.get(s['sentence_id'], [s['sentence_id']]))
+                                  for s in board['shots']])
         self.state['boards'][self.board_key] = board
         self.shots = {s['sentence_id']: s for s in board['shots']}
         self.pipeline.save()
