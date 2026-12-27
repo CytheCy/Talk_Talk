@@ -9,7 +9,7 @@ import time
 import numpy as np
 import soundfile as sf
 import torch
-from .audio import windows, stitch
+from .audio import open_source_audio, windows, stitch
 from .cancellation import check_cancel
 from .engine import Engine, ROOT
 from .recovery import load_chunk
@@ -48,7 +48,9 @@ def edit_file(input_path, instruction, output_path, options=None, *, progress=No
         if progress is not None:progress(event)
     source=Path(input_path);destination=Path(output_path)
     if source.resolve()==destination.resolve():raise ValueError('Output must differ from input')
-    x,sr=sf.read(source,dtype='float32',always_2d=True);x=x.mean(axis=1)
+    with open_source_audio(source, cancel) as audio:
+        sr = audio.samplerate
+        x = audio.read(dtype='float32', always_2d=True).mean(axis=1)
     if not len(x) or not np.isfinite(x).all():raise ValueError('Input must contain finite audio samples')
     source_sr=sr;original_length=len(x)
     if sr!=24000:

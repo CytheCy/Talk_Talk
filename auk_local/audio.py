@@ -1,5 +1,32 @@
-"""Deterministic fixed-duration windows and normalized overlap-add."""
+"""Source audio decoding, deterministic windows and normalized overlap-add."""
+from contextlib import contextmanager, ExitStack
+from pathlib import Path
+import tempfile
 import numpy as np
+import soundfile as sf
+
+
+@contextmanager
+def open_source_audio(path, cancel=None):
+    """Open recording samples at their native rate, decoding M4A for libsndfile."""
+    path = Path(path)
+    with ExitStack() as stack:
+        if path.suffix.lower() == '.m4a':
+            from .leveling import run as run_ffmpeg
+            from .pipeline import audio_metadata
+            path = path.resolve(strict=True)
+            metadata = audio_metadata(path)
+            # Some AAC decoders return padding through the end of the last packet.
+            frames = round(metadata['duration'] * metadata['sample_rate'])
+            trim = ['-af', f'atrim=end_sample={frames}'] if frames > 0 else []
+            directory = stack.enter_context(tempfile.TemporaryDirectory(prefix='auk-source-'))
+            decoded = Path(directory) / 'decoded.wav'
+            run_ffmpeg(['-v', 'error', '-i', path, '-map', '0:a:0', *trim,
+                        '-c:a', 'pcm_f32le', '-rf64', 'auto', decoded], cancel)
+            path = decoded
+        with sf.SoundFile(path) as audio:
+            yield audio
+
 
 def windows(length,size,overlap):
     if length<1 or size<1 or not 0<=overlap<size:raise ValueError('Invalid window geometry')

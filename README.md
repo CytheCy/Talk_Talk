@@ -7,8 +7,10 @@ reviewed decisions, source/output timelines and verified audio artifacts persist
 in project state. `./audio-cleanup` runs the same services without the GUI.
 
 Use **File → New Project…** to choose a project folder, optionally select source
-audio, then click **Create Project**. Source audio is copied into that folder;
-the first tab shows the imported copy and its audio details. You can also create
+audio, then click **Create Project**. You can select M4A recordings (AAC or Apple
+Lossless) directly. FFmpeg decodes them locally for noise removal.
+The app copies the source file into the project folder and shows its audio
+details in the first tab. You can also create
 an empty project and use **File → Import Source Audio…** later. Settings and edit
 decisions save automatically to the folder's `pipeline.json`; processing artifacts
 stay alongside it. The app reopens the last loaded project on startup. Use
