@@ -8,6 +8,7 @@ import time
 import numpy as np
 import soundfile as sf
 from scipy.signal import resample_poly
+from .audio import open_source_audio
 from .cancellation import check_cancel
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -60,11 +61,12 @@ def denoise(samples,sample_rate,*,strength=.4,progress=None,cancel=None):
 def denoise_file(input_path,output_path,*,strength=.4,progress=None,cancel=None):
     source=Path(input_path);destination=Path(output_path)
     if source.resolve()==destination.resolve():raise ValueError('Output must differ from input')
-    info=sf.info(source)
     import psutil
-    estimate=info.duration*48000*8+info.frames*info.channels*4
-    if estimate>psutil.virtual_memory().available*.5:raise MemoryError('Insufficient memory for the selected recording; use a shorter input')
-    samples,sr=sf.read(source,dtype='float32',always_2d=True);samples=samples.mean(1)
+    with open_source_audio(source, cancel) as audio:
+        sr = audio.samplerate
+        estimate = audio.frames/sr*48000*8 + audio.frames*audio.channels*4
+        if estimate>psutil.virtual_memory().available*.5:raise MemoryError('Insufficient memory for the selected recording; use a shorter input')
+        samples = audio.read(dtype='float32', always_2d=True).mean(axis=1)
     result,report=denoise(samples,sr,strength=strength,progress=progress,cancel=cancel);check_cancel(cancel)
     destination.parent.mkdir(parents=True,exist_ok=True);temporary=destination.with_name(destination.stem+'.tmp'+destination.suffix)
     sf.write(temporary,result,sr);temporary.replace(destination)

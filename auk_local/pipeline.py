@@ -34,14 +34,19 @@ def fingerprint(path):
     return digest.hexdigest()
 
 
-def audio_info(path):
-    path = Path(path).resolve(strict=True)
+def audio_metadata(path):
     data = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'a:0',
         '-show_entries', 'stream=sample_rate,channels,duration:format=duration', '-of', 'json', str(path)]))
+    if not data['streams']:
+        raise ValueError('No audio stream found.')
     stream = data['streams'][0]
-    return {'id': fingerprint(path), 'path': str(path),
-            'duration': float(stream.get('duration', data['format'].get('duration', 0))),
-            'sample_rate': int(stream['sample_rate']), 'channels': int(stream['channels']),
+    return {'duration': float(stream.get('duration', data['format'].get('duration', 0))),
+            'sample_rate': int(stream['sample_rate']), 'channels': int(stream['channels'])}
+
+
+def audio_info(path):
+    path = Path(path).resolve(strict=True)
+    return {**audio_metadata(path), 'id': fingerprint(path), 'path': str(path),
             'stat': [path.stat().st_size, path.stat().st_mtime_ns, path.stat().st_ino]}
 
 

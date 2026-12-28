@@ -1,6 +1,7 @@
 """Exercise orchestration with an identity fixture engine, separate from model tests."""
 from dataclasses import replace
 from pathlib import Path
+import subprocess
 import tempfile
 import threading
 import unittest
@@ -9,6 +10,8 @@ import numpy as np
 import soundfile as sf
 from auk_local.cancellation import CancelledError
 from auk_local.editor import EditOptions,edit_file
+from auk_local.pipeline import Pipeline
+from auk_local.project import create_project, import_source
 
 class FixtureEngine:
     calls=[]
@@ -20,6 +23,30 @@ class FixtureEngine:
         return x,sr,dict(seed=seed,devices={'fixture':'CPU'},inference_seconds=0)
 
 class EditorTests(unittest.TestCase):
+    def test_import_and_edit_m4a(self):
+        rate = 44100
+        tone = .2 * np.sin(2 * np.pi * 440 * np.arange(rate) / rate)
+        for codec, suffix in [('aac', '.m4a'), ('alac', '.M4A')]:
+            with self.subTest(codec=codec), tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                source = root / ('voice memo' + suffix)
+                wav = root / 'stereo.wav'
+                sf.write(wav, np.column_stack((tone, np.zeros_like(tone))), rate)
+                subprocess.run(['ffmpeg', '-v', 'error', '-i', wav, '-c:a', codec, source], check=True)
+                original = source.read_bytes()
+                project = Pipeline(create_project(root / 'project'))
+                project.original(import_source(project, source))
+                source.unlink()
+                imported = Path(Pipeline(project.path).data['original']['path'])
+                output = imported.with_suffix('.wav')
+                with patch('auk_local.editor.Engine', FixtureEngine):
+                    report = edit_file(imported, 'Identity', output, EditOptions(device='cpu'))
+                samples, sr = sf.read(output)
+                self.assertEqual(sr, rate)
+                self.assertEqual(report['samples'], len(tone))
+                self.assertLess(np.sqrt(np.mean((samples - tone / 2)**2)), .005)
+                self.assertEqual(imported.read_bytes(), original)
+
     def test_cancellation_recovers_completed_chunks_and_retains_rate(self):
         with tempfile.TemporaryDirectory() as directory:
             folder=Path(directory);source=folder/'source.wav';output=folder/'output.wav'

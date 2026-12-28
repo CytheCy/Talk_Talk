@@ -33,7 +33,7 @@ from auk_local.unwanted_gui import UnwantedTab
 from auk_local.filler_gui import FillerTab
 from auk_local.pause_gui import PauseTab
 from auk_local.window_chrome import FramelessWindow, WindowMenuBar
-AUDIO_FILTER = 'Audio (*.wav *.flac *.ogg *.mp3 *.aiff *.aif);;All files (*)'
+AUDIO_FILTER = 'Audio (*.wav *.flac *.ogg *.mp3 *.m4a *.M4A *.aiff *.aif);;All files (*)'
 PRESETS = {
     'Remove background noise': 'Remove background noise.',
     'Reduce air conditioner noise': 'Remove steady air conditioner noise.',
