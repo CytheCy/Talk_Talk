@@ -115,6 +115,22 @@ def _transform(producer, keys, frames):
                         'rotate_center': 1})
 
 
+def _profile_name(settings):
+    # Kdenlive only reads the embedded <profile> when the document also
+    # names a profile. An unknown name triggers matching by XML parameters.
+    preset = {
+        (1280, 720): 'atsc_720p',
+        (1920, 1080): 'atsc_1080p',
+        (2560, 1440): 'qhd_1440p',
+        (3840, 2160): 'uhd_2160p',
+        (1080, 1080): 'square_1080p',
+        (1080, 1920): 'vertical_hd',
+    }.get((settings.width, settings.height))
+    if preset and settings.frame_rate in (24, 25, 30, 50, 60):
+        return f'{preset}_{settings.frame_rate}'
+    return f'custom_{settings.width}x{settings.height}_{settings.frame_rate}'
+
+
 def project_xml(plan, media, sizes, title, *, cancel=None):
     """Construct native bin, dual-playlist tracks, sequence and project wrapper."""
     settings = plan.settings
@@ -245,6 +261,7 @@ def project_xml(plan, media, sizes, title, *, cancel=None):
     main_bin = ET.SubElement(root, 'playlist', id='main_bin')
     _properties(main_bin, {'kdenlive:docproperties.version': '1.1',
         'kdenlive:docproperties.patchversion': 1,
+        'kdenlive:docproperties.profile': _profile_name(settings),
         'xml_retain': 1,
         'kdenlive:docproperties.documentid': int(time() * 1000),
         'kdenlive:docproperties.uuid': document_id,

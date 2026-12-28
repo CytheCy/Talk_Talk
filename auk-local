@@ -3,6 +3,11 @@ set -euo pipefail
 auk_script=$(realpath -- "${BASH_SOURCE[0]}")
 auk_root=$(dirname -- "$auk_script")
 export PYTHONPATH="$auk_root${PYTHONPATH:+:$PYTHONPATH}"
+if [[ ! -x "$auk_root/.venv/bin/python" ]]; then
+    printf 'AuK Python environment is missing: %s\nRun %s/scripts/setup_all.sh to install Noise Removal prerequisites.\n' \
+        "$auk_root/.venv/bin/python" "$auk_root" >&2
+    exit 1
+fi
 # Help and downloads do not submit hardware work and must remain available while
 # an edit owns the shared-memory lock. Preserve the caller's working directory.
 auk_command=''

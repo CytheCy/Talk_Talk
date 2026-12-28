@@ -129,6 +129,21 @@ class VideoTests(unittest.TestCase):
                     self.assertGreaterEqual(x + w, clip.width - .001)
                     self.assertGreaterEqual(y + h, clip.height - .001)
 
+    def test_default_export_matches_kdenlive_profile_and_narration_duration(self):
+        plan = build_plan(self.pipeline, RenderSettings())
+        path = export_kdenlive(plan, self.root / 'export', client=self.copy_client)
+        tree = ET.parse(path)
+        self.assertEqual(tree.findtext(
+            "playlist[@id='main_bin']/property[@name='kdenlive:docproperties.profile']"),
+            'atsc_1080p_30')
+        profile = tree.find('profile')
+        self.assertEqual([profile.get(k) for k in ('width', 'height', 'frame_rate_num',
+                                                   'frame_rate_den', 'progressive')],
+                         ['1920', '1080', '30', '1', '1'])
+        entry = tree.find("playlist[@id='audio_track_a']/entry")
+        self.assertEqual(int(entry.get('out')) - int(entry.get('in')) + 1, 120)
+        self.assertEqual((path.parent / 'media/narration.wav').read_bytes(), self.audio.read_bytes())
+
     def test_portable_export_editable_effects_nonoverwrite_and_cancel(self):
         plan = self.plan()
         folder = self.root / 'export'
@@ -137,6 +152,9 @@ class VideoTests(unittest.TestCase):
         self.assertIn('5. Fifth title', posting)
         self.assertEqual(len(posting.split('About\n\n')[1].split()), 112)
         tree = ET.parse(path)
+        self.assertTrue(tree.findtext(
+            "playlist[@id='main_bin']/property[@name='kdenlive:docproperties.profile']"))
+        self.assertEqual(tree.find('profile').get('frame_rate_num'), '12')
         self.assertEqual(len(tree.findall("playlist[@id='video_track_a']/entry")), 2)
         self.assertEqual(len(tree.findall("playlist[@id='audio_track_a']/entry")), 1)
         effects = tree.findall("playlist/entry/filter/property[@name='rect']")
@@ -249,8 +267,10 @@ class VideoTests(unittest.TestCase):
         self.assertGreater(min(frames[:stride:3]), 240)
         self.assertNotEqual(frames[:stride], frames[24 * stride:25 * stride])
         audio = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', str(output),
-            '-map', '0:a:0', '-f', 's16le', '-'])
-        self.assertGreater(len(set(audio)), 10)
+            '-map', '0:a:0', '-ar', '8000', '-ac', '1', '-f', 's16le', '-'])
+        self.assertEqual(len(audio), 4 * 8000 * 2)
+        # The source tone continues through the last tenth of a second.
+        self.assertGreater(len(set(audio[-1600:])), 10)
 
 
 if __name__ == '__main__':

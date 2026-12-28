@@ -14,8 +14,6 @@ import urllib.request
 from .pipeline import atomic_json, audio_info, fingerprint
 from .transcription import parse_words, owned_words, validate_transcript, merge_blocks
 
-os.environ.setdefault('OMP_NUM_THREADS','4')
-
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = json.loads((ROOT/'config/transcription-models.json').read_text())
 
@@ -26,6 +24,20 @@ def emit(**data):
 
 def cache_root():
     return Path(os.environ.get('XDG_CACHE_HOME',str(Path.home()/'.cache')))/'auk-local/crisperwhisper'
+
+
+def model_files_present(settings):
+    """Cheap GUI preflight. The worker verifies hashes before inference."""
+    size = settings['model']
+    directory = cache_root()/size
+    files = [directory/name for name in MANIFEST[size]['files']]
+    if settings['backend'] == 'ct2':
+        files.extend([directory/'ct2-integrity.json', directory/'ct2-int8'/'model.bin'])
+    if settings.get('timing') == 'forced_aligner':
+        from . import alignment_provider as alignment
+        files.extend(alignment.root()/key/name for key, meta in alignment.MANIFEST.items()
+                     for name in meta['files'])
+    return all(path.is_file() for path in files)
 
 
 def verify(size, converted=False):
@@ -72,8 +84,9 @@ def install(size='small'):
     converted=ensure_ct2_model(str(directory),quantization='int8',cache_dir=cache_root()/'conversion')
     import shutil
     target=directory/'ct2-int8'
-    if not target.exists():
-        shutil.copytree(converted,target)
+    if not (target/'model.bin').is_file() or not (directory/'ct2-integrity.json').is_file():
+        # An interrupted setup may have left a partially copied directory.
+        shutil.copytree(converted,target,dirs_exist_ok=True)
     atomic_json(directory/'ct2-integrity.json',{p.name:fingerprint(p) for p in target.iterdir() if p.is_file()})
     atomic_json(directory/'provenance.json',{**meta,'download_sha256':{n:fingerprint(directory/n) for n in meta['files']},'conversion':'crisperwhisper 2.1.0 / ctranslate2-crisperwhisper 4.7.1.post4 / int8'})
     verify(size,True)
@@ -144,6 +157,7 @@ class CrisperProvider:
 
 
 def main():
+    os.environ.setdefault('OMP_NUM_THREADS','4')
     signal.signal(signal.SIGTERM,lambda *_: (_ for _ in ()).throw(KeyboardInterrupt()))
     try:
         command=sys.argv[1]

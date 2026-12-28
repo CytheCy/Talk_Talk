@@ -29,7 +29,7 @@ def verify_models():
     for name, (_, digest) in MODEL_FILES.items():
         path = model_dir()/name
         if not path.is_file() or fingerprint(path) != digest:
-            raise ValueError('Missing or corrupt YAMNet model. Run scripts/setup_detection.sh or Install Model.')
+            raise ValueError('Missing or corrupt YAMNet model. Click Install / Verify Model or run scripts/setup_detection.sh.')
     with (model_dir()/'yamnet_class_map.csv').open() as stream:
         labels = list(csv.DictReader(stream))
     expected = {42:'Cough',45:'Sniff',44:'Sneeze',43:'Throat clearing',36:'Breathing',39:'Gasp',40:'Pant',37:'Wheeze',41:'Snort',53:'Burping, eructation',34:'Grunt',33:'Groan'}

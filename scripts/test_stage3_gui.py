@@ -91,7 +91,10 @@ class FillerGUI(unittest.TestCase):
     def test_cancel_and_clear_transcript(self):
         self.mock_transcript();self.tab.detect()
         self.window.pipeline.data['transcription_settings']={'model':'medium','backend':'ct2','language':'en'}
-        self.tab.transcribe();QTest.qWait(30);self.tab.cancel();self.wait()
+        # Exercise cancellation without prompting to download Medium.
+        with patch('auk_local.filler_gui.model_files_present', return_value=True):
+            self.tab.transcribe()
+        QTest.qWait(30);self.tab.cancel();self.wait()
         self.assertTrue(self.tab.cancelled)
         self.assertIsNotNone(self.window.pipeline.data.get('transcript'))
         self.assertTrue(self.tab.transcribe_button.isEnabled())

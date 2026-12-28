@@ -10,6 +10,14 @@ import unittest
 ROOT=Path(__file__).resolve().parents[1]
 
 class LauncherTests(unittest.TestCase):
+    def test_missing_environment_reports_setup_command(self):
+        if os.access(ROOT/'.venv/bin/python',os.X_OK):
+            self.skipTest('AuK Python environment is installed')
+        result=subprocess.run([str(ROOT/'auk-local'),'edit','--help'],cwd=ROOT,capture_output=True,text=True,timeout=10)
+        self.assertEqual(result.returncode,1)
+        self.assertIn('Python environment is missing',result.stderr)
+        self.assertIn(str(ROOT/'scripts/setup_all.sh'),result.stderr)
+
     def test_nested_launcher_does_not_deadlock(self):
         with tempfile.TemporaryDirectory() as directory:
             env=dict(os.environ);env.pop('AUK_HARDWARE_LOCK_HELD',None);env['AUK_HARDWARE_LOCK_FILE']=str(Path(directory)/'lock')

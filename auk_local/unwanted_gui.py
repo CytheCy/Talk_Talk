@@ -15,6 +15,7 @@ from PySide6.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QFormLayout, Q
     QLabel, QPushButton, QCheckBox, QDoubleSpinBox, QComboBox, QProgressBar, QSlider,
     QTableWidget, QTableWidgetItem, QHeaderView, QFileDialog, QMessageBox, QDialog,
     QDialogButtonBox, QScrollArea, QGridLayout, QLineEdit)
+from auk_local.detection_worker import MODEL_FILES, model_dir
 from auk_local.notifications import ring_bell
 from auk_local.pipeline import Pipeline, Event, CATEGORIES, ACTIONS, atomic_json
 
@@ -190,8 +191,7 @@ class UnwantedTab(QWidget):
         button(row, 'Reopen Processed Audio…', self.reopen)
         self.install_button = QPushButton('Install / Verify Model')
         self.install_button.clicked.connect(self.install)
-        if self.stage != 'unwanted':
-            row.addWidget(self.install_button)
+        row.addWidget(self.install_button)
         outer.addLayout(row)
         playback = QHBoxLayout()
         button(playback, 'Play', self.play)
@@ -242,7 +242,6 @@ class UnwantedTab(QWidget):
             self.settings_dialog.setWindowTitle('Unwanted Sounds')
             self.settings_dialog.resize(1100, 350)
             settings_layout = QVBoxLayout(self.settings_dialog)
-            settings_layout.addWidget(self.install_button)
             settings_scroll = QScrollArea()
             settings_scroll.setWidgetResizable(True)
             settings_scroll.setWidget(group)
@@ -353,6 +352,13 @@ class UnwantedTab(QWidget):
         self.pipeline.save()
 
     def launch(self, command, path=None, kind=None):
+        # Every review tab can draw its waveform before installing analysis tools.
+        preview = command == 'inspect'
+        interpreter = ROOT/('.venv' if preview else self.runtime)/'bin/python'
+        if command != 'install' and not os.access(interpreter, os.X_OK):
+            self.status.setText('Noise Removal runtime is missing.' if preview else
+                                'Install the detection runtime using Install / Verify Model.')
+            return
         if self.busy():
             self.cancel()
             self.worker.waitForFinished(3000)
@@ -367,19 +373,16 @@ class UnwantedTab(QWidget):
         if path:
             arguments += [str(path),str(self.result_path)]
         if command == 'detect':
+            self.status.setText('Starting unwanted sound detection…')
             self.pipeline.data['stages'].setdefault(self.stage,{}).update(status='analyzing', source_id=self.audio['id'])
             self.pipeline.save()
             atomic_json(self.settings_path,self.settings_data())
             arguments.append(str(self.settings_path))
-        interpreter = ROOT/self.runtime/'bin/python'
         self.worker.setWorkingDirectory(str(ROOT))
-        if command == 'install' and not interpreter.exists():
+        if command == 'install' and (self.stage == 'unwanted' or not interpreter.exists()):
+            self.status.setText('Installing or verifying the detection runtime and model…')
             arguments = ['/bin/bash',str(ROOT/self.setup_script)]
         else:
-            if not interpreter.exists():
-                self.started = None
-                self.status.setText('Install the detection runtime using Install / Verify Model.')
-                return
             arguments.insert(0,str(interpreter))
         self.detect_button.setEnabled(False)
         self.install_button.setEnabled(False)
@@ -448,6 +451,12 @@ class UnwantedTab(QWidget):
         command,path,kind = self.job
         try:
             if command == 'install':
+                if kind == 'detect':
+                    if self.revision != self.job_revision:
+                        self.status.setText('Setup complete. Decisions changed during setup. Run detection again to replace them.')
+                    elif self.audio and self.source_unchanged():
+                        self.launch('detect', self.audio['path'])
+                    return
                 ring_bell()
                 return
             data = json.loads(self.result_path.read_text())
@@ -468,6 +477,7 @@ class UnwantedTab(QWidget):
                 self.wave.offset = 0
                 self.player.setSource(QUrl.fromLocalFile(self.audio['path']))
                 self.info.setText(f"{self.audio['path']}\n{self.audio['duration']:.2f} s · {self.audio['sample_rate']} Hz · {self.audio['channels']} channel(s) · Ready")
+                self.status.setText('Ready. Boundaries are approximate; review before editing.')
                 self.inspected.emit(self.audio,kind or 'denoised')
             elif command == 'detect':
                 if self.revision != self.job_revision:
@@ -523,10 +533,22 @@ class UnwantedTab(QWidget):
         self.launch('install')
 
     def detect(self):
-        if self.audio and self.source_unchanged():
-            self.launch('detect',self.audio['path'])
-        else:
+        if not self.audio:
             self.status.setText('Choose processed input audio first.')
+            return
+        if not self.source_unchanged():
+            return
+        if (not os.access(ROOT/self.runtime/'bin/python', os.X_OK)
+                or any(not (model_dir()/name).is_file() for name in MODEL_FILES)):
+            answer = QMessageBox.question(self, 'Set up Unwanted Sounds',
+                'Download and install the missing YAMNet detection components, then analyze this audio? '
+                'Your audio stays on this computer.')
+            if answer == QMessageBox.StandardButton.Yes:
+                self.launch('install', kind='detect')
+            else:
+                self.status.setText('To set up detection later, click Install / Verify Model.')
+            return
+        self.launch('detect', self.audio['path'])
 
     def elapsed(self):
         if self.started:

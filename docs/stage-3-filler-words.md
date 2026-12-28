@@ -24,6 +24,8 @@ Preview Original, Remove, Silence and Reduce Volume render at most the selected 
 
 ## Installation, models and dependencies
 
+Click **Transcribe Audio** to install missing components and transcribe the current audio. The app asks before downloading. If you decline, you can click **Transcribe Audio** again later or use **Settings → Filter Words → Model Settings → Install / Verify Model**. For command-line setup, use one of the following installation commands.
+
 ```bash
 scripts/setup_transcription.sh                  # Small + CPU runtime
 scripts/setup_transcription.sh medium

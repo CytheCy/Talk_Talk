@@ -10,10 +10,11 @@ from PySide6.QtCore import Qt, QUrl
 from PySide6.QtGui import QColor, QTextCharFormat, QTextCursor
 from PySide6.QtWidgets import (QHBoxLayout, QVBoxLayout, QGridLayout, QFormLayout, QDialog, QDialogButtonBox,
     QComboBox, QCheckBox, QLabel, QLineEdit, QPushButton, QTextBrowser,
-    QTableWidget, QTableWidgetItem, QFileDialog, QInputDialog)
+    QTableWidget, QTableWidgetItem, QFileDialog, QInputDialog, QMessageBox)
 from auk_local.notifications import ring_bell
 from .unwanted_gui import UnwantedTab, ROOT, button, spin
 from .pipeline import Event, atomic_json
+from .transcription_worker import model_files_present
 from .fillers import (CATEGORIES, default_dictionary, validate_dictionary, import_dictionary,
     export_dictionary, FillerSettings, detect, conflicts)
 
@@ -228,42 +229,72 @@ class FillerTab(UnwantedTab):
         self.refresh()
         self.info.setText('Use the unchanged denoised input from Unwanted Sounds.')
 
-    def start_worker(self,command,arguments):
+    def start_worker(self,command,arguments,resume_settings=None):
         if self.busy():
             self.status.setText('Wait for the active worker or cancel it.');return
-        interpreter=ROOT/self.runtime/'bin/python'
-        if not interpreter.exists() and command!='install':
-            self.status.setText('Run scripts/setup_transcription.sh first.');return
-        self.job=(command,self.audio['id'] if self.audio else None,None)
+        interpreter=ROOT/('.venv' if command=='preview' else self.runtime)/'bin/python'
+        if command=='install':
+            self.status.setText('Installing or verifying the transcription runtime and model…')
+            invocation=['/bin/bash',str(ROOT/self.setup_script),*map(str,arguments)]
+        else:
+            if not os.access(interpreter,os.X_OK):
+                self.status.setText('Missing audio runtime. Check your installation.');return
+            invocation=[str(interpreter),'-m',self.worker_module,command,*map(str,arguments)]
+        self.job=(command,self.audio['id'] if self.audio else None,resume_settings)
         self.job_revision=self.revision;self.cancelled=False;self.error='';self.pending=b'';self.started=monotonic()
         self.worker.setWorkingDirectory(str(ROOT))
         self.detect_button.setEnabled(False);self.transcribe_button.setEnabled(False);self.install_button.setEnabled(False)
         self.cancel_button.setEnabled(True);self.progress.setValue(0)
-        invocation=[str(interpreter),'-m',self.worker_module,command,*map(str,arguments)]
-        if not interpreter.exists():
-            invocation=['/bin/bash',str(ROOT/self.setup_script),*map(str,arguments)]
+        if command=='transcribe':
+            self.status.setText('Starting transcription…')
+            self.pipeline.data['stages'].setdefault('fillers',{}).update(status='analyzing')
+            self.pipeline.save()
         self.worker.start('/usr/bin/setsid',invocation)
 
-    def install(self):
-        self.start_worker('install',[self.transcription_settings()['model'],self.transcription_settings().get('timing','attention')])
+    def install(self, *, resume=False):
+        settings=self.transcription_settings()
+        self.start_worker('install',[settings['model'],settings.get('timing','attention')],
+                          settings.copy() if resume else None)
 
     def transcribe(self):
-        if not self.audio or not self.source_unchanged(): return
+        if not self.audio:
+            self.status.setText('Choose processed input audio in Unwanted Sounds first.');return
+        if self.busy():
+            self.status.setText('Wait for the active worker or cancel it.');return
+        if not self.source_unchanged(): return
+        settings=self.transcription_settings()
         existing=self.pipeline.data.get('transcript')
-        if existing and existing['source_id']==self.audio['id'] and existing['settings']==self.transcription_settings():
+        if existing and existing['source_id']==self.audio['id'] and existing['settings']==settings:
             self.status.setText('Using saved transcript for this audio and model settings.');self.refresh();return
-        atomic_json(self.settings_path,self.transcription_settings())
+        if not os.access(ROOT/self.runtime/'bin/python',os.X_OK) or not model_files_present(settings):
+            answer=QMessageBox.question(self,'Set up Filter Words',
+                f"Download and install the missing CrisperWhisper {settings['model']} components, then transcribe this audio? "
+                "Your audio stays on this computer. The model is licensed for non-commercial research.")
+            if answer==QMessageBox.StandardButton.Yes:
+                self.install(resume=True)
+            else:
+                self.status.setText('To install later, open Settings → Filter Words → Model Settings → Install / Verify Model.')
+            return
+        self.begin_transcription(settings)
+
+    def begin_transcription(self,settings):
+        atomic_json(self.settings_path,settings)
         self.start_worker('transcribe',[self.audio['path'],self.result_path,self.settings_path])
-        self.pipeline.data['stages'].setdefault('fillers',{}).update(status='analyzing')
-        self.pipeline.save()
 
     def worker_done(self,code,status):
         if hasattr(self,'transcribe_button'): self.transcribe_button.setEnabled(True)
-        if not self.job or self.job[0] not in ('transcribe','preview'):
-            # start_worker install uses no result file, as does the shared worker.
+        resume = self.job and self.job[0]=='install' and self.job[2] and not code and not self.cancelled
+        if not resume and (not self.job or self.job[0] not in ('transcribe','preview')):
             super().worker_done(code,status);return
         self.read_worker();self.started=None
         self.detect_button.setEnabled(True);self.install_button.setEnabled(True);self.cancel_button.setEnabled(False)
+        if resume:
+            if (not self.audio or self.audio['id']!=self.job[1] or self.revision!=self.job_revision
+                    or self.transcription_settings()!=self.job[2]):
+                self.status.setText('Setup complete. Input, settings or decisions changed. Click Transcribe Audio again.')
+            elif self.source_unchanged():
+                self.begin_transcription(self.job[2])
+            return
         if code or self.cancelled:
             self.pipeline.data['stages'].setdefault('fillers',{}).update(status='cancelled' if self.cancelled else 'failed')
             self.pipeline.save()

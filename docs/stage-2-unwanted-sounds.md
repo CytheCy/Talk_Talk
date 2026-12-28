@@ -10,7 +10,9 @@ The detector is installed in **`.venv-detection`**, separately from AuK's `.venv
 scripts/setup_detection.sh
 ```
 
-The tab's **Install / Verify Model** button runs the same installation when the environment is absent; otherwise it verifies or downloads the model. Direct dependencies are pinned in `requirements.detection.txt` and the installer uses the full resolved `requirements.detection.lock.txt`; this uses Google's `ai-edge-litert==2.1.0` CPU interpreter with two threads and the XNNPACK CPU delegate. TensorFlow, CUDA, and a cloud account are unnecessary. Installation requires network access; inspection, playback and detection do not. No analysis operation downloads missing files automatically.
+On the **Unwanted Sounds** tab, **Detect Unwanted Sounds** offers to install missing components and then analyze the current audio. You can also click **Install / Verify Model** next to **Reopen Processed Audio** to run the setup script, repair an interrupted installation or verify the model. Downloads require your approval. Once installed, inspection, playback and detection work offline.
+
+Direct dependencies are pinned in `requirements.detection.txt` and the installer uses the full resolved `requirements.detection.lock.txt`. It uses Google's `ai-edge-litert==2.1.0` CPU interpreter with two threads and the XNNPACK CPU delegate. TensorFlow, CUDA, and a cloud account are unnecessary.
 
 Model files live in `$XDG_CACHE_HOME/auk-local/yamnet` (default `~/.cache/auk-local/yamnet`). SHA-256 is checked on installation **and before every detection**. Downloads use temporary files and are published only after verification. Sources:
 

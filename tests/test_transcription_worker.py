@@ -8,10 +8,33 @@ from unittest.mock import patch
 import numpy as np
 import soundfile as sf
 from auk_local.pipeline import audio_info
+from auk_local import transcription_worker
 from auk_local.transcription_worker import CrisperProvider
 
 
 class WorkerTests(unittest.TestCase):
+    def setUp(self):
+        # Keep the native torch extension out of the temporary sys.modules patch.
+        self.enterContext(patch.dict(sys.modules, {'torch': SimpleNamespace(set_num_threads=lambda _: None)}))
+
+    def test_install_repairs_interrupted_conversion_copy(self):
+        root = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        converted = root / 'conversion'
+        converted.mkdir()
+        (converted / 'model.bin').write_bytes(b'converted')
+        target = root / 'small' / 'ct2-int8'
+        target.mkdir(parents=True)
+        converter = SimpleNamespace(ensure_ct2_model=lambda *args, **kwargs: converted)
+        self.enterContext(patch.dict(sys.modules, {'crisperwhisper.converter': converter}))
+        self.enterContext(patch.object(transcription_worker, 'cache_root', return_value=root))
+        self.enterContext(patch.object(transcription_worker, 'MANIFEST', {'small': {'files': {}}}))
+        self.enterContext(patch.object(transcription_worker, 'emit'))
+        settings = dict(model='small', backend='ct2')
+        self.assertFalse(transcription_worker.model_files_present(settings))
+        transcription_worker.install()
+        self.assertTrue(transcription_worker.model_files_present(settings))
+        self.assertEqual((target / 'model.bin').read_bytes(), b'converted')
+
     def test_bounded_longform_checkpoint_resume_and_settings_key(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp);audio=root/'long.wav'

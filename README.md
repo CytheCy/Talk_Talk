@@ -73,6 +73,8 @@ For optional CPU noise suppression with RNNoise, install its pinned local librar
 
 Run `./auk-gui` to open the Qt editor. It uses Fedora's system Python with PySide6 and runs inference in the existing project environment. The window provides file pickers, WAV and FLAC output, editable instruction presets, device and precision selection, progress, cancellation, and chunk recovery. Run `scripts/install_desktop.sh` to add **Talk Talk** to your desktop and personal application menu.
 
+On a computer without an Intel NPU, setup prepares the CPU reference path and Noise Removal selects **CPU reference**. This path is slower and uses substantial memory; the GPU and NPU profiles require compatible devices.
+
 A short bell plays when processing, analysis, transcription, rendering, export,
 or still generation completes successfully. Background file loading, automatic
 pause-rule updates, preview playback, failed jobs, and cancelled jobs stay quiet.
@@ -173,8 +175,10 @@ This stage never edits audio. See [Stage 2 setup, behavior and verification](doc
 
 The third tab provides local CrisperWhisper 2.0 verbatim transcription, timed
 filler candidates, a persistent custom dictionary, interactive transcript review,
-and temporary audio edit previews. Install its separate CPU environment with
-`scripts/setup_transcription.sh`, then launch `./auk-gui`. Small with the specialized
+and temporary audio edit previews. Click **Transcribe Audio** and accept the
+first-run download to install the separate CPU environment and selected model.
+Transcription starts automatically after setup. For command-line setup, run
+`scripts/setup_transcription.sh`. Small with the specialized
 CTranslate2 INT8 backend is the measured default; Medium, Turbo, PyTorch CPU and
 optional English forced alignment are selectable. Standard model weights use a
 non-commercial research license. Both detector tabs use the unchanged denoised

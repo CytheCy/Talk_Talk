@@ -307,6 +307,9 @@ class Window(FramelessWindow):
             self.quality.setCurrentIndex(saved.get('quality', 0))
             self.resume.setChecked(saved.get('resume', True))
             self.profile.setCurrentText(saved.get('profile', self.profile.currentText()))
+        if not any(Path('/dev/accel').glob('accel*')):
+            self.profile.setCurrentText('CPU reference')
+            self.status.setText('No Intel NPU detected. CPU reference is selected for Noise Removal.')
         for control, signal in ((self.preset, 'currentTextChanged'), (self.instruction, 'textChanged'),
                                 (self.profile, 'currentTextChanged'), (self.quality, 'currentIndexChanged'),
                                 (self.resume, 'toggled')):
@@ -462,6 +465,16 @@ class Window(FramelessWindow):
         instruction = self.instruction.toPlainText().strip()
         if not source.is_file() or not instruction:
             QMessageBox.warning(self, 'Missing information', 'Import source audio into the project and enter an editing instruction.')
+            return
+        if not os.access(ROOT / '.venv/bin/python', os.X_OK):
+            message = f'Noise Removal is not installed. Run {ROOT / "scripts/setup_all.sh"} in a terminal, then try again.'
+            self.status.setText(message)
+            QMessageBox.warning(self, 'Noise Removal setup required', message)
+            return
+        if 'NPU' in self.profile.currentText() and not any(Path('/dev/accel').glob('accel*')):
+            message = 'This profile requires an Intel NPU, which this computer does not have. Select CPU reference.'
+            self.status.setText(message)
+            QMessageBox.warning(self, 'Processing device unavailable', message)
             return
         output = self.intermediate_output(source, instruction)
         original = self.pipeline.data.get('original')
