@@ -11,6 +11,8 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 import uuid
 
+from .edit_plan import included_in_edit
+from .pipeline import Event
 from .storyboard.direction import NO_TEXT, PEOPLE_STYLE
 from .storyboard.provider import Connection, GenerationError
 from .storyboard.text import parse_document
@@ -62,6 +64,25 @@ def read_api_key(filename):
     if not key or len(key) > 65536 or any(char.isspace() for char in key):
         raise ValueError('The API key file must contain only one API key, with no other text.')
     return key
+
+
+def stills_transcript(data):
+    """Apply current word removals even before audio rendering, preserving IDs for video timing."""
+    transcript = data.get('transcript')
+    if not transcript:
+        return transcript
+    preset = data.get('editing_settings', {}).get('preset', 'Standard')
+    excluded = set(data.get('editing_excluded', []))
+    removed = set()
+    for key in ('events', 'filler_events', 'pause_events'):
+        for raw in data.get(key, []):
+            if raw.get('action') != 'Remove' or not raw.get('word_ids'):
+                continue
+            if raw['source_id'] == transcript['source_id'] and included_in_edit(Event(**raw), preset, excluded):
+                removed.update(raw['word_ids'])
+    if not removed:
+        return transcript
+    return dict(transcript, words=[w for w in transcript['words'] if w['id'] not in removed])
 
 
 def transcript_text(transcript):

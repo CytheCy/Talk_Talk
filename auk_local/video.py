@@ -5,7 +5,7 @@ import math
 from pathlib import Path
 
 from .pipeline import fingerprint
-from .stills import source_key, transcript_text, still_sentences
+from .stills import source_key, stills_transcript, transcript_text, still_sentences
 
 MOVEMENTS = ('Zoom in', 'Zoom out', 'Pan left', 'Pan right', 'Pan up', 'Pan down',
              'Pan up left', 'Pan down right', 'Static hold')
@@ -93,13 +93,13 @@ class RenderPlan:
 
 
 def build_plan(pipeline, settings=None):
-    """Associate original sentence IDs with retained word IDs, never rescale time."""
+    """Associate Stills sentences with retained word IDs, never rescale time."""
     source = pipeline.export_input
     if not source:
         raise ValueError('Render current audio in Voice Leveling first.')
     if fingerprint(source['path']) != source['output_hash']:
         raise ValueError('The leveled audio changed. Render it again in Voice Leveling.')
-    transcript = pipeline.data.get('transcript') or {}
+    transcript = stills_transcript(pipeline.data) or {}
     derived = json.loads(Path(source['transcript_path']).read_text())
     if derived.get('source_id') != transcript.get('source_id'):
         raise ValueError('The leveled transcript belongs to different source audio.')
@@ -171,10 +171,10 @@ def validate_plan(plan):
 
 def check_current(pipeline, plan):
     source = pipeline.export_input
-    sentences = {s.id: s.text for s in still_sentences(pipeline.data.get('transcript'),
-                                                     pipeline.data.get('stills', {}))}
+    transcript = stills_transcript(pipeline.data)
+    sentences = {s.id: s.text for s in still_sentences(transcript, pipeline.data.get('stills', {}))}
     if (not source or source['output_hash'] != plan.audio_fingerprint or
-            source['path'] != plan.audio_path or source_key(pipeline.data.get('transcript')) != plan.source_key or
+            source['path'] != plan.audio_path or source_key(transcript) != plan.source_key or
             fingerprint(source['transcript_path']) != plan.transcript_fingerprint or
             any(sentences.get(s.sentence_id) != s.text for s in plan.segments)):
         raise ValueError('Timeline is out of date. Build it again using current leveled audio.')

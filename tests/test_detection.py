@@ -1,6 +1,7 @@
 import unittest
 import numpy as np
 from auk_local.detection import DetectionSettings, refine_events
+from auk_local.detection_worker import review_message
 from auk_local.pipeline import CATEGORIES
 
 
@@ -19,6 +20,33 @@ class BoundaryTests(unittest.TestCase):
 
     def test_silence_has_no_events_despite_model_score(self):
         self.assertEqual(self.detect(np.zeros(200),[window()]),[])
+
+    def test_quiet_transient_in_loud_recording_is_review_only(self):
+        energy = np.full(1000, .1)
+        energy[200:330] = .0005
+        energy[270:290] = .005
+        windows = [window(2, 2.975), window(2.24, 3.215)]
+        settings = self.settings(auto_select=True)
+        event, = self.detect(energy, windows, settings)
+        self.assertAlmostEqual(event.start, 2.66)
+        self.assertAlmostEqual(event.end, 2.94)
+        self.assertFalse(event.enabled)
+        self.assertTrue(event.requires_review)
+        self.assertFalse(event.speech_overlap)
+
+        windows.append(window(2.88, 3.855, score=0, speech=.8))
+        event, = self.detect(energy, windows, settings)
+        self.assertTrue(event.speech_overlap)
+        self.assertEqual(event.action, 'Keep')
+
+    def test_quiet_recovery_requires_contrast_score_and_duration(self):
+        energy = np.full(1000, .1)
+        energy[200:300] = .0005
+        self.assertEqual(self.detect(energy, [window(2, 2.975)]), [])
+        energy[280:283] = .005
+        self.assertEqual(self.detect(energy, [window(2, 2.975)]), [])
+        energy[280:295] = .005
+        self.assertEqual(self.detect(energy, [window(2, 2.975, score=.3)]), [])
 
     def test_overlapping_windows_merge_and_preserve_nearby_transients(self):
         energy=np.zeros(200)
@@ -55,6 +83,15 @@ class BoundaryTests(unittest.TestCase):
         self.assertEqual(len(events),1)
         self.assertTrue(events[0].requires_review)
         self.assertFalse(events[0].enabled)
+
+    def test_review_message_mentions_excluded_breathing_only_with_evidence(self):
+        settings = DetectionSettings()
+        windows = [window(category='Breathing', score=.2)]
+        self.assertNotIn('Breathing', review_message(0, windows, settings))
+        settings.sensitivity = 2
+        self.assertIn('Enable Breathing', review_message(1, windows, settings))
+        settings.categories.append('Breathing')
+        self.assertNotIn('Enable Breathing', review_message(0, windows, settings))
 
     def test_padding_clamped_and_minimum_duration(self):
         energy=np.zeros(100);energy[:15]=.3

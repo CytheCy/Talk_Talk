@@ -1,5 +1,6 @@
 """Offscreen Stills workflow, without paid services or credentials."""
 import os
+from dataclasses import asdict
 os.environ.setdefault('QT_QPA_PLATFORM', 'offscreen')
 from pathlib import Path
 import sys
@@ -12,7 +13,7 @@ from unittest.mock import patch
 from PySide6.QtCore import QItemSelectionModel, QSettings
 from PySide6.QtGui import QImage, QColor
 from PySide6.QtWidgets import QApplication, QDialog
-from auk_local.pipeline import Pipeline
+from auk_local.pipeline import Event as EditEvent, Pipeline
 from auk_local.stills import image_prompt
 from auk_local.stills_gui import StillsTab, StillsSettingsDialog
 from auk_local.gui import Window
@@ -63,6 +64,23 @@ class StillsGUI(unittest.TestCase):
                 tab.save_settings()
                 self.assertEqual(Pipeline(pipeline.path).data['stills']['settings']['image_model'], expected)
 
+    def test_long_still_wraps_when_window_narrows(self):
+        with tempfile.TemporaryDirectory() as directory:
+            pipeline = Pipeline(Path(directory) / 'pipeline.json')
+            sentence = 'A sentence with many words ' * 15 + 'ends here.'
+            pipeline.data['transcript'] = dict(source_id='audio', words=[dict(text=sentence)])
+            tab = StillsTab(pipeline)
+            self.addCleanup(tab.close)
+            tab.resize(1400, 850)
+            tab.show()
+            app.processEvents()
+            item = tab.list.item(0)
+            wide_height = tab.list.visualItemRect(item).height()
+            tab.resize(750, 850)
+            app.processEvents()
+            self.assertGreater(tab.list.visualItemRect(item).height(), wide_height)
+            self.assertEqual(tab.list.horizontalScrollBar().maximum(), 0)
+
     def test_combine_requires_adjacent_rows_and_preserves_groups_on_reopen(self):
         with tempfile.TemporaryDirectory() as directory:
             pipeline = Pipeline(Path(directory) / 'pipeline.json')
@@ -112,6 +130,49 @@ class StillsGUI(unittest.TestCase):
             tab.refresh()
             self.assertEqual(tab.list.count(), 4)
             self.assertFalse(tab.shots)
+
+    def test_removals_apply_to_rows_and_both_prompt_paths(self):
+        with tempfile.TemporaryDirectory() as directory:
+            pipeline = Pipeline(Path(directory) / 'pipeline.json')
+            words = [dict(id=str(i), text=t) for i, t in enumerate(
+                ['You', 'know', 'this.', 'Um.', 'You', 'know', 'that.'])]
+            pipeline.data['transcript'] = dict(source_id='audio', words=words)
+            tab = StillsTab(pipeline)
+            self.addCleanup(tab.close)
+            tab.accept_prompts(dict(shots=[dict(sentence_id=1, prompt='Old prompt')]))
+            old_key = tab.board_key
+            removal = asdict(EditEvent('audio', 'Filler phrases', 0, 1, stage='fillers',
+                action='Remove', enabled=True, review_status='approved', requires_review=False,
+                word_ids=['0', '1', '3']))
+            pipeline.data['filler_events'] = [removal]
+            tab.refresh()
+            self.assertNotEqual(old_key, tab.board_key)
+            self.assertFalse(tab.shots)
+            self.assertEqual([tab.list.item(i).toolTip() for i in range(tab.list.count())],
+                             ['this.', 'You know that.'])
+            with patch.object(tab, 'start_task') as task:
+                tab.start_prompts()
+                tab.start_images('selected')
+                full, selected = [call.args[0] for call in task.call_args_list]
+            for request in (full, selected):
+                self.assertEqual(request['text'], 'this. You know that.')
+            self.assertEqual([s.text for s in full['sentences']], ['this.', 'You know that.'])
+            self.assertEqual([s.text for s in selected['sentences']], ['this.'])
+            self.assertEqual(len(pipeline.data['transcript']['words']), 7)
+            for change in (dict(enabled=False), dict(review_status='pending'), dict(requires_review=True),
+                           dict(action='Keep'), dict(action='Silence'), dict(source_id='other')):
+                pipeline.data['filler_events'] = [dict(removal, **change)]
+                tab.refresh()
+                self.assertEqual(tab.board_key, old_key)
+            pipeline.data['filler_events'] = [removal]
+            pipeline.data['editing_excluded'] = [removal['id']]
+            tab.refresh()
+            self.assertEqual(tab.board_key, old_key)
+            pipeline.data['editing_excluded'] = []
+            removal['word_ids'] = [w['id'] for w in words]
+            tab.refresh()
+            self.assertEqual(tab.list.count(), 0)
+            self.assertFalse(tab.generate_prompts.isEnabled())
 
     def test_combine_before_prompts(self):
         with tempfile.TemporaryDirectory() as directory:

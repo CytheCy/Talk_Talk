@@ -4,13 +4,14 @@ import json
 from pathlib import Path
 from PySide6.QtCore import Qt, QUrl, QTimer
 from PySide6.QtWidgets import (QHBoxLayout,QGridLayout,QGroupBox,QLabel,QCheckBox,QComboBox,
-    QTableWidgetItem,QPushButton,QInputDialog,QDialog,QFormLayout,QDialogButtonBox,QTextBrowser)
+    QTableWidgetItem,QPushButton,QInputDialog,QDialog,QFormLayout,QDialogButtonBox)
 from auk_local.notifications import ring_bell
-from .unwanted_gui import UnwantedTab, button, spin
+from .transcript_gui import TranscriptTab
+from .unwanted_gui import button, spin
 from .pipeline import Event,atomic_json
 from .pauses import PauseSettings,CATEGORIES,presets,detect,summary,propose,dependencies_signature
 
-class PauseTab(UnwantedTab):
+class PauseTab(TranscriptTab):
     stage='pauses';events_key='pause_events';settings_key='pause_settings'
     categories=CATEGORIES;runtime='.venv-pauses';worker_module='auk_local.pause_worker';setup_script='scripts/setup_pauses.sh'
 
@@ -51,7 +52,7 @@ class PauseTab(UnwantedTab):
         self.overlays.toggled.connect(self.refresh);row.addWidget(self.overlays)
         self.layout().insertLayout(5,row)
         self.context=QLabel();self.context.setWordWrap(True);self.layout().insertWidget(6,self.context)
-        self.transcript_view=QTextBrowser();self.transcript_view.setOpenLinks(False);self.transcript_view.anchorClicked.connect(self.word_clicked);self.transcript_view.setMaximumHeight(90);self.layout().addWidget(self.transcript_view)
+        self.transcript_view.setMaximumHeight(90);self.layout().addWidget(self.transcript_view)
         row=QHBoxLayout()
         button(row,'Preview Original With Context',lambda:self.preview(False));button(row,'Preview Reduction',lambda:self.preview(True))
         button(row,'Approve',lambda:self.review(True));button(row,'Reject',lambda:self.review(False));button(row,'Restore Original Duration',self.restore)
@@ -240,13 +241,9 @@ class PauseTab(UnwantedTab):
         if self.audio:self.player.setSource(QUrl.fromLocalFile(self.audio['path']))
         super().play_event(context)
 
-    def word_clicked(self,url):
-        wid=url.toString().split(':',1)[-1]
-        word=next((w for w in self.pipeline.data.get('transcript',{}).get('words',[]) if w['id']==wid),None)
-        if word:
-            self.player.setSource(QUrl.fromLocalFile(self.audio['path']));self.seek(word['start'])
-            nearby=[e for e in self.events if abs(e.start-word['end'])<.5 or abs(e.end-word['start'])<.5]
-            if nearby:self.select_id(nearby[0].id)
+    def word_event(self,word):
+        return next((e for e in self.events
+                     if abs(e.start-word['end'])<.5 or abs(e.end-word['start'])<.5),None)
 
     def table_selected(self):
         super().table_selected()

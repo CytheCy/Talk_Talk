@@ -37,9 +37,11 @@ The installer also checks the 521-label count and actual labels at the selected 
 | Grunting | Grunt | 34 |
 | Groaning | Groan | 33 |
 
-Breathing is disabled by default. Filler words are outside this detector's scope.
+Breathing is disabled by default. If a breathing score reaches the configured cutoff while the category is off, the completion message points to **Settings → Unwanted Sounds**. Enable Breathing there and rerun detection to review possible matches. Filler words are outside this detector's scope.
 
 ## Analysis and limitations
+
+When a window meets the category score cutoff but the recording-wide volume check finds no sustained sound, the detector checks for a rise above that window's own background level. These quieter candidates still have to meet the minimum duration. They always require review and start unchecked, even with automatic selection enabled.
 
 The worker hashes and probes the input, decodes a temporary 16 kHz mono float WAV, and reads bounded windows of 15,600 samples with a 3,840-sample hop (0.975 s inputs every 0.24 s). These inputs yield YAMNet's approximately 0.96 s feature patches. The original and denoised files are read only. Analysis disk space is about 230 MB per hour; source audio is never loaded in full. Ten-millisecond RMS and zero-crossing features, relevant category scores, speech scores and timestamps are retained during refinement. Full waveforms are not retained in memory. Waveform previews retain at most approximately 12,000 min/max pairs, generated in a subprocess.
 

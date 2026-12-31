@@ -45,6 +45,15 @@ def inputs_signature(data, settings, overrides):
         [data.get(k,[]) for k in ('events','filler_events','pause_events')],
         data.get('transcript'),data.get('vad'),settings,overrides,ENGINE_VERSION])
 
+def included_in_edit(event, preset, excluded):
+    if not event.enabled or event.requires_review or event.id in excluded:
+        return False
+    if preset == 'Conservative' and event.speech_overlap and not event.manually_modified:
+        return False
+    return event.review_status == 'approved' or (
+        event.stage == 'unwanted' and event.manually_modified and event.review_status != 'rejected')
+
+
 def compile_plan(source, events, transcript=None, vad=None, settings=None, excluded=()):
     settings=settings or RenderSettings();settings.validate()
     if fingerprint(source['path'])!=source['id']:raise ValueError('Source identity changed')
@@ -54,9 +63,7 @@ def compile_plan(source, events, transcript=None, vad=None, settings=None, exclu
         e=Event(**raw);e.validate(source)
         if e.id in ids: raise ValueError('Duplicate master event identifier')
         ids.add(e.id)
-        approved=e.review_status=='approved' or (e.stage=='unwanted' and e.manually_modified and not e.requires_review and e.review_status!='rejected')
-        active=e.enabled and approved and not e.requires_review and e.id not in excluded
-        if settings.preset=='Conservative' and e.speech_overlap and not e.manually_modified:active=False
+        active=included_in_edit(e, settings.preset, excluded)
         a,b=sample(e.start,rate),sample(e.end,rate)
         if b<=a: raise ValueError('Event rounds to an empty interval')
         rows.append(dict(event=raw,start=a,end=b,included=active))

@@ -1,5 +1,6 @@
 """Timing after edits, motion, persistence, and movable native video packages."""
 import json
+from dataclasses import asdict
 import math
 import os
 from pathlib import Path
@@ -12,7 +13,7 @@ from unittest.mock import Mock, patch
 import wave
 import xml.etree.ElementTree as ET
 
-from auk_local.pipeline import Pipeline, fingerprint
+from auk_local.pipeline import Event as EditEvent, Pipeline, fingerprint
 from auk_local.stills import source_key
 from auk_local.video import (MOVEMENTS, RenderPlan, RenderSettings, build_plan,
                              camera_for, check_current, validate_plan)
@@ -82,6 +83,22 @@ class VideoTests(unittest.TestCase):
             check_current(self.pipeline, restored)
         with self.assertRaisesRegex(ValueError, 'Voice Leveling'):
             self.plan()
+
+    def test_stills_after_approved_removal_use_retained_timing(self):
+        words = self.transcript['words']
+        self.pipeline.data['filler_events'] = [asdict(EditEvent('raw-source', 'Filler phrases',
+            4, 5, stage='fillers', action='Remove', enabled=True, review_status='approved',
+            requires_review=False, word_ids=['b']))]
+        key = source_key(dict(self.transcript, words=[words[0], words[2]]))
+        self.pipeline.data['stills']['images'] = [
+            dict(source=key, sentence_id=i, path=str(self.image)) for i in (1, 2)]
+        plan = self.plan()
+        self.assertEqual([(s.sentence_id, s.text, s.start_frame) for s in plan.segments],
+                         [(1, 'Hello.', 0), (2, 'Last sentence.', 27)])
+        check_current(self.pipeline, plan)
+        self.pipeline.data['filler_events'].clear()
+        with self.assertRaisesRegex(ValueError, 'out of date'):
+            check_current(self.pipeline, plan)
 
     def test_missing_images_changed_media_and_invalid_cuts_rejected(self):
         self.pipeline.data['stills']['images'].pop()

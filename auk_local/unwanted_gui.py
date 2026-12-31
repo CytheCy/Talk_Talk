@@ -51,6 +51,7 @@ class Waveform(QWidget):
         self.peaks, self.events = [], []
         self.duration, self.offset, self.span, self.cursor = 0., 0., 1., 0.
         self.current = ''
+        self.selection_range = None
 
     def paintEvent(self, _):
         p = QPainter(self)
@@ -69,6 +70,12 @@ class Waveform(QWidget):
             p.setPen(QPen(color.darker(), 3 if event.id == self.current else 1,
                           Qt.PenStyle.SolidLine if event.enabled else Qt.PenStyle.DashLine))
             p.drawRect(int(x), 0, int(w), height)
+        if self.selection_range:
+            start, end = self.selection_range
+            left = max(0, (start-self.offset)/self.span*width)
+            right = min(width, (end-self.offset)/self.span*width)
+            if right > left:
+                p.fillRect(int(left), 0, max(1, int(right-left)), height, QColor(21,91,181,95))
         # Optional pause evidence overlays reuse the shared source waveform.
         for a,b in getattr(self, 'speech', []):
             p.fillRect(int((a-self.offset)/self.span*width), height-8,

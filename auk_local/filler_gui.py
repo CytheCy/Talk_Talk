@@ -6,20 +6,21 @@ import os
 from pathlib import Path
 from time import monotonic
 
-from PySide6.QtCore import Qt, QUrl
+from PySide6.QtCore import Qt, QUrl, QSignalBlocker
 from PySide6.QtGui import QColor, QTextCharFormat, QTextCursor
-from PySide6.QtWidgets import (QHBoxLayout, QVBoxLayout, QGridLayout, QFormLayout, QDialog, QDialogButtonBox,
-    QComboBox, QCheckBox, QLabel, QLineEdit, QPushButton, QTextBrowser,
+from PySide6.QtWidgets import (QApplication, QHBoxLayout, QVBoxLayout, QGridLayout, QFormLayout, QDialog, QDialogButtonBox,
+    QComboBox, QCheckBox, QLabel, QLineEdit, QPushButton, QTextEdit,
     QTableWidget, QTableWidgetItem, QFileDialog, QInputDialog, QMessageBox)
 from auk_local.notifications import ring_bell
-from .unwanted_gui import UnwantedTab, ROOT, button, spin
+from .transcript_gui import TranscriptTab
+from .unwanted_gui import ROOT, button, spin
 from .pipeline import Event, atomic_json
 from .transcription_worker import model_files_present
 from .fillers import (CATEGORIES, default_dictionary, validate_dictionary, import_dictionary,
     export_dictionary, FillerSettings, detect, conflicts)
 
 
-class FillerTab(UnwantedTab):
+class FillerTab(TranscriptTab):
     stage='fillers'
     events_key='filler_events'
     settings_key='filler_settings'
@@ -47,10 +48,10 @@ class FillerTab(UnwantedTab):
         search.addWidget(self.transcript_search)
         button(search,'Find Next',self.find_word)
         layout.insertLayout(5,search)
-        self.transcript_view=QTextBrowser()
-        self.transcript_view.setOpenLinks(False)
+        self.word_ranges={}
         self.transcript_view.setMinimumHeight(140)
-        self.transcript_view.anchorClicked.connect(self.word_clicked)
+        self.transcript_view.setContextMenuPolicy(Qt.ContextMenuPolicy.CustomContextMenu)
+        self.transcript_view.customContextMenuRequested.connect(self.transcript_menu)
         layout.insertWidget(6,self.transcript_view)
         previews=QHBoxLayout()
         for action in ('Keep','Remove','Silence','Reduce Volume'):
@@ -350,6 +351,8 @@ class FillerTab(UnwantedTab):
         self.table.setSortingEnabled(True);self.table.blockSignals(False)
         self.wave.events=self.events;self.wave.update();self.count.setText(f'{len(self.events)} candidates · {sum(e.enabled for e in self.events)} included')
         self.filter_rows()
+        self.clear_word_selection()
+        self.word_ranges.clear()
         transcript=self.pipeline.data.get('transcript')
         if transcript and self.audio and transcript['source_id']==self.audio['id']:
             mapping={wid:e for e in self.events for wid in e.word_ids}
@@ -368,9 +371,19 @@ class FillerTab(UnwantedTab):
             underline=QTextCharFormat()
             underline.setUnderlineColor(QColor('#4da3ff'))
             cursor.mergeCharFormat(underline)
+            # Use Qt's rendered positions so repeated words and Unicode map to the right anchor.
+            fragment_iter=self.transcript_view.document().firstBlock().begin()
+            while not fragment_iter.atEnd():
+                fragment=fragment_iter.fragment()
+                href=fragment.charFormat().anchorHref()
+                if href.startswith('word:'):
+                    start=fragment.position()
+                    self.word_ranges[href[5:]]=(start,start+fragment.length())
+                fragment_iter+=1
         else:
             self.transcript_view.setPlainText('No saved transcript. Transcribe the unchanged denoised audio.')
         if identifier: self.select_id(identifier)
+        self.highlight_selected_word()
 
     def filter_rows(self,*_):
         if not hasattr(self,'transcript_view'):
@@ -381,21 +394,126 @@ class FillerTab(UnwantedTab):
             outside=isinstance(value,(int,float)) and not self.range_min.value()<=value<=self.range_max.value()
             self.table.setRowHidden(row,outside or self.filter_category.currentIndex()>0 and category!=self.filter_category.currentText() or self.filter_text.text().casefold() not in text)
 
-    def word_clicked(self,url):
-        identifier=url.toString().split(':',1)[-1]
-        for word in self.pipeline.data.get('transcript',{}).get('words',[]):
-            if word['id']==identifier:
-                self.player.setSource(QUrl.fromLocalFile(self.audio['path']));self.seek(word['start'])
-                for event in self.events:
-                    if identifier in event.word_ids: self.select_id(event.id)
-                break
+    def transcript_menu(self,pos):
+        view=self.transcript_view
+        menu=view.createStandardContextMenu(pos)
+        transcript=self.pipeline.data.get('transcript')
+        href=view.anchorAt(pos)
+        remove=None
+        words=[]
+        if transcript and href.startswith('word:'):
+            identifier=href[5:]
+            if any(w['id']==identifier for w in self.selected_words):
+                words=self.selected_words
+            else:
+                word=next((w for w in transcript['words'] if w['id']==identifier),None)
+                if word:
+                    words=[word]
+        if words:
+            separator=menu.insertSeparator(menu.actions()[0])
+            label=f"“{words[0]['text'].replace('&','&&')}”" if len(words)==1 else f"{len(words)} selected words"
+            remove=menu.addAction(f"Add {label} to removal list")
+            menu.insertAction(separator,remove)
+            remove.setEnabled(words[-1]['end']>words[0]['start'])
+        chosen=menu.exec(view.viewport().mapToGlobal(pos))
+        menu.deleteLater()
+        if remove and chosen==remove and transcript is self.pipeline.data.get('transcript'):
+            self.add_transcript_removal(words)
+
+    def add_word_removal(self,word):
+        self.add_transcript_removal([word])
+
+    def add_transcript_removal(self,words):
+        if not self.audio or not self.source_unchanged():
+            return
+        ids=[w['id'] for w in words]
+        start,end=words[0]['start'],words[-1]['end']
+        if end<=start:
+            return
+        # Only reuse an exact selection. A larger phrase must stay untouched.
+        event=next((e for e in self.events if e.word_ids==ids),None)
+        if event is None:
+            category='Filler phrases' if len(words)>1 else 'Context-dependent words'
+            event=Event(self.audio['id'],category,start,end,
+                score=words[0].get('confidence') if len(words)==1 else None,
+                model='manual',model_version='1',method='manual',
+                stage='fillers',text=' '.join(w['text'] for w in words),word_ids=ids)
+            self.events.append(event)
+        elif len(words)>1:
+            event.start,event.end=start,end
+        event.action='Remove'
+        event.enabled=True
+        event.review_status='approved'
+        event.requires_review=False
+        event.manually_modified=True
+        self.persist()
+        self.select_id(event.id)
+
+    def clear_word_selection(self):
+        self.word_anchor=None
+        self.selected_words=[]
+        self.wave.selection_range=None
+        self.wave.update()
+
+    def select_word(self,words,index):
+        if self.word_anchor is None or not QApplication.keyboardModifiers() & Qt.KeyboardModifier.ControlModifier:
+            self.word_anchor=index
+        first,last=sorted((self.word_anchor,index))
+        self.selected_words=words[first:last+1]
+        start,end=words[first]['start'],words[last]['end']
+        self.wave.selection_range=(start,end)
+        # Don't leave an unrelated row active for review or deletion.
+        with QSignalBlocker(self.table):
+            self.table.setCurrentCell(-1,-1)
+        self.wave.current=''
+        if first==last:
+            super().select_word(words,index)
+        else:
+            wave=self.wave
+            if wave.duration and not (wave.offset<=start and end<=wave.offset+wave.span):
+                wave.span=min(wave.duration,max(wave.span,(end-start)*1.2))
+                wave.offset=max(0,min(wave.duration-wave.span,(start+end-wave.span)/2))
+            self.seek_word(start)
+        self.highlight_selected_word(scroll=False)
 
     def table_selected(self):
         super().table_selected()
+        if hasattr(self,'transcript_view'):
+            self.clear_word_selection()
+            self.highlight_selected_word()
+
+    def highlight_selected_word(self,scroll=True):
+        view=self.transcript_view
+        view.setExtraSelections([])
         event=self.selected_event()
-        if event and hasattr(self,'transcript_view') and event.text:
-            self.transcript_view.moveCursor(QTextCursor.MoveOperation.Start)
-            self.transcript_view.find(event.text)
+        if self.selected_words:
+            ids=[self.selected_words[0]['id'],self.selected_words[-1]['id']]
+        elif event and self.table.selectionModel().hasSelection():
+            ids=event.word_ids
+        else:
+            return
+        if ids:
+            first=self.word_ranges.get(ids[0])
+            last=self.word_ranges.get(ids[-1])
+            if not first or not last:
+                return
+            cursor=QTextCursor(view.document())
+            cursor.setPosition(first[0])
+            cursor.setPosition(last[1],QTextCursor.MoveMode.KeepAnchor)
+        else:
+            # Manually added entries have no transcript word IDs.
+            cursor=view.document().find(event.text)
+            if cursor.isNull():
+                return
+        selection=QTextEdit.ExtraSelection()
+        selection.cursor=cursor
+        selection.format.setBackground(QColor('#155bb5'))
+        selection.format.setForeground(QColor('#ffffff'))
+        view.setExtraSelections([selection])
+        if scroll:
+            cursor.clearSelection()
+            view.setTextCursor(cursor)
+            view.ensureCursorVisible()
 
     def find_word(self):
         if not self.transcript_view.find(self.transcript_search.text()):

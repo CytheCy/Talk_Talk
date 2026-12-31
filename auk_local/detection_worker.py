@@ -58,6 +58,19 @@ def install():
     emit(message='YAMNet installed and verified. Offline detection is ready.')
 
 
+def review_message(count, windows, settings):
+    if not settings.categories:
+        return 'No sound categories selected. Choose categories in Settings → Unwanted Sounds.'
+    message = f"{count} {'event' if count == 1 else 'events'} ready for review."
+    if not count:
+        message = 'No events matched. Check categories and sensitivity in Settings → Unwanted Sounds.'
+    if 'Breathing' not in settings.categories:
+        cutoff = settings.thresholds['Breathing'] / settings.sensitivity
+        if any(w['scores'][str(CATEGORIES['Breathing'])] >= cutoff for w in windows):
+            message += ' Possible breathing was excluded. Enable Breathing in Settings → Unwanted Sounds to check it.'
+    return message
+
+
 def run(command, source, output, settings_path=None):
     import numpy as np
     import soundfile as sf
@@ -109,7 +122,7 @@ def run(command, source, output, settings_path=None):
             raise ValueError('Input changed during analysis; results discarded.')
         atomic_json(output, {'audio': info, 'events': [asdict(e) for e in events], 'windows': windows,
             'settings': asdict(settings), 'model': detector.version})
-        emit(progress=100, message=f'{len(events)} events ready for review.')
+        emit(progress=100, message=review_message(len(events), windows, settings))
 
 
 def main():

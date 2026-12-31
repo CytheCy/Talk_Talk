@@ -107,7 +107,9 @@ along with guidance for the relevant settings. The API key file must contain onl
 folder and file path is saved with the project. The key is read from that file
 when generation starts and stays in memory. Leave the file field blank to use
 `OPENAI_API_KEY`. Prompt
-requests send the full transcript, while image requests send the illustration
+requests send the full text shown in Stills. Stills omits words marked for
+approved, enabled removal unless excluded from the edit. This works before
+rendering audio and leaves the original transcript intact. Image requests send the illustration
 prompt. These services may charge for API usage. See the
 [Images API reference](https://developers.openai.com/api/reference/resources/images/methods/generate).
 

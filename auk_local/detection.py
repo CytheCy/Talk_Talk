@@ -54,6 +54,17 @@ class YamnetDetector:
         return self.interpreter.get_tensor(self.output['index']).reshape(-1, 521).max(axis=0)
 
 
+def _energy_islands(energy, zcr, threshold, offset=0):
+    active = (energy > threshold) & (zcr >= 0)
+    # Fill holes up to 20 ms, retain longer valleys as separate events.
+    for i in range(1, len(active) - 2):
+        if active[i-1] and active[i+2]:
+            active[i:i+2] = True
+    edges = np.diff(np.r_[False, active, False].astype(int))
+    return zip((offset + np.flatnonzero(edges == 1)) * .01,
+               (offset + np.flatnonzero(edges == -1)) * .01)
+
+
 def refine_events(windows, energy, zcr, duration, source_id, settings):
     """10 ms energy islands intersect overlapping model evidence; never word accurate.
 
@@ -66,22 +77,32 @@ def refine_events(windows, energy, zcr, duration, source_id, settings):
     energy = np.asarray(energy)
     floor = float(np.percentile(energy, 20))
     threshold = max(1e-5, min(floor * 2.5, float(energy.max()) * .15))
-    active = (energy > threshold) & (np.asarray(zcr) >= 0)
-    # Fill holes up to 20 ms, retain longer valleys as separate events.
-    for i in range(1, len(active) - 2):
-        if active[i-1] and active[i+2]:
-            active[i:i+2] = True
-    edges = np.diff(np.r_[False, active, False].astype(int))
-    islands = list(zip(np.flatnonzero(edges == 1) * .01, np.flatnonzero(edges == -1) * .01))
+    zcr = np.asarray(zcr)
+    islands = list(_energy_islands(energy, zcr, threshold))
     candidates = []
     starts = [w['start'] for w in windows]
     ends = [w['end'] for w in windows]
     def overlapping(start, end):
         return windows[bisect_right(ends, start):bisect_left(starts, end)]
+
+    def add_candidate(category, left, right, score, ambiguous_boundary):
+        speech = any(w['speech'] >= .3 and w['start'] < right + settings.padding and w['end'] > left - settings.padding for w in overlapping(left-settings.padding,right+settings.padding))
+        local_zcr = zcr[int(left*100):max(int(left*100)+1,int(right*100))]
+        # Steady periodic waveforms can be voiced speech; very noisy waveforms
+        # can be background artifacts. Both warrant review despite event scores.
+        acoustic_uncertainty = len(local_zcr) < 2 or np.ptp(local_zcr) < .005 or np.mean(local_zcr) > .45
+        ambiguous = ambiguous_boundary or speech or score < .8 or acoustic_uncertainty
+        candidates.append(Event(source_id, category, max(0., left-settings.padding),
+            min(duration, right+settings.padding), score=score,
+            action='Keep' if speech and settings.protect_speech else 'Remove', enabled=settings.auto_select and not ambiguous and not (settings.protect_speech and speech),
+            speech_overlap=speech, requires_review=ambiguous))
+
     for category in settings.categories:
         index = str(CATEGORIES[category])
+        cutoff = settings.thresholds[category] / settings.sensitivity
+        matched = set()
         for start, end in islands:
-            support = [w for w in overlapping(start,end) if w['scores'][index] >= settings.thresholds[category] / settings.sensitivity]
+            support = [w for w in overlapping(start,end) if w['scores'][index] >= cutoff]
             if not support:
                 continue
             # A continuous speaking region is not a defensible event boundary.
@@ -89,17 +110,29 @@ def refine_events(windows, energy, zcr, duration, source_id, settings):
             right = min(end, max(w['end'] for w in support), duration)
             if right - left < settings.minimum_duration:
                 continue
-            score = max(w['scores'][index] for w in support)
-            speech = any(w['speech'] >= .3 and w['start'] < right + settings.padding and w['end'] > left - settings.padding for w in overlapping(left-settings.padding,right+settings.padding))
-            local_zcr = np.asarray(zcr)[int(left*100):max(int(left*100)+1,int(right*100))]
-            # Steady periodic waveforms can be voiced speech; very noisy waveforms
-            # can be background artifacts. Both warrant review despite event scores.
-            acoustic_uncertainty = len(local_zcr) < 2 or np.ptp(local_zcr) < .005 or np.mean(local_zcr) > .45
-            ambiguous = speech or end - start > 1.2 or len(support) < 2 or score < .8 or acoustic_uncertainty
-            candidates.append(Event(source_id, category, max(0., left-settings.padding),
-                min(duration, right+settings.padding), score=score,
-                action='Keep' if speech and settings.protect_speech else 'Remove', enabled=settings.auto_select and not ambiguous and not (settings.protect_speech and speech),
-                speech_overlap=speech, requires_review=ambiguous))
+            matched.update(w['start'] for w in support)
+            add_candidate(category, left, right, max(w['scores'][index] for w in support),
+                          end - start > 1.2 or len(support) < 2)
+
+        # Loud narration can set the recording-wide cutoff above an entire
+        # quiet transient. Retry only unmatched, above-score windows locally.
+        for w in windows:
+            score = w['scores'][index]
+            if score < cutoff or w['start'] in matched:
+                continue
+            first = round(w['start'] * 100)
+            stop = int(np.ceil(w['end'] * 100))
+            local = energy[first:stop]
+            if not len(local):
+                continue
+            local_threshold = max(1e-5, float(np.percentile(local, 20)) * 2.5)
+            if local_threshold >= threshold:
+                continue
+            for start, end in _energy_islands(local, zcr[first:stop], local_threshold, first):
+                left = max(start, w['start'])
+                right = min(end, w['end'], duration)
+                if right - left >= settings.minimum_duration:
+                    add_candidate(category, left, right, score, ambiguous_boundary=True)
     # Competing labels for one acoustic island are uncertain; keep strongest.
     kept = []
     for event in sorted(candidates, key=lambda e: e.score, reverse=True):

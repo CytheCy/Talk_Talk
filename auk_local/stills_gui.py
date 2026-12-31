@@ -10,7 +10,7 @@ from PySide6.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QFormLayout, Q
     QListWidgetItem, QAbstractItemView, QProgressBar, QSplitter, QScrollArea, QFrame)
 
 from auk_local.notifications import ring_bell
-from .stills import (transcript_text, source_key, prompt_key, image_prompt,
+from .stills import (stills_transcript, transcript_text, source_key, prompt_key, image_prompt,
                      image_exists, generate_image, read_api_key, still_sentences, DEFAULT_IMAGE_MODEL)
 from .storyboard.direction import DEFAULT_STYLE
 from .storyboard.provider import Connection
@@ -189,6 +189,8 @@ class StillsTab(QWidget):
             row.addWidget(widget)
         layout.addLayout(row)
         self.list = QListWidget()
+        self.list.setWordWrap(True)
+        self.list.setResizeMode(QListWidget.ResizeMode.Adjust)
         self.list.setSelectionMode(QAbstractItemView.SelectionMode.ExtendedSelection)
         self.list.setMinimumHeight(155)
         self.list.currentRowChanged.connect(self.show_prompt)
@@ -256,7 +258,8 @@ class StillsTab(QWidget):
     def refresh(self, *_):
         if self.job:
             return
-        transcript = self.pipeline.data.get('transcript')
+        transcript = stills_transcript(self.pipeline.data)
+        self.narration = transcript_text(transcript)
         self.current_source = source_key(transcript)
         self.sentences = still_sentences(transcript, self.state)
         settings = self.prompt_settings()
@@ -266,8 +269,12 @@ class StillsTab(QWidget):
         self.board_key = prompt_key(self.current_source, settings)
         board = self.state['boards'].get(self.board_key, {})
         self.shots = {s['sentence_id']: s for s in board.get('shots', [])}
-        self.info.setText(f'{len(self.sentences)} stills · Ctrl/Shift-click consecutive rows, then Combine.' if self.sentences else
-                          'No transcript. Generate a transcript in Filler Words first.')
+        if self.sentences:
+            self.info.setText(f'{len(self.sentences)} stills · Ctrl/Shift-click consecutive rows, then Combine.')
+        elif transcript:
+            self.info.setText('No sentences remain. Review the removal decisions in Filler Words.')
+        else:
+            self.info.setText('No transcript. Generate a transcript in Filler Words first.')
         self.render_list()
         self.render_gallery()
 
@@ -377,7 +384,7 @@ class StillsTab(QWidget):
         except Exception as exc:
             self.status.setText(str(exc)); return
         directory = self.pipeline.path.parent / 'stills' / 'prompts'
-        self.start_task(dict(command='prompts', text=transcript_text(self.pipeline.data.get('transcript')),
+        self.start_task(dict(command='prompts', text=self.narration,
             output=directory / f'{self.board_key}.md', connection=connection, style=self.config['style'],
             sentences=list(self.sentences)))
 
@@ -412,7 +419,7 @@ class StillsTab(QWidget):
                 if not self.config['style'].strip():
                     raise ValueError('Enter an art direction in Settings → Stills.')
                 selection_key = prompt_key(self.board_key, [s.id for s in missing])
-                prompt_task = dict(text=transcript_text(self.pipeline.data.get('transcript')),
+                prompt_task = dict(text=self.narration,
                     output=self.pipeline.path.parent / 'stills' / 'prompts' / f'{selection_key}.md',
                     prompt_connection=prompt_connection, style=self.config['style'], sentences=missing,
                     groups={g[0]: g for g in self.groups})
